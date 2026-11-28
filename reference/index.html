@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ひらめきラボ — 雑学チャレンジ</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#quiz" id="brand-link" aria-label="ひらめきラボ トップ">
+          <span class="brand-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 18h6"/>
+              <path d="M10 21h4"/>
+              <path d="M12 3a6 6 0 0 0-4 10.47c.64.58 1 1.38 1 2.24V16h6v-.29c0-.86.36-1.66 1-2.24A6 6 0 0 0 12 3Z"/>
+            </svg>
+          </span>
+          <span class="brand-name">ひらめきラボ</span>
+        </a>
+
+        <nav class="site-nav" aria-label="メインナビゲーション">
+          <button type="button" class="nav-btn is-active" id="nav-quiz" aria-current="page">
+            <svg class="nav-icon" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <rect x="3" y="3" width="5.5" height="5.5" rx="1.2"/>
+              <rect x="11.5" y="3" width="5.5" height="5.5" rx="1.2"/>
+              <rect x="3" y="11.5" width="5.5" height="5.5" rx="1.2"/>
+              <rect x="11.5" y="11.5" width="5.5" height="5.5" rx="1.2"/>
+            </svg>
+            <span>クイズ</span>
+          </button>
+          <button type="button" class="nav-btn" id="nav-notes" data-dialog-open="notes">
+            <svg class="nav-icon" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="4" y="3" width="12" height="14" rx="2"/>
+              <path d="M7.5 7.5h5"/>
+              <path d="M7.5 10.5h5"/>
+              <path d="M7.5 13.5h3"/>
+            </svg>
+            <span>学習ノート</span>
+          </button>
+          <button type="button" class="nav-btn" id="nav-history" data-dialog-open="history">
+            <svg class="nav-icon" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4.5 16V10"/>
+              <path d="M10 16V5"/>
+              <path d="M15.5 16V8"/>
+            </svg>
+            <span>成績</span>
+          </button>
+          <button type="button" class="nav-btn" id="nav-help" data-dialog-open="help">
+            <svg class="nav-icon" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="10" cy="10" r="7"/>
+              <path d="M8.3 8.2a1.8 1.8 0 0 1 3.4.7c0 1.2-1.7 1.5-1.7 2.6"/>
+              <circle cx="10" cy="14.1" r="0.6" fill="currentColor" stroke="none"/>
+            </svg>
+            <span>あそび方</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container main-content" id="main-content">
+      <section class="hero-row" aria-label="クイズ概要">
+        <div class="hero-text">
+          <p class="eyebrow">
+            <span class="eyebrow-slashes" aria-hidden="true">///</span>
+            <span id="hero-eyebrow-text">TRIVIA QUIZ</span>
+          </p>
+          <h1 class="hero-title" id="hero-title">雑学チャレンジ</h1>
+          <p class="hero-subtitle" id="hero-subtitle">全100問から、1回最大5問の腕試し。</p>
+        </div>
+
+        <div class="hero-right">
+          <button type="button" class="btn btn-secondary practice-back-btn" id="practice-back-btn" hidden>
+            <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12.5 5 7.5 10l5 5"/>
+            </svg>
+            <span>クイズに戻る</span>
+          </button>
+
+          <div class="score-card" id="score-card" aria-live="polite">
+            <span class="score-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 21h8"/>
+                <path d="M12 17v4"/>
+                <path d="M7 4h10v5a5 5 0 0 1-10 0V4Z"/>
+                <path d="M7 6H4v2a3 3 0 0 0 3 3"/>
+                <path d="M17 6h3v2a3 3 0 0 1-3 3"/>
+              </svg>
+            </span>
+            <div class="score-meta">
+              <span class="score-label" id="score-label">スコア</span>
+              <div class="score-values">
+                <strong class="score-value" id="score-value">0</strong>
+                <span class="score-total" id="score-total">/ 5</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quiz / Practice View -->
+      <section id="view-quiz" class="view-quiz" aria-label="クイズ出題">
+        <div class="quiz-grid">
+          <article class="question-card" id="question-card">
+            <div class="question-card-top">
+              <span class="question-number" id="question-number">Q.01</span>
+              <span class="category-badge" id="question-category">
+                <span class="category-dot" aria-hidden="true"></span>
+                <span id="question-category-text">生きもの</span>
+              </span>
+            </div>
+
+            <div class="question-body">
+              <h2 class="question-prompt" id="question-prompt" tabindex="-1"></h2>
+            </div>
+
+            <div class="question-decor" aria-hidden="true">
+              <svg class="sparkle-group" viewBox="0 0 56 48" width="56" height="48" fill="currentColor">
+                <path d="M36 4c1 6 3 8 9 9-6 1-8 3-9 9-1-6-3-8-9-9 6-1 8-3 9-9Z"/>
+                <path d="M14 26c.6 3.6 1.8 4.8 5.4 5.4-3.6.6-4.8 1.8-5.4 5.4-.6-3.6-1.8-4.8-5.4-5.4 3.6-.6 4.8-1.8 5.4-5.4Z"/>
+              </svg>
+              <svg class="hatch-marks" viewBox="0 0 46 14" width="46" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                <path d="M4 12 8 2"/>
+                <path d="M12 12 16 2"/>
+                <path d="M20 12 24 2"/>
+                <path d="M28 12 32 2"/>
+                <path d="M36 12 40 2"/>
+              </svg>
+            </div>
+
+            <div class="question-art-wrap">
+              <img class="question-art" id="question-art" src="./art/octopus.png" alt="" decoding="async">
+            </div>
+          </article>
+
+          <section class="answer-card" aria-label="回答エリア">
+            <div class="answer-card-header">
+              <span class="answer-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m5 4 10 5.5-4.3 1.4-1.4 4.3L5 4Z"/>
+                </svg>
+              </span>
+              <span class="answer-heading" id="answer-heading">答えを選んでください</span>
+            </div>
+
+            <div class="choices-list" id="choices-list" role="group" aria-labelledby="answer-heading"></div>
+
+            <div class="feedback-box" id="feedback-box" tabindex="-1" hidden>
+              <div class="feedback-header">
+                <span class="feedback-badge" id="feedback-badge"></span>
+                <span class="feedback-answer-line" id="feedback-answer-line"></span>
+              </div>
+              <p class="feedback-explanation" id="feedback-explanation"></p>
+              <div class="feedback-actions">
+                <button type="button" class="btn btn-primary" id="next-btn">次の問題へ</button>
+              </div>
+            </div>
+
+            <div class="hint-area">
+              <button type="button" class="hint-toggle" id="hint-toggle" aria-expanded="false" aria-controls="hint-body">
+                <svg class="hint-bulb" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7.5 14.5h5"/>
+                  <path d="M8.5 17h3"/>
+                  <path d="M10 3a4.5 4.5 0 0 0-3 7.85c.46.42.75 1.02.75 1.65V13h4.5v-.5c0-.63.29-1.23.75-1.65A4.5 4.5 0 0 0 10 3Z"/>
+                </svg>
+                <span id="hint-toggle-label">ヒントを見る</span>
+                <svg class="hint-chevron" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m4 6 4 4 4-4"/>
+                </svg>
+              </button>
+              <div class="hint-body" id="hint-body" hidden>
+                <p class="hint-text" id="hint-text"></p>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <section class="progress-card" id="progress-card" aria-label="進行状況">
+          <div class="progress-label">
+            <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <path d="M4.5 15.5V10.5"/>
+              <path d="M10 15.5V5.5"/>
+              <path d="M15.5 15.5V8"/>
+            </svg>
+            <span>進行状況</span>
+          </div>
+          <div class="progress-segments" id="progress-segments" role="list" aria-label="問題ごとの進行状況"></div>
+          <span class="progress-text" id="progress-text">1 / 5 問</span>
+        </section>
+      </section>
+
+      <!-- Result View -->
+      <section id="view-result" class="view-result" aria-label="結果表示" hidden>
+        <div class="result-summary-card">
+          <div class="result-summary-top">
+            <div>
+              <p class="result-eyebrow" id="result-eyebrow">ROUND RESULT</p>
+              <h2 class="result-heading" id="result-heading" tabindex="-1">ラウンド結果</h2>
+              <p class="result-message" id="result-message"></p>
+            </div>
+            <div class="result-score-pill" id="result-score-pill">
+              <span class="result-score-num" id="result-score-num">0</span>
+              <span class="result-score-den" id="result-score-den">/ 5 問正解</span>
+            </div>
+          </div>
+
+          <div class="result-complete-banner" id="result-complete-banner" hidden>
+            <p class="result-complete-title">全100問に回答済みです！</p>
+            <p class="result-complete-text">回答記録を保ったまま、回答済みの問題も含めて引き続き挑戦できます。</p>
+            <button type="button" class="btn btn-primary" id="result-include-all-btn">回答済みも含めて挑戦する</button>
+          </div>
+
+          <div class="result-actions">
+            <button type="button" class="btn btn-primary" id="retry-btn">もう一度挑戦する</button>
+            <button type="button" class="btn btn-primary" id="result-back-quiz-btn" hidden>通常クイズに戻る</button>
+            <button type="button" class="btn btn-secondary" id="result-notes-btn">学習ノートを開く</button>
+          </div>
+        </div>
+
+        <section class="result-review-card" id="result-review-section" aria-label="全問の振り返り">
+          <h3 class="result-review-title" id="result-review-title">全問の振り返り</h3>
+          <ol class="review-list" id="result-review-list"></ol>
+        </section>
+      </section>
+
+      <!-- All Completed View (when round === null) -->
+      <section id="view-complete" class="view-complete" aria-label="全問完了" hidden>
+        <div class="complete-card">
+          <span class="complete-trophy" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M8 21h8"/>
+              <path d="M12 17v4"/>
+              <path d="M7 4h10v5a5 5 0 0 1-10 0V4Z"/>
+              <path d="M7 6H4v2a3 3 0 0 0 3 3"/>
+              <path d="M17 6h3v2a3 3 0 0 1-3 3"/>
+            </svg>
+          </span>
+          <h2 class="result-heading" id="complete-heading" tabindex="-1">全100問に回答完了！</h2>
+          <p class="complete-desc" id="complete-desc">すべての問題に回答しました。回答記録を保ったまま、回答済みの問題も含めて再挑戦できます。</p>
+          <div class="result-actions">
+            <button type="button" class="btn btn-primary" id="complete-include-all-btn">回答済みも含めて挑戦する</button>
+            <button type="button" class="btn btn-secondary" id="complete-notes-btn">学習ノートを開く</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7.5 14.5h5"/>
+            <path d="M8.5 17h3"/>
+            <path d="M10 3a4.5 4.5 0 0 0-3 7.85c.46.42.75 1.02.75 1.65V13h4.5v-.5c0-.63.29-1.23.75-1.65A4.5 4.5 0 0 0 10 3Z"/>
+          </svg>
+          <span>HIRAMEKI LAB</span>
+        </div>
+        <div class="footer-links">
+          <a class="footer-ad" href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">広告・HisatorNotebook</a>
+          <button type="button" class="footer-link-btn" id="footer-help-btn" data-dialog-open="help">あそび方</button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Dialog: 学習ノート -->
+  <div class="modal-overlay" id="dialog-notes" role="dialog" aria-modal="true" aria-labelledby="dialog-notes-title" hidden>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h2 class="modal-title" id="dialog-notes-title" tabindex="-1">学習ノート</h2>
+        <button type="button" class="modal-close" data-dialog-close aria-label="閉じる">
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M5 5l10 10M15 5 5 15"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-lead">このブラウザで解いた問題を記録しています。</p>
+        <div class="storage-warning" id="storage-warning" role="status" hidden>
+          ブラウザの保存領域が利用できないため、一時記録として動作しています。ページを閉じると記録は消えます。
+        </div>
+        <p class="notes-answered-count" id="notes-answered-count">回答済み 0 / 100 問</p>
+        <div class="notes-player-slot" id="notes-player-slot"></div>
+
+        <label class="exclude-setting-box" for="exclude-answered-checkbox">
+          <input type="checkbox" id="exclude-answered-checkbox" checked>
+          <span>回答済みの問題を除く</span>
+        </label>
+        <p class="setting-help">初期設定はオンです。次のチャレンジから適用します。</p>
+
+        <hr class="modal-divider">
+
+        <section class="notes-wrong-section" aria-labelledby="notes-wrong-title">
+          <h3 class="notes-section-title" id="notes-wrong-title">間違えた問題（0問）</h3>
+          <p class="notes-section-sub">解き直して正解すると、この一覧から消えます。</p>
+          <div class="wrong-list" id="notes-wrong-list"></div>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dialog: 成績 -->
+  <div class="modal-overlay" id="dialog-history" role="dialog" aria-modal="true" aria-labelledby="dialog-history-title" hidden>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h2 class="modal-title" id="dialog-history-title" tabindex="-1">成績</h2>
+        <button type="button" class="modal-close" data-dialog-close aria-label="閉じる">
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M5 5l10 10M15 5 5 15"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-lead">通常クイズの完了日時と正解数を、新しい順に直近20回まで表示します。</p>
+        <div class="history-list" id="history-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Dialog: あそび方 -->
+  <div class="modal-overlay" id="dialog-help" role="dialog" aria-modal="true" aria-labelledby="dialog-help-title" hidden>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h2 class="modal-title" id="dialog-help-title" tabindex="-1">あそび方</h2>
+        <button type="button" class="modal-close" data-dialog-close aria-label="閉じる">
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M5 5l10 10M15 5 5 15"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="help-section">
+          <h3>クイズの流れ</h3>
+          <p>全100問の4択雑学クイズから、1回最大5問が出題されます。最終問まで答えて「結果を見る」を押すと成績が記録されます。</p>
+        </div>
+        <div class="help-section">
+          <h3>キーボード操作</h3>
+          <ul class="help-list">
+            <li><kbd>A</kbd>〜<kbd>D</kbd> または <kbd>1</kbd>〜<kbd>4</kbd> キーで選択肢を選べます。</li>
+            <li>ダイアログは <kbd>Esc</kbd> キー、閉じるボタン、枠外のクリックで閉じられます。</li>
+          </ul>
+        </div>
+        <div class="help-section">
+          <h3>ヒントと復習</h3>
+          <ul class="help-list">
+            <li>ヒントは回答の前後にいつでも開閉でき、得点には影響しません。</li>
+            <li>間違えた問題は「学習ノート」に集まり、通常ラウンドのスコアを保ったまま1問ずつ解き直せます。</li>
+          </ul>
+        </div>
+        <div class="help-section">
+          <h3>プレイヤーと保存</h3>
+          <p>途中経過や学習記録はこのブラウザ内に自動保存されます。「学習ノート」の「プレイヤー」から名前を追加・切り替えできます。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./questions.js"></script>
+  <script src="./players.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
