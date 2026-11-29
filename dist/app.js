@@ -3,6 +3,7 @@
 
   const QUESTIONS = Array.isArray(window.QUIZ_QUESTIONS) ? window.QUIZ_QUESTIONS : [];
   const QUESTION_MAP = new Map(QUESTIONS.map((q) => [q.id, q]));
+  const CATEGORIES = Array.from(new Set(QUESTIONS.map((q) => q.category)));
   const TOTAL_QUESTIONS = QUESTIONS.length;
   const ROUND_SIZE = 5;
   const MAX_HISTORY = 20;
@@ -11,7 +12,9 @@
 
   const playersApi = window.quizPlayers || {
     storageKey: 'hirameki-lab.quiz.v1',
+    currentPlayer: { id: 'default', name: 'プレイヤー1', isGuest: true, hasPassword: false },
     appendControls: function () {},
+    getRegisteredAccounts: function () { return []; },
   };
   const STORAGE_KEY = playersApi.storageKey;
 
@@ -21,6 +24,9 @@
     navNotes: document.getElementById('nav-notes'),
     navHistory: document.getElementById('nav-history'),
     navHelp: document.getElementById('nav-help'),
+    navAccount: document.getElementById('nav-account'),
+    navAccountMobile: document.getElementById('nav-account-mobile'),
+    accountLabels: document.querySelectorAll('[data-account-label]'),
 
     heroEyebrowText: document.getElementById('hero-eyebrow-text'),
     heroTitle: document.getElementById('hero-title'),
@@ -42,6 +48,8 @@
     feedbackBadge: document.getElementById('feedback-badge'),
     feedbackAnswerLine: document.getElementById('feedback-answer-line'),
     feedbackExplanation: document.getElementById('feedback-explanation'),
+    feedbackReferenceRow: document.getElementById('feedback-reference-row'),
+    feedbackReferenceLink: document.getElementById('feedback-reference-link'),
     nextBtn: document.getElementById('next-btn'),
     hintToggle: document.getElementById('hint-toggle'),
     hintToggleLabel: document.getElementById('hint-toggle-label'),
@@ -58,6 +66,7 @@
     resultScoreNum: document.getElementById('result-score-num'),
     resultScoreDen: document.getElementById('result-score-den'),
     resultCompleteBanner: document.getElementById('result-complete-banner'),
+    resultCompleteTitle: document.getElementById('result-complete-title'),
     resultIncludeAllBtn: document.getElementById('result-include-all-btn'),
     retryBtn: document.getElementById('retry-btn'),
     resultBackQuizBtn: document.getElementById('result-back-quiz-btn'),
@@ -71,21 +80,28 @@
     completeIncludeAllBtn: document.getElementById('complete-include-all-btn'),
     completeNotesBtn: document.getElementById('complete-notes-btn'),
 
+    dialogAccount: document.getElementById('dialog-account'),
+    accountDialogBody: document.getElementById('account-dialog-body'),
     dialogNotes: document.getElementById('dialog-notes'),
     dialogHistory: document.getElementById('dialog-history'),
+    dialogReferences: document.getElementById('dialog-references'),
     dialogHelp: document.getElementById('dialog-help'),
     storageWarning: document.getElementById('storage-warning'),
     notesAnsweredCount: document.getElementById('notes-answered-count'),
     notesPlayerSlot: document.getElementById('notes-player-slot'),
+    categoryProgressGrid: document.getElementById('category-progress-grid'),
     excludeCheckbox: document.getElementById('exclude-answered-checkbox'),
+    categoryFilterSelect: document.getElementById('category-filter-select'),
     notesWrongTitle: document.getElementById('notes-wrong-title'),
     notesWrongList: document.getElementById('notes-wrong-list'),
     historyList: document.getElementById('history-list'),
   };
 
   const DIALOGS = {
+    account: dom.dialogAccount,
     notes: dom.dialogNotes,
     history: dom.dialogHistory,
+    references: dom.dialogReferences,
     help: dom.dialogHelp,
   };
 
@@ -94,6 +110,7 @@
   let state = null;
   let activeDialogName = null;
   let dialogOpener = null;
+  let accountActiveTab = playersApi.currentPlayer && playersApi.currentPlayer.hasPassword ? 'profile' : 'login';
 
   function checkStorageAvailable() {
     try {
@@ -146,6 +163,16 @@
     return true;
   }
 
+  function isValidReference(ref) {
+    return (
+      isPlainObject(ref) &&
+      typeof ref.title === 'string' &&
+      ref.title.trim().length > 0 &&
+      typeof ref.url === 'string' &&
+      /^https?:\/\//i.test(ref.url)
+    );
+  }
+
   function fisherYatesShuffle(list) {
     const arr = list.slice();
     for (let i = arr.length - 1; i > 0; i--) {
@@ -183,27 +210,33 @@
     };
   }
 
-  function getUnansweredQuestions(answers) {
-    return QUESTIONS.filter((q) => !Object.prototype.hasOwnProperty.call(answers, q.id));
+  function getPoolByCategory(categoryFilter) {
+    if (!categoryFilter || categoryFilter === 'all' || !CATEGORIES.includes(categoryFilter)) {
+      return QUESTIONS;
+    }
+    return QUESTIONS.filter((q) => q.category === categoryFilter);
   }
 
-  function buildNormalRound(answers, excludeAnswered, previousRoundIds) {
+  function getUnansweredQuestions(answers, categoryFilter) {
+    const pool = getPoolByCategory(categoryFilter);
+    return pool.filter((q) => !Object.prototype.hasOwnProperty.call(answers, q.id));
+  }
+
+  function buildNormalRound(answers, excludeAnswered, previousRoundIds, categoryFilter) {
+    const pool = getPoolByCategory(categoryFilter);
     let selectedQuestions = [];
 
     if (excludeAnswered) {
-      const candidates = getUnansweredQuestions(answers);
+      const candidates = pool.filter((q) => !Object.prototype.hasOwnProperty.call(answers, q.id));
       if (candidates.length === 0) return null;
       selectedQuestions = fisherYatesShuffle(candidates).slice(0, ROUND_SIZE);
     } else {
       const prevSet = new Set(Array.isArray(previousRoundIds) ? previousRoundIds : []);
       const notInPrev = [];
       const inPrev = [];
-      for (const q of QUESTIONS) {
-        if (prevSet.has(q.id)) {
-          inPrev.push(q);
-        } else {
-          notInPrev.push(q);
-        }
+      for (const q of pool) {
+        if (prevSet.has(q.id)) inPrev.push(q);
+        else notInPrev.push(q);
       }
       const ordered = [...fisherYatesShuffle(notInPrev), ...fisherYatesShuffle(inPrev)];
       selectedQuestions = ordered.slice(0, ROUND_SIZE);
@@ -261,7 +294,6 @@
     const index = rawRound.index;
     if (!Number.isInteger(index) || index < 0 || index >= cleanItems.length) return null;
 
-    // Invariant: before index must be answered, after index must be unanswered
     for (let i = 0; i < cleanItems.length; i++) {
       if (i < index && cleanItems[i].selected === null) return null;
       if (i > index && cleanItems[i].selected !== null) return null;
@@ -280,50 +312,23 @@
     };
   }
 
-  function parseAndNormalizeState(rawJson) {
-    if (!rawJson) {
-      return {
-        state: {
-          round: createInitialRound(),
-          practice: null,
-          answers: {},
-          excludeAnswered: true,
-          history: [],
-        },
-        repaired: false,
-      };
-    }
-
-    let raw;
-    try {
-      raw = JSON.parse(rawJson);
-    } catch (_) {
-      return {
-        state: {
-          round: createInitialRound(),
-          practice: null,
-          answers: {},
-          excludeAnswered: true,
-          history: [],
-        },
-        repaired: true,
-      };
-    }
-
+  function parseAndNormalizeObject(raw) {
     if (!isPlainObject(raw)) {
       return {
-        state: {
-          round: createInitialRound(),
-          practice: null,
-          answers: {},
-          excludeAnswered: true,
-          history: [],
-        },
-        repaired: true,
+        round: createInitialRound(),
+        practice: null,
+        answers: {},
+        excludeAnswered: true,
+        categoryFilter: 'all',
+        history: [],
       };
     }
 
     const excludeAnswered = raw.excludeAnswered === false ? false : true;
+    const categoryFilter =
+      typeof raw.categoryFilter === 'string' && CATEGORIES.includes(raw.categoryFilter)
+        ? raw.categoryFilter
+        : 'all';
 
     const answers = {};
     if (isPlainObject(raw.answers)) {
@@ -335,7 +340,6 @@
       }
     }
 
-    // Legacy backfill: preserve answers present in the most recent normal round if not already in answers
     if (isPlainObject(raw.round) && Array.isArray(raw.round.items)) {
       for (const item of raw.round.items) {
         if (
@@ -370,36 +374,57 @@
 
     let round = null;
     if (raw.round === null) {
-      if (excludeAnswered && getUnansweredQuestions(answers).length === 0) {
+      if (excludeAnswered && getUnansweredQuestions(answers, categoryFilter).length === 0) {
         round = null;
-      } else if (Object.keys(answers).length === 0 && history.length === 0) {
+      } else if (Object.keys(answers).length === 0 && history.length === 0 && categoryFilter === 'all') {
         round = createInitialRound();
       } else {
-        round = buildNormalRound(answers, excludeAnswered, []);
+        round = buildNormalRound(answers, excludeAnswered, [], categoryFilter);
       }
     } else {
       round = sanitizeRound(raw.round, false);
       if (!round) {
-        if (Object.keys(answers).length === 0 && history.length === 0) {
+        if (Object.keys(answers).length === 0 && history.length === 0 && categoryFilter === 'all') {
           round = createInitialRound();
         } else {
-          round = buildNormalRound(answers, excludeAnswered, []);
+          round = buildNormalRound(answers, excludeAnswered, [], categoryFilter);
         }
       }
     }
 
     const practice = raw.practice ? sanitizeRound(raw.practice, true) : null;
 
-    const normalized = {
+    return {
       round: round,
       practice: practice,
       answers: answers,
       excludeAnswered: excludeAnswered,
+      categoryFilter: categoryFilter,
       history: history,
     };
+  }
 
-    const repaired = JSON.stringify(normalized) !== rawJson;
-    return { state: normalized, repaired: repaired };
+  function parseAndNormalizeState(rawJson) {
+    if (!rawJson) {
+      return {
+        state: parseAndNormalizeObject(null),
+        repaired: false,
+      };
+    }
+    let raw;
+    try {
+      raw = JSON.parse(rawJson);
+    } catch (_) {
+      return {
+        state: parseAndNormalizeObject(null),
+        repaired: true,
+      };
+    }
+    const normalized = parseAndNormalizeObject(raw);
+    return {
+      state: normalized,
+      repaired: JSON.stringify(normalized) !== rawJson,
+    };
   }
 
   function saveState() {
@@ -466,11 +491,45 @@
     return `${y}/${m}/${day} ${hh}:${mm}`;
   }
 
+  function createReferenceRow(question) {
+    if (!question || !isValidReference(question.reference)) return null;
+    const row = document.createElement('div');
+    row.className = 'reference-row';
+
+    const badge = document.createElement('span');
+    badge.className = 'reference-badge';
+    badge.textContent = '参考文献';
+
+    const link = document.createElement('a');
+    link.className = 'reference-link';
+    link.href = question.reference.url;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.textContent = question.reference.title;
+
+    row.appendChild(badge);
+    row.appendChild(link);
+    return row;
+  }
+
   function updateStorageWarning() {
     dom.storageWarning.hidden = storageAvailable;
   }
 
+  function renderAccountNavBadges() {
+    const cp = playersApi.currentPlayer || { name: 'プレイヤー1', isGuest: true, hasPassword: false };
+    const isLoggedIn = Boolean(cp.hasPassword);
+    const label = isLoggedIn ? cp.name : 'ログイン';
+    dom.accountLabels.forEach((el) => {
+      el.textContent = label;
+    });
+    if (dom.navAccount) dom.navAccount.classList.toggle('is-logged-in', isLoggedIn);
+    if (dom.navAccountMobile) dom.navAccountMobile.classList.toggle('is-logged-in', isLoggedIn);
+  }
+
   function renderHeaderAndHero(isPractice, activeRound) {
+    renderAccountNavBadges();
+
     if (isPractice) {
       dom.heroEyebrowText.textContent = 'PRACTICE MODE';
       dom.heroTitle.textContent = '間違えた問題の復習';
@@ -480,7 +539,11 @@
     } else {
       dom.heroEyebrowText.textContent = 'TRIVIA QUIZ';
       dom.heroTitle.textContent = '雑学チャレンジ';
-      dom.heroSubtitle.textContent = `全${TOTAL_QUESTIONS}問から、1回最大${ROUND_SIZE}問の腕試し。`;
+      const filterSuffix =
+        state.categoryFilter && state.categoryFilter !== 'all'
+          ? `（出題設定：${state.categoryFilter}）`
+          : '';
+      dom.heroSubtitle.textContent = `全${TOTAL_QUESTIONS}問から、1回最大${ROUND_SIZE}問の腕試し。${filterSuffix}`;
       dom.practiceBackBtn.hidden = true;
       dom.scoreLabel.textContent = 'スコア';
     }
@@ -558,7 +621,6 @@
       dom.choicesList.appendChild(btn);
     });
 
-    // Feedback box
     if (answered) {
       dom.feedbackBox.hidden = false;
       dom.feedbackBox.classList.toggle('is-correct', isCorrect);
@@ -572,19 +634,27 @@
         : `正解は「${correctPrefix}${q.choices[q.answer]}」です`;
 
       dom.feedbackExplanation.textContent = q.explanation;
+
+      if (isValidReference(q.reference)) {
+        dom.feedbackReferenceRow.hidden = false;
+        dom.feedbackReferenceLink.href = q.reference.url;
+        dom.feedbackReferenceLink.textContent = q.reference.title;
+      } else {
+        dom.feedbackReferenceRow.hidden = true;
+      }
+
       dom.nextBtn.textContent = isLast ? '結果を見る' : '次の問題へ';
     } else {
       dom.feedbackBox.hidden = true;
       dom.feedbackBox.classList.remove('is-correct', 'is-wrong');
+      dom.feedbackReferenceRow.hidden = true;
     }
 
-    // Hint
     dom.hintToggle.setAttribute('aria-expanded', item.hintOpen ? 'true' : 'false');
     dom.hintToggleLabel.textContent = item.hintOpen ? 'ヒントを隠す' : 'ヒントを見る';
     dom.hintBody.hidden = !item.hintOpen;
     dom.hintText.textContent = q.hint;
 
-    // Progress bar
     dom.progressSegments.innerHTML = '';
     activeRound.items.forEach((it, idx) => {
       const seg = document.createElement('div');
@@ -652,9 +722,16 @@
       dom.resultScoreNum.textContent = String(score);
       dom.resultScoreDen.textContent = `/ ${total} 問正解`;
 
-      const allCompletedAndExcluded =
-        state.excludeAnswered && getUnansweredQuestions(state.answers).length === 0;
+      const remaining = getUnansweredQuestions(state.answers, state.categoryFilter).length;
+      const allCompletedAndExcluded = state.excludeAnswered && remaining === 0;
       dom.resultCompleteBanner.hidden = !allCompletedAndExcluded;
+      if (allCompletedAndExcluded) {
+        const scopeLabel =
+          state.categoryFilter === 'all'
+            ? `全${TOTAL_QUESTIONS}問`
+            : `「${state.categoryFilter}」の全問題`;
+        dom.resultCompleteTitle.textContent = `${scopeLabel}に回答済みです！`;
+      }
       dom.retryBtn.hidden = allCompletedAndExcluded;
       dom.resultBackQuizBtn.hidden = true;
       dom.resultReviewTitle.textContent = '全問の振り返り';
@@ -715,14 +792,38 @@
       li.appendChild(promptEl);
       li.appendChild(answersEl);
       li.appendChild(expEl);
+
+      const refRow = createReferenceRow(q);
+      if (refRow) li.appendChild(refRow);
+
       dom.resultReviewList.appendChild(li);
     });
   }
 
   function renderCompleteView() {
     const answeredCount = Object.keys(state.answers).length;
-    dom.completeHeading.textContent = `全${TOTAL_QUESTIONS}問に回答完了！`;
+    const scopeLabel =
+      state.categoryFilter === 'all'
+        ? `全${TOTAL_QUESTIONS}問`
+        : `「${state.categoryFilter}」の全問題`;
+    dom.completeHeading.textContent = `${scopeLabel}に回答完了！`;
     dom.completeDesc.textContent = `回答済み ${answeredCount} / ${TOTAL_QUESTIONS} 問。「回答済みも含めて挑戦する」を選ぶと、回答記録を残したまま除外設定をオフにして再開します。`;
+  }
+
+  function populateCategoryFilterOptions() {
+    dom.categoryFilterSelect.innerHTML = '';
+    const allOpt = document.createElement('option');
+    allOpt.value = 'all';
+    allOpt.textContent = `すべてのジャンル（全${TOTAL_QUESTIONS}問）`;
+    dom.categoryFilterSelect.appendChild(allOpt);
+
+    for (const cat of CATEGORIES) {
+      const count = QUESTIONS.filter((q) => q.category === cat).length;
+      const opt = document.createElement('option');
+      opt.value = cat;
+      opt.textContent = `${cat}（${count}問）`;
+      dom.categoryFilterSelect.appendChild(opt);
+    }
   }
 
   function renderNotesDialog() {
@@ -731,7 +832,43 @@
     const answeredCount = Object.keys(state.answers).length;
     dom.notesAnsweredCount.textContent = `回答済み ${answeredCount} / ${TOTAL_QUESTIONS} 問`;
 
+    // Category progress breakdown
+    dom.categoryProgressGrid.innerHTML = '';
+    for (const cat of CATEGORIES) {
+      const catQuestions = QUESTIONS.filter((q) => q.category === cat);
+      let catAnswered = 0;
+      for (const q of catQuestions) {
+        if (Object.prototype.hasOwnProperty.call(state.answers, q.id)) catAnswered += 1;
+      }
+      const pct = catQuestions.length ? Math.round((catAnswered / catQuestions.length) * 100) : 0;
+
+      const card = document.createElement('div');
+      card.className = 'cat-prog-item';
+      card.innerHTML = '';
+
+      const top = document.createElement('div');
+      top.className = 'cat-prog-top';
+      const nameSpan = document.createElement('span');
+      nameSpan.textContent = cat;
+      const cntSpan = document.createElement('span');
+      cntSpan.textContent = `${catAnswered} / ${catQuestions.length}`;
+      top.appendChild(nameSpan);
+      top.appendChild(cntSpan);
+
+      const bar = document.createElement('div');
+      bar.className = 'cat-prog-bar';
+      const fill = document.createElement('div');
+      fill.className = 'cat-prog-fill';
+      fill.style.width = `${pct}%`;
+      bar.appendChild(fill);
+
+      card.appendChild(top);
+      card.appendChild(bar);
+      dom.categoryProgressGrid.appendChild(card);
+    }
+
     dom.excludeCheckbox.checked = state.excludeAnswered;
+    dom.categoryFilterSelect.value = state.categoryFilter || 'all';
 
     const wrongIds = getWrongQuestionIds();
     dom.notesWrongTitle.textContent = `間違えた問題（${wrongIds.length}問）`;
@@ -792,6 +929,10 @@
       body.appendChild(prevLine);
       body.appendChild(ansLine);
       body.appendChild(expLine);
+
+      const refRow = createReferenceRow(q);
+      if (refRow) body.appendChild(refRow);
+
       details.appendChild(summary);
       details.appendChild(body);
 
@@ -829,6 +970,571 @@
       row.appendChild(dateEl);
       row.appendChild(scoreEl);
       dom.historyList.appendChild(row);
+    }
+  }
+
+  // Account & Transfer Dialog Renderer
+  function renderAccountDialog() {
+    const body = dom.accountDialogBody;
+    body.innerHTML = '';
+
+    const cp = playersApi.currentPlayer || { id: 'default', name: 'プレイヤー1', isGuest: true, hasPassword: false };
+    const isLoggedIn = Boolean(cp.hasPassword);
+    const answeredCount = Object.keys(state.answers).length;
+    const wrongCount = getWrongQuestionIds().length;
+
+    // Status Card
+    const statusCard = document.createElement('div');
+    statusCard.className = 'account-status-card';
+
+    const statusHead = document.createElement('div');
+    statusHead.className = 'account-status-head';
+
+    const badge = document.createElement('span');
+    badge.className = 'account-status-badge' + (isLoggedIn ? '' : ' is-guest');
+    badge.textContent = isLoggedIn ? 'ログイン中' : 'ゲストモード';
+    statusHead.appendChild(badge);
+
+    if (isLoggedIn) {
+      const logoutBtn = document.createElement('button');
+      logoutBtn.type = 'button';
+      logoutBtn.className = 'btn btn-danger btn-sm';
+      logoutBtn.id = 'account-logout-btn';
+      logoutBtn.textContent = 'ログアウト';
+      logoutBtn.addEventListener('click', function () {
+        playersApi.logoutToGuest();
+      });
+      statusHead.appendChild(logoutBtn);
+    }
+
+    const nameP = document.createElement('p');
+    nameP.className = 'account-status-name';
+    nameP.textContent = cp.name;
+
+    const metaP = document.createElement('p');
+    metaP.className = 'account-status-meta';
+    metaP.textContent = `回答済み ${answeredCount} / ${TOTAL_QUESTIONS} 問 ・ 間違えた問題 ${wrongCount} 問 ・ 成績 ${state.history.length} 件`;
+
+    statusCard.appendChild(statusHead);
+    statusCard.appendChild(nameP);
+    statusCard.appendChild(metaP);
+    body.appendChild(statusCard);
+
+    // Tabs
+    const tabList = isLoggedIn
+      ? [
+          { id: 'profile', label: 'アカウント設定' },
+          { id: 'transfer', label: '引き継ぎ・バックアップ' },
+          { id: 'login', label: '別アカウントへ切替' },
+          { id: 'register', label: '新規登録' },
+        ]
+      : [
+          { id: 'login', label: 'ログイン' },
+          { id: 'register', label: '新規登録' },
+          { id: 'transfer', label: '引き継ぎ・バックアップ' },
+        ];
+
+    if (!tabList.some((t) => t.id === accountActiveTab)) {
+      accountActiveTab = tabList[0].id;
+    }
+
+    const tabsEl = document.createElement('div');
+    tabsEl.className = 'account-tabs';
+    tabsEl.setAttribute('role', 'tablist');
+
+    for (const tab of tabList) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'account-tab-btn' + (tab.id === accountActiveTab ? ' is-active' : '');
+      btn.setAttribute('role', 'tab');
+      btn.setAttribute('aria-selected', tab.id === accountActiveTab ? 'true' : 'false');
+      btn.dataset.accountTab = tab.id;
+      btn.textContent = tab.label;
+      btn.addEventListener('click', function () {
+        accountActiveTab = tab.id;
+        renderAccountDialog();
+      });
+      tabsEl.appendChild(btn);
+    }
+    body.appendChild(tabsEl);
+
+    const feedbackP = document.createElement('p');
+    feedbackP.className = 'auth-message';
+    feedbackP.setAttribute('role', 'alert');
+    feedbackP.hidden = true;
+
+    function setMessage(kind, text) {
+      feedbackP.className = 'auth-message ' + (kind === 'error' ? 'is-error' : 'is-success');
+      feedbackP.textContent = text;
+      feedbackP.hidden = false;
+    }
+
+    if (accountActiveTab === 'login') {
+      const form = document.createElement('form');
+      form.className = 'auth-form';
+      form.noValidate = true;
+
+      const accounts = playersApi.getRegisteredAccounts ? playersApi.getRegisteredAccounts() : [];
+      if (accounts.length > 0) {
+        const chipsRow = document.createElement('div');
+        chipsRow.className = 'auth-chips';
+        const hintSpan = document.createElement('span');
+        hintSpan.textContent = 'この端末の登録済みID:';
+        chipsRow.appendChild(hintSpan);
+        for (const acc of accounts) {
+          const chip = document.createElement('button');
+          chip.type = 'button';
+          chip.className = 'auth-chip';
+          chip.textContent = acc.name;
+          chip.addEventListener('click', function () {
+            userInput.value = acc.name;
+            passInput.focus();
+          });
+          chipsRow.appendChild(chip);
+        }
+        form.appendChild(chipsRow);
+      }
+
+      const userField = document.createElement('div');
+      userField.className = 'form-field';
+      const userLabel = document.createElement('label');
+      userLabel.className = 'form-label';
+      userLabel.htmlFor = 'login-username';
+      userLabel.textContent = 'ユーザーID';
+      const userInput = document.createElement('input');
+      userInput.id = 'login-username';
+      userInput.className = 'form-input';
+      userInput.type = 'text';
+      userInput.maxLength = 24;
+      userInput.autocomplete = 'username';
+      userInput.placeholder = '登録したユーザーID';
+      userField.appendChild(userLabel);
+      userField.appendChild(userInput);
+
+      const passField = document.createElement('div');
+      passField.className = 'form-field';
+      const passLabel = document.createElement('label');
+      passLabel.className = 'form-label';
+      passLabel.htmlFor = 'login-password';
+      passLabel.textContent = 'パスワード';
+      const passInput = document.createElement('input');
+      passInput.id = 'login-password';
+      passInput.className = 'form-input';
+      passInput.type = 'password';
+      passInput.autocomplete = 'current-password';
+      passInput.placeholder = 'パスワード';
+      passField.appendChild(passLabel);
+      passField.appendChild(passInput);
+
+      const remLabel = document.createElement('label');
+      remLabel.className = 'form-check-row';
+      const remCheck = document.createElement('input');
+      remCheck.type = 'checkbox';
+      remCheck.id = 'login-remember';
+      remCheck.checked = true;
+      const remText = document.createElement('span');
+      remText.textContent = '次回以降もログイン状態を保持する';
+      remLabel.appendChild(remCheck);
+      remLabel.appendChild(remText);
+
+      const submitBtn = document.createElement('button');
+      submitBtn.type = 'submit';
+      submitBtn.className = 'btn btn-primary';
+      submitBtn.id = 'login-submit-btn';
+      submitBtn.textContent = 'ログインする';
+
+      form.appendChild(userField);
+      form.appendChild(passField);
+      form.appendChild(remLabel);
+      form.appendChild(feedbackP);
+      form.appendChild(submitBtn);
+
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        submitBtn.disabled = true;
+        const res = await playersApi.loginAccount({
+          username: userInput.value,
+          password: passInput.value,
+          remember: remCheck.checked,
+        });
+        submitBtn.disabled = false;
+        if (!res.ok) {
+          setMessage('error', res.error);
+          return;
+        }
+        window.location.reload();
+      });
+
+      body.appendChild(form);
+    } else if (accountActiveTab === 'register') {
+      const form = document.createElement('form');
+      form.className = 'auth-form';
+      form.noValidate = true;
+
+      const userField = document.createElement('div');
+      userField.className = 'form-field';
+      const userLabel = document.createElement('label');
+      userLabel.className = 'form-label';
+      userLabel.htmlFor = 'reg-username';
+      userLabel.textContent = 'ユーザーID（24文字まで）';
+      const userInput = document.createElement('input');
+      userInput.id = 'reg-username';
+      userInput.className = 'form-input';
+      userInput.type = 'text';
+      userInput.maxLength = 24;
+      userInput.autocomplete = 'username';
+      userInput.placeholder = '例: taro_quiz';
+      userField.appendChild(userLabel);
+      userField.appendChild(userInput);
+
+      const passField = document.createElement('div');
+      passField.className = 'form-field';
+      const passLabel = document.createElement('label');
+      passLabel.className = 'form-label';
+      passLabel.htmlFor = 'reg-password';
+      passLabel.textContent = 'パスワード（4文字以上）';
+      const passInput = document.createElement('input');
+      passInput.id = 'reg-password';
+      passInput.className = 'form-input';
+      passInput.type = 'password';
+      passInput.autocomplete = 'new-password';
+      passInput.placeholder = '4文字以上で設定';
+      passField.appendChild(passLabel);
+      passField.appendChild(passInput);
+
+      const confirmField = document.createElement('div');
+      confirmField.className = 'form-field';
+      const confirmLabel = document.createElement('label');
+      confirmLabel.className = 'form-label';
+      confirmLabel.htmlFor = 'reg-password-confirm';
+      confirmLabel.textContent = 'パスワード（確認用）';
+      const confirmInput = document.createElement('input');
+      confirmInput.id = 'reg-password-confirm';
+      confirmInput.className = 'form-input';
+      confirmInput.type = 'password';
+      confirmInput.autocomplete = 'new-password';
+      confirmInput.placeholder = 'もう一度入力';
+      confirmField.appendChild(confirmLabel);
+      confirmField.appendChild(confirmInput);
+
+      let migrateCheck = null;
+      if (cp.isGuest && (answeredCount > 0 || state.history.length > 0)) {
+        const migLabel = document.createElement('label');
+        migLabel.className = 'form-check-row';
+        migrateCheck = document.createElement('input');
+        migrateCheck.type = 'checkbox';
+        migrateCheck.id = 'reg-migrate-guest';
+        migrateCheck.checked = true;
+        const migText = document.createElement('span');
+        migText.textContent = `現在のゲスト記録（回答済み${answeredCount}問）をこのアカウントに引き継ぐ`;
+        migLabel.appendChild(migrateCheck);
+        migLabel.appendChild(migText);
+        form.appendChild(userField);
+        form.appendChild(passField);
+        form.appendChild(confirmField);
+        form.appendChild(migLabel);
+      } else {
+        form.appendChild(userField);
+        form.appendChild(passField);
+        form.appendChild(confirmField);
+      }
+
+      const submitBtn = document.createElement('button');
+      submitBtn.type = 'submit';
+      submitBtn.className = 'btn btn-primary';
+      submitBtn.id = 'reg-submit-btn';
+      submitBtn.textContent = 'アカウントを作成してログイン';
+
+      form.appendChild(feedbackP);
+      form.appendChild(submitBtn);
+
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        if (passInput.value !== confirmInput.value) {
+          setMessage('error', '確認用パスワードが一致しません。');
+          return;
+        }
+        submitBtn.disabled = true;
+        const res = await playersApi.registerAccount({
+          username: userInput.value,
+          password: passInput.value,
+          migrateGuest: Boolean(migrateCheck && migrateCheck.checked),
+          remember: true,
+        });
+        submitBtn.disabled = false;
+        if (!res.ok) {
+          setMessage('error', res.error);
+          return;
+        }
+        window.location.reload();
+      });
+
+      body.appendChild(form);
+    } else if (accountActiveTab === 'profile') {
+      const form = document.createElement('form');
+      form.className = 'auth-form';
+      form.noValidate = true;
+
+      const title = document.createElement('h3');
+      title.className = 'transfer-title';
+      title.textContent = 'パスワード変更';
+      form.appendChild(title);
+
+      const curField = document.createElement('div');
+      curField.className = 'form-field';
+      const curLabel = document.createElement('label');
+      curLabel.className = 'form-label';
+      curLabel.htmlFor = 'pw-current';
+      curLabel.textContent = '現在のパスワード';
+      const curInput = document.createElement('input');
+      curInput.id = 'pw-current';
+      curInput.className = 'form-input';
+      curInput.type = 'password';
+      curInput.autocomplete = 'current-password';
+      curField.appendChild(curLabel);
+      curField.appendChild(curInput);
+
+      const newField = document.createElement('div');
+      newField.className = 'form-field';
+      const newLabel = document.createElement('label');
+      newLabel.className = 'form-label';
+      newLabel.htmlFor = 'pw-new';
+      newLabel.textContent = '新しいパスワード（4文字以上）';
+      const newInput = document.createElement('input');
+      newInput.id = 'pw-new';
+      newInput.className = 'form-input';
+      newInput.type = 'password';
+      newInput.autocomplete = 'new-password';
+      newField.appendChild(newLabel);
+      newField.appendChild(newInput);
+
+      const saveBtn = document.createElement('button');
+      saveBtn.type = 'submit';
+      saveBtn.className = 'btn btn-primary btn-sm';
+      saveBtn.id = 'pw-change-btn';
+      saveBtn.textContent = 'パスワードを更新する';
+
+      form.appendChild(curField);
+      form.appendChild(newField);
+      form.appendChild(feedbackP);
+      form.appendChild(saveBtn);
+
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        saveBtn.disabled = true;
+        const res = await playersApi.changePassword({
+          currentPassword: curInput.value,
+          newPassword: newInput.value,
+        });
+        saveBtn.disabled = false;
+        if (!res.ok) {
+          setMessage('error', res.error);
+          return;
+        }
+        curInput.value = '';
+        newInput.value = '';
+        setMessage('success', 'パスワードを更新しました。');
+      });
+
+      body.appendChild(form);
+    } else if (accountActiveTab === 'transfer') {
+      // Export section
+      const exportBlock = document.createElement('div');
+      exportBlock.className = 'transfer-block';
+
+      const expTitle = document.createElement('h3');
+      expTitle.className = 'transfer-title';
+      expTitle.textContent = '進行状況を書き出す（別端末へ引き継ぎ）';
+
+      const expDesc = document.createElement('p');
+      expDesc.className = 'transfer-desc';
+      expDesc.textContent = '現在のアカウントの回答記録・成績・途中経過を引き継ぎコードまたはJSONファイルとして保存できます。';
+
+      const codeArea = document.createElement('textarea');
+      codeArea.id = 'transfer-export-code';
+      codeArea.className = 'form-textarea';
+      codeArea.readOnly = true;
+      codeArea.placeholder = '「引き継ぎコードを発行」を押すとここに表示されます';
+
+      const expBtnRow = document.createElement('div');
+      expBtnRow.className = 'transfer-btn-row';
+
+      const genBtn = document.createElement('button');
+      genBtn.type = 'button';
+      genBtn.className = 'btn btn-primary btn-sm';
+      genBtn.id = 'transfer-generate-btn';
+      genBtn.textContent = '引き継ぎコードを発行';
+
+      const copyBtn = document.createElement('button');
+      copyBtn.type = 'button';
+      copyBtn.className = 'btn btn-secondary btn-sm';
+      copyBtn.id = 'transfer-copy-btn';
+      copyBtn.textContent = 'コードをコピー';
+
+      const dlBtn = document.createElement('button');
+      dlBtn.type = 'button';
+      dlBtn.className = 'btn btn-secondary btn-sm';
+      dlBtn.id = 'transfer-download-btn';
+      dlBtn.textContent = 'JSONファイルを保存';
+
+      genBtn.addEventListener('click', async function () {
+        const code = await playersApi.encodeTransferCode(state);
+        codeArea.value = code;
+        setMessage('success', '引き継ぎコードを発行しました。別端末で貼り付けて復元できます。');
+      });
+
+      copyBtn.addEventListener('click', async function () {
+        if (!codeArea.value) {
+          codeArea.value = await playersApi.encodeTransferCode(state);
+        }
+        try {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            await navigator.clipboard.writeText(codeArea.value);
+          } else {
+            codeArea.select();
+            document.execCommand('copy');
+          }
+          setMessage('success', '引き継ぎコードをクリップボードにコピーしました。');
+        } catch (_) {
+          codeArea.select();
+          setMessage('error', '自動コピーに失敗しました。枠内を選択して手動でコピーしてください。');
+        }
+      });
+
+      dlBtn.addEventListener('click', function () {
+        const payload = {
+          version: 1,
+          app: 'hirameki-lab',
+          exportedAt: Date.now(),
+          accountName: cp.name,
+          data: state,
+        };
+        const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        const safeName = cp.name.replace(/[^a-zA-Z0-9_-]/g, '_') || 'player';
+        const d = new Date();
+        const stamp = `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`;
+        a.href = url;
+        a.download = `hirameki-lab-${safeName}-${stamp}.json`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        setMessage('success', 'バックアップファイル（JSON）を保存しました。');
+      });
+
+      expBtnRow.appendChild(genBtn);
+      expBtnRow.appendChild(copyBtn);
+      expBtnRow.appendChild(dlBtn);
+      exportBlock.appendChild(expTitle);
+      exportBlock.appendChild(expDesc);
+      exportBlock.appendChild(codeArea);
+      exportBlock.appendChild(expBtnRow);
+
+      // Import section
+      const importBlock = document.createElement('div');
+      importBlock.className = 'transfer-block';
+
+      const impTitle = document.createElement('h3');
+      impTitle.className = 'transfer-title';
+      impTitle.textContent = '進行状況を読み込む（復元・統合）';
+
+      const impDesc = document.createElement('p');
+      impDesc.className = 'transfer-desc';
+      impDesc.textContent = '別端末で発行した引き継ぎコード、または保存したJSONファイルを読み込みます。';
+
+      const impArea = document.createElement('textarea');
+      impArea.id = 'transfer-import-input';
+      impArea.className = 'form-textarea';
+      impArea.placeholder = 'HLAB1Z-... または JSON テキストを貼り付け';
+
+      const fileInput = document.createElement('input');
+      fileInput.type = 'file';
+      fileInput.id = 'transfer-file-input';
+      fileInput.accept = '.json,application/json,text/plain';
+      fileInput.addEventListener('change', function () {
+        const file = fileInput.files && fileInput.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = function () {
+          impArea.value = String(reader.result || '');
+          setMessage('success', 'ファイルを読み込みました。「復元」または「統合」を押してください。');
+        };
+        reader.readAsText(file);
+      });
+
+      const impBtnRow = document.createElement('div');
+      impBtnRow.className = 'transfer-btn-row';
+
+      const replaceBtn = document.createElement('button');
+      replaceBtn.type = 'button';
+      replaceBtn.className = 'btn btn-primary btn-sm';
+      replaceBtn.id = 'transfer-restore-btn';
+      replaceBtn.textContent = '上書き復元する';
+
+      const mergeBtn = document.createElement('button');
+      mergeBtn.type = 'button';
+      mergeBtn.className = 'btn btn-secondary btn-sm';
+      mergeBtn.id = 'transfer-merge-btn';
+      mergeBtn.textContent = '現在の記録と統合する';
+
+      async function applyImport(mode) {
+        const res = await playersApi.decodeTransferInput(impArea.value);
+        if (!res.ok) {
+          setMessage('error', res.error);
+          return;
+        }
+        const incoming = parseAndNormalizeObject(res.data);
+        if (mode === 'replace') {
+          state = incoming;
+        } else {
+          const mergedAnswers = { ...state.answers, ...incoming.answers };
+          const seenDates = new Set();
+          const mergedHistory = [...state.history, ...incoming.history]
+            .sort((a, b) => b.date - a.date)
+            .filter((item) => {
+              const key = `${item.date}:${item.score}:${item.total}`;
+              if (seenDates.has(key)) return false;
+              seenDates.add(key);
+              return true;
+            })
+            .slice(0, MAX_HISTORY);
+          state.answers = mergedAnswers;
+          state.history = mergedHistory;
+        }
+        saveState();
+        renderAll();
+        renderAccountDialog();
+        const afterMsg = body.querySelector('.auth-message');
+        if (afterMsg) {
+          afterMsg.className = 'auth-message is-success';
+          afterMsg.textContent =
+            mode === 'replace'
+              ? `進行状況を復元しました（回答済み ${Object.keys(state.answers).length} 問）。`
+              : `進行状況を統合しました（回答済み ${Object.keys(state.answers).length} 問）。`;
+          afterMsg.hidden = false;
+        }
+      }
+
+      replaceBtn.addEventListener('click', function () {
+        applyImport('replace');
+      });
+      mergeBtn.addEventListener('click', function () {
+        applyImport('merge');
+      });
+
+      impBtnRow.appendChild(replaceBtn);
+      impBtnRow.appendChild(mergeBtn);
+      importBlock.appendChild(impTitle);
+      importBlock.appendChild(impDesc);
+      importBlock.appendChild(fileInput);
+      importBlock.appendChild(impArea);
+      importBlock.appendChild(impBtnRow);
+
+      body.appendChild(exportBlock);
+      body.appendChild(importBlock);
+      body.appendChild(feedbackP);
     }
   }
 
@@ -984,7 +1690,12 @@
 
     const prevIds = state.round ? state.round.items.map((it) => it.id) : [];
     state.practice = null;
-    state.round = buildNormalRound(state.answers, state.excludeAnswered, prevIds);
+    state.round = buildNormalRound(
+      state.answers,
+      state.excludeAnswered,
+      prevIds,
+      state.categoryFilter
+    );
     saveState();
     renderAll();
     if (state.round) {
@@ -1000,7 +1711,7 @@
     const prevIds = state.round ? state.round.items.map((it) => it.id) : [];
     state.excludeAnswered = false;
     state.practice = null;
-    state.round = buildNormalRound(state.answers, false, prevIds);
+    state.round = buildNormalRound(state.answers, false, prevIds, state.categoryFilter);
     saveState();
     renderAll();
     if (state.round) {
@@ -1043,6 +1754,14 @@
     renderAll();
   }
 
+  function handleCategoryFilterChange(nextCategory) {
+    syncFromStorageIfChanged();
+    state.categoryFilter =
+      nextCategory === 'all' || CATEGORIES.includes(nextCategory) ? nextCategory : 'all';
+    saveState();
+    renderAll();
+  }
+
   // Dialog management
   function mountPlayerControls() {
     dom.notesPlayerSlot.innerHTML = '';
@@ -1069,6 +1788,8 @@
       renderNotesDialog();
     } else if (name === 'history') {
       renderHistoryDialog();
+    } else if (name === 'account') {
+      renderAccountDialog();
     }
 
     overlay.hidden = false;
@@ -1157,6 +1878,10 @@
       handleExcludeToggle(dom.excludeCheckbox.checked);
     });
 
+    dom.categoryFilterSelect.addEventListener('change', function () {
+      handleCategoryFilterChange(dom.categoryFilterSelect.value);
+    });
+
     document.addEventListener('keydown', function (event) {
       if (event.key === 'Escape' && activeDialogName) {
         event.preventDefault();
@@ -1202,6 +1927,8 @@
   }
 
   function init() {
+    populateCategoryFilterOptions();
+
     const res = safeGetRaw(STORAGE_KEY);
     const parsed = parseAndNormalizeState(res.ok ? res.value : null);
     state = parsed.state;

@@ -11,16 +11,26 @@
   <div class="page-shell">
     <header class="site-header">
       <div class="container header-inner">
-        <a class="brand" href="#quiz" id="brand-link" aria-label="ひらめきラボ トップ">
-          <span class="brand-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M9 18h6"/>
-              <path d="M10 21h4"/>
-              <path d="M12 3a6 6 0 0 0-4 10.47c.64.58 1 1.38 1 2.24V16h6v-.29c0-.86.36-1.66 1-2.24A6 6 0 0 0 12 3Z"/>
+        <div class="header-top-row">
+          <a class="brand" href="#quiz" id="brand-link" aria-label="ひらめきラボ トップ">
+            <span class="brand-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 18h6"/>
+                <path d="M10 21h4"/>
+                <path d="M12 3a6 6 0 0 0-4 10.47c.64.58 1 1.38 1 2.24V16h6v-.29c0-.86.36-1.66 1-2.24A6 6 0 0 0 12 3Z"/>
+              </svg>
+            </span>
+            <span class="brand-name">ひらめきラボ</span>
+          </a>
+
+          <button type="button" class="account-btn account-btn-mobile" id="nav-account-mobile" data-dialog-open="account" aria-label="ログイン・アカウント管理">
+            <svg class="nav-icon" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="10" cy="6.8" r="3.1"/>
+              <path d="M4.2 16.2a5.8 5.8 0 0 1 11.6 0"/>
             </svg>
-          </span>
-          <span class="brand-name">ひらめきラボ</span>
-        </a>
+            <span class="account-btn-text" data-account-label>ログイン</span>
+          </button>
+        </div>
 
         <nav class="site-nav" aria-label="メインナビゲーション">
           <button type="button" class="nav-btn is-active" id="nav-quiz" aria-current="page">
@@ -57,6 +67,13 @@
             </svg>
             <span>あそび方</span>
           </button>
+          <button type="button" class="account-btn account-btn-desktop" id="nav-account" data-dialog-open="account">
+            <svg class="nav-icon" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="10" cy="6.8" r="3.1"/>
+              <path d="M4.2 16.2a5.8 5.8 0 0 1 11.6 0"/>
+            </svg>
+            <span class="account-btn-text" data-account-label>ログイン</span>
+          </button>
         </nav>
       </div>
     </header>
@@ -69,7 +86,7 @@
             <span id="hero-eyebrow-text">TRIVIA QUIZ</span>
           </p>
           <h1 class="hero-title" id="hero-title">雑学チャレンジ</h1>
-          <p class="hero-subtitle" id="hero-subtitle">全100問から、1回最大5問の腕試し。</p>
+          <p class="hero-subtitle" id="hero-subtitle">全1000問から、1回最大5問の腕試し。</p>
         </div>
 
         <div class="hero-right">
@@ -154,6 +171,10 @@
                 <span class="feedback-answer-line" id="feedback-answer-line"></span>
               </div>
               <p class="feedback-explanation" id="feedback-explanation"></p>
+              <div class="reference-row" id="feedback-reference-row" hidden>
+                <span class="reference-badge">参考文献</span>
+                <a class="reference-link" id="feedback-reference-link" href="#" target="_blank" rel="noopener noreferrer"></a>
+              </div>
               <div class="feedback-actions">
                 <button type="button" class="btn btn-primary" id="next-btn">次の問題へ</button>
               </div>
@@ -208,7 +229,7 @@
           </div>
 
           <div class="result-complete-banner" id="result-complete-banner" hidden>
-            <p class="result-complete-title">全100問に回答済みです！</p>
+            <p class="result-complete-title" id="result-complete-title">すべての問題に回答済みです！</p>
             <p class="result-complete-text">回答記録を保ったまま、回答済みの問題も含めて引き続き挑戦できます。</p>
             <button type="button" class="btn btn-primary" id="result-include-all-btn">回答済みも含めて挑戦する</button>
           </div>
@@ -238,7 +259,7 @@
               <path d="M17 6h3v2a3 3 0 0 1-3 3"/>
             </svg>
           </span>
-          <h2 class="result-heading" id="complete-heading" tabindex="-1">全100問に回答完了！</h2>
+          <h2 class="result-heading" id="complete-heading" tabindex="-1">全問回答完了！</h2>
           <p class="complete-desc" id="complete-desc">すべての問題に回答しました。回答記録を保ったまま、回答済みの問題も含めて再挑戦できます。</p>
           <div class="result-actions">
             <button type="button" class="btn btn-primary" id="complete-include-all-btn">回答済みも含めて挑戦する</button>
@@ -260,10 +281,26 @@
         </div>
         <div class="footer-links">
           <a class="footer-ad" href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">広告・HisatorNotebook</a>
+          <button type="button" class="footer-link-btn" id="footer-refs-btn" data-dialog-open="references">参考文献</button>
           <button type="button" class="footer-link-btn" id="footer-help-btn" data-dialog-open="help">あそび方</button>
         </div>
       </div>
     </footer>
+  </div>
+
+  <!-- Dialog: アカウント・ログイン -->
+  <div class="modal-overlay" id="dialog-account" role="dialog" aria-modal="true" aria-labelledby="dialog-account-title" hidden>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h2 class="modal-title" id="dialog-account-title" tabindex="-1">ログイン・進行状況の保存</h2>
+        <button type="button" class="modal-close" data-dialog-close aria-label="閉じる">
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M5 5l10 10M15 5 5 15"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="account-dialog-body"></div>
+    </div>
   </div>
 
   <!-- Dialog: 学習ノート -->
@@ -278,18 +315,30 @@
         </button>
       </div>
       <div class="modal-body">
-        <p class="modal-lead">このブラウザで解いた問題を記録しています。</p>
+        <p class="modal-lead">ログイン中のアカウント（またはゲスト）ごとに、解いた問題を自動保存しています。</p>
         <div class="storage-warning" id="storage-warning" role="status" hidden>
           ブラウザの保存領域が利用できないため、一時記録として動作しています。ページを閉じると記録は消えます。
         </div>
-        <p class="notes-answered-count" id="notes-answered-count">回答済み 0 / 100 問</p>
+        <p class="notes-answered-count" id="notes-answered-count">回答済み 0 / 1000 問</p>
         <div class="notes-player-slot" id="notes-player-slot"></div>
+
+        <details class="category-progress-details" id="category-progress-details">
+          <summary class="category-progress-summary">ジャンル別の進捗を見る（10ジャンル）</summary>
+          <div class="category-progress-grid" id="category-progress-grid"></div>
+        </details>
 
         <label class="exclude-setting-box" for="exclude-answered-checkbox">
           <input type="checkbox" id="exclude-answered-checkbox" checked>
           <span>回答済みの問題を除く</span>
         </label>
         <p class="setting-help">初期設定はオンです。次のチャレンジから適用します。</p>
+
+        <div class="genre-filter-row">
+          <label class="genre-filter-label" for="category-filter-select">出題ジャンル（次のチャレンジから適用）</label>
+          <select class="genre-filter-select" id="category-filter-select">
+            <option value="all">すべてのジャンル</option>
+          </select>
+        </div>
 
         <hr class="modal-divider">
 
@@ -320,6 +369,38 @@
     </div>
   </div>
 
+  <!-- Dialog: 参考文献・出典 -->
+  <div class="modal-overlay" id="dialog-references" role="dialog" aria-modal="true" aria-labelledby="dialog-references-title" hidden>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h2 class="modal-title" id="dialog-references-title" tabindex="-1">参考文献・主な出典</h2>
+        <button type="button" class="modal-close" data-dialog-close aria-label="閉じる">
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M5 5l10 10M15 5 5 15"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-lead">各問題の回答後解説・結果画面の振り返り・学習ノートには、それぞれのテーマに対応する個別解説ページ（日本語版 Wikipedia 等）への参考文献リンクを掲載しています。</p>
+        <div class="ref-catalog">
+          <h3>総合・各ジャンルの主な参考資料</h3>
+          <ul class="ref-catalog-list">
+            <li><a href="https://ja.wikipedia.org/" target="_blank" rel="noopener noreferrer">日本語版 Wikipedia（フリー百科事典）</a><span>全10ジャンルの個別解説リンク先</span></li>
+            <li><a href="https://www.nao.ac.jp/" target="_blank" rel="noopener noreferrer">国立天文台（NAOJ）</a><span>天文・宇宙・暦に関する基礎資料</span></li>
+            <li><a href="https://www.gsi.go.jp/" target="_blank" rel="noopener noreferrer">国土地理院</a><span>日本の地理・地形・面積・地図情報</span></li>
+            <li><a href="https://www.env.go.jp/" target="_blank" rel="noopener noreferrer">環境省</a><span>生きもの・自然環境・生態系に関する資料</span></li>
+            <li><a href="https://jspp.org/hiroba/" target="_blank" rel="noopener noreferrer">日本植物生理学会「みんなのひろば」</a><span>植物の仕組み・光合成・生態の解説</span></li>
+            <li><a href="https://scienceportal.jst.go.jp/" target="_blank" rel="noopener noreferrer">科学技術振興機構（JST）サイエンスポータル</a><span>物理・化学・科学技術一般</span></li>
+            <li><a href="https://ndlsearch.ndl.go.jp/rnavi" target="_blank" rel="noopener noreferrer">国立国会図書館リサーチ・ナビ</a><span>歴史・文学・言葉・伝統文化の調査資料</span></li>
+            <li><a href="https://www.maff.go.jp/" target="_blank" rel="noopener noreferrer">農林水産省</a><span>食文化・農産物・食材の基礎知識</span></li>
+            <li><a href="https://www.bunka.go.jp/" target="_blank" rel="noopener noreferrer">文化庁</a><span>国語・伝統芸能・音楽・文化財に関する資料</span></li>
+            <li><a href="https://kennet.mhlw.go.jp/information/information/" target="_blank" rel="noopener noreferrer">厚生労働省 健康日本21アクション支援システム</a><span>からだの仕組み・栄養・健康知識</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Dialog: あそび方 -->
   <div class="modal-overlay" id="dialog-help" role="dialog" aria-modal="true" aria-labelledby="dialog-help-title" hidden>
     <div class="modal-panel">
@@ -334,7 +415,7 @@
       <div class="modal-body">
         <div class="help-section">
           <h3>クイズの流れ</h3>
-          <p>全100問の4択雑学クイズから、1回最大5問が出題されます。最終問まで答えて「結果を見る」を押すと成績が記録されます。</p>
+          <p>10ジャンル全1000問の4択雑学クイズから、1回最大5問が出題されます。最終問まで答えて「結果を見る」を押すと成績が記録されます。</p>
         </div>
         <div class="help-section">
           <h3>キーボード操作</h3>
@@ -344,15 +425,16 @@
           </ul>
         </div>
         <div class="help-section">
-          <h3>ヒントと復習</h3>
+          <h3>ヒント・解説・参考文献</h3>
           <ul class="help-list">
             <li>ヒントは回答の前後にいつでも開閉でき、得点には影響しません。</li>
+            <li>回答後や振り返り画面、学習ノートには各テーマを深掘りできる参考文献リンクが付いています。</li>
             <li>間違えた問題は「学習ノート」に集まり、通常ラウンドのスコアを保ったまま1問ずつ解き直せます。</li>
           </ul>
         </div>
         <div class="help-section">
-          <h3>プレイヤーと保存</h3>
-          <p>途中経過や学習記録はこのブラウザ内に自動保存されます。「学習ノート」の「プレイヤー」から名前を追加・切り替えできます。</p>
+          <h3>ログインと進行状況の保存・引き継ぎ</h3>
+          <p>右上の「ログイン」からIDとパスワードでアカウント登録・ログインすると、アカウントごとに進行状況・学習ノート・成績を保存できます。別端末へ移すときは「引き継ぎコード」またはバックアップファイル（JSON）を使って復元・統合できます。</p>
         </div>
       </div>
     </div>
