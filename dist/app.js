@@ -16,6 +16,7 @@
     appendControls: function () {},
     getRegisteredAccounts: function () { return []; },
   };
+  const licenseApi = window.hisatorLicense || null;
   const STORAGE_KEY = playersApi.storageKey;
 
   const dom = {
@@ -86,6 +87,11 @@
     dialogHistory: document.getElementById('dialog-history'),
     dialogReferences: document.getElementById('dialog-references'),
     dialogHelp: document.getElementById('dialog-help'),
+    dialogAdPopup: document.getElementById('dialog-ad-popup'),
+    footerAdLink: document.getElementById('footer-ad-link'),
+    footerLicenseBtn: document.getElementById('footer-license-btn'),
+    adPopupLicenseBtn: document.getElementById('ad-popup-license-btn'),
+    adPopupDismissBtn: document.getElementById('ad-popup-dismiss-btn'),
     storageWarning: document.getElementById('storage-warning'),
     notesAnsweredCount: document.getElementById('notes-answered-count'),
     notesPlayerSlot: document.getElementById('notes-player-slot'),
@@ -103,6 +109,7 @@
     history: dom.dialogHistory,
     references: dom.dialogReferences,
     help: dom.dialogHelp,
+    ad: dom.dialogAdPopup,
   };
 
   let storageAvailable = checkStorageAvailable();
@@ -111,6 +118,8 @@
   let activeDialogName = null;
   let dialogOpener = null;
   let accountActiveTab = playersApi.currentPlayer && playersApi.currentPlayer.hasPassword ? 'profile' : 'login';
+  let pendingAdPopup = false;
+  let currentAdIsPreview = false;
 
   function checkStorageAvailable() {
     try {
@@ -516,15 +525,60 @@
     dom.storageWarning.hidden = storageAvailable;
   }
 
+  function getLicenseStatus() {
+    if (licenseApi && typeof licenseApi.getStatus === 'function') {
+      return licenseApi.getStatus();
+    }
+    return { plan: 'free', isAdFree: false, verified: false, sub: null, exp: null, reason: null };
+  }
+
+  function applyLicenseUi() {
+    const lic = getLicenseStatus();
+    const adFree = Boolean(lic.isAdFree);
+
+    if (dom.footerAdLink) {
+      dom.footerAdLink.hidden = adFree;
+    }
+    if (dom.footerLicenseBtn) {
+      dom.footerLicenseBtn.textContent = adFree
+        ? `Hisator ${lic.plan.toUpperCase()}（広告非表示）`
+        : '広告非表示';
+    }
+
+    renderAccountNavBadges();
+
+    if (adFree && activeDialogName === 'ad') {
+      pendingAdPopup = false;
+      closeDialog({ restoreFocus: true });
+    }
+    if (activeDialogName === 'account') {
+      renderAccountDialog();
+    }
+  }
+
   function renderAccountNavBadges() {
     const cp = playersApi.currentPlayer || { name: 'プレイヤー1', isGuest: true, hasPassword: false };
+    const lic = getLicenseStatus();
     const isLoggedIn = Boolean(cp.hasPassword);
     const label = isLoggedIn ? cp.name : 'ログイン';
     dom.accountLabels.forEach((el) => {
       el.textContent = label;
     });
-    if (dom.navAccount) dom.navAccount.classList.toggle('is-logged-in', isLoggedIn);
-    if (dom.navAccountMobile) dom.navAccountMobile.classList.toggle('is-logged-in', isLoggedIn);
+    [dom.navAccount, dom.navAccountMobile].forEach((btn) => {
+      if (!btn) return;
+      btn.classList.toggle('is-logged-in', isLoggedIn || lic.isAdFree);
+      let pill = btn.querySelector('.account-plan-pill');
+      if (lic.isAdFree) {
+        if (!pill) {
+          pill = document.createElement('span');
+          pill.className = 'account-plan-pill';
+          btn.appendChild(pill);
+        }
+        pill.textContent = lic.plan.toUpperCase();
+      } else if (pill) {
+        pill.remove();
+      }
+    });
   }
 
   function renderHeaderAndHero(isPractice, activeRound) {
@@ -1024,6 +1078,7 @@
     const tabList = isLoggedIn
       ? [
           { id: 'profile', label: 'アカウント設定' },
+          { id: 'license', label: 'ライセンス' },
           { id: 'transfer', label: '引き継ぎ・バックアップ' },
           { id: 'login', label: '別アカウントへ切替' },
           { id: 'register', label: '新規登録' },
@@ -1031,6 +1086,7 @@
       : [
           { id: 'login', label: 'ログイン' },
           { id: 'register', label: '新規登録' },
+          { id: 'license', label: 'ライセンス' },
           { id: 'transfer', label: '引き継ぎ・バックアップ' },
         ];
 
@@ -1334,6 +1390,148 @@
         curInput.value = '';
         newInput.value = '';
         setMessage('success', 'パスワードを更新しました。');
+      });
+
+      body.appendChild(form);
+    } else if (accountActiveTab === 'license') {
+      const lic = getLicenseStatus();
+      const statusBox = document.createElement('div');
+      statusBox.className = 'license-status-card' + (lic.isAdFree ? ' is-pro' : '');
+
+      const head = document.createElement('div');
+      head.className = 'license-status-head';
+
+      const planBadge = document.createElement('span');
+      planBadge.className = 'license-plan-badge';
+      planBadge.id = 'license-plan-badge';
+      planBadge.textContent = lic.isAdFree
+        ? `✓ HisatorNotebook ${lic.plan.toUpperCase()} 認証済み`
+        : 'Free（未認証）';
+      head.appendChild(planBadge);
+
+      if (lic.isAdFree) {
+        const clearBtn = document.createElement('button');
+        clearBtn.type = 'button';
+        clearBtn.className = 'btn btn-danger btn-sm';
+        clearBtn.id = 'license-clear-btn';
+        clearBtn.textContent = 'ライセンス解除';
+        clearBtn.addEventListener('click', function () {
+          if (licenseApi) licenseApi.clearLicense();
+        });
+        head.appendChild(clearBtn);
+      }
+
+      const desc = document.createElement('p');
+      desc.className = 'license-status-desc';
+      if (lic.isAdFree) {
+        desc.textContent = '広告非表示が有効です。フッター広告および1時間ごとの広告ポップアップは表示されません。';
+      } else if (lic.reason === 'expired') {
+        desc.textContent = '登録されていたライセンスの有効期限が切れたため、広告表示に戻りました。新しいトークンを認証してください。';
+      } else {
+        desc.textContent = 'HisatorNotebook の Pro 版以上（Pro / Max）の署名付きライセンストークンを認証すると、広告がすべて非表示になります。';
+      }
+
+      statusBox.appendChild(head);
+      statusBox.appendChild(desc);
+
+      const metaList = document.createElement('ul');
+      metaList.className = 'license-meta-list';
+      if (lic.isAdFree) {
+        if (lic.sub) {
+          const liSub = document.createElement('li');
+          liSub.textContent = 'ライセンス保持者：' + lic.sub;
+          metaList.appendChild(liSub);
+        }
+        const liExp = document.createElement('li');
+        liExp.textContent = lic.exp
+          ? '有効期限：' + formatDateTime(lic.exp * 1000)
+          : '有効期限：無期限';
+        metaList.appendChild(liExp);
+
+        const liSig = document.createElement('li');
+        liSig.textContent = '検証方式：ECDSA P-256 公開鍵署名検証済み';
+        metaList.appendChild(liSig);
+      } else if (licenseApi) {
+        const nextAt = licenseApi.getNextAdAt();
+        if (nextAt) {
+          const mins = Math.max(0, Math.ceil((nextAt - Date.now()) / 60000));
+          const liNext = document.createElement('li');
+          liNext.id = 'license-next-ad-info';
+          liNext.textContent =
+            mins === 0
+              ? '次回の広告ポップアップ：まもなく表示されます（1時間間隔）'
+              : `次回の広告ポップアップまで：約 ${mins} 分（1時間間隔）`;
+          metaList.appendChild(liNext);
+        }
+      }
+      if (metaList.children.length > 0) {
+        statusBox.appendChild(metaList);
+      }
+
+      if (!lic.isAdFree && licenseApi) {
+        const previewWrap = document.createElement('div');
+        previewWrap.style.marginTop = '10px';
+        const previewBtn = document.createElement('button');
+        previewBtn.type = 'button';
+        previewBtn.className = 'btn btn-secondary btn-sm';
+        previewBtn.id = 'ad-preview-btn';
+        previewBtn.textContent = '1時間ごとの広告ポップアップをプレビュー';
+        previewBtn.addEventListener('click', function () {
+          licenseApi.triggerAdPreview();
+        });
+        previewWrap.appendChild(previewBtn);
+        statusBox.appendChild(previewWrap);
+      }
+
+      body.appendChild(statusBox);
+
+      const form = document.createElement('form');
+      form.className = 'auth-form';
+      form.noValidate = true;
+
+      const tokenField = document.createElement('div');
+      tokenField.className = 'form-field';
+      const tokenLabel = document.createElement('label');
+      tokenLabel.className = 'form-label';
+      tokenLabel.htmlFor = 'license-token-input';
+      tokenLabel.textContent = 'HisatorNotebook ライセンストークン（HNLIC1....）';
+      const tokenInput = document.createElement('textarea');
+      tokenInput.id = 'license-token-input';
+      tokenInput.className = 'form-textarea';
+      tokenInput.placeholder = 'HNLIC1.eyJ2ZXIiOjEs...';
+      tokenField.appendChild(tokenLabel);
+      tokenField.appendChild(tokenInput);
+
+      const verifyBtn = document.createElement('button');
+      verifyBtn.type = 'submit';
+      verifyBtn.className = 'btn btn-primary';
+      verifyBtn.id = 'license-verify-btn';
+      verifyBtn.textContent = 'ライセンスを認証して広告を非表示にする';
+
+      form.appendChild(tokenField);
+      form.appendChild(feedbackP);
+      form.appendChild(verifyBtn);
+
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        if (!licenseApi) {
+          setMessage('error', 'ライセンス検証モジュールが読み込まれていません。');
+          return;
+        }
+        verifyBtn.disabled = true;
+        const res = await licenseApi.applyToken(tokenInput.value);
+        verifyBtn.disabled = false;
+        if (!res.ok) {
+          setMessage('error', res.error || 'ライセンス認証に失敗しました。');
+          return;
+        }
+        renderAccountDialog();
+        const afterMsg = body.querySelector('.auth-message');
+        if (afterMsg) {
+          afterMsg.className = 'auth-message is-success';
+          afterMsg.textContent = `HisatorNotebook ${res.status.plan.toUpperCase()} ライセンスを認証しました！広告を非表示にしました。`;
+          afterMsg.hidden = false;
+        }
       });
 
       body.appendChild(form);
@@ -1802,16 +2000,55 @@
     const restoreFocus = opts.restoreFocus !== false;
     if (!activeDialogName) return;
 
-    const overlay = DIALOGS[activeDialogName];
+    const closingName = activeDialogName;
+    const overlay = DIALOGS[closingName];
     if (overlay) overlay.hidden = true;
 
     const opener = dialogOpener;
     activeDialogName = null;
     dialogOpener = null;
 
+    if (closingName === 'ad') {
+      const wasPreview = currentAdIsPreview;
+      currentAdIsPreview = false;
+      if (!wasPreview && licenseApi) {
+        licenseApi.recordAdDismissed();
+      }
+    }
+
     if (restoreFocus && opener && document.contains(opener)) {
       focusElement(opener);
     }
+
+    if (closingName !== 'ad' && pendingAdPopup && !opts.suppressPendingAd) {
+      pendingAdPopup = false;
+      if (!getLicenseStatus().isAdFree) {
+        showAdPopupDialog({ preview: false });
+      }
+    }
+  }
+
+  function showAdPopupDialog(options) {
+    const preview = Boolean(options && options.preview);
+    if (!preview && getLicenseStatus().isAdFree) return;
+
+    if (activeDialogName && activeDialogName !== 'ad') {
+      if (preview) {
+        closeDialog({ restoreFocus: false, suppressPendingAd: true });
+      } else {
+        pendingAdPopup = true;
+        return;
+      }
+    }
+    if (activeDialogName === 'ad') return;
+
+    currentAdIsPreview = preview;
+    if (dom.adPopupDismissBtn) {
+      dom.adPopupDismissBtn.textContent = preview
+        ? '閉じる（プレビュー）'
+        : '閉じる（1時間後に再表示）';
+    }
+    openDialog('ad', document.activeElement);
   }
 
   function isEditableElement(target) {
@@ -1844,6 +2081,21 @@
       });
     });
 
+    document.querySelectorAll('[data-open-license]').forEach((btn) => {
+      btn.addEventListener('click', function () {
+        accountActiveTab = 'license';
+        openDialog('account', btn);
+      });
+    });
+
+    if (dom.adPopupLicenseBtn) {
+      dom.adPopupLicenseBtn.addEventListener('click', function () {
+        closeDialog({ restoreFocus: false, suppressPendingAd: true });
+        accountActiveTab = 'license';
+        openDialog('account', dom.navAccount || dom.navAccountMobile);
+      });
+    }
+
     Object.values(DIALOGS).forEach((overlay) => {
       overlay.addEventListener('click', function (event) {
         if (event.target === overlay) {
@@ -1851,12 +2103,11 @@
         }
       });
 
-      const closeBtn = overlay.querySelector('[data-dialog-close]');
-      if (closeBtn) {
+      overlay.querySelectorAll('[data-dialog-close]').forEach((closeBtn) => {
         closeBtn.addEventListener('click', function () {
           closeDialog({ restoreFocus: true });
         });
-      }
+      });
     });
 
     dom.hintToggle.addEventListener('click', handleToggleHint);
@@ -1938,8 +2189,18 @@
       saveState();
     }
 
+    if (licenseApi) {
+      licenseApi.setAdTriggerHandler(function (opts) {
+        showAdPopupDialog(opts);
+      });
+      licenseApi.onChange(function () {
+        applyLicenseUi();
+      });
+    }
+
     mountPlayerControls();
     bindEvents();
+    applyLicenseUi();
     renderAll();
   }
 

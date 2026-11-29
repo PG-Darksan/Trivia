@@ -15,6 +15,23 @@
   - **引き継ぎコード**（圧縮ベース64）および **JSONバックアップファイル** による別端末への復元・統合に対応
 - **学習ノートと復習**: 回答済み件数（ジャンル別進捗バー付き）、間違えた問題の一覧（最新回答順）、通常スコアを保ったまま1問ずつ解き直す復習モード
 - **成績履歴・オフライン・キーボード対応**: 直近20回の成績記録、`A`〜`D` / `1`〜`4` / `Esc` キー操作、別タブ同期、完全オフライン動作
+- **HisatorNotebook Pro / Max ライセンス認証（広告非表示）**:
+  - ECDSA P-256 公開鍵署名トークン（`HNLIC1.<payload>.<signature>`）をブラウザの Web Crypto API で検証
+  - **Pro 版以上（Pro / Max）** が有効な場合はフッター広告・1時間ごとの広告ポップアップを完全非表示
+  - 未認証または Free プランの場合は、初回アクセスから1時間後および閉じてから1時間ごとに案内ポップアップを表示
+
+## ライセンス発行 CLI（管理者向け）
+
+秘密鍵はローカルの `secrets/`（`.gitignore` 除外）に保管し、公開リポジトリには含めません。
+
+```bash
+# 新規鍵ペア生成（出力された公開鍵JWKを dist/license.js に設定）
+node tools/license-cli.cjs keygen
+
+# Pro / Max ライセンストークン発行
+node tools/license-cli.cjs issue --plan pro --sub user@example.com --days 365
+node tools/license-cli.cjs issue --plan max --sub vip@example.com --days 365
+```
 
 ## ディレクトリ構成
 

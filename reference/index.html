@@ -280,7 +280,8 @@
           <span>HIRAMEKI LAB</span>
         </div>
         <div class="footer-links">
-          <a class="footer-ad" href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">広告・HisatorNotebook</a>
+          <a class="footer-ad" id="footer-ad-link" href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">広告・HisatorNotebook</a>
+          <button type="button" class="footer-link-btn" id="footer-license-btn" data-open-license>広告非表示</button>
           <button type="button" class="footer-link-btn" id="footer-refs-btn" data-dialog-open="references">参考文献</button>
           <button type="button" class="footer-link-btn" id="footer-help-btn" data-dialog-open="help">あそび方</button>
         </div>
@@ -440,8 +441,42 @@
     </div>
   </div>
 
+  <!-- Dialog: 1時間ごとの広告ポップアップ -->
+  <div class="modal-overlay" id="dialog-ad-popup" role="dialog" aria-modal="true" aria-labelledby="dialog-ad-title" hidden>
+    <div class="modal-panel ad-modal-panel">
+      <div class="modal-header">
+        <h2 class="modal-title" id="dialog-ad-title" tabindex="-1">PR・HisatorNotebook のご案内</h2>
+        <button type="button" class="modal-close" data-dialog-close aria-label="閉じる">
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M5 5l10 10M15 5 5 15"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <div class="ad-promo-card">
+          <span class="ad-promo-eyebrow">SPONSORED</span>
+          <h3 class="ad-promo-title">ひらめきを整理するオールインワンAIワークスペース</h3>
+          <p class="ad-promo-desc">
+            <strong>HisatorNotebook</strong> は、マインドマップ・ノート・PDF/文書編集・動画メモ・AI連携をひとつにまとめた学習・仕事向けワークスペースです。
+          </p>
+          <p class="ad-promo-note">
+            HisatorNotebook の <strong>Pro 版以上（Pro / Max）</strong> のライセンスをお持ちの方は、ライセンス認証するとこのポップアップとフッター広告がすべて非表示になります。
+          </p>
+          <div class="ad-promo-actions">
+            <a class="btn btn-primary" id="ad-popup-visit-link" href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer">HisatorNotebook を詳しく見る ↗</a>
+            <button type="button" class="btn btn-secondary" id="ad-popup-license-btn">Pro / Max ライセンスを認証する</button>
+          </div>
+        </div>
+        <div class="ad-popup-footer">
+          <button type="button" class="btn btn-secondary btn-sm" id="ad-popup-dismiss-btn" data-dialog-close>閉じる（1時間後に再表示）</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <script src="./questions.js"></script>
   <script src="./players.js"></script>
+  <script src="./license.js"></script>
   <script src="./app.js"></script>
 </body>
 </html>

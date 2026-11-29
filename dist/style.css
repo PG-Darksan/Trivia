@@ -197,6 +197,137 @@ button {
   background-color: var(--accent);
 }
 
+.account-plan-pill {
+  display: inline-block;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background-color: var(--ink);
+  color: var(--accent);
+  font-size: 0.65rem;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  line-height: 1.4;
+}
+
+/* License & Ad Popup Styles */
+.license-status-card {
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1.5px solid #E3DCC6;
+  background-color: #FAF9F4;
+  margin-bottom: 14px;
+}
+
+.license-status-card.is-pro {
+  background-color: var(--correct-bg);
+  border-color: #9ADBB8;
+}
+
+.license-status-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.license-plan-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 900;
+  background-color: #E3DFD3;
+  color: var(--ink-muted);
+}
+
+.license-status-card.is-pro .license-plan-badge {
+  background-color: var(--correct);
+  color: #FFFFFF;
+}
+
+.license-status-desc {
+  margin: 8px 0 0;
+  font-size: 0.84rem;
+  color: var(--ink);
+  line-height: 1.55;
+}
+
+.license-meta-list {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.ad-modal-panel {
+  max-width: 500px;
+}
+
+.ad-promo-card {
+  padding: 18px;
+  border-radius: 12px;
+  background-color: var(--surface-soft);
+  border: 1.5px solid #E3DCC6;
+}
+
+.ad-promo-eyebrow {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  color: var(--ink-subtle);
+  margin-bottom: 6px;
+}
+
+.ad-promo-title {
+  margin: 0 0 8px;
+  font-size: 1.06rem;
+  font-weight: 900;
+  line-height: 1.4;
+}
+
+.ad-promo-desc {
+  margin: 0 0 10px;
+  font-size: 0.88rem;
+  color: var(--ink);
+  line-height: 1.65;
+}
+
+.ad-promo-note {
+  margin: 0 0 16px;
+  padding: 10px 12px;
+  border-radius: 9px;
+  background-color: #FFFFFF;
+  border: 1px solid #E6E1D3;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+  line-height: 1.55;
+}
+
+.ad-promo-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ad-promo-actions .btn {
+  width: 100%;
+  text-decoration: none;
+}
+
+.ad-popup-footer {
+  margin-top: 14px;
+  display: flex;
+  justify-content: flex-end;
+}
+
 .account-btn-text {
   overflow: hidden;
   text-overflow: ellipsis;
