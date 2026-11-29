@@ -3,12 +3,44 @@
 
   const QUESTIONS = Array.isArray(window.QUIZ_QUESTIONS) ? window.QUIZ_QUESTIONS : [];
   const QUESTION_MAP = new Map(QUESTIONS.map((q) => [q.id, q]));
+  const QUESTION_INDEX_MAP = new Map(QUESTIONS.map((q, idx) => [q.id, idx + 1]));
   const CATEGORIES = Array.from(new Set(QUESTIONS.map((q) => q.category)));
   const TOTAL_QUESTIONS = QUESTIONS.length;
   const ROUND_SIZE = 5;
   const MAX_HISTORY = 20;
+  const CATALOG_PAGE_SIZE = 50;
   const LETTERS = ['A', 'B', 'C', 'D'];
   const INITIAL_ORDER_IDS = ['octopus', 'moon-cycle', 'equator', 'potato', 'piano-hammer'];
+  const HISATOR_CONTACT_ENDPOINT = 'https://api.hisator-notebook.com/contact';
+  const CONTACT_TIMEOUT_MS = 20000;
+  const CONTACT_MESSAGE_MIN = 5;
+  const CONTACT_MESSAGE_MAX = 4500;
+  const CONTACT_CATEGORY_META = Object.freeze({
+    'question-error': { label: '問題の誤り・誤字の報告', apiCategory: 'bug' },
+    bug: { label: 'アプリの不具合・バグ報告', apiCategory: 'bug' },
+    request: { label: '問題のリクエスト・機能要望', apiCategory: 'request' },
+    other: { label: 'その他のお問い合わせ', apiCategory: 'other' },
+  });
+
+  const QUESTION_SEARCH_INDEX = QUESTIONS.map((q, idx) => {
+    const num = idx + 1;
+    const numPadded = String(num).padStart(3, '0');
+    const searchText = [
+      String(num),
+      numPadded,
+      'no.' + num,
+      'no.' + numPadded,
+      q.id,
+      q.category,
+      q.prompt,
+      ...(Array.isArray(q.choices) ? q.choices : []),
+      q.explanation || '',
+      q.hint || '',
+    ]
+      .join(' ')
+      .toLowerCase();
+    return { question: q, index: idx, number: num, searchText: searchText };
+  });
 
   const playersApi = window.quizPlayers || {
     storageKey: 'hirameki-lab.quiz.v1',
@@ -22,9 +54,12 @@
   const dom = {
     brandLink: document.getElementById('brand-link'),
     navQuiz: document.getElementById('nav-quiz'),
+    navCatalog: document.getElementById('nav-catalog'),
     navNotes: document.getElementById('nav-notes'),
-    navHistory: document.getElementById('nav-history'),
+    navReview: document.getElementById('nav-review'),
+    navReviewBadge: document.getElementById('nav-review-badge'),
     navHelp: document.getElementById('nav-help'),
+    navContact: document.getElementById('nav-contact'),
     navAccount: document.getElementById('nav-account'),
     navAccountMobile: document.getElementById('nav-account-mobile'),
     accountLabels: document.querySelectorAll('[data-account-label]'),
@@ -51,6 +86,7 @@
     feedbackExplanation: document.getElementById('feedback-explanation'),
     feedbackReferenceRow: document.getElementById('feedback-reference-row'),
     feedbackReferenceLink: document.getElementById('feedback-reference-link'),
+    feedbackReportBtn: document.getElementById('feedback-report-btn'),
     nextBtn: document.getElementById('next-btn'),
     hintToggle: document.getElementById('hint-toggle'),
     hintToggleLabel: document.getElementById('hint-toggle-label'),
@@ -71,6 +107,7 @@
     resultIncludeAllBtn: document.getElementById('result-include-all-btn'),
     retryBtn: document.getElementById('retry-btn'),
     resultBackQuizBtn: document.getElementById('result-back-quiz-btn'),
+    resultReviewBtn: document.getElementById('result-review-btn'),
     resultNotesBtn: document.getElementById('result-notes-btn'),
     resultReviewTitle: document.getElementById('result-review-title'),
     resultReviewList: document.getElementById('result-review-list'),
@@ -81,15 +118,28 @@
     completeIncludeAllBtn: document.getElementById('complete-include-all-btn'),
     completeNotesBtn: document.getElementById('complete-notes-btn'),
 
+    viewCatalog: document.getElementById('view-catalog'),
+    catalogSearchInput: document.getElementById('catalog-search-input'),
+    catalogSearchClear: document.getElementById('catalog-search-clear'),
+    catalogStatusSelect: document.getElementById('catalog-status-select'),
+    catalogSortSelect: document.getElementById('catalog-sort-select'),
+    catalogCategoryChips: document.getElementById('catalog-category-chips'),
+    catalogCount: document.getElementById('catalog-count'),
+    catalogRevealAll: document.getElementById('catalog-reveal-all'),
+    catalogList: document.getElementById('catalog-list'),
+    catalogPagination: document.getElementById('catalog-pagination'),
+
     dialogAccount: document.getElementById('dialog-account'),
     accountDialogBody: document.getElementById('account-dialog-body'),
     dialogNotes: document.getElementById('dialog-notes'),
-    dialogHistory: document.getElementById('dialog-history'),
+    dialogReview: document.getElementById('dialog-review'),
     dialogReferences: document.getElementById('dialog-references'),
     dialogHelp: document.getElementById('dialog-help'),
+    dialogContact: document.getElementById('dialog-contact'),
     dialogAdPopup: document.getElementById('dialog-ad-popup'),
     footerAdLink: document.getElementById('footer-ad-link'),
     footerLicenseBtn: document.getElementById('footer-license-btn'),
+    footerCatalogBtn: document.getElementById('footer-catalog-btn'),
     adPopupLicenseBtn: document.getElementById('ad-popup-license-btn'),
     adPopupDismissBtn: document.getElementById('ad-popup-dismiss-btn'),
     storageWarning: document.getElementById('storage-warning'),
@@ -99,16 +149,42 @@
     excludeCheckbox: document.getElementById('exclude-answered-checkbox'),
     categoryFilterSelect: document.getElementById('category-filter-select'),
     notesWrongTitle: document.getElementById('notes-wrong-title'),
-    notesWrongList: document.getElementById('notes-wrong-list'),
+    notesOpenReviewBtn: document.getElementById('notes-open-review-btn'),
     historyList: document.getElementById('history-list'),
+
+    reviewWrongCount: document.getElementById('review-wrong-count'),
+    reviewBatchActions: document.getElementById('review-batch-actions'),
+    reviewStart5Btn: document.getElementById('review-start-5-btn'),
+    reviewStartAllBtn: document.getElementById('review-start-all-btn'),
+    reviewFilterRow: document.getElementById('review-filter-row'),
+    reviewCategorySelect: document.getElementById('review-category-select'),
+    reviewWrongList: document.getElementById('review-wrong-list'),
+
+    contactFormPanel: document.getElementById('contact-form-panel'),
+    contactSuccessPanel: document.getElementById('contact-success-panel'),
+    contactQuestionBanner: document.getElementById('contact-question-banner'),
+    contactQuestionSummary: document.getElementById('contact-question-summary'),
+    contactQuestionClearBtn: document.getElementById('contact-question-clear-btn'),
+    contactForm: document.getElementById('contact-form'),
+    contactGotcha: document.getElementById('contact-gotcha'),
+    contactName: document.getElementById('contact-name'),
+    contactEmail: document.getElementById('contact-email'),
+    contactCategory: document.getElementById('contact-category'),
+    contactMessage: document.getElementById('contact-message'),
+    contactCharCount: document.getElementById('contact-char-count'),
+    contactFeedback: document.getElementById('contact-feedback'),
+    contactSubmitBtn: document.getElementById('contact-submit-btn'),
+    contactSuccessMeta: document.getElementById('contact-success-meta'),
+    contactAnotherBtn: document.getElementById('contact-another-btn'),
   };
 
   const DIALOGS = {
     account: dom.dialogAccount,
     notes: dom.dialogNotes,
-    history: dom.dialogHistory,
+    review: dom.dialogReview,
     references: dom.dialogReferences,
     help: dom.dialogHelp,
+    contact: dom.dialogContact,
     ad: dom.dialogAdPopup,
   };
 
@@ -120,6 +196,20 @@
   let accountActiveTab = playersApi.currentPlayer && playersApi.currentPlayer.hasPassword ? 'profile' : 'login';
   let pendingAdPopup = false;
   let currentAdIsPreview = false;
+  let currentMainView = 'quiz';
+  let practiceOrigin = null;
+  let reviewCategoryFilter = 'all';
+  let contactContextQuestion = null;
+  let contactSubmitting = false;
+
+  const catalogState = {
+    query: '',
+    category: 'all',
+    status: 'all',
+    sort: 'default',
+    revealAll: false,
+    page: 1,
+  };
 
   function checkStorageAvailable() {
     try {
@@ -260,12 +350,21 @@
     };
   }
 
-  function buildPracticeRound(questionId) {
-    if (!QUESTION_MAP.has(questionId)) return null;
+  function buildPracticeRound(questionIds) {
+    const ids = Array.isArray(questionIds) ? questionIds : [questionIds];
+    const validIds = [];
+    const seen = new Set();
+    for (const id of ids) {
+      if (typeof id === 'string' && QUESTION_MAP.has(id) && !seen.has(id)) {
+        seen.add(id);
+        validIds.push(id);
+      }
+    }
+    if (validIds.length === 0) return null;
     return {
       index: 0,
       finished: false,
-      items: [createRoundItem(questionId, true)],
+      items: validIds.map((id) => createRoundItem(id, true)),
     };
   }
 
@@ -274,7 +373,7 @@
     if (!Array.isArray(rawRound.items)) return null;
 
     const len = rawRound.items.length;
-    if (isPractice ? len !== 1 : len < 1 || len > ROUND_SIZE) return null;
+    if (isPractice ? len < 1 || len > TOTAL_QUESTIONS : len < 1 || len > ROUND_SIZE) return null;
 
     const seenIds = new Set();
     const cleanItems = [];
@@ -581,15 +680,67 @@
     });
   }
 
+  function setPracticeBackButtonLabel(text) {
+    if (!dom.practiceBackBtn) return;
+    const span = dom.practiceBackBtn.querySelector('span');
+    if (span) span.textContent = text;
+  }
+
+  function renderReviewNavBadge() {
+    if (!dom.navReviewBadge) return;
+    const wrongCount = getWrongQuestionIds().length;
+    dom.navReviewBadge.textContent = String(wrongCount);
+    dom.navReviewBadge.hidden = wrongCount === 0;
+  }
+
   function renderHeaderAndHero(isPractice, activeRound) {
     renderAccountNavBadges();
+    renderReviewNavBadge();
+
+    const isCatalog = currentMainView === 'catalog';
+    if (dom.navQuiz) {
+      dom.navQuiz.classList.toggle('is-active', !isCatalog);
+      if (!isCatalog) dom.navQuiz.setAttribute('aria-current', 'page');
+      else dom.navQuiz.removeAttribute('aria-current');
+    }
+    if (dom.navCatalog) {
+      dom.navCatalog.classList.toggle('is-active', isCatalog);
+      if (isCatalog) dom.navCatalog.setAttribute('aria-current', 'page');
+      else dom.navCatalog.removeAttribute('aria-current');
+    }
+
+    if (isCatalog) {
+      dom.heroEyebrowText.textContent = 'QUESTION CATALOG';
+      dom.heroTitle.textContent = '問題一覧';
+      dom.heroSubtitle.textContent = `全${TOTAL_QUESTIONS}問・${CATEGORIES.length}ジャンルを検索・絞り込みして確認できます。`;
+      setPracticeBackButtonLabel('クイズに戻る');
+      dom.practiceBackBtn.hidden = false;
+      dom.scoreCard.hidden = false;
+      dom.scoreLabel.textContent = '回答済み';
+      dom.scoreValue.textContent = String(Object.keys(state.answers).length);
+      dom.scoreTotal.textContent = '/ ' + String(TOTAL_QUESTIONS);
+      return;
+    }
 
     if (isPractice) {
-      dom.heroEyebrowText.textContent = 'PRACTICE MODE';
-      dom.heroTitle.textContent = '間違えた問題の復習';
-      dom.heroSubtitle.textContent = '通常のスコア・成績を保ったまま、1問ずつ解き直せます。';
+      if (practiceOrigin === 'catalog') {
+        dom.heroEyebrowText.textContent = 'SINGLE QUESTION';
+        dom.heroTitle.textContent = 'ピックアップ挑戦';
+        dom.heroSubtitle.textContent = '通常のスコア・成績を保ったまま、問題一覧から選んだ1問に挑戦しています。';
+        setPracticeBackButtonLabel('問題一覧に戻る');
+        dom.scoreLabel.textContent = '挑戦スコア';
+      } else {
+        const count = activeRound ? activeRound.items.length : 1;
+        dom.heroEyebrowText.textContent = 'REVIEW MODE';
+        dom.heroTitle.textContent = '間違えた問題の復習';
+        dom.heroSubtitle.textContent =
+          count > 1
+            ? `通常のスコアを保ったまま、間違えた${count}問を続けて復習しています。`
+            : '通常のスコアを保ったまま、間違えた問題を1問ずつ解き直せます。';
+        setPracticeBackButtonLabel('クイズに戻る');
+        dom.scoreLabel.textContent = '復習スコア';
+      }
       dom.practiceBackBtn.hidden = false;
-      dom.scoreLabel.textContent = '復習スコア';
     } else {
       dom.heroEyebrowText.textContent = 'TRIVIA QUIZ';
       dom.heroTitle.textContent = '雑学チャレンジ';
@@ -710,39 +861,51 @@
     dom.hintText.textContent = q.hint;
 
     dom.progressSegments.innerHTML = '';
-    activeRound.items.forEach((it, idx) => {
-      const seg = document.createElement('div');
-      seg.className = 'progress-segment';
-      seg.setAttribute('role', 'listitem');
+    if (activeRound.items.length > 20) {
+      const answeredInRound = activeRound.items.filter((it) => it.selected !== null).length;
+      const pct = Math.round((answeredInRound / activeRound.items.length) * 100);
+      const track = document.createElement('div');
+      track.className = 'progress-bar-track';
+      const fill = document.createElement('div');
+      fill.className = 'progress-bar-fill';
+      fill.style.width = `${pct}%`;
+      track.appendChild(fill);
+      dom.progressSegments.appendChild(track);
+    } else {
+      activeRound.items.forEach((it, idx) => {
+        const seg = document.createElement('div');
+        seg.className = 'progress-segment';
+        seg.setAttribute('role', 'listitem');
 
-      const segAnswered = it.selected !== null;
-      const segCurrent = idx === activeRound.index;
+        const segAnswered = it.selected !== null;
+        const segCurrent = idx === activeRound.index;
 
-      if (segCurrent) {
-        seg.classList.add('is-current');
-        seg.dataset.state = segAnswered ? 'current-answered' : 'current';
-        seg.setAttribute(
-          'aria-label',
-          `第${idx + 1}問: ${segAnswered ? '出題中・回答済み' : '出題中'}`
-        );
-      } else if (segAnswered) {
-        seg.classList.add('is-answered');
-        seg.dataset.state = 'answered';
-        seg.setAttribute('aria-label', `第${idx + 1}問: 回答済み`);
-      } else {
-        seg.dataset.state = 'unanswered';
-        seg.setAttribute('aria-label', `第${idx + 1}問: 未回答`);
-      }
+        if (segCurrent) {
+          seg.classList.add('is-current');
+          seg.dataset.state = segAnswered ? 'current-answered' : 'current';
+          seg.setAttribute(
+            'aria-label',
+            `第${idx + 1}問: ${segAnswered ? '出題中・回答済み' : '出題中'}`
+          );
+        } else if (segAnswered) {
+          seg.classList.add('is-answered');
+          seg.dataset.state = 'answered';
+          seg.setAttribute('aria-label', `第${idx + 1}問: 回答済み`);
+        } else {
+          seg.dataset.state = 'unanswered';
+          seg.setAttribute('aria-label', `第${idx + 1}問: 未回答`);
+        }
 
-      if (segCurrent && segAnswered) {
-        seg.classList.add('is-answered');
-      }
+        if (segCurrent && segAnswered) {
+          seg.classList.add('is-answered');
+        }
 
-      dom.progressSegments.appendChild(seg);
-    });
+        dom.progressSegments.appendChild(seg);
+      });
+    }
 
     dom.progressText.textContent = isPractice
-      ? '復習 1 / 1 問'
+      ? `復習 ${activeRound.index + 1} / ${activeRound.items.length} 問`
       : `${activeRound.index + 1} / ${activeRound.items.length} 問`;
   }
 
@@ -750,28 +913,53 @@
     const score = computeRoundScore(activeRound);
     const total = activeRound.items.length;
 
+    const wrongCountNow = getWrongQuestionIds().length;
+
     if (isPractice) {
-      dom.resultEyebrow.textContent = 'PRACTICE RESULT';
-      dom.resultHeading.textContent = score === 1 ? '復習クリア！' : '復習結果';
-      dom.resultMessage.textContent =
-        score === 1
-          ? '正解しました！この問題は「間違えた問題」一覧から外れています。'
-          : '今回は不正解でした。解説を確認して、また学習ノートから挑戦できます。';
+      const fromCatalog = practiceOrigin === 'catalog';
+      dom.resultEyebrow.textContent = fromCatalog ? 'CHALLENGE RESULT' : 'REVIEW RESULT';
+      dom.resultHeading.textContent = fromCatalog
+        ? score === 1
+          ? '正解！'
+          : '挑戦結果'
+        : score === total
+          ? total > 1
+            ? '全問復習クリア！'
+            : '復習クリア！'
+          : '復習結果';
+      dom.resultMessage.textContent = fromCatalog
+        ? score === 1
+          ? '正解しました！回答記録を更新しました。'
+          : '今回は不正解でした。解説を確認して、また問題一覧や復習から挑戦できます。'
+        : score === total
+          ? total > 1
+            ? `全${total}問に正解しました！これらの問題は「復習」一覧から外れています。`
+            : '正解しました！この問題は「復習」一覧から外れています。'
+          : score > 0
+            ? `${total}問中 ${score}問に正解しました！正解した問題は「復習」一覧から外れています。`
+            : '今回は不正解でした。解説を確認して、また「復習」から挑戦できます。';
       dom.resultScoreNum.textContent = String(score);
       dom.resultScoreDen.textContent = `/ ${total} 問正解`;
       dom.resultCompleteBanner.hidden = true;
       dom.retryBtn.hidden = true;
       dom.resultBackQuizBtn.hidden = false;
-      dom.resultReviewTitle.textContent = '復習した問題の振り返り';
+      dom.resultBackQuizBtn.textContent = fromCatalog ? '問題一覧に戻る' : '通常クイズに戻る';
+      if (dom.resultReviewBtn) {
+        dom.resultReviewBtn.hidden = wrongCountNow === 0;
+        dom.resultReviewBtn.textContent = `残りの間違いを復習（${wrongCountNow}問）`;
+      }
+      dom.resultReviewTitle.textContent = fromCatalog
+        ? '挑戦した問題の振り返り'
+        : '復習した問題の振り返り';
     } else {
       dom.resultEyebrow.textContent = 'ROUND RESULT';
       dom.resultHeading.textContent = 'ラウンド結果';
       if (score === total) {
         dom.resultMessage.textContent = '全問正解です！素晴らしい知識ですね。';
       } else if (score >= Math.ceil(total * 0.6)) {
-        dom.resultMessage.textContent = 'ナイスチャレンジ！間違えた問題は学習ノートから復習できます。';
+        dom.resultMessage.textContent = 'ナイスチャレンジ！間違えた問題は「復習」から解き直せます。';
       } else {
-        dom.resultMessage.textContent = 'お疲れさまでした！解説を読んで、学習ノートから解き直してみましょう。';
+        dom.resultMessage.textContent = 'お疲れさまでした！解説を読んで、「復習」から解き直してみましょう。';
       }
       dom.resultScoreNum.textContent = String(score);
       dom.resultScoreDen.textContent = `/ ${total} 問正解`;
@@ -788,6 +976,10 @@
       }
       dom.retryBtn.hidden = allCompletedAndExcluded;
       dom.resultBackQuizBtn.hidden = true;
+      if (dom.resultReviewBtn) {
+        dom.resultReviewBtn.hidden = wrongCountNow === 0;
+        dom.resultReviewBtn.textContent = `間違えた問題を復習（${wrongCountNow}問）`;
+      }
       dom.resultReviewTitle.textContent = '全問の振り返り';
     }
 
@@ -925,86 +1117,24 @@
     dom.categoryFilterSelect.value = state.categoryFilter || 'all';
 
     const wrongIds = getWrongQuestionIds();
-    dom.notesWrongTitle.textContent = `間違えた問題（${wrongIds.length}問）`;
-    dom.notesWrongList.innerHTML = '';
-
-    if (wrongIds.length === 0) {
-      const empty = document.createElement('p');
-      empty.className = 'empty-state';
-      empty.textContent = '現在、間違えた問題はありません。';
-      dom.notesWrongList.appendChild(empty);
-      return;
+    if (dom.notesWrongTitle) {
+      dom.notesWrongTitle.textContent = `間違えた問題（${wrongIds.length}問）`;
     }
-
-    for (const id of wrongIds) {
-      const q = QUESTION_MAP.get(id);
-      if (!q) continue;
-      const prevSelected = state.answers[id];
-
-      const card = document.createElement('div');
-      card.className = 'wrong-item';
-
-      const promptP = document.createElement('p');
-      promptP.className = 'wrong-item-prompt';
-      promptP.textContent = q.prompt.replace(/\n+/g, '');
-
-      const controls = document.createElement('div');
-      controls.className = 'wrong-item-controls';
-
-      const retryPracticeBtn = document.createElement('button');
-      retryPracticeBtn.type = 'button';
-      retryPracticeBtn.className = 'btn btn-secondary btn-sm';
-      retryPracticeBtn.textContent = '解き直す';
-      retryPracticeBtn.dataset.practiceId = id;
-      retryPracticeBtn.addEventListener('click', function () {
-        handleStartPractice(id);
-      });
-
-      const details = document.createElement('details');
-      details.className = 'wrong-details';
-
-      const summary = document.createElement('summary');
-      summary.textContent = '前回の回答と解説';
-
-      const body = document.createElement('div');
-      body.className = 'wrong-details-body';
-
-      const prevLine = document.createElement('div');
-      prevLine.className = 'wrong-detail-wrong';
-      prevLine.textContent = '前回の回答：' + q.choices[prevSelected];
-
-      const ansLine = document.createElement('div');
-      ansLine.className = 'wrong-detail-correct';
-      ansLine.textContent = '正解：' + q.choices[q.answer];
-
-      const expLine = document.createElement('div');
-      expLine.textContent = '解説：' + q.explanation;
-
-      body.appendChild(prevLine);
-      body.appendChild(ansLine);
-      body.appendChild(expLine);
-
-      const refRow = createReferenceRow(q);
-      if (refRow) body.appendChild(refRow);
-
-      details.appendChild(summary);
-      details.appendChild(body);
-
-      controls.appendChild(retryPracticeBtn);
-      controls.appendChild(details);
-      card.appendChild(promptP);
-      card.appendChild(controls);
-      dom.notesWrongList.appendChild(card);
+    if (dom.notesOpenReviewBtn) {
+      dom.notesOpenReviewBtn.textContent =
+        wrongIds.length > 0 ? `復習を開く（${wrongIds.length}問）` : '復習を開く';
     }
+    renderHistoryList();
   }
 
-  function renderHistoryDialog() {
+  function renderHistoryList() {
+    if (!dom.historyList) return;
     dom.historyList.innerHTML = '';
 
     if (state.history.length === 0) {
       const empty = document.createElement('p');
       empty.className = 'empty-state';
-      empty.textContent = 'まだ成績の記録がありません。通常クイズを最後まで回答すると記録されます。';
+      empty.textContent = 'まだラウンドの記録がありません。通常クイズを最後まで回答すると記録されます。';
       dom.historyList.appendChild(empty);
       return;
     }
@@ -1025,6 +1155,212 @@
       row.appendChild(scoreEl);
       dom.historyList.appendChild(row);
     }
+  }
+
+  function getFilteredReviewWrongIds() {
+    const wrongIds = getWrongQuestionIds();
+    if (!reviewCategoryFilter || reviewCategoryFilter === 'all') {
+      return wrongIds;
+    }
+    return wrongIds.filter((id) => {
+      const q = QUESTION_MAP.get(id);
+      return q && q.category === reviewCategoryFilter;
+    });
+  }
+
+  function renderReviewDialog() {
+    if (!dom.reviewWrongList) return;
+
+    const allWrongIds = getWrongQuestionIds();
+    const catCounts = new Map();
+    for (const id of allWrongIds) {
+      const q = QUESTION_MAP.get(id);
+      if (!q) continue;
+      catCounts.set(q.category, (catCounts.get(q.category) || 0) + 1);
+    }
+
+    if (reviewCategoryFilter !== 'all' && !catCounts.has(reviewCategoryFilter)) {
+      reviewCategoryFilter = 'all';
+    }
+
+    if (dom.reviewFilterRow && dom.reviewCategorySelect) {
+      if (catCounts.size > 1) {
+        dom.reviewFilterRow.hidden = false;
+        dom.reviewCategorySelect.innerHTML = '';
+        const allOpt = document.createElement('option');
+        allOpt.value = 'all';
+        allOpt.textContent = `すべてのジャンル（${allWrongIds.length}問）`;
+        dom.reviewCategorySelect.appendChild(allOpt);
+        for (const cat of CATEGORIES) {
+          const cnt = catCounts.get(cat);
+          if (!cnt) continue;
+          const opt = document.createElement('option');
+          opt.value = cat;
+          opt.textContent = `${cat}（${cnt}問）`;
+          dom.reviewCategorySelect.appendChild(opt);
+        }
+        dom.reviewCategorySelect.value = reviewCategoryFilter;
+      } else {
+        dom.reviewFilterRow.hidden = true;
+      }
+    }
+
+    const filteredIds = getFilteredReviewWrongIds();
+
+    if (dom.reviewWrongCount) {
+      if (reviewCategoryFilter !== 'all') {
+        dom.reviewWrongCount.textContent = `間違えた問題：${filteredIds.length}問（${reviewCategoryFilter} ／ 全体 ${allWrongIds.length}問）`;
+      } else {
+        dom.reviewWrongCount.textContent = `間違えた問題：${allWrongIds.length}問`;
+      }
+    }
+
+    if (dom.reviewBatchActions) {
+      if (filteredIds.length === 0) {
+        dom.reviewBatchActions.hidden = true;
+      } else {
+        dom.reviewBatchActions.hidden = false;
+        if (dom.reviewStart5Btn) {
+          if (filteredIds.length > ROUND_SIZE) {
+            dom.reviewStart5Btn.hidden = false;
+            dom.reviewStart5Btn.textContent = `まとめて復習（最大${ROUND_SIZE}問）`;
+          } else {
+            dom.reviewStart5Btn.hidden = true;
+          }
+        }
+        if (dom.reviewStartAllBtn) {
+          dom.reviewStartAllBtn.className =
+            filteredIds.length > ROUND_SIZE
+              ? 'btn btn-secondary btn-sm'
+              : 'btn btn-primary btn-sm';
+          dom.reviewStartAllBtn.textContent =
+            filteredIds.length === 1
+              ? 'この1問を復習する'
+              : `すべて続けて復習（全${filteredIds.length}問）`;
+        }
+      }
+    }
+
+    dom.reviewWrongList.innerHTML = '';
+
+    if (filteredIds.length === 0) {
+      const box = document.createElement('div');
+      box.className = 'wrong-empty-box';
+
+      const empty = document.createElement('p');
+      empty.className = 'empty-state';
+      empty.textContent =
+        '現在、間違えた問題はありません。クイズに挑戦して間違えた問題があると、ここに自動で集まります。';
+      box.appendChild(empty);
+
+      const goBtn = document.createElement('button');
+      goBtn.type = 'button';
+      goBtn.className = 'btn btn-primary btn-sm';
+      goBtn.textContent = 'クイズに挑戦する';
+      goBtn.addEventListener('click', function () {
+        closeDialog({ restoreFocus: false });
+        currentMainView = 'quiz';
+        renderAll();
+      });
+      box.appendChild(goBtn);
+
+      dom.reviewWrongList.appendChild(box);
+      return;
+    }
+
+    const frag = document.createDocumentFragment();
+    for (const id of filteredIds) {
+      const q = QUESTION_MAP.get(id);
+      if (!q) continue;
+      const prevSelected = state.answers[id];
+      const qNo = QUESTION_INDEX_MAP.get(id);
+
+      const card = document.createElement('div');
+      card.className = 'wrong-item';
+
+      const head = document.createElement('div');
+      head.className = 'wrong-item-head';
+
+      const badges = document.createElement('div');
+      badges.className = 'wrong-item-badges';
+
+      if (qNo) {
+        const numSpan = document.createElement('span');
+        numSpan.className = 'catalog-num';
+        numSpan.textContent = formatCatalogNumber(qNo);
+        badges.appendChild(numSpan);
+      }
+
+      const catSpan = document.createElement('span');
+      catSpan.className = 'catalog-cat';
+      catSpan.textContent = q.category;
+      badges.appendChild(catSpan);
+
+      const retryPracticeBtn = document.createElement('button');
+      retryPracticeBtn.type = 'button';
+      retryPracticeBtn.className = 'btn btn-primary btn-sm';
+      retryPracticeBtn.textContent = '解き直す';
+      retryPracticeBtn.dataset.practiceId = id;
+      retryPracticeBtn.addEventListener('click', function () {
+        handleStartPractice(id, { origin: 'review' });
+      });
+
+      head.appendChild(badges);
+      head.appendChild(retryPracticeBtn);
+
+      const promptP = document.createElement('p');
+      promptP.className = 'wrong-item-prompt';
+      promptP.textContent = q.prompt.replace(/\n+/g, '');
+
+      const prevP = document.createElement('p');
+      prevP.className = 'wrong-item-prev';
+      prevP.textContent = '前回の回答：' + q.choices[prevSelected];
+
+      const details = document.createElement('details');
+      details.className = 'wrong-details';
+
+      const summary = document.createElement('summary');
+      summary.textContent = '正解・解説・参考文献を見る';
+
+      const body = document.createElement('div');
+      body.className = 'wrong-details-body';
+
+      const ansLine = document.createElement('div');
+      ansLine.className = 'wrong-detail-correct';
+      ansLine.textContent = '正解：' + q.choices[q.answer];
+
+      const expLine = document.createElement('div');
+      expLine.textContent = '解説：' + q.explanation;
+
+      body.appendChild(ansLine);
+      body.appendChild(expLine);
+
+      const footer = document.createElement('div');
+      footer.className = 'catalog-details-footer';
+
+      const refRow = createReferenceRow(q);
+      if (refRow) footer.appendChild(refRow);
+
+      const reportBtn = document.createElement('button');
+      reportBtn.type = 'button';
+      reportBtn.className = 'catalog-report-btn';
+      reportBtn.textContent = 'この問題について問い合わせ';
+      reportBtn.addEventListener('click', function () {
+        openContactDialog({ question: q, openerEl: reportBtn });
+      });
+      footer.appendChild(reportBtn);
+      body.appendChild(footer);
+
+      details.appendChild(summary);
+      details.appendChild(body);
+
+      card.appendChild(head);
+      card.appendChild(promptP);
+      card.appendChild(prevP);
+      card.appendChild(details);
+      frag.appendChild(card);
+    }
+    dom.reviewWrongList.appendChild(frag);
   }
 
   // Account & Transfer Dialog Renderer
@@ -1072,7 +1408,10 @@
     statusCard.appendChild(statusHead);
     statusCard.appendChild(nameP);
     statusCard.appendChild(metaP);
-    body.appendChild(statusCard);
+
+    const topArea = document.createElement('div');
+    topArea.className = 'account-dialog-top';
+    topArea.appendChild(statusCard);
 
     // Tabs
     const tabList = isLoggedIn
@@ -1109,10 +1448,18 @@
       btn.addEventListener('click', function () {
         accountActiveTab = tab.id;
         renderAccountDialog();
+        const nextBtn = body.querySelector(`.account-tab-btn[data-account-tab="${tab.id}"]`);
+        if (nextBtn) nextBtn.focus();
       });
       tabsEl.appendChild(btn);
     }
-    body.appendChild(tabsEl);
+    topArea.appendChild(tabsEl);
+    body.appendChild(topArea);
+
+    const tabPanel = document.createElement('div');
+    tabPanel.className = 'account-tab-content';
+    tabPanel.setAttribute('role', 'tabpanel');
+    body.appendChild(tabPanel);
 
     const feedbackP = document.createElement('p');
     feedbackP.className = 'auth-message';
@@ -1221,7 +1568,7 @@
         window.location.reload();
       });
 
-      body.appendChild(form);
+      tabPanel.appendChild(form);
     } else if (accountActiveTab === 'register') {
       const form = document.createElement('form');
       form.className = 'auth-form';
@@ -1325,7 +1672,7 @@
         window.location.reload();
       });
 
-      body.appendChild(form);
+      tabPanel.appendChild(form);
     } else if (accountActiveTab === 'profile') {
       const form = document.createElement('form');
       form.className = 'auth-form';
@@ -1392,7 +1739,7 @@
         setMessage('success', 'パスワードを更新しました。');
       });
 
-      body.appendChild(form);
+      tabPanel.appendChild(form);
     } else if (accountActiveTab === 'license') {
       const lic = getLicenseStatus();
       const statusBox = document.createElement('div');
@@ -1483,7 +1830,7 @@
         statusBox.appendChild(previewWrap);
       }
 
-      body.appendChild(statusBox);
+      tabPanel.appendChild(statusBox);
 
       const form = document.createElement('form');
       form.className = 'auth-form';
@@ -1534,7 +1881,7 @@
         }
       });
 
-      body.appendChild(form);
+      tabPanel.appendChild(form);
     } else if (accountActiveTab === 'transfer') {
       // Export section
       const exportBlock = document.createElement('div');
@@ -1730,9 +2077,666 @@
       importBlock.appendChild(impArea);
       importBlock.appendChild(impBtnRow);
 
-      body.appendChild(exportBlock);
-      body.appendChild(importBlock);
-      body.appendChild(feedbackP);
+      tabPanel.appendChild(exportBlock);
+      tabPanel.appendChild(importBlock);
+      tabPanel.appendChild(feedbackP);
+    }
+  }
+
+  // Catalog (問題一覧) Renderer
+  function getQuestionAnswerStatus(q) {
+    if (!Object.prototype.hasOwnProperty.call(state.answers, q.id)) {
+      return 'unanswered';
+    }
+    return state.answers[q.id] === q.answer ? 'correct' : 'wrong';
+  }
+
+  function normalizeSearchText(raw) {
+    return String(raw || '')
+      .replace(/[０-９]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0xfee0))
+      .trim()
+      .toLowerCase();
+  }
+
+  function formatCatalogNumber(num) {
+    return 'No.' + String(num).padStart(3, '0');
+  }
+
+  function buildPaginationModel(current, total) {
+    if (total <= 7) {
+      const all = [];
+      for (let i = 1; i <= total; i++) all.push(i);
+      return all;
+    }
+    const pages = [1];
+    const start = Math.max(2, current - 1);
+    const end = Math.min(total - 1, current + 1);
+    if (start > 2) pages.push('ellipsis');
+    for (let i = start; i <= end; i++) pages.push(i);
+    if (end < total - 1) pages.push('ellipsis');
+    pages.push(total);
+    return pages;
+  }
+
+  function scrollCatalogToTop() {
+    if (!dom.viewCatalog) return;
+    const rect = dom.viewCatalog.getBoundingClientRect();
+    const targetTop = Math.max(0, window.scrollY + rect.top - 84);
+    window.scrollTo({ top: targetTop, behavior: 'smooth' });
+  }
+
+  function renderCatalogView() {
+    if (!dom.viewCatalog) return;
+
+    if (dom.catalogSearchInput && dom.catalogSearchInput.value !== catalogState.query) {
+      dom.catalogSearchInput.value = catalogState.query;
+    }
+    if (dom.catalogSearchClear) {
+      dom.catalogSearchClear.hidden = catalogState.query.length === 0;
+    }
+    if (dom.catalogStatusSelect) {
+      dom.catalogStatusSelect.value = catalogState.status;
+    }
+    if (dom.catalogSortSelect) {
+      dom.catalogSortSelect.value = catalogState.sort;
+    }
+    if (dom.catalogRevealAll) {
+      dom.catalogRevealAll.checked = catalogState.revealAll;
+    }
+
+    const tokens = normalizeSearchText(catalogState.query)
+      .split(/[\s\u3000]+/)
+      .filter(Boolean);
+
+    const baseMatched = [];
+    const categoryCounts = new Map();
+    for (const cat of CATEGORIES) {
+      categoryCounts.set(cat, 0);
+    }
+
+    for (const entry of QUESTION_SEARCH_INDEX) {
+      const q = entry.question;
+      const status = getQuestionAnswerStatus(q);
+      if (catalogState.status !== 'all' && status !== catalogState.status) {
+        continue;
+      }
+      if (tokens.length > 0) {
+        let ok = true;
+        for (let i = 0; i < tokens.length; i++) {
+          if (!entry.searchText.includes(tokens[i])) {
+            ok = false;
+            break;
+          }
+        }
+        if (!ok) continue;
+      }
+      baseMatched.push({ entry: entry, status: status });
+      categoryCounts.set(q.category, (categoryCounts.get(q.category) || 0) + 1);
+    }
+
+    // Render category chips
+    if (dom.catalogCategoryChips) {
+      const chipsFrag = document.createDocumentFragment();
+      const allChip = document.createElement('button');
+      allChip.type = 'button';
+      allChip.className = 'catalog-chip' + (catalogState.category === 'all' ? ' is-active' : '');
+      allChip.setAttribute('aria-pressed', catalogState.category === 'all' ? 'true' : 'false');
+      allChip.dataset.catalogCategory = 'all';
+
+      const allText = document.createElement('span');
+      allText.textContent = 'すべて';
+      const allCnt = document.createElement('span');
+      allCnt.className = 'catalog-chip-count';
+      allCnt.textContent = String(baseMatched.length);
+      allChip.appendChild(allText);
+      allChip.appendChild(allCnt);
+      allChip.addEventListener('click', function () {
+        catalogState.category = 'all';
+        catalogState.page = 1;
+        renderCatalogView();
+      });
+      chipsFrag.appendChild(allChip);
+
+      for (const cat of CATEGORIES) {
+        const chip = document.createElement('button');
+        chip.type = 'button';
+        const isActive = catalogState.category === cat;
+        chip.className = 'catalog-chip' + (isActive ? ' is-active' : '');
+        chip.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        chip.dataset.catalogCategory = cat;
+
+        const labelSpan = document.createElement('span');
+        labelSpan.textContent = cat;
+        const cntSpan = document.createElement('span');
+        cntSpan.className = 'catalog-chip-count';
+        cntSpan.textContent = String(categoryCounts.get(cat) || 0);
+        chip.appendChild(labelSpan);
+        chip.appendChild(cntSpan);
+        chip.addEventListener('click', function () {
+          catalogState.category = cat;
+          catalogState.page = 1;
+          renderCatalogView();
+        });
+        chipsFrag.appendChild(chip);
+      }
+
+      dom.catalogCategoryChips.innerHTML = '';
+      dom.catalogCategoryChips.appendChild(chipsFrag);
+    }
+
+    const filtered =
+      catalogState.category === 'all'
+        ? baseMatched.slice()
+        : baseMatched.filter((item) => item.entry.question.category === catalogState.category);
+
+    // Sort
+    if (catalogState.sort === 'category') {
+      const catRank = new Map(CATEGORIES.map((c, idx) => [c, idx]));
+      filtered.sort(
+        (a, b) =>
+          (catRank.get(a.entry.question.category) || 0) -
+            (catRank.get(b.entry.question.category) || 0) ||
+          a.entry.index - b.entry.index
+      );
+    } else if (catalogState.sort === 'unanswered-first') {
+      const rank = { unanswered: 0, wrong: 1, correct: 2 };
+      filtered.sort((a, b) => rank[a.status] - rank[b.status] || a.entry.index - b.entry.index);
+    } else if (catalogState.sort === 'wrong-first') {
+      const rank = { wrong: 0, unanswered: 1, correct: 2 };
+      filtered.sort((a, b) => rank[a.status] - rank[b.status] || a.entry.index - b.entry.index);
+    } else {
+      filtered.sort((a, b) => a.entry.index - b.entry.index);
+    }
+
+    const totalMatched = filtered.length;
+    const totalPages = Math.max(1, Math.ceil(totalMatched / CATALOG_PAGE_SIZE));
+    if (catalogState.page > totalPages) catalogState.page = totalPages;
+    if (catalogState.page < 1) catalogState.page = 1;
+
+    const startIdx = (catalogState.page - 1) * CATALOG_PAGE_SIZE;
+    const endIdx = Math.min(startIdx + CATALOG_PAGE_SIZE, totalMatched);
+    const pageItems = filtered.slice(startIdx, endIdx);
+
+    if (dom.catalogCount) {
+      if (totalMatched === 0) {
+        dom.catalogCount.textContent = `該当する問題がありません（全${TOTAL_QUESTIONS}問）`;
+      } else {
+        dom.catalogCount.textContent = `該当 ${totalMatched} 問中 ${startIdx + 1}〜${endIdx} 問を表示（全${TOTAL_QUESTIONS}問）`;
+      }
+    }
+
+    dom.catalogList.innerHTML = '';
+    if (totalMatched === 0) {
+      const emptyBox = document.createElement('div');
+      emptyBox.className = 'catalog-empty';
+
+      const emptyText = document.createElement('p');
+      emptyText.textContent = '条件に一致する問題が見つかりませんでした。';
+      emptyBox.appendChild(emptyText);
+
+      const resetBtn = document.createElement('button');
+      resetBtn.type = 'button';
+      resetBtn.className = 'btn btn-secondary btn-sm';
+      resetBtn.textContent = '絞り込みをリセット';
+      resetBtn.addEventListener('click', function () {
+        catalogState.query = '';
+        catalogState.category = 'all';
+        catalogState.status = 'all';
+        catalogState.page = 1;
+        renderCatalogView();
+      });
+      emptyBox.appendChild(resetBtn);
+      dom.catalogList.appendChild(emptyBox);
+    } else {
+      const listFrag = document.createDocumentFragment();
+      for (const item of pageItems) {
+        const q = item.entry.question;
+        const status = item.status;
+        const prevSelected =
+          status === 'unanswered' ? null : state.answers[q.id];
+
+        const article = document.createElement('article');
+        article.className =
+          'catalog-item' +
+          (status === 'correct' ? ' is-correct' : status === 'wrong' ? ' is-wrong' : '');
+        article.dataset.questionId = q.id;
+
+        const head = document.createElement('div');
+        head.className = 'catalog-item-head';
+
+        const badges = document.createElement('div');
+        badges.className = 'catalog-item-badges';
+
+        const numEl = document.createElement('span');
+        numEl.className = 'catalog-num';
+        numEl.textContent = formatCatalogNumber(item.entry.number);
+
+        const catEl = document.createElement('span');
+        catEl.className = 'catalog-cat';
+        catEl.textContent = q.category;
+
+        const statusEl = document.createElement('span');
+        statusEl.className =
+          'catalog-status' +
+          (status === 'correct' ? ' is-correct' : status === 'wrong' ? ' is-wrong' : '');
+        statusEl.textContent =
+          status === 'correct' ? '✓ 正解済み' : status === 'wrong' ? '× 不正解' : '未回答';
+
+        badges.appendChild(numEl);
+        badges.appendChild(catEl);
+        badges.appendChild(statusEl);
+
+        const solveBtn = document.createElement('button');
+        solveBtn.type = 'button';
+        solveBtn.className = 'btn btn-secondary btn-sm catalog-solve-btn';
+        solveBtn.textContent = status === 'unanswered' ? 'この問題を解く' : '解き直す';
+        solveBtn.addEventListener('click', function () {
+          handleStartPractice(q.id, { origin: 'catalog' });
+        });
+
+        head.appendChild(badges);
+        head.appendChild(solveBtn);
+
+        const promptP = document.createElement('p');
+        promptP.className = 'catalog-prompt';
+        promptP.textContent = q.prompt.replace(/\n+/g, '');
+
+        const details = document.createElement('details');
+        details.className = 'catalog-details';
+        if (catalogState.revealAll) {
+          details.open = true;
+        }
+
+        const summary = document.createElement('summary');
+        summary.textContent = '選択肢・答え・解説を見る';
+
+        const detailsBody = document.createElement('div');
+        detailsBody.className = 'catalog-details-body';
+
+        const choicesGrid = document.createElement('div');
+        choicesGrid.className = 'catalog-choices-grid';
+        q.choices.forEach((choiceText, cIdx) => {
+          const isAnswer = cIdx === q.answer;
+          const isUserWrong = prevSelected !== null && cIdx === prevSelected && !isAnswer;
+
+          const cEl = document.createElement('div');
+          cEl.className =
+            'catalog-choice-chip' +
+            (isAnswer ? ' is-correct' : isUserWrong ? ' is-user-wrong' : '');
+
+          const lSpan = document.createElement('span');
+          lSpan.className = 'catalog-choice-letter';
+          lSpan.textContent = LETTERS[cIdx] || String(cIdx + 1);
+
+          const tSpan = document.createElement('span');
+          tSpan.textContent = choiceText;
+
+          cEl.appendChild(lSpan);
+          cEl.appendChild(tSpan);
+
+          if (isAnswer) {
+            const tag = document.createElement('span');
+            tag.className = 'catalog-choice-tag';
+            tag.textContent = '✓ 正解';
+            cEl.appendChild(tag);
+          } else if (isUserWrong) {
+            const tag = document.createElement('span');
+            tag.className = 'catalog-choice-tag';
+            tag.textContent = '前回の回答';
+            cEl.appendChild(tag);
+          }
+
+          choicesGrid.appendChild(cEl);
+        });
+        detailsBody.appendChild(choicesGrid);
+
+        if (q.hint) {
+          const hintP = document.createElement('p');
+          hintP.className = 'catalog-hint-line';
+          hintP.textContent = 'ヒント：' + q.hint;
+          detailsBody.appendChild(hintP);
+        }
+
+        const expP = document.createElement('p');
+        expP.className = 'catalog-explanation';
+        expP.textContent = '解説：' + q.explanation;
+        detailsBody.appendChild(expP);
+
+        const footer = document.createElement('div');
+        footer.className = 'catalog-details-footer';
+
+        const refRow = createReferenceRow(q);
+        if (refRow) {
+          footer.appendChild(refRow);
+        }
+
+        const reportBtn = document.createElement('button');
+        reportBtn.type = 'button';
+        reportBtn.className = 'catalog-report-btn';
+        reportBtn.textContent = 'この問題について問い合わせ';
+        reportBtn.addEventListener('click', function () {
+          openContactDialog({ question: q, openerEl: reportBtn });
+        });
+        footer.appendChild(reportBtn);
+
+        detailsBody.appendChild(footer);
+        details.appendChild(summary);
+        details.appendChild(detailsBody);
+
+        article.appendChild(head);
+        article.appendChild(promptP);
+        article.appendChild(details);
+        listFrag.appendChild(article);
+      }
+
+      dom.catalogList.appendChild(listFrag);
+    }
+
+    // Render pagination
+    if (dom.catalogPagination) {
+      dom.catalogPagination.innerHTML = '';
+      if (totalPages <= 1) {
+        dom.catalogPagination.hidden = true;
+      } else {
+        dom.catalogPagination.hidden = false;
+        const frag = document.createDocumentFragment();
+
+        const prevBtn = document.createElement('button');
+        prevBtn.type = 'button';
+        prevBtn.className = 'page-btn';
+        prevBtn.textContent = '前へ';
+        prevBtn.disabled = catalogState.page <= 1;
+        prevBtn.addEventListener('click', function () {
+          if (catalogState.page > 1) {
+            catalogState.page -= 1;
+            renderCatalogView();
+            scrollCatalogToTop();
+          }
+        });
+        frag.appendChild(prevBtn);
+
+        const pages = buildPaginationModel(catalogState.page, totalPages);
+        for (const p of pages) {
+          if (p === 'ellipsis') {
+            const dots = document.createElement('span');
+            dots.className = 'page-ellipsis';
+            dots.setAttribute('aria-hidden', 'true');
+            dots.textContent = '…';
+            frag.appendChild(dots);
+            continue;
+          }
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'page-btn' + (p === catalogState.page ? ' is-current' : '');
+          btn.textContent = String(p);
+          if (p === catalogState.page) {
+            btn.setAttribute('aria-current', 'page');
+          }
+          btn.addEventListener('click', function () {
+            if (catalogState.page !== p) {
+              catalogState.page = p;
+              renderCatalogView();
+              scrollCatalogToTop();
+            }
+          });
+          frag.appendChild(btn);
+        }
+
+        const nextBtn = document.createElement('button');
+        nextBtn.type = 'button';
+        nextBtn.className = 'page-btn';
+        nextBtn.textContent = '次へ';
+        nextBtn.disabled = catalogState.page >= totalPages;
+        nextBtn.addEventListener('click', function () {
+          if (catalogState.page < totalPages) {
+            catalogState.page += 1;
+            renderCatalogView();
+            scrollCatalogToTop();
+          }
+        });
+        frag.appendChild(nextBtn);
+
+        dom.catalogPagination.appendChild(frag);
+      }
+    }
+  }
+
+  // Contact (お問い合わせ → HisatorNotebook 開発者モード受信箱)
+  function updateContactCharCount() {
+    if (!dom.contactMessage || !dom.contactCharCount) return;
+    const len = dom.contactMessage.value.length;
+    dom.contactCharCount.textContent = `${len} / ${CONTACT_MESSAGE_MAX}`;
+  }
+
+  function setContactFeedback(kind, text) {
+    if (!dom.contactFeedback) return;
+    if (!text) {
+      dom.contactFeedback.hidden = true;
+      dom.contactFeedback.textContent = '';
+      dom.contactFeedback.className = 'auth-message';
+      return;
+    }
+    dom.contactFeedback.className = 'auth-message ' + (kind === 'error' ? 'is-error' : 'is-success');
+    dom.contactFeedback.textContent = text;
+    dom.contactFeedback.hidden = false;
+  }
+
+  function renderContactQuestionBanner() {
+    if (!dom.contactQuestionBanner || !dom.contactQuestionSummary) return;
+    if (!contactContextQuestion) {
+      dom.contactQuestionBanner.hidden = true;
+      dom.contactQuestionSummary.textContent = '';
+      return;
+    }
+    const qNo = QUESTION_INDEX_MAP.get(contactContextQuestion.id);
+    const noPrefix = qNo ? formatCatalogNumber(qNo) + ' ' : '';
+    const promptFlat = contactContextQuestion.prompt.replace(/\n+/g, '');
+    const clipped = promptFlat.length > 44 ? promptFlat.slice(0, 44) + '…' : promptFlat;
+    dom.contactQuestionSummary.textContent = `${noPrefix}（${contactContextQuestion.category}）「${clipped}」`;
+    dom.contactQuestionBanner.hidden = false;
+  }
+
+  function prepareContactDialog(options) {
+    const opts = options || {};
+    if (Object.prototype.hasOwnProperty.call(opts, 'question')) {
+      contactContextQuestion = opts.question || null;
+    }
+    if (dom.contactFormPanel) dom.contactFormPanel.hidden = false;
+    if (dom.contactSuccessPanel) dom.contactSuccessPanel.hidden = true;
+    setContactFeedback(null, '');
+
+    if (dom.contactName && !dom.contactName.value.trim()) {
+      const cp = playersApi.currentPlayer;
+      if (cp && cp.hasPassword && cp.name) {
+        dom.contactName.value = cp.name;
+      }
+    }
+
+    if (dom.contactCategory) {
+      if (contactContextQuestion) {
+        dom.contactCategory.value = 'question-error';
+      } else if (!CONTACT_CATEGORY_META[dom.contactCategory.value]) {
+        dom.contactCategory.value = 'bug';
+      }
+    }
+
+    renderContactQuestionBanner();
+    updateContactCharCount();
+  }
+
+  function openContactDialog(options) {
+    const opts = options || {};
+    prepareContactDialog({ question: opts.question || null });
+    openDialog('contact', opts.openerEl || document.activeElement);
+  }
+
+  async function handleContactSubmit(event) {
+    event.preventDefault();
+    if (contactSubmitting) return;
+
+    const nameValue = dom.contactName ? dom.contactName.value.trim() : '';
+    const emailValue = dom.contactEmail ? dom.contactEmail.value.trim() : '';
+    const categoryKey = dom.contactCategory ? dom.contactCategory.value : '';
+    const messageValue = dom.contactMessage ? dom.contactMessage.value.trim() : '';
+    const gotchaValue = dom.contactGotcha ? dom.contactGotcha.value : '';
+
+    if (!nameValue) {
+      setContactFeedback('error', 'お名前（ニックネーム可）を入力してください。');
+      focusElement(dom.contactName);
+      return;
+    }
+    if (!emailValue) {
+      setContactFeedback('error', '返信先メールアドレスを入力してください。');
+      focusElement(dom.contactEmail);
+      return;
+    }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailValue)) {
+      setContactFeedback('error', '正しい形式のメールアドレスを入力してください。');
+      focusElement(dom.contactEmail);
+      return;
+    }
+    const catMeta = CONTACT_CATEGORY_META[categoryKey];
+    if (!catMeta) {
+      setContactFeedback('error', 'お問い合わせの種類を選択してください。');
+      focusElement(dom.contactCategory);
+      return;
+    }
+    if (!messageValue) {
+      setContactFeedback('error', 'お問い合わせ内容を入力してください。');
+      focusElement(dom.contactMessage);
+      return;
+    }
+    if (messageValue.length < CONTACT_MESSAGE_MIN) {
+      setContactFeedback('error', `お問い合わせ内容は${CONTACT_MESSAGE_MIN}文字以上で入力してください。`);
+      focusElement(dom.contactMessage);
+      return;
+    }
+    if (messageValue.length > CONTACT_MESSAGE_MAX) {
+      setContactFeedback('error', `お問い合わせ内容は${CONTACT_MESSAGE_MAX}文字以内で入力してください。`);
+      focusElement(dom.contactMessage);
+      return;
+    }
+
+    const metaLines = [
+      '[アプリ] ひらめきラボ — 雑学チャレンジ',
+      `[種別] ${catMeta.label}`,
+    ];
+    let targetSummaryText = '';
+    if (contactContextQuestion) {
+      const qNo = QUESTION_INDEX_MAP.get(contactContextQuestion.id);
+      const noLabel = qNo ? `${formatCatalogNumber(qNo)} / ` : '';
+      const shortPrompt = contactContextQuestion.prompt.replace(/\n+/g, '');
+      targetSummaryText = `${noLabel}${contactContextQuestion.category}「${shortPrompt}」`;
+      metaLines.push(
+        `[対象問題] ${noLabel}id:${contactContextQuestion.id}（${contactContextQuestion.category}） ${shortPrompt}`
+      );
+    }
+    const lic = getLicenseStatus();
+    if (lic && lic.plan) {
+      metaLines.push(`[ライセンス] ${String(lic.plan).toUpperCase()}`);
+    }
+    const cp = playersApi.currentPlayer;
+    if (cp && cp.hasPassword && cp.name) {
+      metaLines.push(`[ユーザーID] ${cp.name}`);
+    }
+    if (window.location && window.location.href) {
+      metaLines.push(`[ページ] ${window.location.href.slice(0, 200)}`);
+    }
+
+    const composedMessage = (metaLines.join('\n') + '\n\n' + messageValue).slice(0, 5000);
+
+    contactSubmitting = true;
+    setContactFeedback(null, '');
+    if (dom.contactSubmitBtn) {
+      dom.contactSubmitBtn.disabled = true;
+      dom.contactSubmitBtn.textContent = '送信中...';
+    }
+
+    const controller = typeof AbortController === 'function' ? new AbortController() : null;
+    const timeoutId = controller
+      ? window.setTimeout(function () {
+          controller.abort();
+        }, CONTACT_TIMEOUT_MS)
+      : null;
+
+    try {
+      const response = await fetch(HISATOR_CONTACT_ENDPOINT, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          name: nameValue.slice(0, 100),
+          email: emailValue.slice(0, 200),
+          category: catMeta.apiCategory,
+          message: composedMessage,
+          _gotcha: gotchaValue,
+        }),
+        signal: controller ? controller.signal : undefined,
+      });
+
+      const data = await response.json().catch(() => null);
+      if (response.ok && data && data.ok) {
+        if (dom.contactSuccessMeta) {
+          const lines = [
+            `送信先：HisatorNotebook 開発者モード受信箱`,
+            `種類：${catMeta.label}`,
+            `返信先：${emailValue}`,
+          ];
+          if (targetSummaryText) {
+            lines.push(`対象問題：${targetSummaryText}`);
+          }
+          dom.contactSuccessMeta.textContent = '';
+          lines.forEach((line, idx) => {
+            if (idx > 0) dom.contactSuccessMeta.appendChild(document.createElement('br'));
+            dom.contactSuccessMeta.appendChild(document.createTextNode(line));
+          });
+        }
+        if (dom.contactMessage) dom.contactMessage.value = '';
+        contactContextQuestion = null;
+        renderContactQuestionBanner();
+        updateContactCharCount();
+        if (dom.contactFormPanel) dom.contactFormPanel.hidden = true;
+        if (dom.contactSuccessPanel) dom.contactSuccessPanel.hidden = false;
+      } else if (response.status === 429) {
+        setContactFeedback(
+          'error',
+          '送信回数の上限に達しました。1時間ほど時間を空けてから再度お試しください。'
+        );
+      } else if (response.status === 413) {
+        setContactFeedback(
+          'error',
+          '送信内容が長すぎます。メッセージを短くして再度お試しください。'
+        );
+      } else if (response.status === 400 && data && data.error === 'invalid email') {
+        setContactFeedback('error', '正しい形式のメールアドレスを入力してください。');
+        focusElement(dom.contactEmail);
+      } else {
+        setContactFeedback(
+          'error',
+          '送信に失敗しました。しばらく時間を空けて再度お試しください。'
+        );
+      }
+    } catch (err) {
+      if (err && err.name === 'AbortError') {
+        setContactFeedback(
+          'error',
+          '通信がタイムアウトしました。ネットワーク環境を確認して再度お試しください。'
+        );
+      } else {
+        setContactFeedback(
+          'error',
+          '通信エラーが発生しました。インターネット接続を確認して再度お試しください。'
+        );
+      }
+    } finally {
+      if (timeoutId !== null) window.clearTimeout(timeoutId);
+      contactSubmitting = false;
+      if (dom.contactSubmitBtn) {
+        dom.contactSubmitBtn.disabled = false;
+        dom.contactSubmitBtn.textContent = '送信する';
+      }
     }
   }
 
@@ -1742,27 +2746,36 @@
 
     renderHeaderAndHero(isPractice, activeRound);
 
-    if (!activeRound) {
+    if (currentMainView === 'catalog') {
       dom.viewQuiz.hidden = true;
       dom.viewResult.hidden = true;
-      dom.viewComplete.hidden = false;
-      renderCompleteView();
-    } else if (activeRound.finished) {
-      dom.viewQuiz.hidden = true;
-      dom.viewResult.hidden = false;
       dom.viewComplete.hidden = true;
-      renderResultView(activeRound, isPractice);
+      if (dom.viewCatalog) dom.viewCatalog.hidden = false;
+      renderCatalogView();
     } else {
-      dom.viewQuiz.hidden = false;
-      dom.viewResult.hidden = true;
-      dom.viewComplete.hidden = true;
-      renderQuizView(activeRound, isPractice);
+      if (dom.viewCatalog) dom.viewCatalog.hidden = true;
+      if (!activeRound) {
+        dom.viewQuiz.hidden = true;
+        dom.viewResult.hidden = true;
+        dom.viewComplete.hidden = false;
+        renderCompleteView();
+      } else if (activeRound.finished) {
+        dom.viewQuiz.hidden = true;
+        dom.viewResult.hidden = false;
+        dom.viewComplete.hidden = true;
+        renderResultView(activeRound, isPractice);
+      } else {
+        dom.viewQuiz.hidden = false;
+        dom.viewResult.hidden = true;
+        dom.viewComplete.hidden = true;
+        renderQuizView(activeRound, isPractice);
+      }
     }
 
     if (activeDialogName === 'notes') {
       renderNotesDialog();
-    } else if (activeDialogName === 'history') {
-      renderHistoryDialog();
+    } else if (activeDialogName === 'review') {
+      renderReviewDialog();
     }
   }
 
@@ -1917,11 +2930,13 @@
     }
   }
 
-  function handleStartPractice(questionId) {
+  function handleStartPractice(questionId, options) {
     syncFromStorageIfChanged();
     const practiceRound = buildPracticeRound(questionId);
     if (!practiceRound) return;
 
+    practiceOrigin = (options && options.origin) || 'notes';
+    currentMainView = 'quiz';
     state.practice = practiceRound;
     saveState();
     closeDialog({ restoreFocus: false });
@@ -1931,10 +2946,24 @@
 
   function handleExitPractice() {
     syncFromStorageIfChanged();
+    if (currentMainView === 'catalog') {
+      currentMainView = 'quiz';
+      renderAll();
+      focusElement(dom.questionPrompt);
+      return;
+    }
     if (!state.practice) return;
 
+    const shouldReturnCatalog = practiceOrigin === 'catalog';
     state.practice = null;
+    practiceOrigin = null;
     saveState();
+    if (shouldReturnCatalog) {
+      currentMainView = 'catalog';
+      renderAll();
+      focusElement(dom.catalogSearchInput || dom.navCatalog);
+      return;
+    }
     renderAll();
     if (!state.round) {
       focusElement(dom.completeHeading);
@@ -1984,8 +3013,8 @@
     if (name === 'notes') {
       mountPlayerControls();
       renderNotesDialog();
-    } else if (name === 'history') {
-      renderHistoryDialog();
+    } else if (name === 'review') {
+      renderReviewDialog();
     } else if (name === 'account') {
       renderAccountDialog();
     }
@@ -2062,21 +3091,125 @@
     dom.brandLink.addEventListener('click', function (e) {
       e.preventDefault();
       if (activeDialogName) closeDialog({ restoreFocus: false });
+      currentMainView = 'quiz';
       if (state.practice) {
+        practiceOrigin = null;
         handleExitPractice();
+      } else {
+        renderAll();
       }
     });
 
     dom.navQuiz.addEventListener('click', function () {
       if (activeDialogName) closeDialog({ restoreFocus: false });
+      currentMainView = 'quiz';
       if (state.practice) {
+        practiceOrigin = null;
         handleExitPractice();
+      } else {
+        renderAll();
       }
     });
+
+    function openCatalogView(shouldScrollTop) {
+      if (activeDialogName) closeDialog({ restoreFocus: false });
+      currentMainView = 'catalog';
+      renderAll();
+      if (shouldScrollTop) {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    }
+
+    if (dom.navCatalog) {
+      dom.navCatalog.addEventListener('click', function () {
+        openCatalogView(false);
+      });
+    }
+
+    if (dom.footerCatalogBtn) {
+      dom.footerCatalogBtn.addEventListener('click', function () {
+        openCatalogView(true);
+      });
+    }
+
+    if (dom.catalogSearchInput) {
+      dom.catalogSearchInput.addEventListener('input', function () {
+        catalogState.query = dom.catalogSearchInput.value;
+        catalogState.page = 1;
+        renderCatalogView();
+      });
+    }
+
+    if (dom.catalogSearchClear) {
+      dom.catalogSearchClear.addEventListener('click', function () {
+        catalogState.query = '';
+        catalogState.page = 1;
+        renderCatalogView();
+        focusElement(dom.catalogSearchInput);
+      });
+    }
+
+    if (dom.catalogStatusSelect) {
+      dom.catalogStatusSelect.addEventListener('change', function () {
+        catalogState.status = dom.catalogStatusSelect.value || 'all';
+        catalogState.page = 1;
+        renderCatalogView();
+      });
+    }
+
+    if (dom.catalogSortSelect) {
+      dom.catalogSortSelect.addEventListener('change', function () {
+        catalogState.sort = dom.catalogSortSelect.value || 'default';
+        catalogState.page = 1;
+        renderCatalogView();
+      });
+    }
+
+    if (dom.catalogRevealAll) {
+      dom.catalogRevealAll.addEventListener('change', function () {
+        catalogState.revealAll = Boolean(dom.catalogRevealAll.checked);
+        renderCatalogView();
+      });
+    }
+
+    if (dom.feedbackReportBtn) {
+      dom.feedbackReportBtn.addEventListener('click', function () {
+        const activeRound = state.practice || state.round;
+        const item = activeRound && activeRound.items[activeRound.index];
+        const q = item ? QUESTION_MAP.get(item.id) : null;
+        openContactDialog({ question: q, openerEl: dom.feedbackReportBtn });
+      });
+    }
+
+    if (dom.contactQuestionClearBtn) {
+      dom.contactQuestionClearBtn.addEventListener('click', function () {
+        contactContextQuestion = null;
+        renderContactQuestionBanner();
+      });
+    }
+
+    if (dom.contactMessage) {
+      dom.contactMessage.addEventListener('input', updateContactCharCount);
+    }
+
+    if (dom.contactForm) {
+      dom.contactForm.addEventListener('submit', handleContactSubmit);
+    }
+
+    if (dom.contactAnotherBtn) {
+      dom.contactAnotherBtn.addEventListener('click', function () {
+        prepareContactDialog({ question: null });
+        focusElement(dom.contactMessage);
+      });
+    }
 
     document.querySelectorAll('[data-dialog-open]').forEach((btn) => {
       btn.addEventListener('click', function () {
         const name = btn.getAttribute('data-dialog-open');
+        if (name === 'contact') {
+          openContactDialog({ question: null, openerEl: btn });
+          return;
+        }
         openDialog(name, btn);
       });
     });
@@ -2118,6 +3251,35 @@
     dom.practiceBackBtn.addEventListener('click', handleExitPractice);
     dom.resultBackQuizBtn.addEventListener('click', handleExitPractice);
 
+    if (dom.resultReviewBtn) {
+      dom.resultReviewBtn.addEventListener('click', function () {
+        openDialog('review', dom.resultReviewBtn);
+      });
+    }
+    if (dom.notesOpenReviewBtn) {
+      dom.notesOpenReviewBtn.addEventListener('click', function () {
+        openDialog('review', dom.navReview || dom.notesOpenReviewBtn);
+      });
+    }
+    if (dom.reviewCategorySelect) {
+      dom.reviewCategorySelect.addEventListener('change', function () {
+        reviewCategoryFilter = dom.reviewCategorySelect.value || 'all';
+        renderReviewDialog();
+      });
+    }
+    if (dom.reviewStart5Btn) {
+      dom.reviewStart5Btn.addEventListener('click', function () {
+        const ids = getFilteredReviewWrongIds().slice(0, ROUND_SIZE);
+        if (ids.length > 0) handleStartPractice(ids, { origin: 'review' });
+      });
+    }
+    if (dom.reviewStartAllBtn) {
+      dom.reviewStartAllBtn.addEventListener('click', function () {
+        const ids = getFilteredReviewWrongIds();
+        if (ids.length > 0) handleStartPractice(ids, { origin: 'review' });
+      });
+    }
+
     dom.resultNotesBtn.addEventListener('click', function () {
       openDialog('notes', dom.resultNotesBtn);
     });
@@ -2141,6 +3303,7 @@
       }
 
       if (activeDialogName) return;
+      if (currentMainView !== 'quiz') return;
       if (event.repeat) return;
       if (event.altKey || event.ctrlKey || event.metaKey) return;
       if (event.isComposing) return;
