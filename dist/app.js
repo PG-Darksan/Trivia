@@ -184,6 +184,7 @@
   let currentAdIsPreview = false;
   let currentMainView = 'quiz';
   let practiceOrigin = null;
+  let catalogReturnContext = null;
   let reviewCategoryFilter = 'all';
   let contactContextQuestion = null;
   let contactSubmitting = false;
@@ -1409,7 +1410,7 @@
     const statusHead = document.createElement('div');
     statusHead.className = 'account-status-head';
 
-    // Legacy passwordless "simple player" (its switcher lived in the removed Study Notes dialog)
+    // Legacy passwordless "simple player" profile (not the default guest)
     const isSimplePlayer = !isLoggedIn && !cp.isGuest;
 
     const badge = document.createElement('span');
@@ -1427,17 +1428,6 @@
         playersApi.logoutToGuest();
       });
       statusHead.appendChild(logoutBtn);
-    } else if (isSimplePlayer && typeof playersApi.logoutToGuest === 'function') {
-      // Without this, such players had no way back to the default guest profile.
-      const guestBtn = document.createElement('button');
-      guestBtn.type = 'button';
-      guestBtn.className = 'btn btn-secondary btn-sm';
-      guestBtn.id = 'account-switch-guest-btn';
-      guestBtn.textContent = 'ゲスト（プレイヤー1）に戻る';
-      guestBtn.addEventListener('click', function () {
-        playersApi.logoutToGuest();
-      });
-      statusHead.appendChild(guestBtn);
     }
 
     const nameP = document.createElement('p');
@@ -1451,6 +1441,61 @@
     statusCard.appendChild(statusHead);
     statusCard.appendChild(nameP);
     statusCard.appendChild(metaP);
+
+    // Switcher between the guest and legacy passwordless profiles. It used to live in the
+    // removed Study Notes dialog; without it, those profiles' records were unreachable.
+    const passwordlessPlayers =
+      !isLoggedIn &&
+      typeof playersApi.getPasswordlessPlayers === 'function' &&
+      typeof playersApi.switchToPasswordlessPlayer === 'function'
+        ? playersApi.getPasswordlessPlayers()
+        : [];
+    if (passwordlessPlayers.length > 1) {
+      const switchRow = document.createElement('div');
+      switchRow.className = 'account-player-switch';
+
+      const switchLabel = document.createElement('label');
+      switchLabel.className = 'genre-filter-label';
+      switchLabel.htmlFor = 'account-player-select';
+      switchLabel.textContent = 'この端末のプレイヤーを切り替える（パスワードなし）';
+
+      const switchSelect = document.createElement('select');
+      switchSelect.id = 'account-player-select';
+      switchSelect.className = 'genre-filter-select';
+      for (const p of passwordlessPlayers) {
+        const opt = document.createElement('option');
+        opt.value = p.id;
+        opt.textContent = p.isGuest ? `${p.name}（ゲスト）` : p.name;
+        if (p.id === cp.id) opt.selected = true;
+        switchSelect.appendChild(opt);
+      }
+
+      const switchBtn = document.createElement('button');
+      switchBtn.type = 'button';
+      switchBtn.className = 'btn btn-secondary btn-sm';
+      switchBtn.id = 'account-player-switch-btn';
+      switchBtn.textContent = '切り替える';
+
+      const switchError = document.createElement('p');
+      switchError.className = 'player-error';
+      switchError.setAttribute('role', 'alert');
+      switchError.hidden = true;
+
+      switchBtn.addEventListener('click', function () {
+        if (switchSelect.value === cp.id) return;
+        const res = playersApi.switchToPasswordlessPlayer(switchSelect.value);
+        if (res && !res.ok) {
+          switchError.textContent = res.error;
+          switchError.hidden = false;
+        }
+      });
+
+      switchRow.appendChild(switchLabel);
+      switchRow.appendChild(switchSelect);
+      switchRow.appendChild(switchBtn);
+      switchRow.appendChild(switchError);
+      statusCard.appendChild(switchRow);
+    }
 
     const topArea = document.createElement('div');
     topArea.className = 'account-dialog-top';
@@ -3021,12 +3066,37 @@
 
     practiceOrigin = (options && options.origin) === 'catalog' ? 'catalog' : 'review';
     practiceRound.origin = practiceOrigin;
+    if (practiceOrigin === 'catalog' && currentMainView === 'catalog') {
+      // Remember where in the list the user was, to bring them back there afterwards
+      catalogReturnContext = { questionId: practiceRound.items[0].id, scrollY: window.scrollY };
+    }
     currentMainView = 'quiz';
     state.practice = practiceRound;
     saveState();
     closeDialog({ restoreFocus: false });
     renderAll();
     focusElement(dom.questionPrompt);
+  }
+
+  // Back in the catalog after a pickup challenge: return to the item the user came from.
+  // (Focusing the search box instead popped up the keyboard on phones and lost their place.)
+  function restoreCatalogPosition() {
+    const ctx = catalogReturnContext;
+    catalogReturnContext = null;
+    const article =
+      ctx && dom.catalogList
+        ? Array.from(dom.catalogList.querySelectorAll('.catalog-item')).find(
+            (el) => el.dataset.questionId === ctx.questionId
+          )
+        : null;
+    if (article) {
+      article.scrollIntoView({ block: 'center' });
+      const solveBtn = article.querySelector('.catalog-solve-btn');
+      if (solveBtn) solveBtn.focus({ preventScroll: true });
+      return;
+    }
+    if (ctx) window.scrollTo(0, ctx.scrollY);
+    if (dom.navCatalog) dom.navCatalog.focus({ preventScroll: true });
   }
 
   function handleExitPractice() {
@@ -3058,7 +3128,7 @@
     if (shouldReturnCatalog) {
       currentMainView = 'catalog';
       renderAll();
-      focusElement(dom.catalogSearchInput || dom.navCatalog);
+      restoreCatalogPosition();
       return;
     }
     renderAll();
@@ -3316,8 +3386,17 @@
 
     Object.values(DIALOGS).forEach((overlay) => {
       if (!overlay) return;
+      // Close only on a genuine backdrop click. A text-selection drag that starts inside the
+      // panel and is released over the backdrop also fires "click" on the overlay, which used
+      // to close the dialog and throw away what the user had typed or pasted.
+      let pressStartedOnOverlay = false;
+      overlay.addEventListener('pointerdown', function (event) {
+        pressStartedOnOverlay = event.target === overlay;
+      });
       overlay.addEventListener('click', function (event) {
-        if (event.target === overlay) {
+        const startedOnOverlay = pressStartedOnOverlay;
+        pressStartedOnOverlay = false;
+        if (event.target === overlay && startedOnOverlay) {
           closeDialog({ restoreFocus: true });
         }
       });

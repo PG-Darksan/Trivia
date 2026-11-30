@@ -277,6 +277,25 @@
     return [DEFAULT_PLAYER, ...loadAdditionalPlayers()];
   }
 
+  // Profiles without a password: the default guest plus any legacy "simple players".
+  function getPasswordlessPlayers() {
+    return getAllPlayers()
+      .filter((p) => !p.hasPassword)
+      .map((p) => ({ id: p.id, name: p.name, isGuest: p.id === DEFAULT_PLAYER.id }));
+  }
+
+  function switchToPasswordlessPlayer(id) {
+    const target = getAllPlayers().find((p) => p.id === id && !p.hasPassword);
+    if (!target) {
+      return { ok: false, error: '選択したプレイヤーが見つかりません。' };
+    }
+    if (!setCurrentPlayerId(target.id, true)) {
+      return { ok: false, error: '保存領域が利用できないため、プレイヤーを切り替えられません。' };
+    }
+    window.location.reload();
+    return { ok: true };
+  }
+
   function getRegisteredAccounts() {
     const accountsMap = loadAccountsMap();
     return Array.from(accountsMap.values()).map((a) => ({
@@ -518,9 +537,13 @@
       return { ok: false, error: '引き継ぎコードまたはバックアップJSONを入力してください。' };
     }
 
+    // Codes run to thousands of characters and get wrapped/indented by mail and
+    // note apps; base64url never contains whitespace, so ignore it in coded input.
+    const compact = trimmed.replace(/\s+/g, '');
+
     try {
-      if (trimmed.startsWith('HLAB1Z-')) {
-        const bytes = base64UrlToBytes(trimmed.slice(7));
+      if (compact.startsWith('HLAB1Z-')) {
+        const bytes = base64UrlToBytes(compact.slice(7));
         const inflated = await decompressBytes(bytes);
         if (!inflated) {
           return { ok: false, error: 'このブラウザでは圧縮コードの復号に対応していません。JSONファイルをご利用ください。' };
@@ -528,8 +551,8 @@
         const parsed = JSON.parse(new TextDecoder().decode(inflated));
         return unwrapTransferObject(parsed);
       }
-      if (trimmed.startsWith('HLAB1-')) {
-        const bytes = base64UrlToBytes(trimmed.slice(6));
+      if (compact.startsWith('HLAB1-')) {
+        const bytes = base64UrlToBytes(compact.slice(6));
         const parsed = JSON.parse(new TextDecoder().decode(bytes));
         return unwrapTransferObject(parsed);
       }
@@ -755,6 +778,8 @@
     currentPlayerKey: CURRENT_PLAYER_KEY,
     currentPlayer: Object.freeze({ ...currentPlayer }),
     appendControls: appendControls,
+    getPasswordlessPlayers: getPasswordlessPlayers,
+    switchToPasswordlessPlayer: switchToPasswordlessPlayer,
     getRegisteredAccounts: getRegisteredAccounts,
     registerAccount: registerAccount,
     loginAccount: loginAccount,

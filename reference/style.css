@@ -2192,6 +2192,27 @@ button {
   color: var(--ink-muted);
 }
 
+.account-player-switch {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #E3DCC6;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+}
+
+.account-player-switch .genre-filter-label,
+.account-player-switch .player-error {
+  width: 100%;
+}
+
+.account-player-switch .genre-filter-select {
+  flex: 1 1 160px;
+  width: auto;
+  min-width: 0;
+}
+
 .account-tabs {
   display: flex;
   gap: 6px;
