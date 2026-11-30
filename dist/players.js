@@ -117,6 +117,14 @@
       crypto.subtle &&
       typeof crypto.subtle.importKey === 'function';
 
+    if (algoHint === 'pbkdf2-sha256' && !useSubtle) {
+      return {
+        hash: null,
+        algo: 'pbkdf2-sha256',
+        error: 'このアカウントの認証には安全な接続（HTTPS等）に対応したブラウザが必要です。',
+      };
+    }
+
     if (useSubtle) {
       try {
         const keyMaterial = await crypto.subtle.importKey(
@@ -139,6 +147,13 @@
         const hashHex = Array.from(new Uint8Array(bits), (b) => b.toString(16).padStart(2, '0')).join('');
         return { hash: hashHex, algo: 'pbkdf2-sha256' };
       } catch (_) {
+        if (algoHint === 'pbkdf2-sha256') {
+          return {
+            hash: null,
+            algo: 'pbkdf2-sha256',
+            error: 'このアカウントの認証処理に失敗しました。HTTPS環境や対応ブラウザで再度お試しください。',
+          };
+        }
         // fall through to JS fallback
       }
     }
@@ -281,14 +296,12 @@
   }
 
   function setCurrentPlayerId(id, remember) {
-    const okSession = safeWrite(window.sessionStorage, CURRENT_PLAYER_KEY, id);
-    let okLocal = true;
     if (remember === false) {
       safeRemove(window.localStorage, CURRENT_PLAYER_KEY);
-    } else {
-      okLocal = safeWrite(window.localStorage, CURRENT_PLAYER_KEY, id);
+      return safeWrite(window.sessionStorage, CURRENT_PLAYER_KEY, id);
     }
-    return okSession || okLocal;
+    safeRemove(window.sessionStorage, CURRENT_PLAYER_KEY);
+    return safeWrite(window.localStorage, CURRENT_PLAYER_KEY, id);
   }
 
   function logoutToGuest() {
@@ -341,16 +354,28 @@
     );
     latestLegacy.push({ id, name: trimmed });
 
+    const prevLegacyRaw = safeRead(window.localStorage, PLAYERS_KEY);
     const okAcc = saveAccountsMap(accountsMap);
-    const okList = safeWrite(window.localStorage, PLAYERS_KEY, JSON.stringify(latestLegacy));
+    const okList = okAcc && safeWrite(window.localStorage, PLAYERS_KEY, JSON.stringify(latestLegacy));
     if (!okAcc || !okList) {
+      if (okAcc) {
+        accountsMap.delete(id);
+        saveAccountsMap(accountsMap);
+      }
       return { ok: false, error: 'ブラウザの保存領域が利用できないため登録できません。' };
     }
 
     if (migrateGuest) {
       const guestRaw = safeRead(window.localStorage, BASE_QUIZ_KEY);
       if (guestRaw) {
-        safeWrite(window.localStorage, getQuizKeyForId(id), guestRaw);
+        const okMigrate = safeWrite(window.localStorage, getQuizKeyForId(id), guestRaw);
+        if (!okMigrate) {
+          accountsMap.delete(id);
+          saveAccountsMap(accountsMap);
+          if (prevLegacyRaw === null) safeRemove(window.localStorage, PLAYERS_KEY);
+          else safeWrite(window.localStorage, PLAYERS_KEY, prevLegacyRaw);
+          return { ok: false, error: 'ゲスト記録の引き継ぎ保存に失敗しました。保存領域の空き容量をご確認ください。' };
+        }
       }
     }
 
@@ -384,8 +409,11 @@
       return { ok: false, error: 'ユーザーIDまたはパスワードが正しくありません。' };
     }
 
-    const { hash } = await hashPassword(password, matched.salt, matched.algo);
-    if (hash !== matched.hash) {
+    const hashed = await hashPassword(password, matched.salt, matched.algo);
+    if (hashed.error) {
+      return { ok: false, error: hashed.error };
+    }
+    if (hashed.hash !== matched.hash) {
       return { ok: false, error: 'ユーザーIDまたはパスワードが正しくありません。' };
     }
 
@@ -510,14 +538,21 @@
     }
   }
 
+  function isPlainObject(v) {
+    return Boolean(v) && typeof v === 'object' && !Array.isArray(v);
+  }
+
   function unwrapTransferObject(obj) {
-    if (!obj || typeof obj !== 'object' || Array.isArray(obj)) {
+    if (!isPlainObject(obj)) {
       return { ok: false, error: '読み込める進行データが含まれていません。' };
     }
-    if (obj.app === 'hirameki-lab' && obj.data && typeof obj.data === 'object') {
-      return { ok: true, data: obj.data };
+    if (obj.app === 'hirameki-lab') {
+      if (isPlainObject(obj.data) && (isPlainObject(obj.data.answers) || Array.isArray(obj.data.history) || isPlainObject(obj.data.round))) {
+        return { ok: true, data: obj.data };
+      }
+      return { ok: false, error: '進行データの形式が正しくありません。' };
     }
-    if (obj.v === 1 && obj.a && typeof obj.a === 'object') {
+    if (obj.v === 1 && isPlainObject(obj.a)) {
       return {
         ok: true,
         data: {
@@ -525,12 +560,12 @@
           excludeAnswered: obj.e !== false,
           categoryFilter: typeof obj.c === 'string' ? obj.c : 'all',
           history: Array.isArray(obj.h) ? obj.h : [],
-          round: obj.r || null,
-          practice: obj.p || null,
+          round: isPlainObject(obj.r) ? obj.r : null,
+          practice: isPlainObject(obj.p) ? obj.p : null,
         },
       };
     }
-    if (obj.answers || obj.round || obj.history) {
+    if (isPlainObject(obj.answers) || isPlainObject(obj.round) || Array.isArray(obj.history)) {
       return { ok: true, data: obj };
     }
     return { ok: false, error: '有効な進行データが見つかりませんでした。' };
@@ -715,6 +750,7 @@
 
   window.quizPlayers = {
     storageKey: storageKey,
+    currentPlayerKey: CURRENT_PLAYER_KEY,
     currentPlayer: Object.freeze({ ...currentPlayer }),
     appendControls: appendControls,
     getRegisteredAccounts: getRegisteredAccounts,

@@ -87,13 +87,18 @@
 
   function getPublicKey() {
     if (!importedPubKeyPromise) {
-      importedPubKeyPromise = window.crypto.subtle.importKey(
-        'jwk',
-        PUBLIC_KEY_JWK,
-        { name: 'ECDSA', namedCurve: 'P-256' },
-        false,
-        ['verify']
-      );
+      importedPubKeyPromise = window.crypto.subtle
+        .importKey(
+          'jwk',
+          PUBLIC_KEY_JWK,
+          { name: 'ECDSA', namedCurve: 'P-256' },
+          false,
+          ['verify']
+        )
+        .catch(function (err) {
+          importedPubKeyPromise = null;
+          throw err;
+        });
     }
     return importedPubKeyPromise;
   }
@@ -248,13 +253,20 @@
     return null;
   }
 
+  let memoryNextAdAt = null;
+
   function writeNextAdAt(timestampMs) {
+    memoryNextAdAt = timestampMs;
     safeSet(AD_SCHEDULE_KEY, JSON.stringify({ nextShowAt: timestampMs }));
   }
 
   function ensureNextAdAt() {
     const existing = readNextAdAt();
-    if (existing !== null) return existing;
+    if (existing !== null) {
+      memoryNextAdAt = existing;
+      return existing;
+    }
+    if (memoryNextAdAt !== null) return memoryNextAdAt;
     const next = Date.now() + AD_INTERVAL_MS;
     writeNextAdAt(next);
     return next;

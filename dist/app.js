@@ -55,10 +55,8 @@
     brandLink: document.getElementById('brand-link'),
     navQuiz: document.getElementById('nav-quiz'),
     navCatalog: document.getElementById('nav-catalog'),
-    navNotes: document.getElementById('nav-notes'),
     navReview: document.getElementById('nav-review'),
     navReviewBadge: document.getElementById('nav-review-badge'),
-    navHelp: document.getElementById('nav-help'),
     navContact: document.getElementById('nav-contact'),
     navAccount: document.getElementById('nav-account'),
     navAccountMobile: document.getElementById('nav-account-mobile'),
@@ -108,7 +106,6 @@
     retryBtn: document.getElementById('retry-btn'),
     resultBackQuizBtn: document.getElementById('result-back-quiz-btn'),
     resultReviewBtn: document.getElementById('result-review-btn'),
-    resultNotesBtn: document.getElementById('result-notes-btn'),
     resultReviewTitle: document.getElementById('result-review-title'),
     resultReviewList: document.getElementById('result-review-list'),
 
@@ -116,7 +113,6 @@
     completeHeading: document.getElementById('complete-heading'),
     completeDesc: document.getElementById('complete-desc'),
     completeIncludeAllBtn: document.getElementById('complete-include-all-btn'),
-    completeNotesBtn: document.getElementById('complete-notes-btn'),
 
     viewCatalog: document.getElementById('view-catalog'),
     catalogSearchInput: document.getElementById('catalog-search-input'),
@@ -131,7 +127,6 @@
 
     dialogAccount: document.getElementById('dialog-account'),
     accountDialogBody: document.getElementById('account-dialog-body'),
-    dialogNotes: document.getElementById('dialog-notes'),
     dialogReview: document.getElementById('dialog-review'),
     dialogReferences: document.getElementById('dialog-references'),
     dialogHelp: document.getElementById('dialog-help'),
@@ -142,15 +137,6 @@
     footerCatalogBtn: document.getElementById('footer-catalog-btn'),
     adPopupLicenseBtn: document.getElementById('ad-popup-license-btn'),
     adPopupDismissBtn: document.getElementById('ad-popup-dismiss-btn'),
-    storageWarning: document.getElementById('storage-warning'),
-    notesAnsweredCount: document.getElementById('notes-answered-count'),
-    notesPlayerSlot: document.getElementById('notes-player-slot'),
-    categoryProgressGrid: document.getElementById('category-progress-grid'),
-    excludeCheckbox: document.getElementById('exclude-answered-checkbox'),
-    categoryFilterSelect: document.getElementById('category-filter-select'),
-    notesWrongTitle: document.getElementById('notes-wrong-title'),
-    notesOpenReviewBtn: document.getElementById('notes-open-review-btn'),
-    historyList: document.getElementById('history-list'),
 
     reviewWrongCount: document.getElementById('review-wrong-count'),
     reviewBatchActions: document.getElementById('review-batch-actions'),
@@ -180,7 +166,6 @@
 
   const DIALOGS = {
     account: dom.dialogAccount,
-    notes: dom.dialogNotes,
     review: dom.dialogReview,
     references: dom.dialogReferences,
     help: dom.dialogHelp,
@@ -413,11 +398,15 @@
       if (cleanItems[index].selected === null) return null;
     }
 
-    return {
+    const cleanRound = {
       index: index,
       finished: finished,
       items: cleanItems,
     };
+    if (isPractice) {
+      cleanRound.origin = rawRound.origin === 'catalog' ? 'catalog' : 'review';
+    }
+    return cleanRound;
   }
 
   function parseAndNormalizeObject(raw) {
@@ -433,10 +422,7 @@
     }
 
     const excludeAnswered = raw.excludeAnswered === false ? false : true;
-    const categoryFilter =
-      typeof raw.categoryFilter === 'string' && CATEGORIES.includes(raw.categoryFilter)
-        ? raw.categoryFilter
-        : 'all';
+    const categoryFilter = 'all';
 
     const answers = {};
     if (isPlainObject(raw.answers)) {
@@ -660,7 +646,9 @@
   }
 
   function updateStorageWarning() {
-    dom.storageWarning.hidden = storageAvailable;
+    if (dom.storageWarning) {
+      dom.storageWarning.hidden = storageAvailable;
+    }
   }
 
   function getLicenseStatus() {
@@ -944,7 +932,7 @@
     }
 
     dom.progressText.textContent = isPractice
-      ? `復習 ${activeRound.index + 1} / ${activeRound.items.length} 問`
+      ? `${practiceOrigin === 'catalog' ? 'ピックアップ' : '復習'} ${activeRound.index + 1} / ${activeRound.items.length} 問`
       : `${activeRound.index + 1} / ${activeRound.items.length} 問`;
   }
 
@@ -1911,12 +1899,13 @@
           setMessage('error', res.error || 'ライセンス認証に失敗しました。');
           return;
         }
-        renderAccountDialog();
-        const afterMsg = body.querySelector('.auth-message');
-        if (afterMsg) {
-          afterMsg.className = 'auth-message is-success';
-          afterMsg.textContent = `HisatorNotebook ${res.status.plan.toUpperCase()} ライセンスを認証しました！広告を非表示にしました。`;
-          afterMsg.hidden = false;
+        if (activeDialogName === 'account' && accountActiveTab === 'license') {
+          const afterMsg = body.querySelector('.auth-message');
+          if (afterMsg) {
+            afterMsg.className = 'auth-message is-success';
+            afterMsg.textContent = `HisatorNotebook ${res.status.plan.toUpperCase()} ライセンスを認証しました！広告を非表示にしました。`;
+            afterMsg.hidden = false;
+          }
         }
       });
 
@@ -1962,14 +1951,23 @@
       dlBtn.textContent = 'JSONファイルを保存';
 
       genBtn.addEventListener('click', async function () {
-        const code = await playersApi.encodeTransferCode(state);
-        codeArea.value = code;
-        setMessage('success', '引き継ぎコードを発行しました。別端末で貼り付けて復元できます。');
+        try {
+          const code = await playersApi.encodeTransferCode(state);
+          codeArea.value = code;
+          setMessage('success', '引き継ぎコードを発行しました。別端末で貼り付けて復元できます。');
+        } catch (_) {
+          setMessage('error', '引き継ぎコードの発行に失敗しました。JSONファイルの保存をお試しください。');
+        }
       });
 
       copyBtn.addEventListener('click', async function () {
-        if (!codeArea.value) {
-          codeArea.value = await playersApi.encodeTransferCode(state);
+        try {
+          if (!codeArea.value) {
+            codeArea.value = await playersApi.encodeTransferCode(state);
+          }
+        } catch (_) {
+          setMessage('error', '引き継ぎコードの発行に失敗しました。JSONファイルの保存をお試しください。');
+          return;
         }
         try {
           if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -2043,7 +2041,12 @@
         const reader = new FileReader();
         reader.onload = function () {
           impArea.value = String(reader.result || '');
+          fileInput.value = '';
           setMessage('success', 'ファイルを読み込みました。「復元」または「統合」を押してください。');
+        };
+        reader.onerror = function () {
+          fileInput.value = '';
+          setMessage('error', 'ファイルの読み込みに失敗しました。ファイル内容をご確認のうえ再度お試しください。');
         };
         reader.readAsText(file);
       });
@@ -2072,8 +2075,17 @@
         const incoming = parseAndNormalizeObject(res.data);
         if (mode === 'replace') {
           state = incoming;
+          practiceOrigin = (state.practice && state.practice.origin) || null;
         } else {
-          const mergedAnswers = { ...state.answers, ...incoming.answers };
+          const mergedAnswers = { ...state.answers };
+          for (const qid of Object.keys(incoming.answers)) {
+            const q = QUESTION_MAP.get(qid);
+            const curAns = mergedAnswers[qid];
+            const incAns = incoming.answers[qid];
+            if (curAns === undefined || (q && curAns !== q.answer && incAns === q.answer)) {
+              mergedAnswers[qid] = incAns;
+            }
+          }
           const seenDates = new Set();
           const mergedHistory = [...state.history, ...incoming.history]
             .sort((a, b) => b.date - a.date)
@@ -2576,6 +2588,7 @@
   }
 
   function prepareContactDialog(options) {
+    if (contactSubmitting) return;
     const opts = options || {};
     if (Object.prototype.hasOwnProperty.call(opts, 'question')) {
       contactContextQuestion = opts.question || null;
@@ -2592,9 +2605,10 @@
     }
 
     if (dom.contactCategory) {
+      const hasDraftMessage = Boolean(dom.contactMessage && dom.contactMessage.value.trim());
       if (contactContextQuestion) {
         dom.contactCategory.value = 'question-error';
-      } else if (!CONTACT_CATEGORY_META[dom.contactCategory.value]) {
+      } else if (!hasDraftMessage || !CONTACT_CATEGORY_META[dom.contactCategory.value]) {
         dom.contactCategory.value = 'bug';
       }
     }
@@ -2682,7 +2696,8 @@
       metaLines.push(`[ページ] ${window.location.href.slice(0, 200)}`);
     }
 
-    const composedMessage = (metaLines.join('\n') + '\n\n' + messageValue).slice(0, 5000);
+    const metaPrefix = metaLines.join('\n').slice(0, 480);
+    const composedMessage = (metaPrefix + '\n\n' + messageValue).slice(0, 5000);
 
     contactSubmitting = true;
     setContactFeedback(null, '');
@@ -2781,6 +2796,11 @@
 
   function renderAll() {
     const isPractice = Boolean(state.practice);
+    if (isPractice && state.practice.origin) {
+      practiceOrigin = state.practice.origin;
+    } else if (!isPractice) {
+      practiceOrigin = null;
+    }
     const activeRound = isPractice ? state.practice : state.round;
 
     renderHeaderAndHero(isPractice, activeRound);
@@ -2811,10 +2831,10 @@
       }
     }
 
-    if (activeDialogName === 'notes') {
-      renderNotesDialog();
-    } else if (activeDialogName === 'review') {
+    if (activeDialogName === 'review') {
       renderReviewDialog();
+    } else if (activeDialogName === 'account') {
+      renderAccountDialog();
     }
   }
 
@@ -2974,7 +2994,8 @@
     const practiceRound = buildPracticeRound(questionId);
     if (!practiceRound) return;
 
-    practiceOrigin = (options && options.origin) || 'notes';
+    practiceOrigin = (options && options.origin) === 'catalog' ? 'catalog' : 'review';
+    practiceRound.origin = practiceOrigin;
     currentMainView = 'quiz';
     state.practice = practiceRound;
     saveState();
@@ -2986,9 +3007,21 @@
   function handleExitPractice() {
     syncFromStorageIfChanged();
     if (currentMainView === 'catalog') {
+      if (state.practice && state.practice.finished) {
+        state.practice = null;
+        practiceOrigin = null;
+        saveState();
+      }
       currentMainView = 'quiz';
       renderAll();
-      focusElement(dom.questionPrompt);
+      const active = state.practice || state.round;
+      if (!active) {
+        focusElement(dom.completeHeading);
+      } else if (active.finished) {
+        focusElement(dom.resultHeading);
+      } else {
+        focusElement(dom.questionPrompt);
+      }
       return;
     }
     if (!state.practice) return;
@@ -3013,46 +3046,34 @@
     }
   }
 
-  function handleExcludeToggle(checked) {
-    syncFromStorageIfChanged();
-    state.excludeAnswered = Boolean(checked);
-    saveState();
-    renderAll();
-  }
-
-  function handleCategoryFilterChange(nextCategory) {
-    syncFromStorageIfChanged();
-    state.categoryFilter =
-      nextCategory === 'all' || CATEGORIES.includes(nextCategory) ? nextCategory : 'all';
-    saveState();
-    renderAll();
-  }
-
-  // Dialog management
-  function mountPlayerControls() {
-    dom.notesPlayerSlot.innerHTML = '';
-    if (typeof playersApi.appendControls === 'function') {
-      playersApi.appendControls(dom.notesPlayerSlot);
-    }
-  }
-
   function openDialog(name, openerEl) {
     const overlay = DIALOGS[name];
     if (!overlay) return;
 
+    let inheritedOpener = null;
     if (activeDialogName && activeDialogName !== name) {
-      const currentOverlay = DIALOGS[activeDialogName];
-      if (currentOverlay) currentOverlay.hidden = true;
+      const prevName = activeDialogName;
+      const currentOverlay = DIALOGS[prevName];
+      if (currentOverlay) {
+        if (openerEl && currentOverlay.contains(openerEl) && dialogOpener) {
+          inheritedOpener = dialogOpener;
+        }
+        currentOverlay.hidden = true;
+      }
+      if (prevName === 'ad') {
+        const wasPreview = currentAdIsPreview;
+        currentAdIsPreview = false;
+        if (!wasPreview && licenseApi) {
+          licenseApi.recordAdDismissed();
+        }
+      }
     }
 
     syncFromStorageIfChanged();
     activeDialogName = name;
-    dialogOpener = openerEl || document.activeElement;
+    dialogOpener = inheritedOpener || openerEl || document.activeElement;
 
-    if (name === 'notes') {
-      mountPlayerControls();
-      renderNotesDialog();
-    } else if (name === 'review') {
+    if (name === 'review') {
       renderReviewDialog();
     } else if (name === 'account') {
       renderAccountDialog();
@@ -3084,7 +3105,7 @@
       }
     }
 
-    if (restoreFocus && opener && document.contains(opener)) {
+    if (restoreFocus && opener && document.contains(opener) && opener.offsetParent !== null) {
       focusElement(opener);
     }
 
@@ -3269,6 +3290,7 @@
     }
 
     Object.values(DIALOGS).forEach((overlay) => {
+      if (!overlay) return;
       overlay.addEventListener('click', function (event) {
         if (event.target === overlay) {
           closeDialog({ restoreFocus: true });
@@ -3295,11 +3317,6 @@
         openDialog('review', dom.resultReviewBtn);
       });
     }
-    if (dom.notesOpenReviewBtn) {
-      dom.notesOpenReviewBtn.addEventListener('click', function () {
-        openDialog('review', dom.navReview || dom.notesOpenReviewBtn);
-      });
-    }
     if (dom.reviewCategorySelect) {
       dom.reviewCategorySelect.addEventListener('change', function () {
         reviewCategoryFilter = dom.reviewCategorySelect.value || 'all';
@@ -3318,21 +3335,6 @@
         if (ids.length > 0) handleStartPractice(ids, { origin: 'review' });
       });
     }
-
-    dom.resultNotesBtn.addEventListener('click', function () {
-      openDialog('notes', dom.resultNotesBtn);
-    });
-    dom.completeNotesBtn.addEventListener('click', function () {
-      openDialog('notes', dom.completeNotesBtn);
-    });
-
-    dom.excludeCheckbox.addEventListener('change', function () {
-      handleExcludeToggle(dom.excludeCheckbox.checked);
-    });
-
-    dom.categoryFilterSelect.addEventListener('change', function () {
-      handleCategoryFilterChange(dom.categoryFilterSelect.value);
-    });
 
     document.addEventListener('keydown', function (event) {
       if (event.key === 'Escape' && activeDialogName) {
@@ -3368,23 +3370,27 @@
 
     window.addEventListener('storage', function (event) {
       if (event.storageArea !== window.localStorage) return;
+      if (playersApi.currentPlayerKey && event.key === playersApi.currentPlayerKey) {
+        window.location.reload();
+        return;
+      }
       if (event.key !== STORAGE_KEY && event.key !== null) return;
 
       const res = safeGetRaw(STORAGE_KEY);
       if (!res.ok) return;
       const parsed = parseAndNormalizeState(res.value);
       state = parsed.state;
+      practiceOrigin = (state.practice && state.practice.origin) || null;
       lastSyncedRaw = res.value;
       renderAll();
     });
   }
 
   function init() {
-    populateCategoryFilterOptions();
-
     const res = safeGetRaw(STORAGE_KEY);
     const parsed = parseAndNormalizeState(res.ok ? res.value : null);
     state = parsed.state;
+    practiceOrigin = (state.practice && state.practice.origin) || null;
     lastSyncedRaw = res.ok ? res.value : null;
 
     if (res.ok && (res.value === null || parsed.repaired)) {
@@ -3400,7 +3406,6 @@
       });
     }
 
-    mountPlayerControls();
     bindEvents();
     applyLicenseUi();
     renderAll();

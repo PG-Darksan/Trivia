@@ -53,15 +53,6 @@
             </svg>
             <span>問題一覧</span>
           </button>
-          <button type="button" class="nav-btn" id="nav-notes" data-dialog-open="notes">
-            <svg class="nav-icon" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="4" y="3" width="12" height="14" rx="2"/>
-              <path d="M7.5 7.5h5"/>
-              <path d="M7.5 10.5h5"/>
-              <path d="M7.5 13.5h3"/>
-            </svg>
-            <span>学習ノート</span>
-          </button>
           <button type="button" class="nav-btn" id="nav-review" data-dialog-open="review">
             <svg class="nav-icon" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M16 10a6 6 0 1 1-1.7-4.2"/>
@@ -69,14 +60,6 @@
             </svg>
             <span>復習</span>
             <span class="nav-count-badge" id="nav-review-badge" hidden>0</span>
-          </button>
-          <button type="button" class="nav-btn" id="nav-help" data-dialog-open="help">
-            <svg class="nav-icon" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="10" cy="10" r="7"/>
-              <path d="M8.3 8.2a1.8 1.8 0 0 1 3.4.7c0 1.2-1.7 1.5-1.7 2.6"/>
-              <circle cx="10" cy="14.1" r="0.6" fill="currentColor" stroke="none"/>
-            </svg>
-            <span>あそび方</span>
           </button>
           <button type="button" class="nav-btn" id="nav-contact" data-dialog-open="contact">
             <svg class="nav-icon" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -257,7 +240,6 @@
             <button type="button" class="btn btn-primary" id="retry-btn">もう一度挑戦する</button>
             <button type="button" class="btn btn-primary" id="result-back-quiz-btn" hidden>通常クイズに戻る</button>
             <button type="button" class="btn btn-secondary" id="result-review-btn" hidden>間違えた問題を復習する</button>
-            <button type="button" class="btn btn-secondary" id="result-notes-btn">学習ノートを開く</button>
           </div>
         </div>
 
@@ -283,7 +265,6 @@
           <p class="complete-desc" id="complete-desc">すべての問題に回答しました。回答記録を保ったまま、回答済みの問題も含めて再挑戦できます。</p>
           <div class="result-actions">
             <button type="button" class="btn btn-primary" id="complete-include-all-btn">回答済みも含めて挑戦する</button>
-            <button type="button" class="btn btn-secondary" id="complete-notes-btn">学習ノートを開く</button>
           </div>
         </div>
       </section>
@@ -370,61 +351,6 @@
     </div>
   </div>
 
-  <!-- Dialog: 学習ノート -->
-  <div class="modal-overlay" id="dialog-notes" role="dialog" aria-modal="true" aria-labelledby="dialog-notes-title" hidden>
-    <div class="modal-panel">
-      <div class="modal-header">
-        <h2 class="modal-title" id="dialog-notes-title" tabindex="-1">学習ノート</h2>
-        <button type="button" class="modal-close" data-dialog-close aria-label="閉じる">
-          <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-            <path d="M5 5l10 10M15 5 5 15"/>
-          </svg>
-        </button>
-      </div>
-      <div class="modal-body">
-        <p class="modal-lead">ログイン中のアカウント（またはゲスト）ごとに、解いた問題を自動保存しています。</p>
-        <div class="storage-warning" id="storage-warning" role="status" hidden>
-          ブラウザの保存領域が利用できないため、一時記録として動作しています。ページを閉じると記録は消えます。
-        </div>
-        <p class="notes-answered-count" id="notes-answered-count">回答済み 0 / 1304 問</p>
-        <div class="notes-player-slot" id="notes-player-slot"></div>
-
-        <details class="category-progress-details" id="category-progress-details">
-          <summary class="category-progress-summary">ジャンル別の進捗を見る（10ジャンル）</summary>
-          <div class="category-progress-grid" id="category-progress-grid"></div>
-        </details>
-
-        <label class="exclude-setting-box" for="exclude-answered-checkbox">
-          <input type="checkbox" id="exclude-answered-checkbox" checked>
-          <span>回答済みの問題を除く</span>
-        </label>
-        <p class="setting-help">初期設定はオンです。次のチャレンジから適用します。</p>
-
-        <div class="genre-filter-row">
-          <label class="genre-filter-label" for="category-filter-select">出題ジャンル（次のチャレンジから適用）</label>
-          <select class="genre-filter-select" id="category-filter-select">
-            <option value="all">すべてのジャンル</option>
-          </select>
-        </div>
-
-        <hr class="modal-divider">
-
-        <div class="notes-review-callout">
-          <div>
-            <h3 class="notes-section-title" id="notes-wrong-title">間違えた問題（0問）</h3>
-            <p class="notes-section-sub">解き直して正解すると、復習一覧から自動で外れます。</p>
-          </div>
-          <button type="button" class="btn btn-primary btn-sm" id="notes-open-review-btn">復習を開く</button>
-        </div>
-
-        <details class="category-progress-details notes-history-details" id="notes-history-details">
-          <summary class="category-progress-summary">直近のラウンド記録を見る（最大20回）</summary>
-          <div class="history-list notes-history-list" id="history-list"></div>
-        </details>
-      </div>
-    </div>
-  </div>
-
   <!-- Dialog: 復習（間違えた問題） -->
   <div class="modal-overlay" id="dialog-review" role="dialog" aria-modal="true" aria-labelledby="dialog-review-title" hidden>
     <div class="modal-panel review-modal-panel">
@@ -473,7 +399,7 @@
         </button>
       </div>
       <div class="modal-body">
-        <p class="modal-lead">各問題の回答後解説・結果画面の振り返り・学習ノートには、それぞれのテーマに対応する個別解説ページ（日本語版 Wikipedia 等）への参考文献リンクを掲載しています。</p>
+        <p class="modal-lead">各問題の回答後解説・結果画面の振り返り・復習・問題一覧には、それぞれのテーマに対応する公的機関・専門機関・日本語版 Wikipedia 等の参考文献リンクおよび関連動画リンクを掲載しています。</p>
         <div class="ref-catalog">
           <h3>総合・各ジャンルの主な参考資料</h3>
           <ul class="ref-catalog-list">
@@ -530,7 +456,7 @@
         </div>
         <div class="help-section">
           <h3>ログインと進行状況の保存・引き継ぎ</h3>
-          <p>右上の「ログイン」からIDとパスワードでアカウント登録・ログインすると、アカウントごとに進行状況・学習ノート・成績を保存できます。別端末へ移すときは「引き継ぎコード」またはバックアップファイル（JSON）を使って復元・統合できます。</p>
+          <p>右上の「ログイン」からIDとパスワードでアカウント登録・ログインすると、アカウントごとに進行状況や成績を保存できます。別端末へ移すときは「引き継ぎコード」またはバックアップファイル（JSON）を使って復元・統合できます。</p>
         </div>
         <div class="help-section">
           <h3>お問い合わせ</h3>
