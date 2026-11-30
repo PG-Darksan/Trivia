@@ -14,8 +14,8 @@ window.QUIZ_QUESTIONS = [
     "hint": "全身用とは別に、左右のエラにそれぞれ専用のポンプを持っています。",
     "art": "octopus",
     "reference": {
-      "title": "Wikipedia「タコ」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%82%BF%E3%82%B3#%E5%BE%AA%E7%92%B0%E7%B3%BB:~:text=%E3%81%9D%E3%81%AE%E3%81%9F%E3%82%81%E3%80%8C3%E3%81%A4%E3%81%AE%E5%BF%83%E8%87%93%E3%82%92%E6%8C%81%E3%81%A4%E3%80%8D%E3%81%A8%E8%A8%80%E3%82%8F%E3%82%8C%E3%82%8B"
+      "title": "豊海おさかなミュージアム「イカ・タコとはどういう生き物なのか？」",
+      "url": "https://museum.suisan-shinkou.or.jp/guide/ika-tako/3818/"
     }
   },
   {
@@ -33,9 +33,15 @@ window.QUIZ_QUESTIONS = [
     "hint": "地球の公転の影響で、月の公転周期（約27.3日）より2日ほど長くなります。",
     "art": "moon",
     "reference": {
-      "title": "Wikipedia「朔望月」",
-      "url": "https://ja.wikipedia.org/wiki/%E6%9C%94%E6%9C%9B%E6%9C%88#%E5%B9%B3%E5%9D%87%E6%9C%94%E6%9C%9B%E6%9C%88:~:text=%E3%81%93%E3%81%AE%E5%B9%B3%E5%9D%87%E3%82%92%E5%B9%B3%E5%9D%87%E6%9C%94%E6%9C%9B%E6%9C%88%E3%81%A8%E5%91%BC%E3%81%B3%E3%80%81%E5%9C%B0%E7%90%83%E3%81%A8%E6%9C%88%E3%81%AE%E5%85%AC%E8%BB%A2%E5%91%A8%E6%9C%9F%E3%81%8B%E3%82%89%E6%B1%82%E3%82%81%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E3%81%A7%E3%81%8D"
-    }
+      "title": "国立天文台 暦計算室「月の満ち欠け：朔望」",
+      "url": "https://eco.mtk.nao.ac.jp/koyomi/topics/html/topics2010.html"
+    },
+    "videos": [
+      {
+        "title": "国立天文台「小学生向け天文ミニレクチャー 第11回『満ちていく月を見よう』」",
+        "url": "https://www.youtube.com/watch?v=CJjVFh5R0Ew"
+      }
+    ]
   },
   {
     "id": "equator",
@@ -52,8 +58,8 @@ window.QUIZ_QUESTIONS = [
     "hint": "地球を北半球と南半球のちょうど半分に分ける線です。",
     "art": "compass",
     "reference": {
-      "title": "Wikipedia「赤道」",
-      "url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E9%81%93#:~:text=%E5%A4%A9%E4%BD%93%E3%81%AE%E8%B5%A4%E9%81%93%E3%82%88%E3%82%8A%E5%8C%97%E3%82%92%E5%8C%97%E5%8D%8A%E7%90%83%E3%80%81%E5%8D%97%E3%82%92%E5%8D%97%E5%8D%8A%E7%90%83%E3%81%A8%E8%A8%80%E3%81%86%E3%80%82"
+      "title": "国土地理院「地球上の位置の表し方」（PDF）",
+      "url": "https://www.gsi.go.jp/common/000082920.pdf"
     }
   },
   {
@@ -71,8 +77,8 @@ window.QUIZ_QUESTIONS = [
     "hint": "表面のくぼみから芽が出ることが手がかりになります。",
     "art": "leaf",
     "reference": {
-      "title": "Wikipedia「ジャガイモ」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%82%AC%E3%82%A4%E3%83%A2#:~:text=%E5%9C%B0%E4%B8%8B%E8%8C%8E%E3%81%AB%E3%83%87%E3%83%B3%E3%83%97%E3%83%B3%E3%81%8C%E5%A4%9A%E3%81%8F%E8%93%84%E3%81%88%E3%82%89%E3%82%8C%E6%8E%A1%E9%9B%86%E3%81%95%E3%82%8C%E9%A3%9F%E7%94%A8%E3%81%AB%E3%81%95%E3%82%8C%E3%81%9F%E3%80%82"
+      "title": "農林水産省「ジャガイモができるまで」",
+      "url": "https://www.maff.go.jp/j/kids/agri/zyaga/z02.html"
     }
   },
   {
@@ -90,9 +96,15 @@ window.QUIZ_QUESTIONS = [
     "hint": "工具の名前と同じで、「たたく」動きをする部品です。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「ピアノ」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%82%A2%E3%83%8E#:~:text=%E5%BC%A6%E3%82%92%E3%83%8F%E3%83%B3%E3%83%9E%E3%83%BC%E3%81%A7%E5%8F%A9%E3%81%8F%E3%81%93%E3%81%A8%E3%81%A7%E7%99%BA%E9%9F%B3%E3%81%99%E3%82%8B%E9%8D%B5%E7%9B%A4%E6%A5%BD%E5%99%A8%E3%81%AE%E4%B8%80%E7%A8%AE%E3%81%A7%E3%81%82%E3%82%8B%E3%80%82"
-    }
+      "title": "ヤマハ 楽器解体全書「ピアノのしくみ：音が出るしくみ」",
+      "url": "https://www.yamaha.com/ja/musical_instrument_guide/piano/mechanism/mechanism002.html"
+    },
+    "videos": [
+      {
+        "title": "楽器フェア「ピアノの中身、ぜーんぶ見せます！ピアノ解体ショーグランドピアノ編」",
+        "url": "https://www.youtube.com/watch?v=RCt14ZA_Plc"
+      }
+    ]
   },
   {
     "id": "giraffe-neck",
@@ -109,8 +121,8 @@ window.QUIZ_QUESTIONS = [
     "hint": "実は人間とまったく同じ数で、1つずつが長いだけです。",
     "art": "octopus",
     "reference": {
-      "title": "Wikipedia「キリン」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%AA%E3%83%B3#%E5%BD%A2%E6%85%8B:~:text=%E5%A4%9A%E3%81%8F%E3%81%AE%E5%93%BA%E4%B9%B3%E9%A1%9E%E3%81%A8%E5%90%8C%E6%A7%98%E3%81%AB%E9%A0%B8%E6%A4%8E%E3%81%AE%E6%95%B0%E3%81%AF7%E5%80%8B%E3%81%A7%E3%81%82%E3%82%8B%E3%81%8C%E3%80%81%E3%81%9D%E3%82%8C%E3%81%9E%E3%82%8C%E3%81%8C%E5%A4%A7%E5%9E%8B%E3%81%8B%E3%81%A4%E9%95%B7%E3%81%84"
+      "title": "京都市動物園「キリン」",
+      "url": "https://zoo.city.kyoto.lg.jp/zoo/animals/g_camelopardalis"
     }
   },
   {
@@ -128,8 +140,8 @@ window.QUIZ_QUESTIONS = [
     "hint": "エラではなく肺で呼吸し、母乳で子どもを育てます。",
     "art": "octopus",
     "reference": {
-      "title": "Wikipedia「クジラ」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%82%B8%E3%83%A9#%E5%88%86%E9%A1%9E%E3%81%A8%E9%80%B2%E5%8C%96:~:text=%E5%8D%97%E3%82%A2%E3%82%B8%E3%82%A2%E3%81%A7%E9%99%B8%E4%B8%8A%E7%94%9F%E6%B4%BB%E3%82%92%E3%81%97%E3%81%A6%E3%81%84%E3%81%9F%E8%82%89%E9%A3%9F%E6%80%A7%E5%93%BA%E4%B9%B3%E9%A1%9E%E3%83%91%E3%82%AD%E3%82%B1%E3%83%88%E3%82%A5%E3%82%B9%E3%81%AE%E4%BB%B2%E9%96%93%E3%81%A8%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E3%80%82"
+      "title": "太地町立くじらの博物館デジタルミュージアム「哺乳類としての特徴」",
+      "url": "https://kujira-digital-museum.com/ja/categories/6/articles/"
     }
   },
   {
@@ -147,8 +159,8 @@ window.QUIZ_QUESTIONS = [
     "hint": "ホッキョクグマとは地球の反対側のエリアで暮らしています。",
     "art": "octopus",
     "reference": {
-      "title": "Wikipedia「ペンギン」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%83%9A%E3%83%B3%E3%82%AE%E3%83%B3#:~:text=%E4%B8%BB%E3%81%AB%E5%8D%97%E5%8D%8A%E7%90%83%E3%81%AB%E7%94%9F%E6%81%AF%E3%81%99%E3%82%8B%E6%B5%B7%E9%B3%A5%E3%81%A7%E3%81%82%E3%82%8A%E3%80%81%E9%A3%9B%E3%81%B6%E3%81%93%E3%81%A8%E3%81%8C%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E3%80%82"
+      "title": "サンシャイン水族館「“空飛ぶペンギン”と都会のオアシス。草原で暮らす本来の姿も必見！」",
+      "url": "https://sunshinecity.jp/aquarium/animals/penguin.html"
     }
   },
   {
@@ -166,9 +178,21 @@ window.QUIZ_QUESTIONS = [
     "hint": "細身の体と目の下の黒い涙模様が特徴のネコ科の動物です。",
     "art": "octopus",
     "reference": {
-      "title": "Wikipedia「チーター」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%BC%E3%82%BF%E3%83%BC#%E7%94%9F%E6%85%8B:~:text=%E7%8D%B2%E7%89%A9%E3%82%92%E8%BF%BD%E8%B7%A1%E3%81%99%E3%82%8B%E3%81%A8%E3%81%8D%E3%81%AF%E3%80%81%E8%B5%B0%E8%A1%8C%E9%80%9F%E5%BA%A6%E3%81%8C2%E7%A7%92%E3%81%A7%E6%99%82%E9%80%9F72%E3%82%AD%E3%83%AD%E3%83%A1%E3%83%BC%E3%83%88%E3%83%AB%E3%81%AB%E9%81%94%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8%E3%82%82%E3%81%82%E3%82%8B"
-    }
+      "title": "よこはま動物園ズーラシア「チーター」",
+      "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/animal/savanna/Cheetah/"
+    },
+    "references": [
+      {
+        "title": "多摩動物公園「チーター」",
+        "url": "https://www.tokyo-zoo.net/tama/encyclopedia/cheetah/index.html"
+      }
+    ],
+    "videos": [
+      {
+        "title": "千葉市動物公園「チーターラン再開！」",
+        "url": "https://www.youtube.com/watch?v=2iKsDUwulV0"
+      }
+    ]
   },
   {
     "id": "camel-hump",
@@ -185,8 +209,8 @@ window.QUIZ_QUESTIONS = [
     "hint": "よく水と思われがちですが、エネルギーの備蓄になる成分です。",
     "art": "octopus",
     "reference": {
-      "title": "Wikipedia「ラクダ」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%AF%E3%83%80#%E4%BD%93%E3%81%AE%E6%A7%8B%E9%80%A0:~:text=%E8%83%8C%E4%B8%AD%E3%81%AE%E3%82%B3%E3%83%96%E3%81%AE%E4%B8%AD%E3%81%AB%E3%81%AF%E8%84%82%E8%82%AA%E3%81%8C%E5%85%A5%E3%81%A3%E3%81%A6%E3%81%8A%E3%82%8A"
+      "title": "愛媛県立とべ動物園「フタコブラクダ」",
+      "url": "https://www.tobezoo.com/animals/library/article/003719.html"
     }
   },
   {
@@ -223,9 +247,15 @@ window.QUIZ_QUESTIONS = [
     "hint": "人間の耳には聞こえない、とても高い音を使います。",
     "art": "octopus",
     "reference": {
-      "title": "Wikipedia「コウモリ」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%82%A6%E3%83%A2%E3%83%AA#%E3%82%AA%E3%82%AA%E3%82%B3%E3%82%A6%E3%83%A2%E3%83%AA%E3%81%A8%E3%82%B3%E3%82%B3%E3%82%A6%E3%83%A2%E3%83%AA:~:text=%E8%B6%85%E9%9F%B3%E6%B3%A2%E3%82%92%E7%99%BA%E3%81%97%E3%80%81%E3%81%9D%E3%81%AE%E5%8F%8D%E9%9F%BF%E3%82%92%E6%A4%9C%E7%9F%A5%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8%E3%81%A7"
-    }
+      "title": "東邦大学「喉の形態からわかったコウモリ類の喉頭エコーロケーションの起源に関する新知見」",
+      "url": "https://www.toho-u.ac.jp/press/2023_index/20240131-1337.html"
+    },
+    "videos": [
+      {
+        "title": "Kazuhiko Kakuta「コウモリの超音波を聞く」（聞こえる音に変換した記録）",
+        "url": "https://www.youtube.com/watch?v=gAb1qPjoZHE"
+      }
+    ]
   },
   {
     "id": "honeybee-dance",
@@ -242,9 +272,15 @@ window.QUIZ_QUESTIONS = [
     "hint": "数字の形を描くように体を振って踊る行動です。",
     "art": "octopus",
     "reference": {
-      "title": "Wikipedia「ミツバチ」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%83%84%E3%83%90%E3%83%81#%E8%9C%9C%E3%81%AE%E6%8E%A1%E9%9B%86:~:text=%E3%80%8C8%E3%81%AE%E5%AD%97%E3%83%80%E3%83%B3%E3%82%B9%E3%80%8D%E3%81%82%E3%82%8B%E3%81%84%E3%81%AF%E3%80%8C%E5%B0%BB%E6%8C%AF%E3%82%8A%E3%83%80%E3%83%B3%E3%82%B9%E3%80%8D%E3%81%A8%E5%91%BC%E3%81%B0%E3%82%8C%E3%82%8B%E8%A1%8C%E5%8B%95%E3%82%92%E7%A4%BA%E3%81%99%E3%80%82"
-    }
+      "title": "農研機構「ミツバチの尻振りダンスを自動解読」",
+      "url": "https://www.naro.go.jp/publicity_report/press/laboratory/niaes/130830.html"
+    },
+    "videos": [
+      {
+        "title": "週末養蜂チャンネル「ミツバチはダンスを踊る？驚きの情報共有」",
+        "url": "https://www.youtube.com/watch?v=NF3Gyi9i53g"
+      }
+    ]
   },
   {
     "id": "sea-otter-stone",
@@ -261,9 +297,15 @@ window.QUIZ_QUESTIONS = [
     "hint": "海の上で仰向けにぷかぷか浮かんでいる姿がおなじみです。",
     "art": "octopus",
     "reference": {
-      "title": "Wikipedia「ラッコ」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%83%E3%82%B3#%E9%A3%9F%E6%80%A7%E3%81%A8%E9%81%93%E5%85%B7%E3%81%AE%E4%BD%BF%E7%94%A8:~:text=%E8%B2%9D%E9%A1%9E%E3%82%84%E3%82%A6%E3%83%8B%E9%A1%9E%E3%81%AF%E8%83%B8%E9%83%A8%E3%82%84%E8%85%B9%E9%83%A8%E3%81%AE%E4%B8%8A%E3%81%AB%E7%9F%B3%E3%82%92%E4%B9%97%E3%81%9B"
-    }
+      "title": "鳥羽水族館 生きもの図鑑「アラスカラッコ」",
+      "url": "https://aquarium.co.jp/picturebook/seaotter.html"
+    },
+    "videos": [
+      {
+        "title": "北海道新聞「＜ラッコのいる岬―霧多布から＞大食漢 ポケットに貝」",
+        "url": "https://www.youtube.com/watch?v=DtSin6zqg8I"
+      }
+    ]
   },
   {
     "id": "platypus-eggs",
@@ -356,9 +398,15 @@ window.QUIZ_QUESTIONS = [
     "hint": "生まれたばかりのヒナはピンク色ではなく、成長後の食事が関係します。",
     "art": "octopus",
     "reference": {
-      "title": "Wikipedia「フラミンゴ」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B4#:~:text=%E6%95%B0%E4%B8%87%E7%BE%BD%E3%81%AB%E3%82%82%E5%8F%8A%E3%81%B6%E7%BE%A4%E3%82%8C%E3%81%8C%E7%A9%BA%E3%82%92%E3%83%94%E3%83%B3%E3%82%AF%E8%89%B2%EF%BC%88%E9%AE%AE%E7%B4%85%E8%89%B2%EF%BC%89%E3%81%AB%E6%9F%93%E3%82%81%E3%81%A6%E9%A3%9B%E7%BF%94%E3%81%99%E3%82%8B%E6%A7%98%E3%81%8C%E5%BA%83%E3%81%8F%E7%9F%A5%E3%82%89%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E3%80%82"
-    }
+      "title": "金沢動物園「ブログ de トラベル サバンナの動物に会いに‼（フラミンゴ編）」",
+      "url": "https://www.hama-midorinokyokai.or.jp/zoo/kanazawa/details/-de-32.php"
+    },
+    "videos": [
+      {
+        "title": "神戸新聞社「赤ちゃんひょっこりフラミンゴ 王子動物園で繁殖シーズン 愛らしく餌おねだり」（ヒナと親の色の違い）",
+        "url": "https://www.youtube.com/watch?v=uDey6pbgEpU"
+      }
+    ]
   },
   {
     "id": "polar-bear-skin",
@@ -375,9 +423,15 @@ window.QUIZ_QUESTIONS = [
     "hint": "寒い地域で太陽の熱を効率よく吸収しやすい色をしています。",
     "art": "octopus",
     "reference": {
-      "title": "Wikipedia「ホッキョクグマ」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%83%E3%82%AD%E3%83%A7%E3%82%AF%E3%82%B0%E3%83%9E#%E4%BD%93%E6%AF%9B%E3%81%A8%E4%BD%93%E6%B8%A9%E8%AA%BF%E7%AF%80:~:text=%E3%81%AA%E3%81%8A%E3%80%81%E7%9A%AE%E8%86%9A%E3%81%AE%E8%89%B2%E3%81%AF%E9%BB%92%E8%89%B2%E3%80%82"
-    }
+      "title": "札幌市円山動物園「冬こそオススメ！円山動物園」",
+      "url": "https://www.city.sapporo.jp/zoo/topics/winter-zoo.html"
+    },
+    "references": [
+      {
+        "title": "天王寺動物園「動物園との調査研究」",
+        "url": "https://www.tennojizoo.jp/mission-vision/research/"
+      }
+    ]
   },
   {
     "id": "frog-amphibian",
@@ -466,12 +520,12 @@ window.QUIZ_QUESTIONS = [
       "約8日"
     ],
     "answer": 1,
-    "explanation": "太陽と地球の距離は約1億5000万km、光の速さは秒速約30万kmなので、計算すると約500秒（約8分19秒）かかります。",
+    "explanation": "太陽と地球の平均距離は約1億4,960万kmです。光の速さは秒速約30万kmなので、太陽の光が地球に届くまで平均で約8分19秒かかります。",
     "hint": "秒速約30万kmの光で、約1億5000万kmを進む時間です。",
     "art": "moon",
     "reference": {
-      "title": "Wikipedia「太陽光」",
-      "url": "https://ja.wikipedia.org/wiki/%E5%A4%AA%E9%99%BD%E5%85%89#%E5%9C%B0%E7%90%83%E5%88%B0%E9%81%94:~:text=%E5%A4%AA%E9%99%BD%E5%85%89%E3%81%8C%E5%A4%AA%E9%99%BD%E3%81%8B%E3%82%89%E6%94%BE%E3%81%9F%E3%82%8C%E3%81%A6%E5%9C%B0%E4%B8%8A%E3%81%AB%E5%88%B0%E9%81%94%E3%81%99%E3%82%8B%E3%81%BE%E3%81%A7%E3%81%AE%E6%99%82%E9%96%93%E3%81%AF%E7%B4%848%E5%88%8617%EF%BD%9E19%E7%A7%92"
+      "title": "JAXA宇宙科学研究所「地球から太陽までは、何光年ですか？」",
+      "url": "https://www.kids.isas.jaxa.jp/faq/solar/000130.html"
     }
   },
   {
@@ -485,12 +539,12 @@ window.QUIZ_QUESTIONS = [
       "天王星"
     ],
     "answer": 2,
-    "explanation": "木星は直径が地球の約11倍あり、太陽系の他のすべての惑星を合わせた質量の2倍以上を持つ最大のガス惑星です。",
+    "explanation": "木星は太陽系で最も大きな惑星です。主に水素やヘリウムからなる巨大なガス惑星で、直径は地球の約11倍、質量は約318倍です。",
     "hint": "縞模様と「大赤斑」と呼ばれる巨大な渦が特徴の惑星です。",
     "art": "moon",
     "reference": {
-      "title": "Wikipedia「木星」",
-      "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E6%98%9F#:~:text=%E5%A4%AA%E9%99%BD%E7%B3%BB%E3%81%AE%E4%B8%AD%E3%81%A7%E5%A4%A7%E3%81%8D%E3%81%95%E3%80%81%E8%B3%AA%E9%87%8F%E3%81%A8%E3%82%82%E3%81%AB%E6%9C%80%E5%A4%A7%E3%81%AE%E6%83%91%E6%98%9F%E3%81%A7%E3%81%82%E3%82%8B"
+      "title": "JAXA「惑星探査…④ 木星」（PDF）",
+      "url": "https://www.jaxa.jp/projects/pr/brochure/pdf/08/kids_04.pdf"
     }
   },
   {
@@ -508,9 +562,15 @@ window.QUIZ_QUESTIONS = [
     "hint": "「水・金・地・火・木…」の並びの一番最初に来る惑星です。",
     "art": "moon",
     "reference": {
-      "title": "Wikipedia「水星」",
-      "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%98%9F#:~:text=%E5%A4%AA%E9%99%BD%E7%B3%BB%E3%81%AB%E5%B1%9E%E3%81%99%E3%82%8B%E6%83%91%E6%98%9F%E3%81%AE1%E3%81%A4%E3%81%A7"
-    }
+      "title": "JAXA宇宙科学研究所「水星・水星の見え方」",
+      "url": "https://www.kids.isas.jaxa.jp/zukan/solarsystem/mercury01.html"
+    },
+    "references": [
+      {
+        "title": "JAXA宇宙科学研究所「水星の温度はどうやってはかったんですか？」",
+        "url": "https://www.kids.isas.jaxa.jp/faq/solarsystem/ss02/000131.html"
+      }
+    ]
   },
   {
     "id": "mars-red",
@@ -527,8 +587,8 @@ window.QUIZ_QUESTIONS = [
     "hint": "鉄が酸素と結びついてできる「さび」と同じ成分が地表を覆っています。",
     "art": "moon",
     "reference": {
-      "title": "Wikipedia「火星」",
-      "url": "https://ja.wikipedia.org/wiki/%E7%81%AB%E6%98%9F#%E7%89%A9%E7%90%86%E7%9A%84%E6%80%A7%E8%B3%AA:~:text=%E7%81%AB%E6%98%9F%E3%81%AB%E3%81%AF%E6%B5%B7%E3%81%8C%E7%84%A1%E3%81%8F%E3%80%81%E9%85%B8%E5%8C%96%E9%89%84%EF%BC%88%E8%B5%A4%E3%81%95%E3%81%B3%EF%BC%89%E3%82%92%E5%A4%A7%E9%87%8F%E3%81%AB%E5%90%AB%E3%82%80%E8%B5%A4%E3%81%84%E5%9C%B0%E8%A1%A8%E3%81%8C%E5%BA%83%E3%81%8C%E3%81%A3%E3%81%A6%E3%81%84%E3%82%8B%E3%80%82"
+      "title": "国立天文台「火星とは」",
+      "url": "https://www.nao.ac.jp/astro/basic/mars.html"
     }
   },
   {
@@ -542,18 +602,18 @@ window.QUIZ_QUESTIONS = [
       "水星"
     ],
     "answer": 2,
-    "explanation": "土星の輪は主に氷の粒や岩石の破片が無数に集まってできており、小さな望遠鏡でも観測できるほど大きく明るく輝きます。",
+    "explanation": "土星の大きな輪は、氷や岩石でできた無数の粒の集まりです。横には大きく広がっていますが、幅に比べるととても薄い構造です。",
     "hint": "イラストでも必ず輪っか付きで描かれることが多い惑星です。",
     "art": "moon",
     "reference": {
-      "title": "Wikipedia「土星」",
-      "url": "https://ja.wikipedia.org/wiki/%E5%9C%9F%E6%98%9F#%E8%82%89%E7%9C%BC%E3%81%AB%E3%82%88%E3%82%8B%E8%A6%B3%E6%B8%AC%E3%81%AE%E6%99%82%E4%BB%A3:~:text=%E7%B4%80%E5%85%83%E5%89%8D2000%E5%B9%B4%E3%81%94%E3%82%8D%E3%81%8B%E3%82%89,%E7%B5%84%E7%B9%94%E7%AB%8B%E3%81%A3%E3%81%9F%E8%A6%B3%E6%B8%AC%E3%81%AE%E5%AF%BE%E8%B1%A1%E3%81%A8%E3%81%AA%E3%82%8A"
+      "title": "JAXA宇宙科学研究所「土星・土星の見え方」",
+      "url": "https://www.kids.isas.jaxa.jp/zukan/solarsystem/saturn01.html"
     }
   },
   {
     "id": "venus-rotation",
     "category": "天文",
-    "prompt": "太陽系の惑星のうち、\n自転の向きが地球と逆なのは？",
+    "prompt": "次の4つの惑星のうち、自転の向きが地球と逆なのはどれ？",
     "choices": [
       "水星",
       "金星",
@@ -561,13 +621,19 @@ window.QUIZ_QUESTIONS = [
       "木星"
     ],
     "answer": 1,
-    "explanation": "金星は他の多くの惑星とは反対の時計回り（北極側から見た場合）にゆっくり自転しているため、金星では太陽が西から昇って東へ沈みます。",
+    "explanation": "金星は地球と逆向きに、地球の日数で約243日かけてゆっくり1回転します。そのため、金星から見た太陽は西から昇り、東へ沈む方向に動きます。",
     "hint": "「明けの明星」「宵の明星」と呼ばれ、地球の内側を回る惑星です。",
     "art": "moon",
     "reference": {
-      "title": "Wikipedia「金星」",
-      "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E6%98%9F#%E8%87%AA%E8%BB%A2:~:text=%E5%9C%B0%E7%90%83%E3%81%AA%E3%81%A9%E9%87%91%E6%98%9F%E4%BB%A5%E5%A4%96%E3%81%AE%E6%83%91%E6%98%9F%E3%81%A7%E3%81%AF%E5%A4%AA%E9%99%BD%E3%81%8C%E6%9D%B1%E3%81%8B%E3%82%89%E6%98%87%E3%82%8A%E8%A5%BF%E3%81%AB%E6%B2%88%E3%82%80%E3%81%8C"
-    }
+      "title": "JAXA「金星の概要」",
+      "url": "https://www.jaxa.jp/countdown/f17/overview/venus_j.html"
+    },
+    "references": [
+      {
+        "title": "JAXA宇宙科学研究所「金星・金星の見え方」",
+        "url": "https://www.kids.isas.jaxa.jp/zukan/solarsystem/venus01.html"
+      }
+    ]
   },
   {
     "id": "solar-eclipse",
@@ -584,9 +650,15 @@ window.QUIZ_QUESTIONS = [
     "hint": "昼間に太陽が欠けたり隠れたりする天文現象です。",
     "art": "moon",
     "reference": {
-      "title": "Wikipedia「日食」",
-      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E9%A3%9F#%E7%A8%AE%E9%A1%9E:~:text=%E6%9C%88%E3%81%AE%E8%A6%96%E7%9B%B4%E5%BE%84%E3%81%8C%E5%A4%AA%E9%99%BD%E3%82%88%E3%82%8A%E5%A4%A7%E3%81%8D%E3%81%8F%E3%80%81%E5%A4%AA%E9%99%BD%E3%81%AE%E5%85%A8%E4%BD%93%E3%81%8C%E9%9A%A0%E3%81%95%E3%82%8C%E3%82%8B%E5%A0%B4%E5%90%88%E3%82%92%E7%9A%86%E6%97%A2%E6%97%A5%E9%A3%9F"
-    }
+      "title": "国立天文台暦計算室「こよみ用語解説 日食」",
+      "url": "https://eco.mtk.nao.ac.jp/koyomi/faq/solar_eclipse.html"
+    },
+    "videos": [
+      {
+        "title": "国立天文台「エクリプス―日食とは」",
+        "url": "https://www.youtube.com/watch?v=DRSMXKO78C4"
+      }
+    ]
   },
   {
     "id": "lunar-eclipse",
@@ -599,13 +671,19 @@ window.QUIZ_QUESTIONS = [
       "大潮"
     ],
     "answer": 1,
-    "explanation": "太陽・地球・月が一直線に並び、地球の影の中に月が入る現象を月食といいます。満月のときに起こり、皆既月食では月が赤銅色に見えます。",
+    "explanation": "満月のとき、月が地球の影に入ると月食が起こります。月全体が地球の濃い影に入る皆既月食では、地球の大気を通り抜けた赤い光が月に届くため、赤銅色に見えます。",
     "hint": "満月の夜に、月が少しずつ暗くなったり赤っぽくなったりします。",
     "art": "moon",
     "reference": {
-      "title": "Wikipedia「月食」",
-      "url": "https://ja.wikipedia.org/wiki/%E6%9C%88%E9%A3%9F#:~:text=%E5%9C%B0%E7%90%83%E3%81%AE%E5%BD%B1%E3%81%8C%E6%9C%88%E3%81%AB%E3%81%8B%E3%81%8B%E3%82%8B%E3%81%93%E3%81%A8%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E6%9C%88%E3%81%8C%E6%AC%A0%E3%81%91%E3%81%A6%E8%A6%8B%E3%81%88%E3%82%8B%E5%A4%A9%E6%96%87%E7%8F%BE%E8%B1%A1%E3%81%A7%E3%81%82%E3%82%8B%E3%80%82"
-    }
+      "title": "国立天文台「月食とは」",
+      "url": "https://www.nao.ac.jp/astro/basic/lunar-eclipse.html"
+    },
+    "videos": [
+      {
+        "title": "国立天文台「皆既月食+天王星食ダイジェスト（2022年11月8日）」",
+        "url": "https://www.youtube.com/watch?v=WqQ61TI5EbI"
+      }
+    ]
   },
   {
     "id": "polaris-direction",
@@ -622,9 +700,15 @@ window.QUIZ_QUESTIONS = [
     "hint": "北斗七星やカシオペヤ座を手がかりに探す、方角の目印になる星です。",
     "art": "moon",
     "reference": {
-      "title": "Wikipedia「北極星」",
-      "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%A5%B5%E6%98%9F#%E6%A6%82%E8%AA%AC:~:text=%E5%A4%A9%E3%81%AE%E5%8C%97%E6%A5%B5%E3%81%AF%E5%9C%B0%E7%90%83%E3%81%AE%E8%87%AA%E8%BB%A2%E3%81%AE%E5%BB%B6%E9%95%B7%E7%B7%9A%E4%B8%8A%E3%81%AB%E3%81%82%E3%82%8B%E3%81%9F%E3%82%81"
-    }
+      "title": "国立天文台「歳差ってなに？」",
+      "url": "https://www.nao.ac.jp/faq/a1007.html"
+    },
+    "references": [
+      {
+        "title": "国立天文台「北緯39度8分の北天の日周運動」",
+        "url": "https://www.nao.ac.jp/gallery/weekly/2017/20170314-vera.html"
+      }
+    ]
   },
   {
     "id": "milky-way",
@@ -660,8 +744,8 @@ window.QUIZ_QUESTIONS = [
     "hint": "「年」と付きますが、光が1年かけて進む長さを表します。",
     "art": "moon",
     "reference": {
-      "title": "Wikipedia「光年」",
-      "url": "https://ja.wikipedia.org/wiki/%E5%85%89%E5%B9%B4#%E5%85%89%E5%B9%B4%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%AB%E3%81%AE%E5%AE%9F%E9%9A%9B:~:text=%E5%85%89%E3%81%8C1%E9%80%B1%E9%96%93%E3%83%BB1%E6%97%A5%E9%96%93%E3%83%BB1%E6%99%82%E9%96%93,%E3%81%A8%E3%81%84%E3%81%86%E5%8D%98%E4%BD%8D%E3%82%82%E5%AE%9A%E7%BE%A9%E3%81%A7%E3%81%8D%E3%82%8B%E3%80%82"
+      "title": "JAXA宇宙科学研究所「宇宙の大きさ」",
+      "url": "https://www.kids.isas.jaxa.jp/zukan/space/structure.html"
     }
   },
   {
@@ -694,13 +778,19 @@ window.QUIZ_QUESTIONS = [
       "地球の自転速度の変化"
     ],
     "answer": 1,
-    "explanation": "地球の自転軸（地軸）が公転面に対して約23.4度傾いたまま太陽の周りを回るため、時期によって太陽高度と昼の長さが変わり季節が生じます。",
+    "explanation": "地球の自転軸は、公転面に垂直な方向から約23.4度傾いています。そのまま地球が太陽の周りを回るので、季節によって太陽の高さや昼の長さが変わります。",
     "hint": "地球儀が少し斜めに傾いて取り付けられている理由と同じです。",
     "art": "moon",
     "reference": {
-      "title": "Wikipedia「赤道傾斜角」",
-      "url": "https://ja.wikipedia.org/wiki/%E8%B5%A4%E9%81%93%E5%82%BE%E6%96%9C%E8%A7%92#%E5%9C%B0%E7%90%83:~:text=%E3%81%93%E3%81%AE%E5%9C%B0%E8%BB%B8%E3%81%AE%E5%82%BE%E3%81%8D%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E5%9B%9B%E5%AD%A3%E3%81%8C%E7%94%9F%E3%81%98%E3%82%8B%E3%80%82"
-    }
+      "title": "日本天文学会 天文学辞典「南中」",
+      "url": "https://astro-dic.jp/meridian-transit/"
+    },
+    "references": [
+      {
+        "title": "国立天文台「太陽の南中高度はどうやって計算する？」",
+        "url": "https://www.nao.ac.jp/faq/a0109.html"
+      }
+    ]
   },
   {
     "id": "shooting-star",
@@ -774,8 +864,8 @@ window.QUIZ_QUESTIONS = [
     "hint": "3つの一等星を結んでできる図形の名前が入っています。",
     "art": "moon",
     "reference": {
-      "title": "Wikipedia「夏の大三角」",
-      "url": "https://ja.wikipedia.org/wiki/%E5%A4%8F%E3%81%AE%E5%A4%A7%E4%B8%89%E8%A7%92#%E5%BF%9C%E7%94%A8:~:text=%E3%83%99%E3%82%AC%E3%81%A8%E3%83%87%E3%83%8D%E3%83%96%E3%82%92%E8%BB%B8%E3%81%AB%E3%81%97%E3%81%A6%E3%81%93%E3%81%AE%E4%B8%89%E8%A7%92%E5%BD%A2%E3%82%92%E5%8F%8D%E8%BB%A2%E3%81%95%E3%81%9B%E3%82%8B%E3%81%A8"
+      "title": "群馬県立ぐんま天文台「夏の大三角と天の川」",
+      "url": "https://www.astron.pref.gunma.jp/gallery/summer_triangle.html"
     }
   },
   {
@@ -789,13 +879,19 @@ window.QUIZ_QUESTIONS = [
       "太陽年"
     ],
     "answer": 1,
-    "explanation": "地球が太陽を1周するのに約365.2422日かかるため、暦のずれを防ぐ目的で2月29日を加える「うるう年」が設けられています。",
+    "explanation": "季節が一巡する長さは約365.2422日です。暦とのずれを調整するため、グレゴリオ暦では原則4年に一度、2月29日を加えます。西暦が100で割り切れて400で割り切れない年は平年です。",
     "hint": "2月が29日まである年のことです。",
     "art": "moon",
     "reference": {
-      "title": "Wikipedia「閏年」",
-      "url": "https://ja.wikipedia.org/wiki/%E9%96%8F%E5%B9%B4#:~:text=%E5%A4%AA%E9%99%B0%E5%A4%AA%E9%99%BD%E6%9A%A6%E3%81%A7%E3%81%AF"
-    }
+      "title": "国立天文台「どの年がうるう年になるの？」",
+      "url": "https://www.nao.ac.jp/faq/a0306.html"
+    },
+    "references": [
+      {
+        "title": "国立天文台「春の初めは暦の要―春分と天文学」",
+        "url": "https://www.nao.ac.jp/news/blog/2025/20250319-equinox.html"
+      }
+    ]
   },
   {
     "id": "aurora-cause",
@@ -808,13 +904,19 @@ window.QUIZ_QUESTIONS = [
       "月の満ち欠け"
     ],
     "answer": 1,
-    "explanation": "太陽から吹き出す電気を帯びた粒子（太陽風）が地球の磁場に導かれて極地方の上空へ入り、酸素や窒素などの大気と衝突して発光します。",
+    "explanation": "太陽風の影響で、地球の磁場に沿って極地方の上空へ電子などが降り込みます。酸素原子や窒素分子などに衝突すると、それらが光を出します。",
     "hint": "太陽から飛んでくる電気を帯びた粒子と、地球の上空の空気が関係します。",
     "art": "moon",
     "reference": {
-      "title": "Wikipedia「オーロラ」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%AD%E3%83%A9#:~:text=%E5%A4%AA%E9%99%BD%E9%A2%A8%E3%81%AE%E3%83%97%E3%83%A9%E3%82%BA%E3%83%9E%E3%81%8C%E5%9C%B0%E7%90%83%E3%81%AE,%E7%99%BA%E5%85%89%E3%81%99%E3%82%8B%E3%81%A8%E8%80%83%E3%81%88%E3%82%89%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E3%81%8C"
-    }
+      "title": "国立極地研究所「オーロラのしくみを教えてください。」（理科年表）",
+      "url": "https://official.rikanenpyo.jp/posts/6664"
+    },
+    "references": [
+      {
+        "title": "JAXA宇宙科学研究所「オーロラが光るのはなぜですか？」",
+        "url": "https://www.kids.isas.jaxa.jp/faq/earth/ea03/000189.html"
+      }
+    ]
   },
   {
     "id": "everest-height",
@@ -945,9 +1047,15 @@ window.QUIZ_QUESTIONS = [
     "hint": "滋賀県の中央にあり、楽器の形に似ていることから名付けられました。",
     "art": "compass",
     "reference": {
-      "title": "Wikipedia「琵琶湖」",
-      "url": "https://ja.wikipedia.org/wiki/%E7%90%B5%E7%90%B6%E6%B9%96#%E5%9C%B0%E7%90%86:~:text=%E9%9D%A2%E7%A9%8D%E3%81%AF669.26%E5%B9%B3%E6%96%B9%E3%82%AD%E3%83%AD%E3%83%A1%E3%83%BC%E3%83%88%E3%83%AB%E3%81%A7%E3%80%81%E6%BB%8B%E8%B3%80%E7%9C%8C%E3%81%AE%E9%9D%A2%E7%A9%8D%E3%81%AE6%E5%88%86%E3%81%AE1%E3%82%92%E5%8D%A0%E3%82%81%E3%80%81%E6%97%A5%E6%9C%AC%E6%9C%80%E5%A4%A7%E3%81%A7%E3%81%82%E3%82%8B"
-    }
+      "title": "滋賀県「琵琶湖の概要」",
+      "url": "https://www.pref.shiga.lg.jp/de51/2878.html"
+    },
+    "references": [
+      {
+        "title": "滋賀県「滋賀県なんでも一番について」",
+        "url": "https://www.pref.shiga.lg.jp/cv00/11242.html"
+      }
+    ]
   },
   {
     "id": "shinano-river",
@@ -964,9 +1072,15 @@ window.QUIZ_QUESTIONS = [
     "hint": "長野県では「千曲川」と呼ばれ、新潟県から日本海へ流れ出ます。",
     "art": "compass",
     "reference": {
-      "title": "Wikipedia「信濃川」",
-      "url": "https://ja.wikipedia.org/wiki/%E4%BF%A1%E6%BF%83%E5%B7%9D#:~:text=%E5%85%A8%E9%95%B7367%E3%82%AD%E3%83%AD%E3%83%A1%E3%83%BC%E3%83%88%E3%83%AB%20(km)%E3%81%AE%E3%81%86%E3%81%A1"
-    }
+      "title": "国土交通省 信濃川河川事務所「信濃川水系（千曲川・信濃川・信濃川下流）」",
+      "url": "https://www.hrr.mlit.go.jp/shinano/367/"
+    },
+    "references": [
+      {
+        "title": "国土交通省 信濃川河川事務所「信濃川のQ&A」",
+        "url": "https://www.hrr.mlit.go.jp/shinano/shinanogawa_info/qamini/qa/index.html"
+      }
+    ]
   },
   {
     "id": "hokkaido-largest",
@@ -983,8 +1097,8 @@ window.QUIZ_QUESTIONS = [
     "hint": "日本の最北に位置し、道庁所在地は札幌市です。",
     "art": "compass",
     "reference": {
-      "title": "Wikipedia「北海道」",
-      "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E6%B5%B7%E9%81%93#%E5%BA%83%E8%A2%A4%EF%BC%88%E3%81%93%E3%81%86%E3%81%BC%E3%81%86%EF%BC%89:~:text=%E5%9B%BD%E5%9C%9F%E5%9C%B0%E7%90%86%E9%99%A2%E3%81%AE%E5%85%A8%E5%9B%BD%E9%83%BD%E9%81%93%E5%BA%9C%E7%9C%8C%E5%B8%82%E5%8C%BA%E7%94%BA%E6%9D%91%E5%88%A5%E9%9D%A2%E7%A9%8D%E8%AA%BF%E3%81%AB%E3%82%88%E3%82%8B%E3%81%A8%E3%80%81%E5%8C%97%E6%B5%B7%E9%81%93%E3%81%AE%E9%9D%A2%E7%A9%8D%E3%81%AF"
+      "title": "国土地理院「令和8年1月1日 全国都道府県市区町村別面積調」（PDF）",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20260101.pdf"
     }
   },
   {
@@ -1002,8 +1116,8 @@ window.QUIZ_QUESTIONS = [
     "hint": "瀬戸内海に面した四国の県で、讃岐うどんで知られます。",
     "art": "compass",
     "reference": {
-      "title": "Wikipedia「香川県」",
-      "url": "https://ja.wikipedia.org/wiki/%E9%A6%99%E5%B7%9D%E7%9C%8C#%E6%A6%82%E8%A6%81:~:text=%E6%97%A5%E6%9C%AC%E3%81%A7%E6%9C%80%E3%82%82%E9%9D%A2%E7%A9%8D%E3%81%8C%E7%8B%AD%E3%81%84%E9%83%BD%E9%81%93%E5%BA%9C%E7%9C%8C%E3%81%A7%E3%81%82%E3%82%8B%E3%80%82"
+      "title": "国土地理院「令和8年1月1日 全国都道府県市区町村別面積調」（PDF）",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/MENCHO/backnumber/GSI-menseki20260101.pdf"
     }
   },
   {
@@ -4251,8 +4365,8 @@ window.QUIZ_QUESTIONS = [
     "hint": "おとめ座銀河団の中心に位置する巨大楕円銀河のメシエ番号です。",
     "art": "moon",
     "reference": {
-      "title": "Wikipedia「M87 (天体)」",
-      "url": "https://ja.wikipedia.org/wiki/M87_(%E5%A4%A9%E4%BD%93)#:~:text=%E3%81%AE65%E5%84%84%E5%80%8D%E3%82%82%E3%81%AE%E8%B3%AA%E9%87%8F%E3%82%92%E6%8C%81%E3%81%A4,%E3%81%8C%E3%81%82%E3%82%8B%E3%81%93%E3%81%A8%E3%81%A7%E7%9F%A5%E3%82%89%E3%82%8C"
+      "title": "国立天文台「史上初、ブラックホールの撮影に成功 ― 地球サイズの電波望遠鏡で、楕円銀河M87に潜む巨大ブラックホールに迫る」",
+      "url": "https://www.nao.ac.jp/news/science/2019/20190410-eht.html"
     }
   },
   {
@@ -4517,9 +4631,15 @@ window.QUIZ_QUESTIONS = [
     "hint": "日本の宇宙開発の父とされる科学者の姓にちなんだ小惑星です。",
     "art": "moon",
     "reference": {
-      "title": "Wikipedia「はやぶさ (探査機)」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%81%AF%E3%82%84%E3%81%B6%E3%81%95_(%E6%8E%A2%E6%9F%BB%E6%A9%9F)#%E7%9B%AE%E7%9A%84%E5%9C%B0%E5%A4%89%E6%9B%B4:~:text=%E7%B3%B8%E5%B7%9D%E8%8B%B1%E5%A4%AB%E3%81%AB%E5%9B%A0%E3%82%93%E3%81%A7%E3%80%81%E3%80%8C%E3%82%A4%E3%83%88%E3%82%AB%E3%83%AF%E3%80%8D%E3%81%A8%E5%91%BD%E5%90%8D%E3%81%95%E3%82%8C%E3%81%9F"
-    }
+      "title": "JAXA宇宙科学研究所「小惑星探査機『はやぶさ』」",
+      "url": "https://www.isas.jaxa.jp/j/enterp/missions/hayabusa/index.shtml"
+    },
+    "references": [
+      {
+        "title": "JAXA宇宙科学研究所 地球外物質研究グループ「はやぶさとイトカワ」",
+        "url": "https://curation.isas.jaxa.jp/research/hayabusa/"
+      }
+    ]
   },
   {
     "id": "ast-leonov-first-spacewalk",
@@ -5710,12 +5830,12 @@ window.QUIZ_QUESTIONS = [
       "10時間"
     ],
     "answer": 2,
-    "explanation": "地球は24時間で360度、つまり1時間で経度15度自転します。日本標準時は東経135度を基準としているため、135÷15でUTCより9時間進んでいます。",
+    "explanation": "日本標準時は協定世界時（UTC）より9時間進んでいます。東経135度を基準にした時刻がもとになっており、現在の日本標準時は情報通信研究機構が原子時計を用いて決めています。",
     "hint": "東経135度の子午線を基準としており、経度15度ごとに1時間の時差が生じます。",
     "art": "compass",
     "reference": {
-      "title": "Wikipedia「日本標準時」",
-      "url": "https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E6%A8%99%E6%BA%96%E6%99%82#:~:text=%E7%B7%8F%E5%8B%99%E7%9C%81%E6%89%80%E7%AE%A1%E3%81%AE%E5%9B%BD%E7%AB%8B%E7%A0%94%E7%A9%B6%E9%96%8B%E7%99%BA%E6%B3%95%E4%BA%BA%E6%83%85%E5%A0%B1%E9%80%9A%E4%BF%A1%E7%A0%94%E7%A9%B6%E6%A9%9F%E6%A7%8B,%E3%81%99%E3%81%AA%E3%82%8F%E3%81%A1UTC%2B9%EF%BC%89%E3%82%92%E3%82%82%E3%81%A3%E3%81%A6"
+      "title": "情報通信研究機構「日本標準時」",
+      "url": "https://www.nict.go.jp/sts/jst.html"
     }
   },
   {
@@ -5733,9 +5853,15 @@ window.QUIZ_QUESTIONS = [
     "hint": "瀬戸内海に面し、淡路島と結ぶ世界有数の吊り橋や名物の玉子焼きでも知られる市です。",
     "art": "compass",
     "reference": {
-      "title": "Wikipedia「明石市」",
-      "url": "https://ja.wikipedia.org/wiki/%E6%98%8E%E7%9F%B3%E5%B8%82#%E6%A6%82%E8%A6%81:~:text=%E6%97%A5%E6%9C%AC%E6%A8%99%E6%BA%96%E6%99%82%E3%81%AF%E6%98%8E%E6%B2%BB%E5%88%9D%E6%9C%9F%E3%81%AF%E4%BA%AC%E9%83%BD%E3%83%BB%E4%BC%8F%E8%A6%8B%E3%82%92%E5%9F%BA%E6%BA%96%E5%9C%B0%E7%82%B9%E3%81%A8%E3%81%97%E3%81%9F%E3%81%8C"
-    }
+      "title": "明石市立天文科学館「東経135度と日本標準時」",
+      "url": "https://www.am12.jp/135-jstm/"
+    },
+    "references": [
+      {
+        "title": "明石市立天文科学館「天文科学館について」",
+        "url": "https://www.am12.jp/about/"
+      }
+    ]
   },
   {
     "id": "geo-koppen-climate",
@@ -6014,13 +6140,19 @@ window.QUIZ_QUESTIONS = [
       "沖縄県"
     ],
     "answer": 1,
-    "explanation": "南鳥島は本州から南東へ約1800km離れた太平洋上の孤島ですが、行政上は東京都小笠原村に属します。一般の立ち入りはできず、気象庁や自衛隊の職員が常駐します。",
+    "explanation": "南鳥島は東京都小笠原村に属する日本最東端の島です。東京から南東に約1,860キロメートル離れ、島には気象庁や海上自衛隊などの職員が駐在しています。",
     "hint": "小笠原諸島を管轄する「小笠原村」と同じ都道府県に属しています。",
     "art": "compass",
     "reference": {
-      "title": "Wikipedia「南鳥島」",
-      "url": "https://ja.wikipedia.org/wiki/%E5%8D%97%E9%B3%A5%E5%B3%B6#:~:text=%E5%8D%97%E9%B3%A5%E5%B3%B6%EF%BC%88%E3%81%BF%E3%81%AA%E3%81%BF%E3%81%A8%E3%82%8A%E3%81%97%E3%81%BE%EF%BC%89%E3%81%AF%E3%80%81%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%B0%8F%E7%AC%A0%E5%8E%9F%E6%9D%91%E3%81%AB%E6%89%80%E5%B1%9E%E3%81%99%E3%82%8B%E5%B0%8F%E7%AC%A0%E5%8E%9F%E8%AB%B8%E5%B3%B6%E3%81%AE%E5%B3%B6%E3%80%82"
-    }
+      "title": "小笠原村「南鳥島」",
+      "url": "https://www.vill.ogasawara.tokyo.jp/minamitori_index/"
+    },
+    "references": [
+      {
+        "title": "気象庁「南鳥島ってどこにあるの」",
+        "url": "https://www.data.jma.go.jp/minamitorishima/mcmap.html"
+      }
+    ]
   },
   {
     "id": "geo-japan-yonaguni",
@@ -6037,9 +6169,19 @@ window.QUIZ_QUESTIONS = [
     "hint": "沖縄県の八重山諸島にあり、晴れて視界が良い日には約111km先の台湾を望める島です。",
     "art": "compass",
     "reference": {
-      "title": "Wikipedia「与那国島」",
-      "url": "https://ja.wikipedia.org/wiki/%E4%B8%8E%E9%82%A3%E5%9B%BD%E5%B3%B6#%E6%A6%82%E8%A6%81:~:text=%E6%97%A5%E6%9C%AC%E6%9C%80%E8%A5%BF%E7%AB%AF%E3%81%AE%E5%B3%B6%E3%81%A7%E3%81%82%E3%82%8A%EF%BC%88%E4%B8%8E%E9%82%A3%E5%9B%BD%E5%B3%B6%E8%A5%BF%E7%AB%AF%E3%81%AE%E8%A5%BF%E5%B4%8E%EF%BC%88%E3%81%84%E3%82%8A%E3%81%96%E3%81%8D%EF%BC%89%E3%81%AE%E4%BD%8D%E7%BD%AE%E3%81%AF"
-    }
+      "title": "国土地理院「日本の東西南北端点の経度緯度」",
+      "url": "https://www.gsi.go.jp/KOKUJYOHO/center.htm"
+    },
+    "references": [
+      {
+        "title": "与那国町「与那国町の概況と特性」（PDF）",
+        "url": "https://www.town.yonaguni.okinawa.jp/docs/2025010600017/file_contents/1.pdf"
+      },
+      {
+        "title": "与那国観光WEB「与那国島」",
+        "url": "https://welcome-yonaguni.jp/"
+      }
+    ]
   },
   {
     "id": "geo-japan-cape-soya",
@@ -6052,13 +6194,19 @@ window.QUIZ_QUESTIONS = [
       "知床岬"
     ],
     "answer": 0,
-    "explanation": "北緯45度31分に位置する宗谷岬は、一般の人が自由に訪れることができる日本最北端の地です。晴れた日には約43km先のロシア領サハリンを望むことができます。",
+    "explanation": "宗谷岬は北海道本島の最北端にあり、北緯約45度31分に位置します。天気がよければ、宗谷海峡の向こう約43キロメートル先にサハリンの島影を望めます。",
     "hint": "間宮林蔵の立像や最北端の碑が建てられており、対岸にはサハリン（樺太）が迫る岬です。",
     "art": "compass",
     "reference": {
-      "title": "Wikipedia「宗谷岬」",
-      "url": "https://ja.wikipedia.org/wiki/%E5%AE%97%E8%B0%B7%E5%B2%AC#%E6%97%A5%E6%9C%AC%E6%9C%80%E5%8C%97%E7%AB%AF%E3%81%AE%E6%96%BD%E8%A8%AD:~:text=%E7%A8%9A%E5%86%85%E5%B8%82%E5%AE%97%E8%B0%B7%E5%B2%AC%E3%81%A8%E3%81%9D%E3%81%AE%E5%91%A8%E8%BE%BA%E3%81%AB%E3%81%AF%E3%80%81%E5%8C%97%E6%96%B9%E9%A0%98%E5%9C%9F%E3%82%92%E9%99%A4%E3%81%8F%E3%80%81%E6%97%A5%E6%9C%AC%E6%9C%AC%E5%9C%9F%E6%9C%80%E5%8C%97%E7%AB%AF%E3%81%A8%E3%81%AA%E3%82%8B%E5%90%84%E6%96%BD%E8%A8%AD%E3%81%8C%E3%81%82%E3%82%8B%E3%80%82"
-    }
+      "title": "稚内市「稚内市のご紹介」",
+      "url": "https://www.city.wakkanai.hokkaido.jp/gaiyo/gaiyo.html"
+    },
+    "references": [
+      {
+        "title": "北海道観光機構「宗谷岬」",
+        "url": "https://www.visit-hokkaido.jp/spot/detail_10140.html"
+      }
+    ]
   },
   {
     "id": "geo-japan-tone-river",
@@ -6071,13 +6219,19 @@ window.QUIZ_QUESTIONS = [
       "淀川"
     ],
     "answer": 2,
-    "explanation": "関東平野を貫き千葉県銚子市で太平洋に注ぐ利根川は、日本最大の流域面積を誇ります。「坂東太郎」の異名を持ち、首都圏の重要な水源となっています。",
+    "explanation": "利根川の流域面積は約1万6,840平方キロメートルで、日本の河川で最も広い面積です。関東平野を流れ、千葉県銚子市で太平洋に注ぎます。",
     "hint": "「坂東太郎」の異名を持ち、群馬県から関東平野を流れて千葉県銚子市で太平洋に注ぐ川です。",
     "art": "compass",
     "reference": {
-      "title": "Wikipedia「利根川」",
-      "url": "https://ja.wikipedia.org/wiki/%E5%88%A9%E6%A0%B9%E5%B7%9D#%E5%90%8D%E7%A7%B0:~:text=%E5%88%A9%E6%A0%B9%E5%B7%9D%E3%81%AE%E5%88%A5%E7%A7%B0%E3%81%A7%E3%81%82%E3%82%8B%E3%80%8C%E5%9D%82%E6%9D%B1%E5%A4%AA%E9%83%8E%E3%80%8D%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E3%81%AF"
-    }
+      "title": "国土交通省 関東地方整備局「利根川流域の概要」",
+      "url": "https://www.ktr.mlit.go.jp/river/bousai/river_bousai00000009.html"
+    },
+    "references": [
+      {
+        "title": "国土交通省 利根川ダム統合管理事務所「利根川のながれ」",
+        "url": "https://www.ktr.mlit.go.jp/tonedamu/tonedamu00061.html"
+      }
+    ]
   },
   {
     "id": "geo-japan-lake-tazawa",
@@ -6090,13 +6244,19 @@ window.QUIZ_QUESTIONS = [
       "田沢湖"
     ],
     "answer": 3,
-    "explanation": "秋田県仙北市にある田沢湖は、最大水深423.4mで日本最深のカルデラ湖です。深いため真冬でも湖面が凍結せず、湖畔には伝説にちなむ「たつこ像」が立ちます。",
+    "explanation": "秋田県仙北市の田沢湖は、最も深いところで423.4メートルあり、日本で最も深い湖です。湖畔には、湖の伝説にちなんだ「たつこ像」があります。",
     "hint": "秋田県にあるほぼ円形のカルデラ湖で、真冬でも凍らないことや「たつこ像」で有名です。",
     "art": "compass",
     "reference": {
-      "title": "Wikipedia「田沢湖」",
-      "url": "https://ja.wikipedia.org/wiki/%E7%94%B0%E6%B2%A2%E6%B9%96#:~:text=%E7%94%B0%E6%B2%A2%E6%B9%96%EF%BC%88%E3%81%9F%E3%81%96%E3%82%8F%E3%81%93%EF%BC%89%E3%81%AF%E3%80%81%E7%A7%8B%E7%94%B0%E7%9C%8C%E4%BB%99%E5%8C%97%E5%B8%82%E3%81%AB%E3%81%82%E3%82%8B%E6%B7%A1%E6%B0%B4%E6%B9%96%E3%80%82"
-    }
+      "title": "仙北市「たつこ像」",
+      "url": "https://www.city.semboku.akita.jp/sightseeing/spot/04_tatsukozou.html"
+    },
+    "videos": [
+      {
+        "title": "仙北市「田沢湖 のライブ配信」（湖面の映像）",
+        "url": "https://www.youtube.com/watch?v=SOs1c8hVRzY"
+      }
+    ]
   },
   {
     "id": "geo-japan-kitadake",
@@ -6113,9 +6273,15 @@ window.QUIZ_QUESTIONS = [
     "hint": "標高3193mで、間ノ岳や農鳥岳とともに「白峰三山」を構成する山です。",
     "art": "compass",
     "reference": {
-      "title": "Wikipedia「北岳」",
-      "url": "https://ja.wikipedia.org/wiki/%E5%8C%97%E5%B2%B3#:~:text=%E5%AF%8C%E5%A3%AB%E5%B1%B1%E3%81%AB%E6%AC%A1%E3%81%90%E6%97%A5%E6%9C%AC%E7%AC%AC2%E4%BD%8D%E3%81%AE%E9%AB%98%E5%B3%B0"
-    }
+      "title": "山梨県「山梨百名山ピッチマップ 南アルプス山系」北岳",
+      "url": "https://www.pref.yamanashi.jp/kankou-sgn/pitchmap/02_minami-alps.html"
+    },
+    "references": [
+      {
+        "title": "国土地理院「平成26年 三角点標高改定」（PDF）",
+        "url": "https://www.gsi.go.jp/common/000093162.pdf"
+      }
+    ]
   },
   {
     "id": "geo-japan-landlocked-prefs",
@@ -6166,13 +6332,19 @@ window.QUIZ_QUESTIONS = [
       "豊予海峡"
     ],
     "answer": 1,
-    "explanation": "関門海峡は最も狭い部分の幅が約650mで、関門橋や鉄道・人道トンネルで本州と九州を結んでいます。源平合戦の「壇ノ浦の戦い」の舞台としても有名です。",
+    "explanation": "関門海峡は本州の下関市と九州の北九州市の間にあり、日本海側と瀬戸内海を結ぶ航路です。関門橋や関門国道トンネルなどで両岸を行き来できます。",
     "hint": "下関市と北九州市門司区を隔て、歩行者が歩いて渡れる海底人道トンネルがあります。",
     "art": "compass",
     "reference": {
-      "title": "Wikipedia「関門海峡」",
-      "url": "https://ja.wikipedia.org/wiki/%E9%96%A2%E9%96%80%E6%B5%B7%E5%B3%A1#:~:text=%E6%97%A5%E6%9C%AC%E3%81%AE%E6%9C%AC%E5%B7%9E%EF%BC%88%E5%B1%B1%E5%8F%A3%E7%9C%8C%E4%B8%8B%E9%96%A2%E5%B8%82%EF%BC%89%E3%81%A8%E4%B9%9D%E5%B7%9E%EF%BC%88%E7%A6%8F%E5%B2%A1%E7%9C%8C%E5%8C%97%E4%B9%9D%E5%B7%9E%E5%B8%82%EF%BC%89%E3%82%92%E9%9A%94%E3%81%A6%E3%82%8B%E6%B5%B7%E5%B3%A1%E3%80%82"
-    }
+      "title": "国土交通省 九州地方整備局 関門航路事務所「関門航路」",
+      "url": "https://www.pa.qsr.mlit.go.jp/kanmon/about/index_kaikyou.html"
+    },
+    "references": [
+      {
+        "title": "NEXCO西日本「関門トンネルにおける現状と今後の維持管理について」",
+        "url": "https://corp.w-nexco.co.jp/activity/branch/kyushu/kammon_summary/"
+      }
+    ]
   },
   {
     "id": "geo-japan-tsugaru-strait",
@@ -6284,9 +6456,15 @@ window.QUIZ_QUESTIONS = [
     "hint": "1993年に屋久島と同時に日本初の世界自然遺産となり、青池などの「十二湖」が周辺にあります。",
     "art": "compass",
     "reference": {
-      "title": "Wikipedia「白神山地」",
-      "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E7%A5%9E%E5%B1%B1%E5%9C%B0#%E4%B8%96%E7%95%8C%E9%81%BA%E7%94%A3:~:text=%E6%97%A5%E6%9C%AC%E3%81%A7%E6%9C%80%E5%88%9D%E3%81%AB%E4%B8%96%E7%95%8C%E9%81%BA%E7%94%A3%E3%81%AB%E7%99%BB%E9%8C%B2%E3%81%95%E3%82%8C%E3%81%9F%E3%80%82"
-    }
+      "title": "環境省 東北環境局「世界遺産登録年表」",
+      "url": "https://tohoku.env.go.jp/nature/shirakami-sanchi/introduction/history.html"
+    },
+    "references": [
+      {
+        "title": "環境省「白神山地の予防的視点に立った管理体制」（PDF）",
+        "url": "https://www.env.go.jp/content/900492516.pdf"
+      }
+    ]
   },
   {
     "id": "geo-japan-yakushima",
@@ -6299,13 +6477,19 @@ window.QUIZ_QUESTIONS = [
       "西表島"
     ],
     "answer": 2,
-    "explanation": "九州最高峰の宮之浦岳を擁する屋久島は、海岸から山頂まで亜熱帯から亜寒帯に及ぶ多様な植生を持ちます。1993年に世界自然遺産に登録されました。",
+    "explanation": "屋久島には九州最高峰の宮之浦岳があり、海岸付近の亜熱帯から山頂付近の亜高山帯まで、標高に応じて植生が移り変わります。1993年、白神山地とともに日本初の世界自然遺産に登録されました。",
     "hint": "九州最高峰の宮之浦岳があり、「一月に三十五日雨が降る」と形容されるほど雨が多い島です。",
     "art": "compass",
     "reference": {
-      "title": "Wikipedia「屋久島」",
-      "url": "https://ja.wikipedia.org/wiki/%E5%B1%8B%E4%B9%85%E5%B3%B6#%E5%85%A5%E5%B1%B1%E5%88%B6%E9%99%90%E3%81%AE%E6%A4%9C%E8%A8%8E:~:text=%E6%9E%97%E9%87%8E%E5%BA%81%E3%83%BB%E7%92%B0%E5%A2%83%E7%9C%81%E3%83%BB%E6%96%87%E5%8C%96%E5%BA%81%E3%81%A8%E9%B9%BF%E5%85%90%E5%B3%B6%E7%9C%8C%E5%8F%8A%E3%81%B3%E5%B1%8B%E4%B9%85%E5%B3%B6%E7%94%BA%E3%81%AF%E6%96%B0%E3%81%9F%E3%81%AA%E5%B1%8B%E4%B9%85%E5%B3%B6%E4%B8%96%E7%95%8C%E9%81%BA%E7%94%A3%E5%9C%B0%E5%9F%9F%E7%AE%A1%E7%90%86%E8%A8%88%E7%94%BB"
-    }
+      "title": "環境省「日本の世界自然遺産：屋久島」",
+      "url": "https://www.env.go.jp/nature/isan/worldheritage/japanese/yakushima/about.html"
+    },
+    "references": [
+      {
+        "title": "屋久島世界遺産センター「世界遺産登録に至る経緯」",
+        "url": "https://www.env.go.jp/park/yakushima/ywhcc/wh/toroku.html"
+      }
+    ]
   },
   {
     "id": "geo-japan-shiretoko",
@@ -6318,13 +6502,19 @@ window.QUIZ_QUESTIONS = [
       "利尻礼文"
     ],
     "answer": 1,
-    "explanation": "オホーツク海に突き出た知床半島は、流氷が運ぶ栄養分が海と陸の豊かな食物連鎖を支えています。2005年に世界自然遺産に登録されました。",
+    "explanation": "知床半島はオホーツク海に突き出し、冬は流氷が沿岸に達します。海氷に付く藻類や栄養分の循環が海の食物網の土台になり、陸の生きものにもつながります。知床は2005年に世界自然遺産に登録されました。",
     "hint": "アイヌ語で「地の果て」を意味する名を持ち、ヒグマやシマフクロウが生息する北海道の半島です。",
     "art": "compass",
     "reference": {
-      "title": "Wikipedia「知床半島」",
-      "url": "https://ja.wikipedia.org/wiki/%E7%9F%A5%E5%BA%8A%E5%8D%8A%E5%B3%B6#:~:text=%E5%8C%97%E6%B5%B7%E9%81%93%E6%9D%B1%E9%83%A8%E3%81%AE%E6%96%9C%E9%87%8C%E9%83%A1%E6%96%9C%E9%87%8C%E7%94%BA%E3%81%A8%E7%9B%AE%E6%A2%A8%E9%83%A1%E7%BE%85%E8%87%BC%E7%94%BA%E3%81%AB%E3%81%BE%E3%81%9F%E3%81%8C%E3%82%8B"
-    }
+      "title": "環境省「知床世界自然遺産地域」（PDF）",
+      "url": "https://www.env.go.jp/press/files/jp/14763.pdf"
+    },
+    "references": [
+      {
+        "title": "環境省 知床データセンター「知床白書 生態系に関する課題」",
+        "url": "https://shiretokodata-center.env.go.jp/data/research/annual_report/h23/ch2_1.html"
+      }
+    ]
   },
   {
     "id": "geo-japan-noto-peninsula",
@@ -6375,13 +6565,25 @@ window.QUIZ_QUESTIONS = [
       "阿蘇カルスト"
     ],
     "answer": 2,
-    "explanation": "秋吉台は数億年前に海底でできたサンゴ礁の石灰岩が隆起し、雨水による溶食で生まれたカルスト台地です。毎年2月の山焼きの風景でも知られます。",
+    "explanation": "秋吉台は、昔のサンゴ礁に由来する石灰岩の台地です。石灰岩が雨水や地下水で溶け、すり鉢状のくぼみや地下の鍾乳洞ができました。長く続く山焼きも草原の維持に役立っています。",
     "hint": "山口県美祢市にあり、白い石灰岩の柱が草原に並ぶ風景と早春の山焼きで有名な台地です。",
     "art": "compass",
     "reference": {
-      "title": "Wikipedia「秋吉台」",
-      "url": "https://ja.wikipedia.org/wiki/%E7%A7%8B%E5%90%89%E5%8F%B0#%E6%A6%82%E8%A6%81:~:text=400%E3%82%92%E8%B6%85%E3%81%88%E3%82%8B%E9%8D%BE%E4%B9%B3%E6%B4%9E%E3%81%8C%E3%81%82%E3%82%8B%EF%BC%88%E8%BF%91%E5%B9%B4%E3%82%82%E6%96%B0%E3%81%97%E3%81%84%E6%B4%9E%E7%AA%9F%E3%81%8C%E7%99%BA%E8%A6%8B%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%EF%BC%89%E3%80%82"
-    }
+      "title": "Mine秋吉台ジオパーク「秋吉台の地質・地形」",
+      "url": "https://mine-geo.com/geosite/Intro/index.html"
+    },
+    "references": [
+      {
+        "title": "環境省「重要里地里山 秋吉台地域」",
+        "url": "https://www.env.go.jp/nature/satoyama/35_yamaguchi/no35-5.html"
+      }
+    ],
+    "videos": [
+      {
+        "title": "「大自然が息づく神秘の世界『秋芳洞・秋吉台』｜ヤマグチ旅シネマ」",
+        "url": "https://www.youtube.com/watch?v=EuZIevQr8cs"
+      }
+    ]
   },
   {
     "id": "geo-japan-tottori-dunes",
@@ -6394,18 +6596,24 @@ window.QUIZ_QUESTIONS = [
       "庄内砂丘"
     ],
     "answer": 1,
-    "explanation": "鳥取砂丘は千代川が運んだ土砂と日本海の波・風によって約10万年かけて形成されました。東西約16km・南北約2.4kmに及び、風紋の美しさで人気です。",
+    "explanation": "中国山地から千代川が日本海へ運んだ砂が、波や沿岸の流れで浜にたどり着き、風で内陸に運ばれて積もりました。浜坂砂丘では、風が砂の表面につくる風紋も見られます。",
     "hint": "「馬の背」と呼ばれる急斜面や風紋で知られ、山陰海岸ジオパークに含まれる有名な砂丘です。",
     "art": "compass",
     "reference": {
-      "title": "Wikipedia「鳥取砂丘」",
-      "url": "https://ja.wikipedia.org/wiki/%E9%B3%A5%E5%8F%96%E7%A0%82%E4%B8%98#%E6%A6%82%E8%A6%81:~:text=%E5%BA%83%E7%BE%A9%E3%81%AE%E9%B3%A5%E5%8F%96%E7%A0%82%E4%B8%98%E3%81%AF%E9%B3%A5%E5%8F%96%E5%B8%82%E7%A6%8F%E9%83%A8%E7%94%BA%E5%B2%A9%E6%88%B8%E3%81%8B%E3%82%89%E9%B3%A5%E5%8F%96%E5%B8%82%E7%99%BD%E5%85%8E%E3%81%AB%E3%81%8B%E3%81%91%E3%81%A6%E6%9D%B1%E8%A5%BF16km"
-    }
+      "title": "鳥取県砂丘事務所「鳥取砂丘ってどうやってできたの？」",
+      "url": "https://www.pref.tottori.lg.jp/153178.htm"
+    },
+    "references": [
+      {
+        "title": "鳥取県「鳥取砂丘の概要」",
+        "url": "https://www.pref.tottori.lg.jp/item/1071827.htm"
+      }
+    ]
   },
   {
     "id": "geo-japan-shimanto-river",
     "category": "地理",
-    "prompt": "本流に大規模なダムがなく、「日本最後の清流」とも\n呼ばれる四国最長の川は、次のうちどれ？",
+    "prompt": "「日本最後の清流」とも呼ばれ、全長196キロメートルで四国最長の川はどれ？",
     "choices": [
       "吉野川",
       "仁淀川",
@@ -6413,18 +6621,30 @@ window.QUIZ_QUESTIONS = [
       "四万十川"
     ],
     "answer": 3,
-    "explanation": "高知県西部を流れる四万十川は全長196kmで四国最長です。増水時に水没する構造の「沈下橋」が数多く残され、昔ながらの川の風景を伝えています。",
+    "explanation": "高知県西部を流れる四万十川は全長196キロメートルです。川には増水すると水に沈む「沈下橋」がいくつも残り、流域の文化的景観を形づくっています。",
     "hint": "高知県を流れ、欄干がなく増水時に水面下へ沈む「沈下橋」の風景で有名な川です。",
     "art": "compass",
     "reference": {
-      "title": "Wikipedia「四万十川」",
-      "url": "https://ja.wikipedia.org/wiki/%E5%9B%9B%E4%B8%87%E5%8D%81%E5%B7%9D#:~:text=%E6%9C%AC%E6%B5%81%E3%81%AB%E5%A4%A7%E8%A6%8F%E6%A8%A1%E3%81%AA%E3%83%80%E3%83%A0%E3%81%8C%E5%BB%BA%E8%A8%AD%E3%81%95%E3%82%8C%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84%E3%81%93%E3%81%A8%E3%81%8B%E3%82%89%E3%80%8C%E6%97%A5%E6%9C%AC%E6%9C%80%E5%BE%8C%E3%81%AE%E6%B8%85%E6%B5%81%E3%80%8D"
-    }
+      "title": "国土交通省「四万十川（高知県四万十市）」（PDF）",
+      "url": "https://www.mlit.go.jp/river/kankyo/main/kankyou/machizukuri/utsukushiimizube/pdf/88-392103-02.pdf"
+    },
+    "references": [
+      {
+        "title": "高知県「四万十川の沈下橋について」",
+        "url": "https://www.pref.kochi.lg.jp/doc/2017100600113/"
+      }
+    ],
+    "videos": [
+      {
+        "title": "四万十町「沈下する橋 沈下橋 四万十川」",
+        "url": "https://www.youtube.com/watch?v=RyNspLQvUGQ"
+      }
+    ]
   },
   {
     "id": "geo-japan-fossa-magna",
     "category": "地理",
-    "prompt": "糸魚川静岡構造線を西縁とし、本州の中央部を南北に\n横断する巨大な地溝帯は、次のうちどれ？",
+    "prompt": "糸魚川－静岡構造線を西端とし、本州中央部に広がる大きな地質の溝はどれ？",
     "choices": [
       "フォッサマグナ",
       "中央構造線",
@@ -6432,13 +6652,19 @@ window.QUIZ_QUESTIONS = [
       "日本海溝"
     ],
     "answer": 0,
-    "explanation": "フォッサマグナはラテン語で「大きな溝」を意味し、明治時代にドイツ人地質学者ナウマンが命名しました。日本列島が東西に分断された痕跡と考えられています。",
+    "explanation": "フォッサマグナはラテン語で「大きな溝」を意味し、ドイツ出身の地質学者ナウマンが名付けました。古い岩盤の大きな溝を比較的新しい地層が埋め、その西端に糸魚川－静岡構造線があります。",
     "hint": "ラテン語で「大きな溝」を意味し、ナウマンゾウの名にも残るドイツ人地質学者が命名しました。",
     "art": "compass",
     "reference": {
-      "title": "Wikipedia「フォッサマグナ」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A9%E3%83%83%E3%82%B5%E3%83%9E%E3%82%B0%E3%83%8A#%E5%A2%83%E7%95%8C%E7%B7%9A:~:text=%E5%B7%A8%E5%A4%A7%E3%81%AA%E5%9C%B0%E6%BA%9D%E5%B8%AF%E3%81%AE%E5%AD%98%E5%9C%A8%E3%82%92%E6%80%9D%E3%81%84%E3%81%A4%E3%81%8D"
-    }
+      "title": "フォッサマグナミュージアム「フォッサマグナパーク」",
+      "url": "https://fmm.geo-itoigawa.com/collection/fmmpark/"
+    },
+    "references": [
+      {
+        "title": "国土交通省 松本砂防事務所「フォッサマグナミュージアム」",
+        "url": "https://www.hrr.mlit.go.jp/matumoto/contents/sub/alps/05/1/005.html"
+      }
+    ]
   },
   {
     "id": "geo-japan-kuroshio-current",
@@ -6721,8 +6947,8 @@ window.QUIZ_QUESTIONS = [
     "hint": "英語で「死体花」とも呼ばれ、名前に「燭台」と日本の食材名が入っています。",
     "art": "leaf",
     "reference": {
-      "title": "Wikipedia「ショクダイオオコンニャク」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%A7%E3%82%AF%E3%83%80%E3%82%A4%E3%82%AA%E3%82%AA%E3%82%B3%E3%83%B3%E3%83%8B%E3%83%A3%E3%82%AF#:~:text=%E4%B8%96%E7%95%8C%E6%9C%80%E5%A4%A7%E7%B4%9A%E3%81%AE%E9%9D%9E%E5%88%86%E6%9E%9D%E8%8A%B1%E5%BA%8F%E3%82%92%E5%BD%A2%E6%88%90%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8%E3%81%A7%E7%9F%A5%E3%82%89%E3%82%8C%E3%82%8B%E3%80%82"
+      "title": "国立科学博物館「世界一大きい『花』、ショクダイオオコンニャクが開花」",
+      "url": "https://www.kahaku.go.jp/pickup-science/nid00000965.html"
     }
   },
   {
@@ -8408,18 +8634,24 @@ window.QUIZ_QUESTIONS = [
       "ユーフォニアム"
     ],
     "answer": 2,
-    "explanation": "サクソフォーンは主に真鍮（しんちゅう）などの金属で作られていますが、吹き口に木製のシングルリードを用いて発音するため、楽器学上は木管楽器に分類されます。",
+    "explanation": "サクソフォーンの管体は主に真ちゅうで作られています。吹き口の1枚のリードを振動させて発音するため、木管楽器に分類されます。",
     "hint": "ベルギーのアドルフ・サックスが1840年代に考案し、ジャズや吹奏楽で大活躍する楽器です。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「サクソフォーン」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%82%AF%E3%82%BD%E3%83%95%E3%82%A9%E3%83%BC%E3%83%B3#%E6%A6%82%E8%A6%81:~:text=%E6%9C%A8%E7%AE%A1%E6%A5%BD%E5%99%A8%E3%81%AB%E5%88%86%E9%A1%9E%E3%81%95%E3%82%8C%E3%82%8B%E3%80%82"
-    }
+      "title": "ヤマハ 楽器解体全書「サクソフォン誕生ストーリー」",
+      "url": "https://www.yamaha.com/ja/musical_instrument_guide/saxophone/structure/"
+    },
+    "references": [
+      {
+        "title": "ヤマハ 楽器解体全書「リードって、どんなパーツ？」",
+        "url": "https://www.yamaha.com/ja/musical_instrument_guide/saxophone/mechanism/mechanism002.html"
+      }
+    ]
   },
   {
     "id": "mus-bassoon-fagotto",
     "category": "音楽",
-    "prompt": "イタリア語で「薪の束」を意味する名を持ち、\n木管楽器の低音域を担うダブルリード楽器は？",
+    "prompt": "「薪の束」を意味する語に名前の由来があるとされ、木管楽器の低音域を担うダブルリード楽器は？",
     "choices": [
       "オーボエ",
       "ファゴット",
@@ -8427,13 +8659,25 @@ window.QUIZ_QUESTIONS = [
       "イングリッシュホルン"
     ],
     "answer": 1,
-    "explanation": "ファゴット（英語名バスーン）は長い管体をU字型に折り畳んだ姿が薪の束に似ていることから命名されました。豊かな低音と温かみのある音色でオーケストラを支えます。",
-    "hint": "英語圏では「バスーン」とも呼ばれ、約2.5メートルの長い管を二つ折りにして演奏します。",
+    "explanation": "ファゴットは長い管をU字形に折り返した低音の木管楽器です。名前は、束ねた木を指すフランス語か、同じような意味のイタリア語に由来するといわれています。",
+    "hint": "英語ではバスーンとも呼ばれ、長い管がU字形に折り返されています。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「ファゴット」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A1%E3%82%B4%E3%83%83%E3%83%88#%E5%BE%8C%E6%9C%9F%E3%83%BB%E7%8F%BE%E4%BB%A3%E3%82%A2%E3%83%B3%E3%82%B5%E3%83%B3%E3%83%96%E3%83%AB:~:text=%E3%82%88%E3%82%8A%E5%B0%8F%E5%9E%8B%E3%81%AE%E6%9C%A8%E7%AE%A1%E6%A5%BD%E5%99%A8%E3%81%A8%E5%90%8C%E3%81%98%E4%BF%8A%E6%95%8F%E3%81%95%E3%81%A7"
-    }
+      "title": "ヤマハ 楽器解体全書「ファゴット（バスーン）誕生ストーリー」",
+      "url": "https://www.yamaha.com/ja/musical_instrument_guide/bassoon/structure/"
+    },
+    "references": [
+      {
+        "title": "ヤマハ 楽器解体全書「ファゴットってどんな楽器？」",
+        "url": "https://www.yamaha.com/ja/musical_instrument_guide/bassoon/mechanism/"
+      }
+    ],
+    "videos": [
+      {
+        "title": "ソニー音楽財団「楽器分解ショー（ファゴット編）」",
+        "url": "https://www.youtube.com/watch?v=Y_HC9DnE09g"
+      }
+    ]
   },
   {
     "id": "mus-trombone-slide",
@@ -8450,9 +8694,15 @@ window.QUIZ_QUESTIONS = [
     "hint": "オーケストラやジャズビッグバンドで中低音を支え、グリッサンド奏法も得意な楽器です。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「トロンボーン」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%AD%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%B3#%E3%83%90%E3%83%AB%E3%83%96%E3%83%88%E3%83%AD%E3%83%B3%E3%83%9C%E3%83%BC%E3%83%B3:~:text=19%E4%B8%96%E7%B4%80%E5%89%8D%E5%8D%8A%E3%81%AE%E9%87%91%E7%AE%A1%E6%A5%BD%E5%99%A8%E3%81%AE%E3%83%90%E3%83%AB%E3%83%96%E6%A9%9F%E6%A7%8B%E3%81%AE%E7%99%BA%E6%98%8E%E3%81%AB%E5%90%88%E3%82%8F%E3%81%9B%E3%81%A6%E8%AA%95%E7%94%9F%E3%81%97%E3%81%9F%E3%81%9F%E3%82%81"
-    }
+      "title": "ヤマハ 楽器解体全書「伸びたり縮んだりする楽器」",
+      "url": "https://www.yamaha.com/ja/musical_instrument_guide/trombone/mechanism/mechanism002.html"
+    },
+    "references": [
+      {
+        "title": "ヤマハ 楽器解体全書「トロンボーン誕生ストーリー」",
+        "url": "https://www.yamaha.com/ja/musical_instrument_guide/trombone/structure/"
+      }
+    ]
   },
   {
     "id": "mus-oboe-tuning",
@@ -8465,13 +8715,19 @@ window.QUIZ_QUESTIONS = [
       "ホルン"
     ],
     "answer": 0,
-    "explanation": "オーボエは音程が温度や湿度の影響を受けにくく、輪郭のはっきりしたよく通る音色を持つため、オーケストラ全体のチューニング基準音（A音）を出す役割を担います。",
+    "explanation": "オーボエ奏者が楽団で決めた高さのラ（A）を吹き、ほかの奏者がそれを聴いて音を合わせます。オーボエのよく通る音色は、全体で基準音を聴き取るのに向いています。",
     "hint": "2枚のリードを合わせたダブルリードを使い、チャルメラにも似た哀愁ある音色を持つ木管楽器です。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「オーボエ」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%BC%E3%83%9C%E3%82%A8#%E6%A7%8B%E9%80%A0:~:text=%E3%83%AA%E3%83%BC%E3%83%89%E3%81%AE%E8%A8%AD%E8%A8%88%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E5%85%A8%E9%9F%B3%E5%9F%9F%E3%81%A7%E3%81%AE%E9%9F%B3%E7%A8%8B%E3%83%90%E3%83%A9%E3%83%B3%E3%82%B9"
-    }
+      "title": "東京藝術大学「第二十三回 吉井瑞穂 音楽学部器楽科（オーボエ）准教授」",
+      "url": "https://www.geidai.ac.jp/container/column/closeup_023"
+    },
+    "references": [
+      {
+        "title": "国際オーボエコンクール「第9章 オーボエ素朴な疑問集2」",
+        "url": "https://oboec.jp/column_j/column09/"
+      }
+    ]
   },
   {
     "id": "mus-clarinet-single-reed",
@@ -8484,13 +8740,19 @@ window.QUIZ_QUESTIONS = [
       "イングリッシュホルン"
     ],
     "answer": 2,
-    "explanation": "クラリネットはマウスピースに1枚のリードを固定して振動させるシングルリード楽器です。オーボエ、ファゴット、イングリッシュホルンはいずれも2枚重ねのダブルリードを用います。",
-    "hint": "黒檀などの黒い管体を持ち、モーツァルトも愛した広い音域の定番木管楽器です。",
+    "explanation": "クラリネットはマウスピースに固定した1枚のリードを息で振動させて音を出します。オーボエやファゴットは2枚のリードを使います。",
+    "hint": "黒い管体のものが多く、音域によって音色が変わります。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「クラリネット」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%A9%E3%83%AA%E3%83%8D%E3%83%83%E3%83%88#:~:text=1%E6%9E%9A%E3%81%AE%E7%B0%A7%EF%BC%88%E3%83%AA%E3%83%BC%E3%83%89%EF%BC%89%E3%82%92%E6%8C%AF%E5%8B%95%E6%BA%90%E3%81%A8%E3%81%97%E3%81%A6%E9%9F%B3%E3%82%92%E5%87%BA%E3%81%99%E5%8D%98%E7%B0%A7%EF%BC%88%E3%82%B7%E3%83%B3%E3%82%B0%E3%83%AB%E3%83%BB%E3%83%AA%E3%83%BC%E3%83%89%EF%BC%89%E3%81%AE%E6%9C%A8%E7%AE%A1%E6%A5%BD%E5%99%A8%E3%81%A7%E3%81%82%E3%82%8B"
-    }
+      "title": "ヤマハ「音源応用ガイド」シングルリード、ダブルリードの楽器",
+      "url": "https://jp.yamaha.com/files/download/other_assets/4/321734/read_va.pdf"
+    },
+    "references": [
+      {
+        "title": "ヤマハ 楽器解体全書「クラリネットとサクソフォンを比べてみる」",
+        "url": "https://www.yamaha.com/ja/musical_instrument_guide/clarinet/mechanism/mechanism007.html"
+      }
+    ]
   },
   {
     "id": "mus-double-bass-lowest",
@@ -8503,12 +8765,12 @@ window.QUIZ_QUESTIONS = [
       "ヴァイオリン"
     ],
     "answer": 1,
-    "explanation": "コントラバスは全長約1.8〜2メートルに達する最大の擦弦楽器で、オーケストラの低音基盤を支えます。ジャズでは指で弦をはじくピッツィカート奏法で「ウッドベース」とも呼ばれます。",
+    "explanation": "コントラバスは、オーケストラの弦楽器群で最も低い音域を受け持ち、全体の響きを下から支えます。",
     "hint": "奏者が立って、あるいは高い椅子に腰掛けて演奏するほどの大きさを持つ楽器です。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「コントラバス」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%B3%E3%83%88%E3%83%A9%E3%83%90%E3%82%B9#%E6%A5%BD%E5%99%A8:~:text=%E4%B8%AD%E5%A4%AE%E3%81%AE%E3%81%8F%E3%81%B3%E3%82%8C%E3%81%AF%E5%8F%A4%E3%81%84%E6%93%A6%E5%BC%A6%E6%A5%BD%E5%99%A8%E3%81%AB%E3%81%8A%E3%81%84%E3%81%A6%E5%BC%93%E3%82%92%E4%BD%BF%E3%81%86%E3%81%AE%E3%81%AB%E9%82%AA%E9%AD%94%E3%81%AB%E3%81%AA%E3%82%89%E3%81%AA%E3%81%84%E3%82%88%E3%81%86%E3%81%AA%E5%BD%A2%E7%8A%B6%E3%81%AB%E3%81%97%E3%81%9F%E5%90%8D%E6%AE%8B%E3%81%A7"
+      "title": "ヤマハ 楽器解体全書「バイオリンの仲間（コントラバス）」",
+      "url": "https://www.yamaha.com/ja/musical_instrument_guide/violin/structure/structure006.html"
     }
   },
   {
@@ -8526,9 +8788,15 @@ window.QUIZ_QUESTIONS = [
     "hint": "「ド・レ・ミ・ファ・ソ・ラ・シ」の音階の数とぴったり同じ本数が並んでいます。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「ハープ」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%BC%E3%83%97#%E3%83%80%E3%83%96%E3%83%AB%E3%83%BB%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%BB%E3%83%9A%E3%83%80%E3%83%AB%E3%83%BB%E3%83%8F%E3%83%BC%E3%83%97:~:text=7%E6%9C%AC%E3%81%AE%E3%83%9A%E3%83%80%E3%83%AB%E3%81%AB%E3%81%AF%E3%80%81%E3%81%9D%E3%82%8C%E3%81%9E%E3%82%8C3%E6%AE%B5%E9%9A%8E%E3%81%AE%E4%BD%8D%E7%BD%AE%E3%81%8C%E5%AD%98%E5%9C%A8%E3%81%97"
-    }
+      "title": "青山ハープ「ペダルハープについて」",
+      "url": "https://www.aoyama-harp.co.jp/faq/pg255.html"
+    },
+    "references": [
+      {
+        "title": "サントミューゼ「津野田圭～アナリーゼワークショップ vol.25」",
+        "url": "https://www.santomyuze.com/experience_activity/report_tsunoda_analyse_vol25/"
+      }
+    ]
   },
   {
     "id": "mus-pipe-organ-mechanism",
@@ -8541,12 +8809,12 @@ window.QUIZ_QUESTIONS = [
       "電気回路で波形を作って鳴らす"
     ],
     "answer": 0,
-    "explanation": "パイプオルガンは送風機でためた圧縮空気を、鍵盤やペダルで選んだ多数のパイプへ送り込んで発音する気鳴楽器です。音色の多彩さと壮大な響きから「楽器の王様」とも呼ばれます。",
+    "explanation": "パイプオルガンでは、手鍵盤や足鍵盤を操作すると、送風装置から選ばれたパイプへ風が送られます。流れ込んだ空気でパイプが鳴ります。",
     "hint": "楽器学上は鍵盤楽器であると同時に、笛の仲間である「気鳴楽器」に分類されます。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「オルガン」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%AB%E3%82%AC%E3%83%B3#:~:text=%E5%8A%A0%E5%9C%A7%E3%81%97%E3%81%9F%E7%A9%BA%E6%B0%97%E3%82%92%E9%8D%B5%E7%9B%A4%E3%81%A7%E9%81%B8%E6%8A%9E%E3%81%97%E3%81%9F%E3%83%91%E3%82%A4%E3%83%97%E3%81%AB%E9%80%81%E3%82%8B%E3%81%93%E3%81%A8%E3%81%A7%E7%99%BA%E9%9F%B3%E3%81%99%E3%82%8B%E9%8D%B5%E7%9B%A4%E6%A5%BD%E5%99%A8%E3%81%A7%E3%81%82%E3%82%8A"
+      "title": "ヤマハ 楽器解体全書「パイプに風を通して音を出す楽器」",
+      "url": "https://www.yamaha.com/ja/musical_instrument_guide/pipeorgan/mechanism/"
     }
   },
   {
@@ -8564,9 +8832,15 @@ window.QUIZ_QUESTIONS = [
     "hint": "ギターやハープのように、弦を引っ掛けて弾（はじ）く発音原理を持っています。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「チェンバロ」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%82%A7%E3%83%B3%E3%83%90%E3%83%AD#:~:text=%E5%BC%A6%E3%82%92%E3%83%97%E3%83%AC%E3%82%AF%E3%83%88%E3%83%A9%E3%83%A0%E3%81%A7%E5%BC%BE%E3%81%84%E3%81%A6%E7%99%BA%E9%9F%B3%E3%81%99%E3%82%8B%E9%8D%B5%E7%9B%A4%E6%A5%BD%E5%99%A8%E3%81%A7%E3%81%82%E3%82%8B%E3%80%82"
-    }
+      "title": "ヤマハ 楽器解体全書「ピアノ誕生ストーリー」",
+      "url": "https://www.yamaha.com/ja/musical_instrument_guide/piano/structure/"
+    },
+    "references": [
+      {
+        "title": "静岡音楽館AOI「チェンバロ」",
+        "url": "https://www.aoi.shizuoka-city.or.jp/information/cembalo.html"
+      }
+    ]
   },
   {
     "id": "mus-accordion-bellows",
@@ -8579,13 +8853,19 @@ window.QUIZ_QUESTIONS = [
       "クラビコード"
     ],
     "answer": 1,
-    "explanation": "アコーディオンは19世紀初頭にヨーロッパで考案された携帯用のリード楽器です。左手で蛇腹を開閉しながら伴奏ボタンを押し、右手で鍵盤やボタンを弾いて旋律を奏でます。",
+    "explanation": "蛇腹を押し引きして空気を送り、金属のリードを振動させます。一般的な型では、左手で蛇腹や伴奏ボタンを操作し、右手で鍵盤やボタンを弾いて旋律を奏でます。",
     "hint": "フランスのシャンソンやヨーロッパの民族音楽で親しまれ、肩に掛けて抱えて弾きます。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「アコーディオン」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%82%AA%E3%83%B3#:~:text=%E8%9B%87%E8%85%B9%E3%81%AE%E3%81%B5%E3%81%84%E3%81%94%E3%81%A8%E9%8D%B5%E7%9B%A4%E3%81%AE%E6%93%8D%E4%BD%9C%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E6%BC%94%E5%A5%8F%E3%81%99%E3%82%8B%E5%8F%AF%E6%90%AC%E5%BC%8F%E3%81%AE%E3%83%95%E3%83%AA%E3%83%BC%E3%83%AA%E3%83%BC%E3%83%89%E3%81%AB%E3%82%88%E3%82%8B%E6%B0%97%E9%B3%B4%E6%A5%BD%E5%99%A8%E3%81%A7%E3%81%82%E3%82%8B%E3%80%82"
-    }
+      "title": "トンボ楽器製作所「アコーディオンQ&A」",
+      "url": "https://note.com/tombo_tfc/n/nd01ad11af071"
+    },
+    "references": [
+      {
+        "title": "鈴木楽器製作所「アコーディオン取扱説明書」",
+        "url": "https://www.suzuki-music.co.jp/app/uploads/accordion_manual.pdf"
+      }
+    ]
   },
   {
     "id": "mus-horn-left-hand",
@@ -8598,13 +8878,19 @@ window.QUIZ_QUESTIONS = [
       "足ペダル"
     ],
     "answer": 0,
-    "explanation": "ホルンは左手でロータリーバルブを操作し、右手は朝顔型のベルの中に差し入れて支えながら音色や音程を微調整します。もともと馬上で演奏された狩猟ホルンの名残とされます。",
+    "explanation": "ホルンは通常、左手でバルブのレバーを操作します。右手はベルの中に入れ、楽器を支えたり音色や音程を調整したりします。",
     "hint": "もう一方の手は、楽器のベル（音の出口）の中に入れて音色を調整します。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「ホルン」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%83%9B%E3%83%AB%E3%83%B3#%E5%90%8D%E7%A7%B0:~:text=%E3%83%9B%E3%83%AB%E3%83%B3%E3%81%A8%E5%90%8D%E3%81%AE%E3%81%A4%E3%81%8F%E9%87%91%E7%AE%A1%E6%A5%BD%E5%99%A8%E3%81%AB%E3%81%AF"
-    }
+      "title": "ヤマハ 楽器解体全書「ホルン最大のナゾ、ベルの中の右手」",
+      "url": "https://www.yamaha.com/ja/musical_instrument_guide/horn/play/play002.html"
+    },
+    "references": [
+      {
+        "title": "J.Michael「フレンチホルンの取扱説明書」",
+        "url": "https://maccorp.co.jp/jm/catalog/horn.pdf"
+      }
+    ]
   },
   {
     "id": "mus-celesta-tchaikovsky",
@@ -8617,12 +8903,12 @@ window.QUIZ_QUESTIONS = [
       "チェレスタ"
     ],
     "answer": 3,
-    "explanation": "チェレスタはアップライトピアノに似た外観を持ち、鍵盤を押すとフェルトのハンマーが内部の金属板を叩いて澄んだ音を響かせます。フランス語で「天上の」という意味が由来です。",
+    "explanation": "チェレスタはアップライトピアノに似た形の楽器です。鍵盤を押すとハンマーが内部の金属の音板をたたき、澄んだ音が響きます。",
     "hint": "フランス語で「天上の音」を意味する名を持ち、鍵盤を押して内部の金属板を鳴らします。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「チェレスタ」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%82%A7%E3%83%AC%E3%82%B9%E3%82%BF#%E7%AE%A1%E5%BC%A6%E6%A5%BD%E6%9B%B2:~:text=%E3%83%81%E3%83%A3%E3%82%A4%E3%82%B3%E3%83%95%E3%82%B9%E3%82%AD%E3%83%BC%EF%BC%9A%E3%83%90%E3%83%AC%E3%82%A8%E6%9B%B2%E3%80%8E%E3%81%8F%E3%82%8B%E3%81%BF%E5%89%B2%E3%82%8A%E4%BA%BA%E5%BD%A2%E3%80%8F%20%E7%AC%AC2%E5%B9%95%E3%81%AE%E6%9C%80%E5%88%9D%E3%81%AE%E6%9B%B2%E3%81%8B%E3%82%89%E9%9F%B3%E6%A5%BD%E3%81%AB%E5%BD%A9%E3%82%8A%E3%82%92%E6%B7%BB%E3%81%88"
+      "title": "ローム ミュージック ファンデーション「チェレスタ」",
+      "url": "https://www.rmf.or.jp/jp/activity/classic_science/pdf/vol16.pdf"
     }
   },
   {
@@ -8636,13 +8922,25 @@ window.QUIZ_QUESTIONS = [
       "カリンバ"
     ],
     "answer": 1,
-    "explanation": "マリンバはアフリカ起源の楽器が中南米を経て発展した大型の木琴で、ローズウッドなどの木製音板の下に金属製の共鳴管が並びます。柔らかく深みのある響きが魅力です。",
+    "explanation": "木製の音板1枚ごとに金属製の共鳴管があり、低音になるほど共鳴管が長くなります。シロフォンと比べて柔らかく、まろやかな音が特徴です。",
     "hint": "マレットを左右2本ずつ計4本持って和音を奏でることも多い、大型の木製打楽器です。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「マリンバ」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%90#:~:text=%E3%83%9E%E3%83%AA%E3%83%B3%E3%83%90%20(Marimba)%20%E3%81%AF%E3%80%81%E6%9C%A8%E8%A3%BD%E3%81%AE%E9%9F%B3%E6%9D%BF%E3%82%92%E3%82%82%E3%81%A4%E9%8D%B5%E7%9B%A4%E6%89%93%E6%A5%BD%E5%99%A8%E3%81%A7%E3%80%81%E6%9C%A8%E7%90%B4%E3%81%AE%E4%B8%80%E7%A8%AE%E3%80%82"
-    }
+      "title": "ヤマハ 楽器解体全書「共鳴パイプの内と外の事情」",
+      "url": "https://www.yamaha.com/ja/musical_instrument_guide/marimba/mechanism/mechanism002.html"
+    },
+    "references": [
+      {
+        "title": "ヤマハ 楽器解体全書「マリンバとシロフォンはどう違う？」",
+        "url": "https://www.yamaha.com/ja/musical_instrument_guide/marimba/structure/structure003.html"
+      }
+    ],
+    "videos": [
+      {
+        "title": "ヤマハ「マリンバの演奏例」",
+        "url": "https://www.youtube.com/watch?v=z-l4n9sP51M"
+      }
+    ]
   },
   {
     "id": "mus-piccolo-highest",
@@ -8655,13 +8953,19 @@ window.QUIZ_QUESTIONS = [
       "エスクラリネット"
     ],
     "answer": 2,
-    "explanation": "ピッコロはイタリア語で「小さい」を意味し、フルートの約半分の長さを持つ小型の横笛です。記譜より1オクターブ高い鋭く澄んだ音を発し、大音量の中でもよく響きます。",
+    "explanation": "ピッコロはイタリア語で「小さい」を意味します。長さはフルートのおよそ半分で、同じ運指でフルートの1オクターブ上の音が鳴ります。",
     "hint": "イタリア語で「小さい」という意味の言葉がそのまま楽器名になっています。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「ピッコロ」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%83%83%E3%82%B3%E3%83%AD#%E6%A6%82%E8%A6%81:~:text=%E6%9C%80%E9%AB%98%E9%9F%B3%E3%82%92%E5%87%BA%E3%81%99%E6%A5%BD%E5%99%A8%E3%81%A8%E3%81%84%E3%81%86%E3%81%93%E3%81%A8%E3%81%8B%E3%82%89,%E3%81%AB%E8%A8%98%E8%AD%9C%E3%81%95%E3%82%8C%E3%82%8B%E5%A0%B4%E5%90%88%E3%81%A8"
-    }
+      "title": "ヤマハ 楽器解体全書「フルートの仲間」",
+      "url": "https://www.yamaha.com/ja/musical_instrument_guide/flute/structure/structure002.html"
+    },
+    "references": [
+      {
+        "title": "東京音楽学院「ピッコロコース」",
+        "url": "https://www.tokyo-musicac.co.jp/instrument/piccolo.html"
+      }
+    ]
   },
   {
     "id": "mus-tuba-lowest-brass",
@@ -8674,13 +8978,19 @@ window.QUIZ_QUESTIONS = [
       "ユーフォニアム"
     ],
     "answer": 0,
-    "explanation": "チューバは1835年にドイツで特許が取得された大型の金管楽器です。太く長い円錐管によって豊かな超低音を生み出し、オーケストラや吹奏楽全体の響きを土台から支えます。",
+    "explanation": "チューバは、オーケストラをはじめとする合奏で、金管楽器の低音域を担います。その原型となるバスチューバの特許は、1835年にドイツで出願されました。",
     "hint": "吹奏楽やオーケストラで膝の上やスタンドに抱え、上向きの大きなベルから重低音を響かせます。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「チューバ」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A5%E3%83%BC%E3%83%90#:~:text=%E3%83%96%E3%83%A9%E3%82%B9%E3%83%90%E3%83%B3%E3%83%89%E7%AD%89%E3%81%A7%E7%94%A8%E3%81%84%E3%82%89%E3%82%8C%E3%82%8B%E9%87%91%E7%AE%A1%E6%A5%BD%E5%99%A8%E3%81%AE%E4%B8%80%E7%A8%AE%E3%81%A7%E3%81%82%E3%82%8B%E3%80%82"
-    }
+      "title": "ヤマハ 楽器解体全書「チューバ誕生ストーリー」",
+      "url": "https://www.yamaha.com/ja/musical_instrument_guide/tuba/structure/"
+    },
+    "references": [
+      {
+        "title": "ヤマハ 楽器解体全書「チューバ」",
+        "url": "https://www.yamaha.com/ja/musical_instrument_guide/tuba/"
+      }
+    ]
   },
   {
     "id": "mus-snare-drum-wires",
@@ -8693,12 +9003,12 @@ window.QUIZ_QUESTIONS = [
       "響き線"
     ],
     "answer": 3,
-    "explanation": "スネアドラムの裏面の皮（スネアサイド）には「響き線（スナッピー）」と呼ばれる金属線が張られています。打面を叩くと裏面の皮と響き線が共鳴し、独特の歯切れよい音が出ます。",
-    "hint": "英語では「スネアワイヤー」や「スナッピー」とも呼ばれ、レバーでオン・オフを切り替えられます。",
+    "explanation": "打面をたたくと振動が裏側の膜に伝わり、その膜に接した響き線が振動して、独特の歯切れのよい音が出ます。",
+    "hint": "スネアやスナッピーとも呼ばれます。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「スネアドラム」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%8D%E3%82%A2%E3%83%89%E3%83%A9%E3%83%A0#%E6%A6%82%E8%A6%81:~:text=snare%20wire%E3%81%A8%E5%91%BC,%E5%BC%B5%E3%82%89%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E7%94%B1%E6%9D%A5%E3%81%A7"
+      "title": "ヤマハ 楽器解体全書「ドラムの構造」",
+      "url": "https://www.yamaha.com/ja/musical_instrument_guide/drums/mechanism/mechanism002.html"
     }
   },
   {
@@ -8769,13 +9079,19 @@ window.QUIZ_QUESTIONS = [
       "3本"
     ],
     "answer": 3,
-    "explanation": "標準的なトランペットには3本のピストンバルブがあり、押す組み合わせによって迂回管の長さを変え、唇の振動と合わせて半音階すべての音を演奏することができます。",
+    "explanation": "一般的なピストン式トランペットにはピストンが3本あります。押すピストンの組み合わせで空気が通る管の長さが変わり、音の高さを変えられます。",
     "hint": "右手の人差し指・中指・薬指を使って押さえる数と同じです。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「トランペット」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%A9%E3%83%B3%E3%83%9A%E3%83%83%E3%83%88#%E8%BF%91%E4%BB%A3:~:text=%E3%83%9A%E3%83%AA%E3%83%8D%E3%81%8C%E7%8F%BE%E5%9C%A8%E3%81%AE%E3%82%82%E3%81%AE%E3%81%A8%E3%81%BB%E3%81%A8%E3%82%93%E3%81%A9%E5%90%8C%E3%81%983%E6%9C%AC%E3%83%94%E3%82%B9%E3%83%88%E3%83%B3%E3%81%AE%E3%83%88%E3%83%A9%E3%83%B3%E3%83%9A%E3%83%83%E3%83%88%E3%82%92%E7%99%BA%E6%98%8E%E3%81%97"
-    }
+      "title": "ヤマハ 楽器解体全書「ピストン式とロータリー式のしくみの違い」",
+      "url": "https://www.yamaha.com/ja/musical_instrument_guide/trumpet/mechanism/mechanism004.html"
+    },
+    "references": [
+      {
+        "title": "ヤマハ 楽器解体全書「トランペットの運指表」",
+        "url": "https://www.yamaha.com/ja/musical_instrument_guide/common/images/trumpet/fingering.pdf"
+      }
+    ]
   },
   {
     "id": "mus-koto-strings",
@@ -8788,12 +9104,12 @@ window.QUIZ_QUESTIONS = [
       "21本"
     ],
     "answer": 1,
-    "explanation": "日本の伝統的な箏は13本の弦を張るのが基本で、「十三絃」とも呼ばれます。現代音楽では低音域を広げた十七絃箏なども使われますが、標準は13本です。",
+    "explanation": "伝統的な箏は13本の弦を張るのが基本です。それぞれの弦を支える箏柱（ことじ）の位置を動かすと、音の高さを変えられます。",
     "hint": "12より1本多く、現代の低音用として作られた「十七絃」より4本少ない数です。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「箏」",
-      "url": "https://ja.wikipedia.org/wiki/%E7%AE%8F#%E5%A5%88%E8%89%AF%E3%83%BB%E5%B9%B3%E5%AE%89%E6%99%82%E4%BB%A3:~:text=%E7%8F%BE%E5%9C%A8%E6%97%A5%E6%9C%AC%E3%81%A7%E5%BA%83%E3%81%8F%E7%9F%A5%E3%82%89%E3%82%8C%E3%81%A6%E3%81%84%E3%82%8B%E5%BD%A2%E3%81%AE%E7%AE%8F%E3%81%AF"
+      "title": "日本芸術文化振興会「伝統音楽にふれる」",
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc29/tanoshimu/fureru/index.html"
     }
   },
   {
@@ -8807,13 +9123,19 @@ window.QUIZ_QUESTIONS = [
       "能管"
     ],
     "answer": 2,
-    "explanation": "篠笛（しのぶえ）は細い篠竹（女竹）に歌口と指孔を開けた素朴な構造の横笛です。江戸時代以降、各地の祭礼や神楽、民謡、歌舞伎の伴奏などで広く親しまれています。",
+    "explanation": "篠笛（しのぶえ）は、細い竹に息を吹き込む歌口と指でふさぐ穴を開けた横笛です。祭囃子や民謡、歌舞伎の伴奏などで使われます。",
     "hint": "材料となる細い竹の名称がそのまま楽器名になっており、祭りのお囃子に欠かせません。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「篠笛」",
-      "url": "https://ja.wikipedia.org/wiki/%E7%AF%A0%E7%AC%9B#:~:text=%E7%AF%A0%E7%AB%B9%EF%BC%88%E9%9B%8C%E7%AB%B9%EF%BC%89%E3%81%AB%E6%AD%8C%E5%8F%A3%E3%81%A8%E6%8C%87%E5%AD%94%EF%BC%88%E6%89%8B%E5%AD%94%EF%BC%89%E3%82%92%E9%96%8B%E3%81%91"
-    }
+      "title": "日本芸術文化振興会「管楽器」篠笛",
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc29/shiru/koegakki/gakki/kangakki/index.html"
+    },
+    "references": [
+      {
+        "title": "政府広報オンライン「和楽器ユニットが切り拓く音の未来」",
+        "url": "https://www.gov-online.go.jp/hlj/ja/september_2025/september_2025-06.html"
+      }
+    ]
   },
   {
     "id": "mus-shamisen-sawari",
@@ -8826,13 +9148,19 @@ window.QUIZ_QUESTIONS = [
       "かすり"
     ],
     "answer": 0,
-    "explanation": "三味線では最も太い「一の糸」が棹の上部の溝にわずかに触れる構造になっており、これを「さわり」と呼びます。この微細なノイズ成分が三味線特有の豊かな倍音を生みます。",
+    "explanation": "一番太い「一の糸」を棹にわずかに触れさせ、「ビーン」と余韻が続くようにする仕掛けが「さわり」です。二の糸や三の糸を弾いたときにも、一の糸が共鳴して響きが加わります。",
     "hint": "「曲の一番の聴きどころ」を指す日常語にも転用されている日本語です。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「三味線」",
-      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%91%B3%E7%B7%9A#%E6%A6%82%E8%AA%AC:~:text=%E3%80%8C%E3%81%95%E3%82%8F%E3%82%8A%E3%80%8D%E3%81%AE%E6%A9%9F%E6%A7%8B%E3%82%92%E6%8C%81%E3%81%A4%E6%A5%BD%E5%99%A8%E3%81%AF%E7%90%B5%E7%90%B6%E3%81%AA%E3%81%A9%E4%BB%96%E3%81%AB%E3%82%82%E3%81%82%E3%82%8B%E3%81%8C"
-    }
+      "title": "日本芸術文化振興会「文楽への誘い 三味線弾き」",
+      "url": "https://www2.ntj.jac.go.jp/unesco/bunraku/jp/performer/performer2.html"
+    },
+    "videos": [
+      {
+        "title": "五世常磐津文字兵衛「さわりと調絃」",
+        "url": "https://www.youtube.com/watch?v=_TIN6esOKHw"
+      }
+    ]
   },
   {
     "id": "mus-shamisen-sanshin",
@@ -8845,13 +9173,25 @@ window.QUIZ_QUESTIONS = [
       "三線"
     ],
     "answer": 3,
-    "explanation": "沖縄の伝統楽器「三線（さんしん）」は中国の三弦が琉球王国に伝わって成立し、16世紀頃に堺へ渡って三味線へと発展しました。胴にニシキヘビの皮を張るのが特徴です。",
+    "explanation": "三線（さんしん）は琉球で発展した3弦の楽器です。胴に蛇皮を張るのが伝統的な作り方で、本土の三味線のルーツとされています。",
     "hint": "沖縄民謡やエイサーの伴奏に欠かせない、「三本の糸」を意味する名の楽器です。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「三線」",
-      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E7%B7%9A#%E8%83%B4%EF%BC%88%E3%83%81%E3%83%BC%E3%82%AC%EF%BC%89:~:text=%E3%81%93%E3%81%AE%E8%83%B4%E9%83%A8%E6%9D%90%E3%81%AB%E3%82%A4%E3%83%B3%E3%83%89%E3%83%8B%E3%82%B7%E3%82%AD%E3%83%98%E3%83%93%E3%81%AE%E8%9B%87%E7%9A%AE%E3%82%92%E5%BC%B5%E3%82%8B%E3%81%AE%E3%81%8C%E4%BC%9D%E7%B5%B1%E7%9A%84%E3%81%AA%E4%B8%89%E7%B7%9A%E3%81%AE%E8%83%B4%E3%81%AE%E8%A3%BD%E6%B3%95%E3%81%A7%E3%81%82%E3%82%8B%E3%80%82"
-    }
+      "title": "沖縄県「沖縄の音楽」",
+      "url": "https://www.pref.okinawa.jp/kyoiku/kodomo/1002688/1002693.html"
+    },
+    "references": [
+      {
+        "title": "那覇市観光協会「三線」",
+        "url": "https://www.naha-navi.or.jp/magazine/2020/05/18273/"
+      }
+    ],
+    "videos": [
+      {
+        "title": "科学技術振興機構「THE MAKING（258）三線（沖縄三味線）ができるまで」",
+        "url": "https://www.youtube.com/watch?v=lTxt_9eZStY"
+      }
+    ]
   },
   {
     "id": "mus-shakuhachi-length",
@@ -8868,9 +9208,21 @@ window.QUIZ_QUESTIONS = [
     "hint": "1尺が約30センチ強であることを思い出し、1.8倍するとおおよその長さが分かります。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「尺八」",
-      "url": "https://ja.wikipedia.org/wiki/%E5%B0%BA%E5%85%AB#:~:text=%E6%97%A5%E6%9C%AC%E3%81%AE%E6%B1%9F%E6%88%B8%E6%99%82%E4%BB%A3%E3%81%AE%E6%99%AE%E5%8C%96%E5%B0%BA%E5%85%AB%E3%81%A7%E3%81%AF%E7%B4%8454.5%20cm%E3%81%A7%E3%81%82%E3%82%8B%E3%80%82"
-    }
+      "title": "日本三曲協会「尺八楽とは」",
+      "url": "https://www.sankyoku.jp/syakuhachi.php"
+    },
+    "references": [
+      {
+        "title": "産業技術総合研究所 計量標準総合センター「計量単位に関する資料」",
+        "url": "https://unit.aist.go.jp/qualmanmet/legalmetman/seminar/seminar01.pdf"
+      }
+    ],
+    "videos": [
+      {
+        "title": "国立劇場「和楽器の魅力 (５) 尺八」",
+        "url": "https://www.youtube.com/watch?v=S5uYqW7FsBI"
+      }
+    ]
   },
   {
     "id": "mus-taishogoto-keys",
@@ -8883,13 +9235,19 @@ window.QUIZ_QUESTIONS = [
       "八雲琴"
     ],
     "answer": 0,
-    "explanation": "大正琴は大正元年（1912年）に名古屋の音楽家・森田吾郎が考案した和洋折衷の弦楽器です。左手で数字の振られたキーを押さえ、右手のピックで弦を弾くため親しみやすいのが特徴です。",
+    "explanation": "大正琴は大正元年（1912年）、名古屋の森田吾郎が考案したといわれています。二弦琴に、タイプライターから着想した音階ボタンを取り付けました。",
     "hint": "考案された日本の元号がそのまま楽器名に入っており、左手でボタン式の鍵盤を押さえます。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「大正琴」",
-      "url": "https://ja.wikipedia.org/wiki/%E5%A4%A7%E6%AD%A3%E7%90%B4#:~:text=%E9%8D%B5%E7%9B%A4%E3%82%92%E5%B7%A6%E6%89%8B%E3%81%A7%E6%8A%BC%E3%81%95%E3%81%88%E3%81%A6%E5%8F%B3%E6%89%8B%E3%81%AE%E7%BE%A9%E7%94%B2%EF%BC%88%E3%83%94%E3%83%83%E3%82%AF%EF%BC%89%E3%81%A7%E5%BC%BE%E3%81%84%E3%81%A6%E6%BC%94%E5%A5%8F%E3%81%99%E3%82%8B"
-    }
+      "title": "ヤマハ 楽器解体全書「大正琴＆ヴィオリラ誕生ストーリー」",
+      "url": "https://www.yamaha.com/ja/musical_instrument_guide/taishokoto_violyre/structure/"
+    },
+    "videos": [
+      {
+        "title": "琴伝流「大正琴 第40回 記念全国大会・秋　演奏編 第一部」",
+        "url": "https://www.youtube.com/watch?v=SdBd2BJlDe0"
+      }
+    ]
   },
   {
     "id": "mus-biwa-heike",
@@ -8902,13 +9260,19 @@ window.QUIZ_QUESTIONS = [
       "胡弓"
     ],
     "answer": 2,
-    "explanation": "『平家物語』は「琵琶法師」と呼ばれる盲目の語り手たちが琵琶の伴奏に乗せて全国各地で語り広めました。この語り物は「平曲」と呼ばれ、日本の語り芸能に大きな影響を与えました。",
+    "explanation": "琵琶法師は、琵琶の演奏を交えて『平家物語』を語り伝えました。この語りを「平曲」と呼び、伴奏に用いる琵琶を「平家琵琶」と呼びます。",
     "hint": "果物の「ビワ」の形にも似ているとされる、大きな撥（ばち）で弾くリュート系の和楽器です。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「琵琶」",
-      "url": "https://ja.wikipedia.org/wiki/%E7%90%B5%E7%90%B6#%E5%B9%B3%E5%AE%B6%E7%90%B5%E7%90%B6:~:text=%E5%B9%B3%E5%AE%B6%E7%90%B5%E7%90%B6%E3%82%92%E7%94%A8%E3%81%84%E3%81%9F%E5%B9%B3%E5%AE%B6%E7%89%A9%E8%AA%9E%E3%81%AE%E8%AA%9E%E3%82%8A%E7%89%A9%E9%9F%B3%E6%A5%BD%E3%82%92%E3%80%8C%E5%B9%B3%E6%9B%B2%E3%80%8D%E3%81%A8%E5%91%BC%E3%81%B6"
-    }
+      "title": "日本芸術文化振興会「平家琵琶」",
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc29/kiku/genre/biwagaku/heike/index.html"
+    },
+    "references": [
+      {
+        "title": "国文学研究資料館「平家物語」",
+        "url": "https://www.nijl.ac.jp/pages/articles/200905/index.html"
+      }
+    ]
   },
   {
     "id": "mus-gagaku-sankan",
@@ -8925,9 +9289,15 @@ window.QUIZ_QUESTIONS = [
     "hint": "多数の竹管を束ねた姿が鳳凰の翼にたとえられ、天から差し込む光を表す神秘的な和音を奏でます。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「雅楽」",
-      "url": "https://ja.wikipedia.org/wiki/%E9%9B%85%E6%A5%BD#%E7%AE%A1%E7%B5%83:~:text=%E7%AE%A1%E7%B5%83%E3%81%A7%E3%81%AF%E3%80%81%E7%AF%B3%E7%AF%A5%E3%81%8C%E4%B8%BB%E6%97%8B%E5%BE%8B%E3%82%92%E5%A5%8F%E3%81%97%E3%80%81%E9%BE%8D%E7%AC%9B%E3%81%8C%E5%90%8C%E3%81%98%E6%97%8B%E5%BE%8B%E3%82%92%E8%A3%85%E9%A3%BE%E7%9A%84%E3%81%AB%E5%A5%8F%E3%81%97%E3%80%81%E7%AC%99%E3%81%8C%E5%92%8C%E9%9F%B3%E3%82%92%E5%8A%A0%E3%81%88%E3%82%8B%E3%80%82"
-    }
+      "title": "日本芸術文化振興会 文化デジタルライブラリー「雅楽（声明の付物）」",
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc28/shiru/geinou/gagaku.html"
+    },
+    "references": [
+      {
+        "title": "日本芸術文化振興会 文化デジタルライブラリー「管絃の楽器編成」",
+        "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc22/naritachi/kangen/na1.html"
+      }
+    ]
   },
   {
     "id": "mus-sho-bamboo-pipes",
@@ -8944,8 +9314,8 @@ window.QUIZ_QUESTIONS = [
     "hint": "15本にリードが入っており、音の鳴らない2本を合わせた総本数です。",
     "art": "music",
     "reference": {
-      "title": "Wikipedia「笙」",
-      "url": "https://ja.wikipedia.org/wiki/%E7%AC%99#%E6%A6%82%E8%A6%81:~:text=%E5%8C%8F%EF%BC%88%E3%81%BB%E3%81%86)%E3%81%A8%E5%91%BC%E3%81%B0%E3%82%8C%E3%82%8B%E9%83%A8%E5%88%86%E3%81%AE%E4%B8%8A%E3%81%AB17%E6%9C%AC%E3%81%AE%E7%B4%B0%E3%81%84%E7%AB%B9%E7%AE%A1%E3%82%92%E5%86%86%E5%BD%A2%E3%81%AB%E9%85%8D%E7%BD%AE%E3%81%97"
+      "title": "日本芸術文化振興会 文化デジタルライブラリー「管楽器の形と音色」",
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc22/naritachi/gakki/ka1.html"
     }
   },
   {
@@ -9768,7 +10138,7 @@ window.QUIZ_QUESTIONS = [
   {
     "id": "his-sugawara-michizane",
     "category": "歴史",
-    "prompt": "894年に唐の衰退を理由として\n遣唐使の派遣停止を建議した政治家は？",
+    "prompt": "894年に、唐の政情不安などを踏まえて遣唐使派遣の再検討を求めた政治家は？",
     "choices": [
       "藤原道長",
       "紀貫之",
@@ -9776,13 +10146,19 @@ window.QUIZ_QUESTIONS = [
       "菅原道真"
     ],
     "answer": 3,
-    "explanation": "遣唐大使に任じられた菅原道真は唐の政情不安と航海の危険を理由に派遣停止を上奏し、これがきっかけで日本独自の国風文化が花開きました。",
+    "explanation": "遣唐大使に任じられた菅原道真は、唐の政情不安や航海の危険を挙げ、派遣すべきかを公卿たちに議論させるよう求める文書を提出しました。その後、この遣唐使は派遣されませんでした。",
     "hint": "のちに大宰府へ左遷され、現在は「学問の神様」として天満宮に祀られています。",
     "art": "scroll",
     "reference": {
-      "title": "Wikipedia「菅原道真」",
-      "url": "https://ja.wikipedia.org/wiki/%E8%8F%85%E5%8E%9F%E9%81%93%E7%9C%9F#%E5%AE%87%E5%A4%9A%E5%A4%A9%E7%9A%87%E3%81%AE%E8%BF%91%E8%87%A3%E3%81%A8%E3%81%AA%E3%82%8A%E6%80%A5%E9%80%9F%E3%81%AB%E6%98%87%E9%80%B2:~:text=%E5%AF%9B%E5%B9%B36%E5%B9%B4%EF%BC%88894%E5%B9%B4%EF%BC%898%E6%9C%88%E3%81%AB%E4%BB%81%E6%98%8E%E6%9C%9D%E4%BB%A5%E6%9D%A5%E7%B4%8460%E5%B9%B4%E3%81%B6%E3%82%8A%E3%81%AB%E9%81%A3%E5%94%90%E4%BD%BF%E3%82%92%E6%B4%BE%E9%81%A3%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8%E3%81%AB%E3%81%AA%E3%82%8A"
-    }
+      "title": "太宰府市「菅原道真」の人物解説（PDF）",
+      "url": "https://www.city.dazaifu.lg.jp/uploaded/attachment/17004.pdf"
+    },
+    "references": [
+      {
+        "title": "大阪大学学術情報庫 滝川幸司「菅原道真と遣唐使（一）」",
+        "url": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/71477/"
+      }
+    ]
   },
   {
     "id": "his-genji-monogatari",
@@ -9795,13 +10171,25 @@ window.QUIZ_QUESTIONS = [
       "小野小町"
     ],
     "answer": 1,
-    "explanation": "紫式部は一条天皇の中宮・彰子に仕えながら『源氏物語』を執筆し、光源氏を中心とする宮廷貴族の栄華と心の機微を繊細に描きました。",
-    "hint": "『枕草子』を書いた清少納言と同じ時代に活躍し、旧二千円札にも描かれました。",
+    "explanation": "紫式部は一条天皇の中宮・彰子に仕えました。『源氏物語』は夫の死後に書き始め、宮仕えの間に完成へ向かったと考えられています。光源氏を中心に平安貴族の暮らしや心の動きを描きます。",
+    "hint": "二千円札の裏面に描かれています。",
     "art": "scroll",
     "reference": {
-      "title": "Wikipedia「源氏物語」",
-      "url": "https://ja.wikipedia.org/wiki/%E6%BA%90%E6%B0%8F%E7%89%A9%E8%AA%9E#:~:text=%E8%B2%B4%E6%97%8F%E9%9A%8E%E7%B4%9A%E3%81%AE%E5%85%A8%E7%9B%9B%E6%9C%9F%E3%81%A0%E3%81%A3%E3%81%9F%E5%B9%B3%E5%AE%89%E4%B8%AD%E6%9C%9F%E3%81%AB%E7%94%9F%E3%81%8D"
-    }
+      "title": "京都大学貴重資料デジタルアーカイブ「京都大学所蔵資料でたどる文学史年表：源氏物語」",
+      "url": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00007030/explanation/genji"
+    },
+    "references": [
+      {
+        "title": "日本銀行那覇支店「二千円札コーナー」",
+        "url": "https://www3.boj.or.jp/naha/2000.html"
+      }
+    ],
+    "videos": [
+      {
+        "title": "ジャパンサーチ「ジャパンサーチで知る 源氏物語の世界 part 1」",
+        "url": "https://www.youtube.com/watch?v=hlBYatL-4Wc"
+      }
+    ]
   },
   {
     "id": "his-byodoin-coin",
@@ -9814,13 +10202,19 @@ window.QUIZ_QUESTIONS = [
       "三十三間堂"
     ],
     "answer": 2,
-    "explanation": "平等院鳳凰堂は1053年に藤原頼通が極楽浄土を再現して建立した建物で、翼を広げた鳥のような外観と屋根の鳳凰像からその名があります。",
-    "hint": "京都府宇治市にあり、池に映る優美な姿が硬貨のデザインになっています。",
+    "explanation": "平等院鳳凰堂は1053年に藤原頼通が建立した阿弥陀堂です。極楽浄土の宮殿を思い描いて造られ、10円青銅貨の表面にもその外観が描かれています。",
+    "hint": "京都府宇治市にあり、翼を広げたような姿で池のほとりに建っています。",
     "art": "scroll",
     "reference": {
-      "title": "Wikipedia「平等院」",
-      "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E7%AD%89%E9%99%A2#%E5%89%B5%E5%BB%BA:~:text=%E8%A5%BF%E6%96%B9%E6%A5%B5%E6%A5%BD%E6%B5%84%E5%9C%9F%E3%82%92%E3%81%93%E3%81%AE%E4%B8%96%E3%81%AB%E5%87%BA%E7%8F%BE%E3%81%95%E3%81%9B%E3%81%9F%E3%81%8B%E3%81%AE%E3%82%88%E3%81%86%E3%81%AA%E9%98%BF%E5%BC%A5%E9%99%80%E5%A0%82%EF%BC%88%E7%8F%BE%E3%83%BB%E9%B3%B3%E5%87%B0%E5%A0%82%EF%BC%89%E3%81%8C%E5%BB%BA%E7%AB%8B%E3%81%95%E3%82%8C"
-    }
+      "title": "平等院「古今平等院」",
+      "url": "https://www.byodoin.or.jp/learn/history/"
+    },
+    "references": [
+      {
+        "title": "日本銀行「現在発行されている銀行券・貨幣」",
+        "url": "https://www.boj.or.jp/note_tfjgs/note/valid/issue.htm"
+      }
+    ]
   },
   {
     "id": "his-dannoura-1185",
@@ -11733,12 +12127,12 @@ window.QUIZ_QUESTIONS = [
       "リケニウム"
     ],
     "answer": 1,
-    "explanation": "原子番号113のニホニウム（Nh）は、理化学研究所の森田浩介博士らの研究グループが合成に成功し、2016年にアジアで初めて命名された元素です。",
+    "explanation": "ニホニウム（Nh）は、理化学研究所の研究チームが合成した原子番号113の元素です。2016年に命名され、アジアの研究チームが命名権を得た初めての元素になりました。",
     "hint": "元素記号は「Nh」で、日本の国名の読み方がそのまま取り入れられました。",
     "art": "flask",
     "reference": {
-      "title": "Wikipedia「ニホニウム」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%9B%E3%83%8B%E3%82%A6%E3%83%A0#%E6%AD%B4%E5%8F%B2:~:text=2004%E5%B9%B4%EF%BC%88%E5%B9%B3%E6%88%9016%E5%B9%B4%EF%BC%899%E6%9C%8828%E6%97%A5%E3%81%AB%E6%97%A5%E6%9C%AC%E3%81%AE%E7%90%86%E5%8C%96%E5%AD%A6%E7%A0%94%E7%A9%B6%E6%89%80%E3%81%AF"
+      "title": "理化学研究所 仁科加速器科学研究センター「113番元素の発見」",
+      "url": "https://www.nishina.riken.jp/113/approach.html"
     }
   },
   {
@@ -11771,13 +12165,19 @@ window.QUIZ_QUESTIONS = [
       "電子"
     ],
     "answer": 1,
-    "explanation": "同位体（アイソトープ）は原子番号（陽子の数）が同じで、原子核に含まれる中性子の数だけが異なります。年代測定に使う炭素14などが代表例です。",
+    "explanation": "同位体は、原子核の陽子の数が同じで、中性子の数が異なる原子の仲間です。例えば炭素12と炭素14は、どちらも陽子が6個で、中性子の数が違います。",
     "hint": "原子核の中で陽子と一緒に入っている、電気を帯びていない粒子です。",
     "art": "flask",
     "reference": {
-      "title": "Wikipedia「同位体」",
-      "url": "https://ja.wikipedia.org/wiki/%E5%90%8C%E4%BD%8D%E4%BD%93#:~:text=%E3%82%82%E3%81%AE%E3%81%AE%E4%B8%AD%E6%80%A7%E5%AD%90%E6%95%B0%EF%BC%88%E8%B3%AA%E9%87%8F%E6%95%B0%20A%20%2D%20%E5%8E%9F%E5%AD%90%E7%95%AA%E5%8F%B7%20Z%EF%BC%89%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B%E6%A0%B8%E7%A8%AE%E3%81%AE%E9%96%A2%E4%BF%82%E3%82%92%E3%81%84%E3%81%86%E3%80%82"
-    }
+      "title": "環境省「原子核の安定・不安定」",
+      "url": "https://www.env.go.jp/chemi/rhm/current/01-02-02.html"
+    },
+    "references": [
+      {
+        "title": "日本天文学会 天文学辞典「同位体」",
+        "url": "https://astro-dic.jp/isotope/"
+      }
+    ]
   },
   {
     "id": "sci-ph-neutral",
@@ -11790,12 +12190,12 @@ window.QUIZ_QUESTIONS = [
       "10"
     ],
     "answer": 2,
-    "explanation": "25℃の水溶液ではpH7が中性で、それより小さいほど酸性が強く、大きいほどアルカリ性（塩基性）が強くなります。",
-    "hint": "0から14までの目盛りで、ちょうど真ん中にあたる数字です。",
+    "explanation": "25℃ではpH7が中性です。この温度でpHが7より小さいと酸性、7より大きいとアルカリ性です。",
+    "hint": "25℃では、酸性とアルカリ性の境目になる数です。",
     "art": "flask",
     "reference": {
-      "title": "Wikipedia「水素イオン指数」",
-      "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E7%B4%A0%E3%82%A4%E3%82%AA%E3%83%B3%E6%8C%87%E6%95%B0#%E6%A6%82%E8%A6%81:~:text=%E6%B0%B4%E6%BA%B6%E6%B6%B2%E3%81%AEpH%E3%81%8C7%E3%82%88%E3%82%8A%E5%B0%8F%E3%81%95%E3%81%84%E3%81%A8%E3%81%8D%E3%81%AF%E9%85%B8%E6%80%A7"
+      "title": "堀場製作所「酸性・アルカリ性の概念」",
+      "url": "https://www.horiba.com/jpn/water-quality/support/electrochemistry/the-basis-of-ph/concentration-of-hydrogen-ions/"
     }
   },
   {
@@ -11813,8 +12213,8 @@ window.QUIZ_QUESTIONS = [
     "hint": "信号機の「止まれ」や梅干しの色を思い浮かべてみてください。",
     "art": "flask",
     "reference": {
-      "title": "Wikipedia「リトマス試験紙」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%88%E3%83%9E%E3%82%B9%E8%A9%A6%E9%A8%93%E7%B4%99#%E6%A6%82%E8%A6%81:~:text=%E3%83%AA%E3%83%88%E3%83%9E%E3%82%B9%E3%81%AE%E6%B0%B4%E6%BA%B6%E6%B6%B2%E3%81%AB%E6%B5%B8%E3%81%97%E3%81%9F%E3%82%8D%E7%B4%99%E3%82%92%E4%B9%BE%E7%87%A5%E3%81%95%E3%81%9B%E3%81%9F%E7%89%A9%E3%81%8C%E3%83%AA%E3%83%88%E3%83%9E%E3%82%B9%E8%A9%A6%E9%A8%93%E7%B4%99%E3%81%A7%E3%81%82%E3%82%8A"
+      "title": "浜松科学館「pH指示薬と変色域」",
+      "url": "https://www.mirai-ra.jp/?p=18454"
     }
   },
   {
@@ -11828,12 +12228,12 @@ window.QUIZ_QUESTIONS = [
       "フェノールフタレイン"
     ],
     "answer": 3,
-    "explanation": "フェノールフタレイン溶液は酸性・中性では無色透明ですが、アルカリ性になると鮮やかな赤色に変わるため、中和滴定などの実験でよく使われます。",
-    "hint": "アンモニアの噴水実験で水を鮮やかな赤色に変えるために使われる長い名前の試薬です。",
+    "explanation": "フェノールフタレイン溶液は酸性や中性では無色です。一定の強さのアルカリ性では赤みのあるピンク色に変わります。",
+    "hint": "酸やアルカリを調べるために使う、長い名前を持つ指示薬です。",
     "art": "flask",
     "reference": {
-      "title": "Wikipedia「フェノールフタレイン」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A7%E3%83%8E%E3%83%BC%E3%83%AB%E3%83%95%E3%82%BF%E3%83%AC%E3%82%A4%E3%83%B3#:~:text=%E5%BC%B7%E5%A1%A9%E5%9F%BA%E3%82%92%E7%94%A8%E3%81%84%E3%81%9F%E4%B8%AD%E5%92%8C%E6%BB%B4%E5%AE%9A%E3%81%AE%E3%81%BB%E3%81%8B%E3%80%81%E5%8C%96%E5%AD%A6%E9%A0%98%E5%9F%9F%E3%81%A7%E7%94%A8%E3%81%84%E3%82%89%E3%82%8C%E3%82%8B%E4%BB%A3%E8%A1%A8%E7%9A%84%E3%81%AA%E9%85%B8%E5%A1%A9%E5%9F%BA%E6%8C%87%E7%A4%BA%E8%96%AC%E3%81%A7%E3%81%82%E3%82%8B"
+      "title": "浜松科学館「pH指示薬と変色域」",
+      "url": "https://www.mirai-ra.jp/?p=18454"
     }
   },
   {
@@ -11848,12 +12248,24 @@ window.QUIZ_QUESTIONS = [
     ],
     "answer": 1,
     "explanation": "石灰水（水酸化カルシウム水溶液）に二酸化炭素を通すと、水に溶けにくい炭酸カルシウムの微粒子が生じるため白く濁ります。",
-    "hint": "小学校の理科で、ストローで息を吹き込んで白く濁るか確かめる実験でおなじみです。",
+    "hint": "学校の理科で、呼気に含まれる二酸化炭素を調べるのに使います。",
     "art": "flask",
     "reference": {
-      "title": "Wikipedia「水酸化カルシウム」",
-      "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E9%85%B8%E5%8C%96%E3%82%AB%E3%83%AB%E3%82%B7%E3%82%A6%E3%83%A0#%E4%BA%8C%E9%85%B8%E5%8C%96%E7%82%AD%E7%B4%A0%E3%81%A8%E3%81%AE%E5%8F%8D%E5%BF%9C%E3%83%BB%E5%A4%89%E5%8C%96:~:text=%E6%B0%B4%E9%85%B8%E5%8C%96%E3%82%AB%E3%83%AB%E3%82%B7%E3%82%A6%E3%83%A0%E3%81%8C%E9%A3%BD%E5%92%8C%E3%81%97%E3%81%9F%E6%B0%B4%E6%BA%B6%E6%B6%B2%E3%81%AF%E7%9F%B3%E7%81%B0%E6%B0%B4%20(Lime%20water)%20%E3%81%A8%E5%91%BC%E3%81%B0%E3%82%8C"
-    }
+      "title": "浜島書店「なぜ石灰水はにごる？」",
+      "url": "https://www.hamajima.co.jp/d-rika/demo/files/1a0cbf46-489d-52ca-99ef-86206c79d873/data/item/tsubo-25qk206801/index.html"
+    },
+    "references": [
+      {
+        "title": "「石灰水と二酸化炭素の反応について」J-STAGE",
+        "url": "https://www.jstage.jst.go.jp/article/formersjst/18/0/18_15/_article/-char/ja"
+      }
+    ],
+    "videos": [
+      {
+        "title": "MoriNori「石灰水を利用した二酸化炭素の検出」",
+        "url": "https://www.youtube.com/watch?v=GfqI12Nu79c"
+      }
+    ]
   },
   {
     "id": "sci-sublimation",
@@ -11866,12 +12278,12 @@ window.QUIZ_QUESTIONS = [
       "昇華"
     ],
     "answer": 3,
-    "explanation": "固体が液体にならず直接気体になる変化（およびその逆）を昇華といいます。ドライアイスやヨウ素、防虫剤のナフタレンなどが身近な例です。",
-    "hint": "衣類用防虫剤がいつの間にか小さくなって消えていく現象も同じ言葉で表します。",
+    "explanation": "固体が液体を経ずに直接気体になる現象を昇華と呼びます。ドライアイスが二酸化炭素の気体に変わるのが一例です。",
+    "hint": "ドライアイスが室温で少しずつ小さくなるのもこの変化です。",
     "art": "flask",
     "reference": {
-      "title": "Wikipedia「昇華 (化学)」",
-      "url": "https://ja.wikipedia.org/wiki/%E6%98%87%E8%8F%AF_(%E5%8C%96%E5%AD%A6)#%E6%98%87%E8%8F%AF%E3%81%A8%E7%89%A9%E8%B3%AA:~:text=%EF%BC%88%E3%83%89%E3%83%A9%E3%82%A4%E3%82%A2%E3%82%A4%E3%82%B9%EF%BC%89%E3%82%92%E6%94%BE%E7%BD%AE%E3%81%99%E3%82%8C%E3%81%B0%E3%80%81%E6%B6%B2%E4%BD%93%E3%82%92%E7%B5%8C%E3%81%9A%E3%81%AB%E6%B0%97%E4%BD%93%E3%81%B8%E3%81%A8%E5%A4%89%E5%8C%96%E3%81%99%E3%82%8B%E3%81%AE%E3%81%8C%E8%A6%B3%E6%B8%AC%E3%81%A7%E3%81%8D%E3%82%8B%E3%80%82"
+      "title": "日本液炭「ドライアイス」",
+      "url": "https://n-eco.jp.nipponsanso.com/business/dryice/"
     }
   },
   {
@@ -11885,13 +12297,19 @@ window.QUIZ_QUESTIONS = [
       "二酸化炭素"
     ],
     "answer": 3,
-    "explanation": "ドライアイスは二酸化炭素（CO2）を冷却・加圧して固体にしたものです。常圧では約マイナス78.5℃で気体に戻り、水で濡れないため保冷に便利です。",
+    "explanation": "ドライアイスは二酸化炭素（CO₂）の固体です。常圧では約マイナス78.5℃で昇華し、液体を経ずに気体に戻ります。",
     "hint": "炭酸飲料のシュワシュワした泡の正体と同じ気体です。",
     "art": "flask",
     "reference": {
-      "title": "Wikipedia「ドライアイス」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%83%89%E3%83%A9%E3%82%A4%E3%82%A2%E3%82%A4%E3%82%B9#%E8%A3%BD%E9%80%A0%E6%96%B9%E6%B3%95%E3%81%A8%E6%97%A5%E6%9C%AC%E3%81%A7%E3%81%AE%E9%9C%80%E7%B5%A6:~:text=%E7%B2%BE%E8%A3%BD%E3%81%95%E3%82%8C%E3%81%9F%E6%B0%97%E4%BD%93%E3%81%AE%E4%BA%8C%E9%85%B8%E5%8C%96%E7%82%AD%E7%B4%A0%E3%82%92%E3%80%81%E5%8A%A0%E5%9C%A7%E5%9C%A7%E7%B8%AE%E3%81%97%E3%81%9F%E5%BE%8C%E3%81%AB%E5%86%B7%E5%8D%B4%E3%81%97%E3%81%A6%E6%B6%B2%E5%8C%96%E3%81%95%E3%81%9B%E3%82%8B%E3%80%82"
-    }
+      "title": "日本液炭「ドライアイス」",
+      "url": "https://n-eco.jp.nipponsanso.com/business/dryice/"
+    },
+    "references": [
+      {
+        "title": "岩谷産業「ドライアイス」",
+        "url": "https://industry.iwatani.co.jp/industrial-gas/lineup/565/"
+      }
+    ]
   },
   {
     "id": "sci-water-density-4c",
@@ -11904,12 +12322,12 @@ window.QUIZ_QUESTIONS = [
       "約10℃"
     ],
     "answer": 2,
-    "explanation": "水は1気圧の下で3.98℃（約4℃）のとき最も密度が大きくなります。そのため寒い冬でも湖底には約4℃の重い水がたまり、水中の生きものが越冬できます。",
+    "explanation": "常圧の水は約4℃で密度が最大です。そこからさらに冷やすと水は膨らみ、密度が下がります。",
     "hint": "凍る温度である0℃よりわずかに高く、冷蔵庫の冷蔵室に近い温度です。",
     "art": "flask",
     "reference": {
-      "title": "Wikipedia「水」",
-      "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4#:~:text=%E6%B6%B2%E4%BD%93%E3%81%A7%E3%81%AF%E3%81%82%E3%82%8B%E3%81%8C%E6%B8%A9%E5%BA%A6%E3%81%8C%E4%BD%8E%E3%81%8F%E3%80%81%E3%81%8B%E3%81%A4%E5%87%9D%E5%9B%BA%E3%81%97%E3%81%A6%E6%B0%B7%E3%81%AB%E3%81%AF%E3%81%AA%E3%81%A3%E3%81%A6%E3%81%84%E3%81%AA%E3%81%84%E3%82%82%E3%81%AE%E3%82%92%E8%A8%80%E3%81%86%E3%80%82"
+      "title": "理化学研究所「水に特有の物理的特性の起源を解明」",
+      "url": "https://www.riken.jp/press/2018/20180110_1/index.html"
     }
   },
   {
@@ -11923,18 +12341,24 @@ window.QUIZ_QUESTIONS = [
       "体積が増えて密度が小さくなるから"
     ],
     "answer": 3,
-    "explanation": "水分子が氷の結晶を作ると水素結合によってすき間の多い規則的な構造になるため、液体の水より体積が約1割増えて密度が小さくなり水に浮きます。",
-    "hint": "冷凍庫でペットボトルの水を満タンのまま凍らせると膨らむ現象が手がかりです。",
+    "explanation": "水が凍ると、水分子がすき間のある配置で結びついて結晶になります。同じ質量でも体積が増えて密度が下がるので、氷は水に浮きます。",
+    "hint": "同じ重さで比べると、凍った水のほうが広い場所を取ります。",
     "art": "flask",
     "reference": {
-      "title": "Wikipedia「氷」",
-      "url": "https://ja.wikipedia.org/wiki/%E6%B0%B7#%E6%B0%B7%E3%81%AE%E7%89%B9%E5%BE%B4:~:text=%E7%89%B9%E3%81%AB%E3%80%81%E6%A5%B5%E3%82%81%E3%81%A6%E9%AB%98%E3%81%84%E5%9C%A7%E5%8A%9B%E4%B8%8B%E3%81%A7%E3%81%AF%E3%80%81%E6%B0%B4%E7%B4%A0%E7%B5%90%E5%90%88%E3%81%8C%E7%B8%AE%E3%82%93%E3%81%A7%E6%B0%B4%E5%88%86%E5%AD%90%E3%81%AE%E9%85%8D%E5%88%97%E3%81%8C%E5%A4%89%E3%82%8F%E3%82%8B%E3%80%82"
-    }
+      "title": "理化学研究所「水に特有の物理的特性の起源を解明」",
+      "url": "https://www.riken.jp/press/2018/20180110_1/index.html"
+    },
+    "references": [
+      {
+        "title": "サントリー「氷・水・水蒸気…水の三態」",
+        "url": "https://www.suntory.co.jp/eco/teigen/water/jiten/science/01/"
+      }
+    ]
   },
   {
     "id": "sci-catalyst-role",
     "category": "科学",
-    "prompt": "化学反応の速度を速めるものの、\n反応の前後で自身は変化しない物質を何という？",
+    "prompt": "化学反応を速め、反応全体では消費されず再び働ける物質を何という？",
     "choices": [
       "電解質",
       "溶媒",
@@ -11942,13 +12366,19 @@ window.QUIZ_QUESTIONS = [
       "触媒"
     ],
     "answer": 3,
-    "explanation": "触媒は反応に必要な活性化エネルギーを下げることで化学反応を進みやすくします。車の排ガス浄化装置や生物の体内で働く酵素もその一種です。",
-    "hint": "過酸化水素水から酸素を素早く発生させるときに加える二酸化マンガンが代表例です。",
+    "explanation": "触媒は、より少ないエネルギーで進む別の反応経路を作ります。途中で反応に関わっても、反応の一巡が終わると元の形に戻り、再び働けます。",
+    "hint": "排ガスの浄化や、体内で働く酵素の説明にも出てくる言葉です。",
     "art": "flask",
     "reference": {
-      "title": "Wikipedia「触媒」",
-      "url": "https://ja.wikipedia.org/wiki/%E8%A7%A6%E5%AA%92#:~:text=%E4%B8%80%E8%88%AC%E3%81%AB%E7%89%B9%E5%AE%9A%E3%81%AE%E5%8C%96%E5%AD%A6%E5%8F%8D%E5%BF%9C%E3%81%AE%E5%8F%8D%E5%BF%9C%E9%80%9F%E5%BA%A6%E3%82%92%E9%80%9F%E3%82%81%E3%82%8B%E7%89%A9%E8%B3%AA%E3%81%A7"
-    }
+      "title": "触媒学会「触媒に関する解説」",
+      "url": "https://catsj.jp/outreach-activities/outreach-activities-01"
+    },
+    "references": [
+      {
+        "title": "近畿大学 理工学部「触媒反応」",
+        "url": "https://www.chem.kindai.ac.jp/laboratory/phys/class/reaction/catalytic_reaction.htm"
+      }
+    ]
   },
   {
     "id": "sci-electrolysis-water",
@@ -11961,18 +12391,24 @@ window.QUIZ_QUESTIONS = [
       "3対1"
     ],
     "answer": 1,
-    "explanation": "水の化学式はH2Oであり、電気分解の反応式は「2H2O → 2H2 + O2」となるため、発生する気体の体積は常に水素2に対して酸素1の割合になります。",
+    "explanation": "水の電気分解は「2H₂O → 2H₂ + O₂」と表せます。水素と酸素の量の比が2対1なので、同じ温度・圧力で比べると体積の比も理論上は2対1です。",
     "hint": "水の化学式「H2O」に含まれる水素原子と酸素原子の個数の比と同じです。",
     "art": "flask",
     "reference": {
-      "title": "Wikipedia「電気分解」",
-      "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E6%B0%97%E5%88%86%E8%A7%A3#%E7%94%A8%E9%80%94:~:text=%E7%B4%94%E9%8A%85%E3%82%92%E9%99%B0%E6%A5%B5%E3%81%A8%E3%81%97%E3%81%A6%E7%A1%AB%E9%85%B8%E9%8A%85%E6%B0%B4%E6%BA%B6%E6%B6%B2%E4%B8%AD%E3%81%A7%E9%9B%BB%E6%B0%97%E5%88%86%E8%A7%A3%E3%81%99%E3%82%8B%E3%81%93%E3%81%A8%E3%81%AB%E3%82%88%E3%82%8A"
-    }
+      "title": "駒沢学園女子中学校「水の電気分解を行いました！」",
+      "url": "https://www.komajo.ac.jp/jsh/junior/news_jh/news_jh_22014.html"
+    },
+    "references": [
+      {
+        "title": "日本化学会 化学だいすきクラブ「身近なものを使った水の電気分解」",
+        "url": "https://kdc.csj.jp/learning/item_2332.html"
+      }
+    ]
   },
   {
     "id": "sci-neutralization-salt",
     "category": "科学",
-    "prompt": "酸とアルカリ（塩基）が反応して互いの性質を\n打ち消し合い、水と塩ができる反応は？",
+    "prompt": "塩酸と水酸化ナトリウム水溶液のように、酸とアルカリを混ぜて互いの性質を打ち消し合う反応は？",
     "choices": [
       "中和",
       "重合",
@@ -11980,13 +12416,19 @@ window.QUIZ_QUESTIONS = [
       "還元"
     ],
     "answer": 0,
-    "explanation": "酸の水素イオンとアルカリの水酸化物イオンが結びついて水ができ、残りのイオンから「塩（えん）」が生じる反応を中和といいます。",
+    "explanation": "中和では、例えば塩酸の水素イオンと水酸化ナトリウム水溶液の水酸化物イオンが結びついて水ができます。この例では、塩（えん）にあたる塩化ナトリウムも生じます。",
     "hint": "塩酸と水酸化ナトリウム水溶液を混ぜて食塩水ができる反応を指す二文字の言葉です。",
     "art": "flask",
     "reference": {
-      "title": "Wikipedia「中和 (化学)」",
-      "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%92%8C_(%E5%8C%96%E5%AD%A6)#%E9%85%B8%E3%81%A8%E3%82%A2%E3%83%AB%E3%82%AB%E3%83%AA:~:text=%E4%B8%80%E8%88%AC%E7%9A%84%E3%81%AB%E3%80%81%E5%A1%A9%E5%9F%BA%E3%81%AF%E3%80%81%E6%B0%B4%E9%85%B8%E5%8C%96%E7%89%A9%E3%82%A4%E3%82%AA%E3%83%B3"
-    }
+      "title": "学校図書「中学校理科教科書Web版 3年 p.143」",
+      "url": "https://r7-kagaku.gakuto-plus.jp/3-3/2-2/3p143/"
+    },
+    "references": [
+      {
+        "title": "千葉県教育委員会「理科3 化学変化とイオン（酸・アルカリ）」",
+        "url": "https://www.pref.chiba.lg.jp/kyouiku/shidou/gakuryoku/yaruki/rika/documents/09r03sanarukari.pdf"
+      }
+    ]
   },
   {
     "id": "sci-ammonia-smell",
@@ -12022,8 +12464,8 @@ window.QUIZ_QUESTIONS = [
     "hint": "元素記号「Cr」で表され、表面に目に見えない薄い保護膜を作ってさびを防ぎます。",
     "art": "flask",
     "reference": {
-      "title": "Wikipedia「ステンレス鋼」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%86%E3%83%B3%E3%83%AC%E3%82%B9%E9%8B%BC#%E5%8E%9F%E6%96%99:~:text=%E5%90%88%E9%87%91%E5%85%83%E7%B4%A0%E3%81%A8%E3%81%97%E3%81%A6%E5%A4%A7%E9%87%8F%E3%81%AE%E3%82%AF%E3%83%AD%E3%83%A0%E3%82%92%E5%BF%85%E8%A6%81%E3%81%A8%E3%81%97"
+      "title": "ステンレス協会「ステンレスの特長」",
+      "url": "https://www.jssa.gr.jp/contents/about_stainless/key_properties/"
     }
   },
   {
@@ -12075,13 +12517,25 @@ window.QUIZ_QUESTIONS = [
       "平地と変わらず100℃のまま"
     ],
     "answer": 1,
-    "explanation": "標高が高い場所では大気圧が低いため、水分子が気体として飛び出しやすくなり沸点が下がります。富士山頂（標高3,776m）では約88℃で沸騰します。",
+    "explanation": "高い山では平地よりも大気圧が低く、水の蒸気圧が周囲の気圧と等しくなる温度が下がります。そのため富士山頂などでは、平地より低い温度で沸騰します。",
     "hint": "山頂でご飯を炊くと芯が残りやすいのは、平地より低い温度で沸騰してしまうためです。",
     "art": "flask",
     "reference": {
-      "title": "Wikipedia「沸点」",
-      "url": "https://ja.wikipedia.org/wiki/%E6%B2%B8%E7%82%B9#%E8%92%B8%E6%B0%97%E5%9C%A7%E6%9B%B2%E7%B7%9A%E3%81%A8%E6%B2%B8%E7%82%B9:~:text=%E6%A8%99%E9%AB%98%203000%20m%20%E3%81%AE%E5%B1%B1%E3%81%AE%E4%B8%8A%E3%81%A7%E3%81%AE%E6%B2%B8%E7%82%B9%E3%81%AF%2090%20%E2%84%83%20%E3%81%A8%E3%81%AA%E3%82%8B%E3%81%93%E3%81%A8%E3%81%8C%E6%B0%B4%E3%81%AE%E8%92%B8%E6%B0%97%E5%9C%A7%E6%9B%B2%E7%B7%9A%E3%81%8B%E3%82%89%E5%88%86%E3%81%8B%E3%82%8B%E3%80%82"
-    }
+      "title": "茨城工業高等専門学校「富士山頂対応電気ポットの試作」",
+      "url": "https://www.ibaraki-ct.ac.jp/facility/techno/pdf/report/report45.pdf"
+    },
+    "references": [
+      {
+        "title": "富士登山オフィシャルサイト「富士山の気象」",
+        "url": "https://www.fujisan-climb.jp/weather/"
+      }
+    ],
+    "videos": [
+      {
+        "title": "「富士山頂での水の沸騰温度計測実験」",
+        "url": "https://www.youtube.com/watch?v=eeRsWzhh9EI"
+      }
+    ]
   },
   {
     "id": "sci-brownian-motion",
@@ -12113,12 +12567,12 @@ window.QUIZ_QUESTIONS = [
       "気体定数"
     ],
     "answer": 1,
-    "explanation": "アボガドロ定数は1モルの物質に含まれる原子や分子などの個数を表す基本物理定数で、イタリアの科学者アメデオ・アヴォガドロにちなんで名付けられました。",
+    "explanation": "アボガドロ定数は、1モルあたりの原子や分子などの要素の数を表します。現在の国際単位系では、1モルあたり正確に6.02214076×10の23乗と定められています。",
     "hint": "同温・同圧・同体積の気体には同数の分子が含まれる法則を唱えた科学者の名が付いています。",
     "art": "flask",
     "reference": {
-      "title": "Wikipedia「アボガドロ定数」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%9C%E3%82%AC%E3%83%89%E3%83%AD%E5%AE%9A%E6%95%B0#:~:text=%E3%81%AE%E5%8D%98%E4%BD%8D%E3%83%A2%E3%83%AB(mol)%E3%82%92%E5%AE%9A%E7%BE%A9%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB%E7%94%A8%E3%81%84%E3%82%89%E3%82%8C%E3%82%8B%E3%80%82"
+      "title": "産業技術総合研究所 計量標準総合センター「物質量：モル（mol）」",
+      "url": "https://unit.aist.go.jp/nmij/library/mise_en_pratique/substance/"
     }
   },
   {
@@ -13310,13 +13764,25 @@ window.QUIZ_QUESTIONS = [
       "高峰譲吉"
     ],
     "answer": 1,
-    "explanation": "1908年に東京帝国大学の池田菊苗が湯豆腐の昆布だしからグルタミン酸を単離し、基本味の一つ「うま味」と名付けました。",
+    "explanation": "東京帝国大学の池田菊苗は、昆布だしのうま味のもとがグルタミン酸であることを突き止めました。1908年には、その塩を主成分とする調味料の製法で特許を取得しました。",
     "hint": "1908年にうま味を発見し、後に調味料の工業化にも関わった化学者です。",
     "art": "teapot",
     "reference": {
-      "title": "Wikipedia「池田菊苗」",
-      "url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E7%94%B0%E8%8F%8A%E8%8B%97#:~:text=%E3%81%86%E3%81%BE%E5%91%B3%E3%81%AE%E7%B4%A0%E3%81%A7%E3%81%82%E3%82%8BL%2D%E3%82%B0%E3%83%AB%E3%82%BF%E3%83%9F%E3%83%B3%E9%85%B8%E3%83%8A%E3%83%88%E3%83%AA%E3%82%A6%E3%83%A0%E7%B4%8430%20g%E3%82%92%E5%BE%97%E3%82%8B%E3%81%93%E3%81%A8%E3%81%AB%E6%88%90%E5%8A%9F%E3%80%82"
-    }
+      "title": "国立国会図書館「『うま味』の発見」",
+      "url": "https://www.ndl.go.jp/kaleido/entry/17/3.html"
+    },
+    "references": [
+      {
+        "title": "特許庁「池田 菊苗」（PDF）",
+        "url": "https://www.jpo.go.jp/resources/report/sonota-info/document/panhu/panhu04.pdf"
+      }
+    ],
+    "videos": [
+      {
+        "title": "東京大学「池田菊苗教授抽出グルタミン酸 重要科学技術史資料 登録証授与式」（抽出資料の紹介）",
+        "url": "https://www.youtube.com/watch?v=Y0Iklt2ayHs"
+      }
+    ]
   },
   {
     "id": "fod-kombu-umami",
@@ -13333,8 +13799,8 @@ window.QUIZ_QUESTIONS = [
     "hint": "チーズや熟したトマトにも豊富に含まれるアミノ酸系のうま味成分です。",
     "art": "teapot",
     "reference": {
-      "title": "Wikipedia「グルタミン酸」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AB%E3%82%BF%E3%83%9F%E3%83%B3%E9%85%B8#%E5%AD%98%E5%9C%A8:~:text=%E3%82%B0%E3%83%AB%E3%82%BF%E3%83%9F%E3%83%B3%E9%85%B8%E3%81%AF%E3%82%B3%E3%83%B3%E3%83%96%E3%80%81%E3%83%81%E3%83%BC%E3%82%BA%E3%80%81%E7%B7%91%E8%8C%B6%E3%81%AA%E3%81%A9%E3%81%AB%E5%A4%A7%E9%87%8F%E3%81%AB%E5%90%AB%E3%81%BE%E3%82%8C%E3%82%8B%E3%81%BB%E3%81%8B"
+      "title": "うま味インフォメーションセンター「食材別うま味情報」",
+      "url": "https://www.umamiinfo.jp/richfood/"
     }
   },
   {
@@ -13352,14 +13818,20 @@ window.QUIZ_QUESTIONS = [
     "hint": "昆布の成分と合わせると「うま味の相乗効果」を生む、魚や肉に多い核酸系成分です。",
     "art": "teapot",
     "reference": {
-      "title": "Wikipedia「イノシン酸」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%83%8E%E3%82%B7%E3%83%B3%E9%85%B8#%E5%88%A9%E7%94%A8:~:text=%E3%81%8B%E3%81%A4%E3%81%8A%E7%AF%80%E3%81%AE%E6%97%A8%E5%91%B3%E3%81%AE%E4%B8%BB%E6%88%90%E5%88%86%E3%81%A7%E3%81%82%E3%82%8A"
-    }
+      "title": "国立国会図書館「『うま味』の発見」",
+      "url": "https://www.ndl.go.jp/kaleido/entry/17/3.html"
+    },
+    "references": [
+      {
+        "title": "うま味インフォメーションセンター「よくあるご質問」",
+        "url": "https://www.umamiinfo.jp/faqs/"
+      }
+    ]
   },
   {
     "id": "fod-shiitake-umami",
     "category": "食と生活",
-    "prompt": "干しシイタケを水で戻したときに\n豊富に得られるキノコ由来のうま味成分は？",
+    "prompt": "干しシイタケを水で戻して加熱すると増える、キノコ由来のうま味成分は？",
     "choices": [
       "グアニル酸",
       "グルタミン酸",
@@ -13367,13 +13839,19 @@ window.QUIZ_QUESTIONS = [
       "コハク酸"
     ],
     "answer": 0,
-    "explanation": "干しシイタケに多いうま味成分はグアニル酸です。乾燥と水戻しの過程で酵素が働き、生シイタケより格段に増えます。",
+    "explanation": "干しシイタケの代表的なうま味成分はグアニル酸です。干しシイタケを水で戻してから加熱すると、調理した生シイタケに比べてグアニル酸が多く得られます。",
     "hint": "三大うま味成分の一つで、乾燥キノコに特に多く含まれる核酸系の成分です。",
     "art": "teapot",
     "reference": {
-      "title": "Wikipedia「グアニル酸」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%82%A2%E3%83%8B%E3%83%AB%E9%85%B8#%E5%88%A9%E7%94%A8:~:text=5'%2DGMP%E3%81%AF%E3%82%B7%E3%82%A4%E3%82%BF%E3%82%B1%E3%82%84%E3%82%A8%E3%83%8E%E3%82%AD%E3%82%BF%E3%82%B1%E3%81%AA%E3%81%A9%E3%81%AE%E3%82%AD%E3%83%8E%E3%82%B3%E9%A1%9E%E3%81%AE%E3%81%86%E3%81%BE%E5%91%B3%E6%88%90%E5%88%86%E3%81%A7%E3%81%82%E3%82%8A%E5%B7%A5%E6%A5%AD%E7%9A%84%E3%81%AB%E7%94%9F%E7%94%A3%E3%81%95%E3%82%8C%E3%81%A6"
-    }
+      "title": "農林水産省「乾しいたけの上手な戻し方を教えてください」（PDF）",
+      "url": "https://www.maff.go.jp/j/heya/annai/tusin/attach/pdf/index-85.pdf"
+    },
+    "references": [
+      {
+        "title": "島根県「上手な戻し方」",
+        "url": "https://www.pref.shimane.lg.jp/industry/norin/ringyo/tokuyo/4_3.html"
+      }
+    ]
   },
   {
     "id": "fod-katsuobushi-honkarebushi",
@@ -13390,9 +13868,15 @@ window.QUIZ_QUESTIONS = [
     "hint": "十分に乾燥させて「枯らす」工程を経た、上品なだしが取れる最高級品です。",
     "art": "teapot",
     "reference": {
-      "title": "Wikipedia「鰹節」",
-      "url": "https://ja.wikipedia.org/wiki/%E9%B0%B9%E7%AF%80#%E8%A3%BD%E9%80%A0%E5%B7%A5%E7%A8%8B:~:text=%E8%8D%92%E7%AF%80%E3%81%AB%E3%82%AB%E3%83%93%E3%82%92%E4%BB%98%E3%81%91%E3%82%8B%E3%81%93%E3%81%A8%E3%81%AB%E3%82%88%E3%82%8A,%E3%81%92%E7%AF%80%E3%81%AA%E3%81%A9%E5%91%BC%E3%81%B3%E5%90%8D%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8B%E3%80%82"
-    }
+      "title": "農林水産省 にっぽん伝統食図鑑「節類」",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/bunrui/fushirui.html"
+    },
+    "videos": [
+      {
+        "title": "科学技術振興機構「THE MAKING かつお節ができるまで」",
+        "url": "https://www.youtube.com/watch?v=VzULuj0wU4k"
+      }
+    ]
   },
   {
     "id": "fod-tofu-nigari",
@@ -13409,14 +13893,14 @@ window.QUIZ_QUESTIONS = [
     "hint": "海水由来のミネラルの一種で、名前の通り独特の苦味を持つ化合物です。",
     "art": "teapot",
     "reference": {
-      "title": "Wikipedia「にがり」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%81%AB%E3%81%8C%E3%82%8A#%E9%A3%9F%E5%93%81:~:text=%E7%B2%97%E8%A3%BD%E6%B5%B7%E6%B0%B4%E3%83%9E%E3%82%B0%E3%83%8D%E3%82%B7%E3%82%A6%E3%83%A0%E3%81%AF%E8%B1%86%E8%85%90%E3%81%AE%E5%87%9D%E5%9B%BA%E5%89%A4%E3%81%A8%E3%81%97%E3%81%A6%E4%BD%BF%E7%94%A8%E3%81%97%E3%81%9F%E5%A0%B4%E5%90%88%E3%81%A8"
+      "title": "内閣府食品安全委員会「素材名：自然塩（にがり）」",
+      "url": "https://www.fsc.go.jp/fsciis/attachedFile/download?fileId=01-001&retrievalId=cho20050331029"
     }
   },
   {
     "id": "fod-natto-straw",
     "category": "食と生活",
-    "prompt": "納豆菌が自然界で多く生息しており、\n昔ながらの納豆作りに包材として使われたものは？",
+    "prompt": "昔ながらの「つと納豆」で、煮た大豆を包んで発酵させるのに使うものは？",
     "choices": [
       "竹の皮",
       "クズの葉",
@@ -13424,12 +13908,12 @@ window.QUIZ_QUESTIONS = [
       "スギの樹皮"
     ],
     "answer": 2,
-    "explanation": "納豆菌は枯れ草や稲わらに広く生息しています。熱に強い芽胞を作るため、煮沸した稲わらに蒸した大豆を包むと納豆菌だけが生き残って発酵します。",
+    "explanation": "藁苞納豆は、束ねた稲わらの中に煮た大豆を詰めて発酵させます。稲わらを使う伝統的な製法は今も受け継がれています。",
     "hint": "米の収穫後に残る茎を乾燥させたもので、「つと納豆」の包みにも使われます。",
     "art": "teapot",
     "reference": {
-      "title": "Wikipedia「納豆」",
-      "url": "https://ja.wikipedia.org/wiki/%E7%B4%8D%E8%B1%86#%E8%A1%9B%E7%94%9F%E9%9D%A2:~:text=%E3%81%93%E3%81%AE%E8%A3%BD%E6%B3%95%E3%81%A7%E3%81%AE%E7%B4%8D%E8%B1%86%E8%8F%8C%E3%81%AF%E8%80%90%E7%86%B1%E6%80%A7%E3%81%AE%E9%AB%98%E3%81%84%E8%8A%BD%E8%83%9E%E3%81%A8%E3%81%AA%E3%81%A3%E3%81%A6%E8%97%81%E3%81%AB%E4%BB%98%E7%9D%80%E3%81%97%E3%81%A6%E3%81%8A%E3%82%8A"
+      "title": "農林水産省 にっぽん伝統食図鑑「納豆」",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/natto_ibaraki.html"
     }
   },
   {
@@ -13443,12 +13927,12 @@ window.QUIZ_QUESTIONS = [
       "甘味噌"
     ],
     "answer": 0,
-    "explanation": "八丁味噌などで知られる豆味噌は、蒸した大豆にそのまま麹菌をつけて豆麹を作り、長期熟成させるため濃厚なうま味と濃い色になります。",
+    "explanation": "豆味噌では、蒸した大豆に麹菌をつけて豆麹を作り、塩などと合わせて熟成させます。愛知県の八丁味噌も豆味噌の一つです。",
     "hint": "愛知県の八丁味噌などが代表例で、原料の名前がそのまま付いています。",
     "art": "teapot",
     "reference": {
-      "title": "Wikipedia「味噌」",
-      "url": "https://ja.wikipedia.org/wiki/%E5%91%B3%E5%99%8C#%E7%B1%B3%E5%91%B3%E5%99%8C%E5%8F%8A%E3%81%B3%E9%BA%A6%E5%91%B3%E5%99%8C:~:text=%E7%B1%B3%E5%91%B3%E5%99%8C%E3%81%AB%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B%E7%B1%B3%E9%BA%B9%E3%80%81%E9%BA%A6%E5%91%B3%E5%99%8C%E3%81%AB%E4%BD%BF%E7%94%A8%E3%81%99%E3%82%8B%E9%BA%A6%E9%BA%B9%E3%81%AF"
+      "title": "農林水産省 にっぽん伝統食図鑑「醤油、味噌、その他調味料」",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/bunrui/shouyu-miso.html"
     }
   },
   {
@@ -13466,9 +13950,21 @@ window.QUIZ_QUESTIONS = [
     "hint": "パンやうどんの原料としてもおなじみの穀物を炒って使います。",
     "art": "teapot",
     "reference": {
-      "title": "Wikipedia「醤油」",
-      "url": "https://ja.wikipedia.org/wiki/%E9%86%A4%E6%B2%B9#%E6%A6%82%E8%A6%81:~:text=%E5%A4%A7%E8%B1%86%E3%83%BB%E5%B0%8F%E9%BA%A6%E3%83%BB%E5%A1%A9%E3%82%92%E5%8E%9F%E6%96%99%E3%81%A8%E3%81%97"
-    }
+      "title": "農林水産省 にっぽん伝統食図鑑「醤油、味噌、その他調味料」",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/bunrui/shouyu-miso.html"
+    },
+    "references": [
+      {
+        "title": "キッコーマン「キッコーマンしょうゆのできるまで」",
+        "url": "https://www.kikkoman.co.jp/enjoys/soysaucemuseum/making.html"
+      }
+    ],
+    "videos": [
+      {
+        "title": "科学技術振興機構「THE MAKING しょう油ができるまで」",
+        "url": "https://www.youtube.com/watch?v=vmUoC10X_A0"
+      }
+    ]
   },
   {
     "id": "fod-sake-heiko",
@@ -13485,14 +13981,14 @@ window.QUIZ_QUESTIONS = [
     "hint": "2つの発酵工程が「並んで同時に」進むことを表す名称です。",
     "art": "teapot",
     "reference": {
-      "title": "Wikipedia「並行複発酵」",
-      "url": "https://ja.wikipedia.org/wiki/%E4%B8%A6%E8%A1%8C%E8%A4%87%E7%99%BA%E9%85%B5#:~:text=%E9%BA%B9%E3%81%AE%E9%85%B5%E7%B4%A0%E3%81%AB%E3%82%88%E3%81%A3%E3%81%A6%E3%83%87%E3%83%B3%E3%83%97%E3%83%B3%E3%81%8C%E3%83%96%E3%83%89%E3%82%A6%E7%B3%96%E3%81%AB%E5%A4%89%E5%8C%96%E3%81%99%E3%82%8B%E7%B3%96%E5%8C%96%E3%81%A8"
+      "title": "酒類総合研究所「日本酒ラベルの用語辞典」（PDF）",
+      "url": "https://www.nrib.go.jp/English/sake/pdf/sl_j.pdf"
     }
   },
   {
     "id": "fod-sake-seimai",
     "category": "食と生活",
-    "prompt": "日本酒のラベルに「精米歩合60%」とあるとき、\n玄米の表層は何%削り落とされている？",
+    "prompt": "日本酒のラベルに「精米歩合60%」とあるとき、精米前の玄米の重さの何%が削られた？",
     "choices": [
       "20%",
       "40%",
@@ -13500,12 +13996,12 @@ window.QUIZ_QUESTIONS = [
       "80%"
     ],
     "answer": 1,
-    "explanation": "精米歩合は玄米を削った後に「残った白米の割合」を表します。したがって精米歩合60%とは、外側の40%を削り落とした状態です。",
+    "explanation": "精米歩合は、精米後の白米の重さを精米前の玄米の重さで割った割合です。精米歩合60%なら、重さで約40%を削ったことになります。",
     "hint": "表示されている数字は削った量ではなく、中心部として「残った割合」です。",
     "art": "teapot",
     "reference": {
-      "title": "Wikipedia「精米歩合」",
-      "url": "https://ja.wikipedia.org/wiki/%E7%B2%BE%E7%B1%B3%E6%AD%A9%E5%90%88#:~:text=%E7%99%BD%E7%B1%B3(%E7%8E%84%E7%B1%B3%E3%81%8B%E3%82%89%E3%81%AC%E3%81%8B%E3%80%81%E8%83%9A%E8%8A%BD%E7%AD%89%E3%81%AE%E8%A1%A8%E5%B1%A4%E9%83%A8%E3%82%92%E5%8F%96%E3%82%8A%E5%8E%BB%E3%81%A3%E3%81%9F%E7%8A%B6%E6%85%8B%E3%81%AE%E7%B1%B3%E3%82%92%E3%81%84%E3%81%84"
+      "title": "酒類総合研究所「清酒」",
+      "url": "https://www.nrib.go.jp/sake/sakefaq02.html"
     }
   },
   {
@@ -13542,8 +14038,8 @@ window.QUIZ_QUESTIONS = [
     "hint": "茶葉に含まれる酵素の働きをどの段階で止めるかが鍵になります。",
     "art": "teapot",
     "reference": {
-      "title": "Wikipedia「チャノキ」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A3%E3%83%8E%E3%82%AD#%E9%A3%B2%E6%96%99:~:text=%E8%8C%B6%E8%91%89%E3%82%92%E8%BB%BD%E3%81%8F%E7%99%BA%E9%85%B5%E3%81%95%E3%81%9B%E3%81%9F%E3%81%AE%E3%81%8C%E3%82%A6%E3%83%BC%E3%83%AD%E3%83%B3%E8%8C%B6%E3%81%A7%E3%80%81%E5%AE%8C%E5%85%A8%E3%81%AB%E7%99%BA%E9%85%B5%E3%81%95%E3%81%9B%E3%81%9F%E3%81%AE%E3%81%8C%E7%B4%85%E8%8C%B6%E3%81%A7%E3%81%82%E3%82%8B"
+      "title": "農林水産省「味わいや香りもさまざまなお茶の種類」",
+      "url": "https://www.maff.go.jp/j/pr/aff/2204/spe1_03.html"
     }
   },
   {
@@ -13576,13 +14072,25 @@ window.QUIZ_QUESTIONS = [
       "炭火で燻す"
     ],
     "answer": 0,
-    "explanation": "中国の緑茶の多くが釜で炒るのに対し、日本の煎茶は摘んだ直後の生葉を蒸気で蒸す「蒸し製」が主流で、鮮やかな緑色と爽やかな香りが保たれます。",
+    "explanation": "日本の煎茶は、摘んだ生葉をまず蒸気で蒸す製法が主流です。加熱で酸化酵素の働きを止め、茶葉の緑色を保ちます。",
     "hint": "釜で炒る中国緑茶とは違い、水蒸気を使って短時間で熱を通します。",
     "art": "teapot",
     "reference": {
-      "title": "Wikipedia「煎茶」",
-      "url": "https://ja.wikipedia.org/wiki/%E7%85%8E%E8%8C%B6#:~:text=%E6%97%A5%E6%9C%AC%E3%81%AE%E7%85%8E%E8%8C%B6%E3%81%A8%E4%B8%AD%E5%9B%BD%E7%B7%91%E8%8C%B6%E3%81%AF%E8%8C%B6%E8%91%89%E3%81%AE%E7%99%BA%E9%85%B5%E3%82%92%E6%AD%A2%E3%82%81%E3%82%8B%EF%BC%88%E6%AE%BA%E9%9D%92%EF%BC%89%E6%96%B9%E6%B3%95%E3%81%8C%E7%95%B0%E3%81%AA%E3%82%8A"
-    }
+      "title": "農林水産省「茶畑から美味しいお茶が届くまで」",
+      "url": "https://www.maff.go.jp/j/pr/aff/2204/spe1_02.html"
+    },
+    "references": [
+      {
+        "title": "農研機構「緑茶の製造方法によりカテキン類の冷水浸出速度は異なる」",
+        "url": "https://www.naro.go.jp/project/results/5th_laboratory/nifts/2023/nifts23_s07.html"
+      }
+    ],
+    "videos": [
+      {
+        "title": "日本通tv「煎茶の製造工程 日本の食文化：日本茶『室園銘茶株式会社』」",
+        "url": "https://www.youtube.com/watch?v=hZE8GW7UVJI"
+      }
+    ]
   },
   {
     "id": "fod-wasabi-pungency",
@@ -15392,7 +15900,7 @@ window.QUIZ_QUESTIONS = [
   {
     "id": "cul-manyogana",
     "category": "言葉と文化",
-    "prompt": "漢字の意味を離れ、音や訓だけを借りて\n日本語を表記した古代の文字を何という？",
+    "prompt": "漢字の音読みや訓読みを借りて日本語の音を表した、古代の表記法を何という？",
     "choices": [
       "神代文字",
       "万葉仮名",
@@ -15400,13 +15908,19 @@ window.QUIZ_QUESTIONS = [
       "草仮名"
     ],
     "answer": 1,
-    "explanation": "漢字を日本語の表音文字として用いた表記法は、代表的な用例が多い『万葉集』にちなんで「万葉仮名」と呼ばれます。ここから平仮名や片仮名が生まれました。",
+    "explanation": "『万葉集』にも多く見られることから、漢字の読みで日本語の音を表す方法を万葉仮名と呼びます。漢字のくずし字から平仮名が、漢字の一部を省略した形から片仮名が発達しました。",
     "hint": "奈良時代に編纂された日本最古の和歌集の名前がついています。",
     "art": "book",
     "reference": {
-      "title": "Wikipedia「万葉仮名」",
-      "url": "https://ja.wikipedia.org/wiki/%E4%B8%87%E8%91%89%E4%BB%AE%E5%90%8D#:~:text=%E7%89%87%E4%BB%AE%E5%90%8D%E3%82%84%E5%B9%B3%E4%BB%AE%E5%90%8D%E3%81%AE%E8%AA%95%E7%94%9F%E5%89%8D%E3%81%AE%E6%97%A5%E6%9C%AC%E3%81%AB%E3%81%8A%E3%81%84%E3%81%A6%E3%80%81%E6%BC%A2%E5%AD%97%E3%81%AE%E3%81%BF%E3%81%A7%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%82%92%E8%A8%98%E8%BF%B0%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AB%E7%94%A8%E3%81%84%E3%82%89%E3%82%8C"
-    }
+      "title": "国立国会図書館『国立国会図書館月報』705号「どうして漢字ばかりなの？」（PDF）",
+      "url": "https://dl.ndl.go.jp/view/download/digidepo_11423573_po_geppo2001.pdf?contentNo=1"
+    },
+    "references": [
+      {
+        "title": "熊本大学文学部「漢字・万葉仮名・カタカナ・ひらがな」（PDF）",
+        "url": "https://www.let.kumamoto-u.ac.jp/literature/asia/nihonbungaku/document/oc22_hidaka.pdf"
+      }
+    ]
   },
   {
     "id": "cul-jukujikun",
@@ -18881,8 +19395,8 @@ window.QUIZ_QUESTIONS = [
     "hint": "診察室で医師が首から下げ、胸や背中に当てて使う定番の器具です。",
     "art": "heart",
     "reference": {
-      "title": "Wikipedia「聴診器」",
-      "url": "https://ja.wikipedia.org/wiki/%E8%81%B4%E8%A8%BA%E5%99%A8#%E6%AD%B4%E5%8F%B2:~:text=%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E3%81%AE%E5%8C%BB%E5%B8%AB%E3%83%AB%E3%83%8D%E3%83%BB%E3%83%A9%E3%82%A8%E3%83%B3%E3%83%8D%E3%83%83%E3%82%AF%E3%81%8C"
+      "title": "日本心臓財団「耳寄りな心臓の話（第4話）酒樽で打診、紙筒で聴診」",
+      "url": "https://www.jhf.or.jp/publish/bunko/04.html"
     }
   },
   {
@@ -18995,8 +19509,6744 @@ window.QUIZ_QUESTIONS = [
     "hint": "脈拍数と血中の酸素の割合を同時に測定できるクリップ型の医療機器です。",
     "art": "heart",
     "reference": {
-      "title": "Wikipedia「パルスオキシメーター」",
-      "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%AB%E3%82%B9%E3%82%AA%E3%82%AD%E3%82%B7%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC#:~:text=%E3%81%A8%E3%81%AF%E3%80%81%E7%9A%AE%E8%86%9A%E3%82%92%E9%80%9A%E3%81%97%E3%81%A6%E5%8B%95%E8%84%88%E8%A1%80%E9%85%B8%E7%B4%A0%E9%A3%BD%E5%92%8C%E5%BA%A6%EF%BC%88SpO2%EF%BC%89%E3%81%A8%E8%84%88%E6%8B%8D%E6%95%B0%E3%82%92%E6%B8%AC%E5%AE%9A%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE%E8%A3%85%E7%BD%AE"
+      "title": "日本光電「青柳卓雄氏とパルスオキシメータ」",
+      "url": "https://www.nihonkohden.co.jp/information/aoyagi.html"
+    },
+    "references": [
+      {
+        "title": "日本呼吸器学会「Q&A パルスオキシメータハンドブック」（PDF）",
+        "url": "https://www.jrs.or.jp/activities/guidelines/file/pulse-oximeter_medical.pdf"
+      }
+    ]
+  },
+  {
+    "id": "bio-amami-puffer-nest",
+    "category": "生きもの",
+    "prompt": "奄美大島の海でアマミホシゾラフグが海底の砂に作る、直径約2メートルの円形の模様にはどんな役割がある？",
+    "choices": [
+      "眠る場所を隠す",
+      "えさをおびき寄せる",
+      "卵を産む場所になる",
+      "泳ぐ方向を示す"
+    ],
+    "answer": 2,
+    "explanation": "アマミホシゾラフグは砂を動かして放射状の溝や盛り上がりを作り、円の中心を産卵の場にします。上から見ると、海底に大きな幾何学模様が描かれたように見えます。",
+    "hint": "円の中心は、次の世代を残すのに使われます。",
+    "art": "octopus",
+    "reference": {
+      "title": "市立しものせき水族館 海響館「アマミホシゾラフグの卵から稚魚までの形態的特徴を初確認！」",
+      "url": "https://www.kaikyokan.com/cms/amamihoshizorafugu2022/"
+    },
+    "videos": [
+      {
+        "title": "オーシャナ「アマミホシゾラフグが作るミステリーサークル」",
+        "url": "https://www.youtube.com/watch?v=gKnTuWiouVI"
+      }
+    ]
+  },
+  {
+    "id": "astro-subaru-laser-square",
+    "category": "天文",
+    "prompt": "すばる望遠鏡の次世代補償光学の試験観測で、1本のレーザーを分けて作った人工の星は何個？",
+    "choices": [
+      "2個",
+      "3個",
+      "4個",
+      "8個"
+    ],
+    "answer": 2,
+    "explanation": "黄色いレーザーを分けて人工の星を作ります。各方向の人工星の見え方から、高さごとに大気の揺らぎを推定し、天体の像のぼやけを補正します。",
+    "hint": "正方形の四隅にあたる位置に作ります。",
+    "art": "moon",
+    "reference": {
+      "title": "国立天文台 すばる望遠鏡「すばる望遠鏡の次世代補償光学が試験観測を開始」",
+      "url": "https://subarutelescope.org/jp/news/topics/2026/03/18/3683.html"
+    },
+    "videos": [
+      {
+        "title": "すばる望遠鏡「4つの人工星を作る レーザーガイド星」",
+        "url": "https://www.youtube.com/watch?v=qpTCud-BM0I"
+      }
+    ]
+  },
+  {
+    "id": "geo-japan-datum-transit",
+    "category": "地理",
+    "prompt": "1892年に日本経緯度原点と定められたのは、東京天文台にあったどの観測機器の中心？",
+    "choices": [
+      "雨量計",
+      "子午環",
+      "地震計",
+      "気圧計"
+    ],
+    "answer": 1,
+    "explanation": "東京天文台の子午環（しごかん）の中心が、日本の経度と緯度の基準点になりました。関東大震災で子午環が壊れた後、その位置に金属標が設けられました。",
+    "hint": "星が観測地点の真南や真北を通る時刻の観測に使う機器です。",
+    "art": "compass",
+    "reference": {
+      "title": "国土地理院「日本経緯度原点」",
+      "url": "https://www.gsi.go.jp/sokuchikijun/sankaku-genten.html"
+    }
+  },
+  {
+    "id": "plt-liriope-exposed-seed",
+    "category": "植物",
+    "prompt": "ヤブランにつく黒く丸い粒は、植物のどの部分？",
+    "choices": [
+      "果実",
+      "花芽",
+      "種子",
+      "根"
+    ],
+    "answer": 2,
+    "explanation": "果実になる外側の部分が成長の途中で破れるため、種子がむき出しのまま大きくなります。黒く成熟した種子は、丸い果実のように見えます。",
+    "hint": "本来は果実の中に包まれる部分です。",
+    "art": "leaf",
+    "reference": {
+      "title": "岡山県森林研究所「第25回 森林研究所の散歩道（ヤブラン、ワルナスビ編）」",
+      "url": "https://www.pref.okayama.jp/page/799321.html"
+    }
+  },
+  {
+    "id": "mus-sho-warming",
+    "category": "音楽",
+    "prompt": "雅楽の管楽器「笙（しょう）」を、演奏の前後や合間に温めるのはなぜ？",
+    "choices": [
+      "竹管を長くするため",
+      "息の湿気が内部にたまるのを防ぐため",
+      "音を一音だけにするため",
+      "指孔の位置を変えるため"
+    ],
+    "answer": 1,
+    "explanation": "笙は湿気に弱く、吹き込んだ息の水分がたまると音が出にくくなります。奏者は火鉢や電熱器の上で笙を回しながら、全体をむらなく温めます。",
+    "hint": "吹き込む息には水蒸気が含まれています。",
+    "art": "music",
+    "reference": {
+      "title": "日本芸術文化振興会 文化デジタルライブラリー「笙の奏法と役割」",
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc22/naritachi/gakki/ka3.html"
+    },
+    "videos": [
+      {
+        "title": "浜松市楽器博物館「天と地と空と～雅楽三管・笙、篳篥、龍笛の宇宙」",
+        "url": "https://www.youtube.com/watch?v=SCn8Wk4dnaY"
+      }
+    ]
+  },
+  {
+    "id": "hist-meiji-calendar-next-day",
+    "category": "歴史",
+    "prompt": "日本が太陽暦に切り替えたとき、旧暦の明治5年12月2日の翌日は何年何月何日になった？",
+    "choices": [
+      "明治6年1月1日",
+      "明治5年12月3日",
+      "明治5年12月31日",
+      "明治6年2月1日"
+    ],
+    "answer": 0,
+    "explanation": "明治政府は、旧暦の明治5年12月3日にあたる日を、新暦の明治6年1月1日（1873年1月1日）と定めました。このため、旧暦で数えた明治5年12月は2日で終わりました。",
+    "hint": "翌日には年も変わりました。",
+    "art": "scroll",
+    "reference": {
+      "title": "国立公文書館「太陽暦が採用される」",
+      "url": "https://www.archives.go.jp/ayumi/kobetsu/m05_1872_05.html"
+    }
+  },
+  {
+    "id": "sci-skytree-optical-clock",
+    "category": "科学",
+    "prompt": "東京スカイツリーの地上階と地上450メートルの展望台に光格子時計を置いた実験で、より速く進んだのはどちら？",
+    "choices": [
+      "地上階の時計",
+      "展望台の時計",
+      "どちらも同じ",
+      "昼と夜で速いほうが逆転した"
+    ],
+    "answer": 1,
+    "explanation": "高い場所に置いた時計がわずかに速く進みました。これは、高い場所ほど時間が速く進むという一般相対性理論の予測と一致する結果でした。",
+    "hint": "一般相対性理論では、高い場所と低い場所で時間の進む速さに差が生じます。",
+    "art": "flask",
+    "reference": {
+      "title": "理化学研究所「18桁精度の可搬型光格子時計の開発に世界で初めて成功」",
+      "url": "https://www.riken.jp/press/2020/20200407_2/"
+    },
+    "videos": [
+      {
+        "title": "理研チャンネル「東京スカイツリー®でアインシュタインの相対性理論を実証？！」",
+        "url": "https://www.youtube.com/watch?v=SvjXV9yXsgg"
+      }
+    ]
+  },
+  {
+    "id": "food-heshiko-rice-bran",
+    "category": "食と生活",
+    "prompt": "福井県の伝統食「へしこ」を作るとき、塩漬けしたサバなどを何に漬けて熟成させる？",
+    "choices": [
+      "酒粕",
+      "米ぬか",
+      "梅酢",
+      "はちみつ"
+    ],
+    "answer": 1,
+    "explanation": "へしこは、サバなどの魚を塩漬けした後、ぬかに漬けて熟成させる保存食です。表面のぬかを軽く落としてあぶったり、お茶漬けの具にしたりします。",
+    "hint": "玄米を精米するときに出るものです。",
+    "art": "teapot",
+    "reference": {
+      "title": "農林水産省 にっぽん伝統食図鑑「へしこ」",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/hesiko.html"
+    },
+    "videos": [
+      {
+        "title": "福井県観光連盟「動画で観る福井 若狭伝統の保存食 へしこ」",
+        "url": "https://www.youtube.com/watch?v=TWCLLLOY_Jo"
+      }
+    ]
+  },
+  {
+    "id": "cul-ukiyoe-karazuri",
+    "category": "言葉と文化",
+    "prompt": "浮世絵版画で、絵の具を使わずに紙に凹凸をつけて模様を表す技法は？",
+    "choices": [
+      "ぼかし",
+      "雲母摺",
+      "色摺",
+      "空摺"
+    ],
+    "answer": 3,
+    "explanation": "空摺（からずり）は、絵の具をのせていない版木を使って紙に凹凸をつける技法です。衣服の模様や鳥の羽根などに、紙の凹凸だけで質感を出せます。",
+    "hint": "版木に色をつけずに摺るのが手がかりです。",
+    "art": "book",
+    "reference": {
+      "title": "アダチ版画研究所「浮世絵の技・What's that? ～和紙②～」",
+      "url": "https://www.adachi-hanga.com/hokusai/page/enjoy_120"
+    },
+    "videos": [
+      {
+        "title": "東京国立博物館「浮世絵ができるまで ～摺りの工程～」（摺り工程の紹介）",
+        "url": "https://www.youtube.com/watch?v=Ej6HRzYarEU"
+      }
+    ]
+  },
+  {
+    "id": "bdy-rubber-hand-synchrony",
+    "category": "からだ",
+    "prompt": "「ラバーハンド錯覚」の実験で、本物の手を隠し、目の前のゴム製の手を自分の手のように感じさせる方法は？",
+    "choices": [
+      "ゴム製の手だけをなでる",
+      "本物の手だけをなでる",
+      "両方を交互になでる",
+      "両方を同じタイミングでなでる"
+    ],
+    "answer": 3,
+    "explanation": "見えているゴムの手と、隠れた本物の手を同時になでます。見る刺激と触れられる感覚がそろうと、ゴムの手が自分の手のように感じられることがあります。",
+    "hint": "目で見える動きと、皮膚で感じる刺激をそろえます。",
+    "art": "heart",
+    "reference": {
+      "title": "明治大学理工学部 認知脳科学研究室「研究内容」",
+      "url": "https://www.isc.meiji.ac.jp/~sshimada/research.html"
+    },
+    "videos": [
+      {
+        "title": "前橋工科大学「【オンラインこども科学教室】錯覚（さっかく）を体験してみよう」",
+        "url": "https://www.youtube.com/watch?v=TAOKy4kDV9E"
+      }
+    ]
+  },
+  {
+    "id": "bio-barred-mudskipper-fins",
+    "category": "生きもの",
+    "prompt": "ミナミトビハゼが干潟の泥の上を歩くとき、主に使うひれはどれ？",
+    "choices": [
+      "胸びれ",
+      "背びれ",
+      "尾びれ",
+      "しりびれ"
+    ],
+    "answer": 0,
+    "explanation": "ミナミトビハゼは胸びれを使って陸上を移動します。歩行に使う胸びれの筋肉が大きく、それを支える肩の骨も発達しています。",
+    "hint": "体の前寄りの左右にあるひれです。",
+    "art": "octopus",
+    "reference": {
+      "title": "沖縄科学技術大学院大学「歩くには、ヒレ（そしておそらく冒険心）だけがあればいい」",
+      "url": "https://www.oist.jp/ja/news-center/news/2024/7/18/walk-you-only-need-fins-and-maybe-sense-adventure"
+    },
+    "videos": [
+      {
+        "title": "漫湖水鳥・湿地センター「繁殖期のミナミトビハゼ Periophthalmus argentilineatus @漫湖 その1」（干潟の実写）",
+        "url": "https://www.youtube.com/watch?v=RW_jgR7N6gw"
+      }
+    ]
+  },
+  {
+    "id": "astro-slim-lev1-hop",
+    "category": "天文",
+    "prompt": "小型月着陸実証機SLIMが送り出した超小型ローバー「LEV-1」は、月面でどう移動した？",
+    "choices": [
+      "キャタピラーで進む",
+      "跳びはねる",
+      "翼で滑空する",
+      "車輪で走る"
+    ],
+    "answer": 1,
+    "explanation": "2024年、JAXAは、SLIMの着陸直前に分離したLEV-1が月面を跳びはねて移動したことを確認しました。LEV-1は小型の機体から地球への直接通信にも成功しました。",
+    "hint": "移動するとき、一時的に地面から離れます。",
+    "art": "moon",
+    "reference": {
+      "title": "JAXA「小型月着陸実証機（SLIM）搭載 超小型月面探査ローバ（LEV-1）月面着陸の結果・成果等について」",
+      "url": "https://www.jaxa.jp/press/2024/01/20240125-2_j.html"
+    },
+    "videos": [
+      {
+        "title": "JAXA Channel「小型月着陸実証機（SLIM）および小型プローブ（LEV）の月面着陸の結果・成果等の記者会見」",
+        "url": "https://www.youtube.com/watch?v=U61i0wN01Uk"
+      }
+    ]
+  },
+  {
+    "id": "geo-kushiro-first-ramsar",
+    "category": "地理",
+    "prompt": "1980年に日本で最初にラムサール条約に登録された湿地はどれ？",
+    "choices": [
+      "尾瀬",
+      "琵琶湖",
+      "谷津干潟",
+      "釧路湿原"
+    ],
+    "answer": 3,
+    "explanation": "北海道の釧路湿原が、国際的に重要な湿地として日本で最初に登録されました。ヨシやスゲが広がり、タンチョウの主な繁殖地にもなっています。",
+    "hint": "北海道東部にある、タンチョウの繁殖地として知られる湿原です。",
+    "art": "compass",
+    "reference": {
+      "title": "環境省「ラムサール条約登録時の釧路湿原（1977年撮影空中写真）」",
+      "url": "https://kushirodata-center.env.go.jp/wetland/backup/_wetland_article2_3.html"
+    },
+    "videos": [
+      {
+        "title": "環境省 日本の国立公園「国立公園ものがたり／釧路湿原」",
+        "url": "https://www.youtube.com/watch?v=6ALywLGUwIw"
+      }
+    ]
+  },
+  {
+    "id": "plt-titan-arum-flowering-order",
+    "category": "植物",
+    "prompt": "ショクダイオオコンニャクの大きな花序には、雌花と雄花が集まっています。どちらが先に咲く？",
+    "choices": [
+      "雌花",
+      "雄花",
+      "同時に咲く",
+      "株ごとに順番が逆になる"
+    ],
+    "answer": 0,
+    "explanation": "開花はおよそ2日間で、初日に雌花、翌日に雄花が咲きます。筑波実験植物園は、先に咲いた別の株の花粉を使って人工授粉し、日本で初めて実をつけることに成功しました。",
+    "hint": "先に花粉を受け取る時期があり、翌日に花粉を出す花が咲きます。",
+    "art": "leaf",
+    "reference": {
+      "title": "国立科学博物館「ショクダイオオコンニャクの結実と6回の開花記録からみるライフサイクル」",
+      "url": "https://www.kahaku.go.jp/pickup-science/nid00004013.html"
+    },
+    "videos": [
+      {
+        "title": "国立科学博物館「かはくのいろは 第9回」（日本で初めて実がついた場面から）",
+        "url": "https://www.youtube.com/watch?v=f81l0f4bA9Q&t=67s"
+      }
+    ]
+  },
+  {
+    "id": "mus-shosoin-biwa-neck",
+    "category": "音楽",
+    "prompt": "正倉院に伝わる「螺鈿紫檀五絃琵琶」の、弦を巻く側の頭部はどんな形？",
+    "choices": [
+      "先が直角に折れる",
+      "二股に分かれる",
+      "輪になっている",
+      "折れ曲がらずまっすぐ伸びる"
+    ],
+    "answer": 3,
+    "explanation": "この五絃琵琶は、頭部が折れ曲がらない直頸形式の楽器です。貝殻をはめ込む螺鈿（らでん）などで飾られ、献納品の目録「国家珍宝帳」にも記されています。",
+    "hint": "楽器の形を表す言葉には「直頸（ちょっけい）」と「曲頸（きょっけい）」があります。この琵琶は前者です。",
+    "art": "music",
+    "reference": {
+      "title": "宮内庁正倉院事務所「螺鈿紫檀五絃琵琶」",
+      "url": "https://shosoin.kunaicho.go.jp/treasures/?id=0000010076&index=2"
+    },
+    "videos": [
+      {
+        "title": "アイエム［インターネットミュージアム］「明治神宮ミュージアム『正倉院宝物を受け継ぐ』」（再現模造の展示）",
+        "url": "https://www.youtube.com/watch?v=dId4uUa6BAo"
+      }
+    ]
+  },
+  {
+    "id": "hist-dragon-stamp-mon",
+    "category": "歴史",
+    "prompt": "1871年に発行された日本最初の郵便切手の額面に使われた単位は？",
+    "choices": [
+      "円",
+      "銭",
+      "文",
+      "両"
+    ],
+    "answer": 2,
+    "explanation": "日本最初の郵便切手は中央に竜の意匠を使い、48文、100文、200文、500文の4種類がありました。郵政博物館の収蔵品ページには48文切手の画像があります。",
+    "hint": "江戸時代の銭貨にも使われた単位です。",
+    "art": "scroll",
+    "reference": {
+      "title": "郵政博物館「郵便の創業」",
+      "url": "https://www.postalmuseum.jp/publication/description/0329_Yu_Maejima_Panf.pdf"
+    },
+    "references": [
+      {
+        "title": "郵政博物館 収蔵品紹介",
+        "url": "https://postalmuseum.jp/collection/genre/detail-165396.html"
+      }
+    ]
+  },
+  {
+    "id": "sci-shinkai-glass-buoyancy",
+    "category": "科学",
+    "prompt": "有人潜水調査船「しんかい6500」の浮力材には、何が使われている？",
+    "choices": [
+      "中が空洞の小さなガラス球",
+      "天然ゴムの板",
+      "アルミニウムの網",
+      "石英の粉"
+    ],
+    "answer": 0,
+    "explanation": "微小な中空ガラス球をエポキシ樹脂で固めた材料を使っています。深海の水圧に耐える強さと、船を浮かせるための軽さが必要です。",
+    "hint": "小さな風船のような、中に空間がある粒を樹脂で固めます。",
+    "art": "flask",
+    "reference": {
+      "title": "海洋研究開発機構（JAMSTEC）「システム｜有人潜水調査船『しんかい6500』」",
+      "url": "https://w3.jamstec.go.jp/shinkai6500/system/"
+    },
+    "videos": [
+      {
+        "title": "海洋研究開発機構（JAMSTEC）「しんかい6500」",
+        "url": "https://www.youtube.com/watch?v=hllJvgHvGGQ"
+      }
+    ]
+  },
+  {
+    "id": "food-shimotsukare-onioroshi",
+    "category": "食と生活",
+    "prompt": "栃木県に伝わる「しもつかれ」を作るとき、大根やにんじんを粗くおろす道具はどれ？",
+    "choices": [
+      "裏ごし器",
+      "泡立て器",
+      "鬼おろし",
+      "すり鉢"
+    ],
+    "answer": 2,
+    "explanation": "鬼おろしで粗くおろした大根やにんじんを、塩鮭の頭、大豆、油揚げ、酒粕などと煮込みます。栃木県では2月最初の午の日にあたる初午（はつうま）の行事食としても伝わっています。",
+    "hint": "名前には、節分の豆まきで追い払うものが入っています。",
+    "art": "teapot",
+    "reference": {
+      "title": "農林水産省 うちの郷土料理「しもつかれ／シモツカレ 栃木県」",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/31_1_tochigi.html"
+    },
+    "videos": [
+      {
+        "title": "体感!! とちぎの文化財ch「郷土料理しもつかれ～初午に作る行事食～《解説編》」",
+        "url": "https://www.youtube.com/watch?v=pZ7LNWYJwLg"
+      }
+    ]
+  },
+  {
+    "id": "cul-kisoba-hentaigana",
+    "category": "言葉と文化",
+    "prompt": "国立国語研究所が紹介した「きそば」の暖簾で、「そ」と「ば」の変体仮名の元になった漢字はどれ？",
+    "choices": [
+      "曾と波",
+      "楚と者",
+      "曽と羽",
+      "祖と葉"
+    ],
+    "answer": 1,
+    "explanation": "紹介された暖簾は右から「きそば」と読み、「そ」は楚、「ば」は者に由来します。昔の仮名には、同じ音を表すのに異なる漢字から作った字体が併用されていました。",
+    "hint": "「そ」の元の字は、春秋・戦国時代の中国にあった国の名にも使われます。",
+    "art": "book",
+    "reference": {
+      "title": "国立国語研究所「文字さんぽ：異体の仮名」",
+      "url": "https://kotoba.ninjal.ac.jp/mado/33/33-07/"
+    },
+    "videos": [
+      {
+        "title": "hitoshi saito「くずし字を解読しましょう！ 第1章 第1回生そば」（くずし字の読み方）",
+        "url": "https://www.youtube.com/watch?v=l9CUp-O0XO4"
+      }
+    ]
+  },
+  {
+    "id": "bdy-foot-transverse-arch",
+    "category": "からだ",
+    "prompt": "人の足には、つま先からかかとに向かう縦方向のアーチがあります。足の幅方向にあるアーチはどれ？",
+    "choices": [
+      "膝蓋骨",
+      "アキレス腱",
+      "足根横アーチ",
+      "内側縦アーチ"
+    ],
+    "answer": 2,
+    "explanation": "足には縦方向と幅方向の両方に弓形の構造があります。足根横アーチは、体重がかかったときに足が曲がりすぎないようにする役割も担っています。",
+    "hint": "足を横切る方向のアーチです。",
+    "art": "heart",
+    "reference": {
+      "title": "沖縄科学技術大学院大学「二足歩行のために進化した足」",
+      "url": "https://www.oist.jp/ja/news-center/news/2020/2/27/these-feet-were-made-walking"
+    }
+  },
+  {
+    "id": "astro-ryugu-crater-name",
+    "category": "天文",
+    "prompt": "「はやぶさ2」が小惑星リュウグウに作った人工クレーターの愛称は？",
+    "choices": [
+      "かちかち山クレーター",
+      "桃太郎クレーター",
+      "浦島太郎クレーター",
+      "おむすびころりんクレーター"
+    ],
+    "answer": 3,
+    "explanation": "2019年、はやぶさ2の衝突実験でリュウグウに直径約14.5メートルのクレーターができました。プロジェクトチームは「おむすびころりんクレーター」とも呼んでいます。",
+    "hint": "食べ物が転がって穴に落ちる昔話が手がかりです。",
+    "art": "moon",
+    "reference": {
+      "title": "JAXA はやぶさ2プロジェクト「サイエンス誌に論文が掲載されました」",
+      "url": "https://www.hayabusa2.jaxa.jp/topics/20200320_science/"
+    },
+    "videos": [
+      {
+        "title": "JAXA Channel「はやぶさ2 衝突装置・分離カメラ［理学］・科学観測担当 荒川政彦」（担当研究者による実験計画の紹介）",
+        "url": "https://www.youtube.com/watch?v=UBepsz2-V8M"
+      }
+    ]
+  },
+  {
+    "id": "geo-nishinoshima-lava",
+    "category": "地理",
+    "prompt": "2013年に火山活動が再開し、流れ出た溶岩などで拡大した小笠原諸島の島はどれ？",
+    "choices": [
+      "西之島",
+      "父島",
+      "母島",
+      "南鳥島"
+    ],
+    "answer": 0,
+    "explanation": "西之島では2013年11月に火山活動が再開し、近くの海に新しい陸地ができました。溶岩などが旧島を覆い、島の面積が大きく変わったため、国土地理院と海上保安庁は地形図と海図を改版しました。",
+    "hint": "島の名前に方角を表す漢字が入っています。",
+    "art": "compass",
+    "reference": {
+      "title": "国土地理院・海上保安庁「西之島の地形図と海図を改版」",
+      "url": "https://www.gsi.go.jp/kanri/kanri61003.html"
+    },
+    "videos": [
+      {
+        "title": "国土地理院「だいち2号が捉えた西之島の成長」",
+        "url": "https://www.youtube.com/watch?v=iCHZ8B0QMy4"
+      }
+    ]
+  },
+  {
+    "id": "hist-takanawa-embankment",
+    "category": "歴史",
+    "prompt": "新橋と横浜を結んだ日本初の鉄道で、東京・高輪では、線路の一部を敷くためにどこに堤を築いた？",
+    "choices": [
+      "山の尾根",
+      "海の上",
+      "川底のトンネル内",
+      "城の石垣の上"
+    ],
+    "answer": 1,
+    "explanation": "1872年の鉄道開業に向け、海上に約2.7キロメートルの堤を築いて線路を通しました。2019年、品川駅の改良工事で堤の石垣の一部が見つかりました。",
+    "hint": "陸地から離れた場所に、土と石で線路の足場を作りました。",
+    "art": "scroll",
+    "reference": {
+      "title": "港区「高輪築堤跡」",
+      "url": "https://www.city.minato.tokyo.jp/bunkazai/tikutei2.html"
+    },
+    "videos": [
+      {
+        "title": "港区役所「高輪築堤跡から学ぶ－埋蔵文化財確認調査の成果から－」",
+        "url": "https://www.youtube.com/watch?v=IlLKmiS9sQw"
+      }
+    ]
+  },
+  {
+    "id": "sci-pyramid-muon-imaging",
+    "category": "科学",
+    "prompt": "名古屋大学などの研究チームがクフ王のピラミッドの内部を調べるため、厚い石を通り抜けるどの粒子を観測した？",
+    "choices": [
+      "電子",
+      "陽子",
+      "ミューオン",
+      "中性子"
+    ],
+    "answer": 2,
+    "explanation": "石を通過して検出器に届くミューオンの数を方向ごとに比べると、石が少ない方向が分かります。研究チームはこの方法で、2017年にピラミッドの大回廊の上に未知の大きな空間を見つけました。",
+    "hint": "宇宙線が地球の大気に入ったときに生じる粒子です。",
+    "art": "flask",
+    "reference": {
+      "title": "名古屋大学未来材料・システム研究所「クフ王ピラミッドにある未知の空間を、多地点宇宙線イメージングの技術により、高い精度で詳細に特定！」",
+      "url": "https://www.imass.nagoya-u.ac.jp/research/20230303_morishima.html"
+    },
+    "videos": [
+      {
+        "title": "TEDxNagoyaU「Cosmic Ray Imaging」（森島邦博氏による日本語講演）",
+        "url": "https://www.youtube.com/watch?v=t0dgRBFoKv8"
+      }
+    ]
+  },
+  {
+    "id": "food-iburigakko-smoking",
+    "category": "食と生活",
+    "prompt": "秋田県の「いぶりがっこ」では、大根を漬け込む前にどんな方法で乾燥させる？",
+    "choices": [
+      "塩を振って天日に干す",
+      "蒸してから風に当てる",
+      "冷凍してから解凍する",
+      "木を燃やした煙でいぶす"
+    ],
+    "answer": 3,
+    "explanation": "秋田県の内陸南部では、晩秋の雨や雪で大根を天日に干しにくかったため、囲炉裏の上につるして乾かしました。煙で燻した大根を米ぬかなどに漬け込むことで、独特の香りのある漬物になります。",
+    "hint": "料理の名前に乾燥方法の手がかりがあります。",
+    "art": "teapot",
+    "reference": {
+      "title": "農林水産省 うちの郷土料理「いぶりがっこ 秋田県」",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/29_1_akita.html"
+    },
+    "videos": [
+      {
+        "title": "ABS秋田放送「これが本場のいぶりがっこ！いぶしの里・横手市山内」",
+        "url": "https://www.youtube.com/watch?v=cozF28z3A8E"
+      }
+    ]
+  },
+  {
+    "id": "cul-kabuki-yukioto",
+    "category": "言葉と文化",
+    "prompt": "歌舞伎で雪が降る気配を表す「雪音」には、どの楽器を使う？",
+    "choices": [
+      "龍笛",
+      "箏",
+      "大太鼓",
+      "三味線"
+    ],
+    "answer": 2,
+    "explanation": "歌舞伎では、布や綿を巻いた撥で大太鼓を軽くたたき、雪が降る場面に音を添えます。吹雪の表現では、もう一方の手で長い撥を太鼓の面に当てて強い響きを加えることがあります。",
+    "hint": "撥の先を布などで包むと、やわらかい響きになります。",
+    "art": "book",
+    "reference": {
+      "title": "日本芸術文化振興会 文化デジタルライブラリー「天候を表す演出」",
+      "url": "https://www2.ntj.jac.go.jp/unesco/kabuki/jp/production/scene2.html"
+    },
+    "videos": [
+      {
+        "title": "「歌舞伎【長唄・鳴り物】大太鼓の手法」（雪音の実演）",
+        "url": "https://www.youtube.com/watch?v=Y7lsfsjjeeo"
+      }
+    ]
+  },
+  {
+    "id": "astro-akatsuki-venus-bow",
+    "category": "天文",
+    "prompt": "探査機「あかつき」が金星の雲に見つけた、南北約1万キロメートルに及ぶ模様はどんな形？",
+    "choices": [
+      "渦巻き形",
+      "弓形",
+      "三角形",
+      "二重の輪"
+    ],
+    "answer": 1,
+    "explanation": "2015年12月の観測では、弓形の温度模様は雲を流す強風の中でほぼ同じ場所にとどまりました。数値シミュレーションでは、大気の下層から伝わる波でこの模様を再現できました。",
+    "hint": "矢を飛ばす道具に似た形です。",
+    "art": "moon",
+    "reference": {
+      "title": "JAXA 金星探査機「あかつき」「金星の巨大な弓状模様の成因を解明」",
+      "url": "https://akatsuki.isas.jaxa.jp/study/001076.html"
+    },
+    "videos": [
+      {
+        "title": "JAXA相模原チャンネル「明けない夜はない ー 金星探査機『あかつき』挑戦の軌跡 ー」（探査機の紹介）",
+        "url": "https://www.youtube.com/watch?v=3eplP-lsA8Y"
+      }
+    ]
+  },
+  {
+    "id": "sci-yakusugi-carbon14",
+    "category": "科学",
+    "prompt": "名古屋大学の研究者らは、774年から775年に増えた宇宙線の痕跡を、年輪に含まれる何の測定から見つけた？",
+    "choices": [
+      "酸素18",
+      "鉛210",
+      "炭素14",
+      "カリウム40"
+    ],
+    "answer": 2,
+    "explanation": "木が取り込む二酸化炭素に含まれる炭素14の量は、年輪ごとに記録されます。研究者らは年輪を調べ、774年から775年にかけて炭素14の割合が急上昇したことを確認しました。",
+    "hint": "木が光合成で取り込む二酸化炭素に関係する、放射性同位体です。",
+    "art": "flask",
+    "reference": {
+      "title": "名古屋大学 宇宙線物理学研究室「年輪中炭素14測定」",
+      "url": "https://www.isee.nagoya-u.ac.jp/CR/research/c14/"
+    }
+  },
+  {
+    "id": "bio-black-faced-spoonbill-feeding",
+    "category": "生きもの",
+    "prompt": "クロツラヘラサギが干潟でえさを探すとき、ヘラのような形のくちばしをどう使う？",
+    "choices": [
+      "砂を垂直に掘る",
+      "浅い水の中で左右に振る",
+      "水面を上から何度もたたく",
+      "水をすくって空中に投げる"
+    ],
+    "answer": 1,
+    "explanation": "くちばしを水につけて左右に振り、触れた魚や甲殻類などを捕らえます。干潟や河口でえさを探すときに見られる動きです。",
+    "hint": "浅い水の中を掃くように動かします。",
+    "art": "octopus",
+    "reference": {
+      "title": "東京動物園協会 井の頭自然文化園「クロツラヘラサギが仲間入り！」",
+      "url": "https://www.tokyo-zoo.net/topics/news/ino/3477_24511_2017-11-11.html"
+    },
+    "videos": [
+      {
+        "title": "霧島ジオパーク「錦江湾奥のクロツラヘラサギ」",
+        "url": "https://www.youtube.com/watch?v=m4n079YdbRo"
+      }
+    ]
+  },
+  {
+    "id": "astro-tomoe-gozen-84-sensors",
+    "category": "天文",
+    "prompt": "東京大学木曽観測所で夜空を動画撮影する装置「トモエゴゼン」には、画像センサーが何枚ある？",
+    "choices": [
+      "16枚",
+      "42枚",
+      "84枚",
+      "168枚"
+    ],
+    "answer": 2,
+    "explanation": "トモエゴゼンは84枚のCMOSイメージセンサーを備え、広い夜空を毎秒2コマで撮影できます。流星のように短時間で変化する現象をとらえるのに役立ちます。",
+    "hint": "センサーを80枚以上並べ、広い範囲を一度に撮ります。",
+    "art": "moon",
+    "reference": {
+      "title": "東京大学木曽観測所「トモエゴゼンプロジェクト」",
+      "url": "https://tomoe.mtk.ioa.s.u-tokyo.ac.jp/ja/index.html"
+    },
+    "videos": [
+      {
+        "title": "東京大学理学部「トモエゴゼンカメラはこんな観測を行なっています」",
+        "url": "https://www.youtube.com/watch?v=uDPaPJKypvc"
+      }
+    ]
+  },
+  {
+    "id": "geo-aogashima-maruyama",
+    "category": "地理",
+    "prompt": "伊豆諸島の青ヶ島で、池の沢火口の内側にある小さな火山の丘は何と呼ばれる？",
+    "choices": [
+      "丸山",
+      "三原山",
+      "御岳",
+      "八丈富士"
+    ],
+    "answer": 0,
+    "explanation": "丸山は、青ヶ島の大きな火口の内側にある火砕丘です。18世紀の噴火で飛び出した岩のかけらなどが積もって形成されました。",
+    "hint": "上空から見ると、火口の内側にふくらんだ丸い丘が見えます。",
+    "art": "compass",
+    "reference": {
+      "title": "気象庁「青ヶ島」",
+      "url": "https://www.data.jma.go.jp/vois/data/tokyo/322_Aogashima/322_index.html"
+    },
+    "videos": [
+      {
+        "title": "東京都「Enchanting Tokyo AOGASHIMA Island (Full ver.)／青ヶ島」（上空からの映像）",
+        "url": "https://www.youtube.com/watch?v=-aHXAN8YXXo"
+      }
+    ]
+  },
+  {
+    "id": "plt-yakushima-balanophora-rabbit",
+    "category": "植物",
+    "prompt": "奄美大島でヤクシマツチトリモチを食べ、ふんと一緒に生きた種子を運んでいると確かめられた哺乳類は？",
+    "choices": [
+      "オリイオオコウモリ",
+      "リュウキュウイノシシ",
+      "アマミノクロウサギ",
+      "アマミトゲネズミ"
+    ],
+    "answer": 2,
+    "explanation": "神戸大学などの研究チームは、赤外線カメラでアマミノクロウサギがこの植物を食べる様子を記録しました。野外や飼育下で採ったふんに、生きた種子が含まれることも確かめました。",
+    "hint": "黒っぽい毛で覆われ、主に夜に活動します。",
+    "art": "leaf",
+    "reference": {
+      "title": "神戸大学「アマミノクロウサギは『光合成をやめた植物』の種子の運び屋さんとして活躍」",
+      "url": "https://www.kobe-u.ac.jp/ja/news/article/2023_01_24_01/"
+    },
+    "videos": [
+      {
+        "title": "末次健司「光合成をやめた植物『ヤクシマツチトリモチ』を食べるアマミノクロウサギ」",
+        "url": "https://www.youtube.com/watch?v=YV1eY0vCOqc"
+      }
+    ]
+  },
+  {
+    "id": "mus-nokan-throat",
+    "category": "音楽",
+    "prompt": "能楽の横笛「能管」の内側を狭くする短い管は、体のどの部分にちなんだ名で呼ばれる？",
+    "choices": [
+      "舌",
+      "鼻",
+      "喉",
+      "耳"
+    ],
+    "answer": 2,
+    "explanation": "吹き口と指穴の間に短い管を入れ、内側を狭くする仕掛けを「喉（のど）」と呼びます。能管特有の甲高い「ヒシギ」の音に関わっています。",
+    "hint": "吹き口と、一番近い指穴との間に取り付けます。",
+    "art": "music",
+    "reference": {
+      "title": "日本芸術文化振興会 文化デジタルライブラリー「楽器図鑑 能管」",
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc6/edc_new/html/304_nokan.html"
+    },
+    "videos": [
+      {
+        "title": "東京藝術大学 小泉文夫記念資料室「日本 能管（能楽）奏法『留メのヒシギ』」",
+        "url": "https://www.youtube.com/watch?v=JuP7f_TKEsA"
+      }
+    ]
+  },
+  {
+    "id": "hist-tomioka-timber-brick",
+    "category": "歴史",
+    "prompt": "1872年に操業を始めた富岡製糸場。国宝に指定された繰糸所など3棟の壁は、木の骨組みに何を組み合わせた造り？",
+    "choices": [
+      "ガラス板",
+      "石板",
+      "竹",
+      "れんが"
+    ],
+    "answer": 3,
+    "explanation": "木の柱や梁で組んだ骨組みに、れんがを積んで壁を造る「木骨煉瓦造」です。繰糸所と東西の置繭所の3棟に使われました。",
+    "hint": "外から見ると赤褐色の壁が目を引きます。",
+    "art": "scroll",
+    "reference": {
+      "title": "富岡市「富岡製糸場（3棟）国宝指定について」",
+      "url": "https://www.city.tomioka.lg.jp/www/contents/1418028474454/index.html"
+    },
+    "videos": [
+      {
+        "title": "富岡製糸場「富岡製糸場のみどころ」紹介映像",
+        "url": "https://www.youtube.com/watch?v=O2ae1SCBifY"
+      }
+    ]
+  },
+  {
+    "id": "sci-chikyu-riser-fluid",
+    "category": "科学",
+    "prompt": "地球深部探査船「ちきゅう」は二重のパイプで海底を掘るとき、砕いた地層のかけらを何と一緒に船上へ戻す？",
+    "choices": [
+      "海底から出る気泡",
+      "泥水",
+      "潤滑油",
+      "乾いた砂"
+    ],
+    "answer": 1,
+    "explanation": "船から送った泥水は、ドリルが砕いた地層のかけらを含んで二重のパイプの隙間を上がります。船上でかけらを回収し、海底下の地層を調べます。",
+    "hint": "掘った穴の壁が崩れにくくなるようにも働く液体です。",
+    "art": "flask",
+    "reference": {
+      "title": "海洋研究開発機構（JAMSTEC）「ライザー掘削とライザーレス掘削のちがい」（PDF）",
+      "url": "https://www.jamstec.go.jp/chikyu/j/outreach/portfolio/resources/posters/pdf/1-11_c-2_riser-riserless.pdf"
+    },
+    "videos": [
+      {
+        "title": "海洋研究開発機構（JAMSTEC）「地球深部探査船『ちきゅう』の特徴的な機能」",
+        "url": "https://www.youtube.com/watch?v=7N1njeBDR1E"
+      }
+    ]
+  },
+  {
+    "id": "food-domyoji-sakuramochi-grain",
+    "category": "食と生活",
+    "prompt": "関西風の桜餅のつぶつぶした生地に使う「道明寺粉」は、何を蒸して乾かし、粗くひいたもの？",
+    "choices": [
+      "もち米",
+      "大豆",
+      "小麦",
+      "そばの実"
+    ],
+    "answer": 0,
+    "explanation": "道明寺粉は、蒸したもち米を乾かして粗くひいたものです。関西風の桜餅は道明寺粉の生地であんを包み、関東風は薄く焼いた生地であんを巻くものがよく知られています。",
+    "hint": "餅や赤飯にも使う穀物です。",
+    "art": "teapot",
+    "reference": {
+      "title": "農林水産省 うちの郷土料理「桜餅 大阪府」",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/39_26_osaka.html"
+    },
+    "videos": [
+      {
+        "title": "お菓子のたいよう「道明寺粉でつくる関西風桜もち」",
+        "url": "https://www.youtube.com/watch?v=oin3QDIpqpU"
+      }
+    ]
+  },
+  {
+    "id": "cul-yose-lettering-space",
+    "category": "言葉と文化",
+    "prompt": "落語の看板などに書く「寄席文字」は、太い線で余白を少なくします。そこにはどんな願いが込められている？",
+    "choices": [
+      "雨が早く上がること",
+      "終演が延びること",
+      "客席が満員になること",
+      "演目が増えること"
+    ],
+    "answer": 2,
+    "explanation": "太い文字で余白を埋める書き方には、寄席の客席もすき間なく埋まるようにという願いがあります。橘流では、客足が伸びるようにと線を右上がりに書く工夫も伝えています。",
+    "hint": "文字を書く紙全体を、寄席の客席と見立てます。",
+    "art": "book",
+    "reference": {
+      "title": "新潟文化物語『カルチャーにいがた』第103号「落語の看板やめくり・ビラ 千社札にも使われる『寄席文字』」（PDF）",
+      "url": "https://n-story.jp/culture-niigata/cms/wp-content/uploads/2025/05/CultureNiigata_vol103.pdf"
+    },
+    "videos": [
+      {
+        "title": "「江戸文字書家 橘右之吉による寄席文字筆耕『厄払い』」（実演）",
+        "url": "https://www.youtube.com/watch?v=vH37LY2q1yQ"
+      }
+    ]
+  },
+  {
+    "id": "bdy-rotating-snakes-illusion",
+    "category": "からだ",
+    "prompt": "錯視研究者の北岡明佳が2003年に作った有名な作品では、いくつも並んだ円盤が、静止画なのにどう見える？",
+    "choices": [
+      "一列に移動する",
+      "中心が白く点滅する",
+      "奥に遠ざかる",
+      "ひとりでに回転する"
+    ],
+    "answer": 3,
+    "explanation": "『蛇の回転』では、色や明るさの異なる模様を円盤状に配置しています。絵が止まったままでも、円盤がひとりでに回転するように見えることがあります。",
+    "hint": "円盤の中心の位置は同じままです。",
+    "art": "heart",
+    "reference": {
+      "title": "基礎生物学研究所「静止画が動いて見える錯覚現象によって解き明かされる動きの知覚」",
+      "url": "https://www.nibb.ac.jp/press/2023/12/05.html"
+    },
+    "references": [
+      {
+        "title": "立命館大学「文部科学省情報ひろばで『錯視研究』をテーマに展示を開催」",
+        "url": "https://www.ritsumei.ac.jp/news/detail/?id=3188"
+      }
+    ],
+    "videos": [
+      {
+        "title": "博士と道化師「なぜ錯覚は起こるのか？ 最新の研究で分かった答えは…」",
+        "url": "https://www.youtube.com/watch?v=_QaM6iFVnbM"
+      }
+    ]
+  },
+  {
+    "id": "bio-garden-eel-current-feeding",
+    "category": "生きもの",
+    "prompt": "チンアナゴを使った水槽実験で、水の流れが強まったとき、えさをとるために巣穴から出す体の長さはどう変わった？",
+    "choices": [
+      "長く出すようになった",
+      "いつも同じ長さだった",
+      "巣穴を離れて泳ぐようになった",
+      "短く出すようになった"
+    ],
+    "answer": 3,
+    "explanation": "チンアナゴは流れが強くなると、巣穴から出す体の部分を短くし、近くを流れる動物プランクトンを捕らえました。流れがさらに速まると、巣穴に引っ込む様子も観察されました。",
+    "hint": "流れを受ける体の部分を小さくします。",
+    "art": "octopus",
+    "reference": {
+      "title": "沖縄科学技術大学院大学「流れに逆らうチンアナゴ、そのユニークな摂食方法が明らかに」",
+      "url": "https://www.oist.jp/ja/news-center/news/2022/7/20/going-against-flow-scientists-reveal-garden-eels-unique-way-feeding"
+    },
+    "videos": [
+      {
+        "title": "すみだ水族館「チンアナゴ 巣穴を掘る」（巣穴を作る様子）",
+        "url": "https://www.youtube.com/watch?v=k8cFwZAKBD0"
+      }
+    ]
+  },
+  {
+    "id": "astro-alma-antenna-spacing",
+    "category": "天文",
+    "prompt": "アルマ望遠鏡で天体の細かな構造を見分けたいとき、アンテナ同士の間隔はどうする？",
+    "choices": [
+      "広げる",
+      "狭める",
+      "変えずに高さだけそろえる",
+      "アンテナを1台だけ使う"
+    ],
+    "answer": 0,
+    "explanation": "アンテナを広く配置すると、細かな構造を見分ける能力が上がります。反対にアンテナを集めると、広い範囲にぼんやり広がる天体をとらえやすくなります。",
+    "hint": "アンテナを合わせた望遠鏡全体の大きさを考えてみましょう。",
+    "art": "moon",
+    "reference": {
+      "title": "アルマ望遠鏡「アルマ望遠鏡を支える人々① まるでSF映画の世界。巨大車両のプロに訊く」",
+      "url": "https://alma-telescope.jp/column/sf.html"
+    },
+    "videos": [
+      {
+        "title": "アルマ望遠鏡「天体の構造を解き明かす 電波望遠鏡のしくみ」",
+        "url": "https://www.youtube.com/watch?v=EHp1G36qXh8"
+      }
+    ]
+  },
+  {
+    "id": "geo-hashiguiiwa-erosion",
+    "category": "地理",
+    "prompt": "和歌山県串本町の「橋杭岩」は、なぜ岩柱がほぼ一直線に並んでいる？",
+    "choices": [
+      "昔の橋の柱が石に変わったから",
+      "割れ目に沿って固まったマグマが、周囲より削られにくかったから",
+      "沖から運ばれた石を波が大きさ順に並べたから",
+      "川が運んだ砂が干潮のたびに固まったから"
+    ],
+    "answer": 1,
+    "explanation": "堆積岩の地層にマグマが細長く入り込んで固まり、その後、周りのやわらかい岩が浸食されました。削られにくかった部分が、橋脚のように並ぶ岩柱になりました。",
+    "hint": "地層の割れ目が、今の岩柱の列の向きを決めました。",
+    "art": "compass",
+    "reference": {
+      "title": "南紀熊野ジオパーク「橋杭岩」",
+      "url": "https://nankikumanogeo.jp/geosite/hashiguiiwa/"
+    },
+    "videos": [
+      {
+        "title": "てけ旅「橋杭岩／和歌山県串本町」（現地で岩柱の並びを撮影）",
+        "url": "https://www.youtube.com/watch?v=IdUrDX3PQHA"
+      }
+    ]
+  },
+  {
+    "id": "plt-sankayou-transparent-petals",
+    "category": "植物",
+    "prompt": "山地に咲くサンカヨウの白い花びらは、雨や朝露を十分に含むと、どう見えることがある？",
+    "choices": [
+      "ガラスのように透ける",
+      "濃い青に変わる",
+      "葉と同じ緑になる",
+      "金属のような光沢が出る"
+    ],
+    "answer": 0,
+    "explanation": "サンカヨウの花びらはふだんは白く、水分を吸うと透けて見えることがあります。花びらが透けると、背景の葉や茎の色まで見えることがあります。",
+    "hint": "濡れた花びらの向こうにあるものが見えます。",
+    "art": "leaf",
+    "reference": {
+      "title": "六甲高山植物園「雨に濡れると透ける花『サンカヨウ』が開花しました！」（PDF）",
+      "url": "https://www.hanshin.co.jp/press/docs/20250422_rokkokozansyokubutsuen_sankayou.pdf"
+    },
+    "videos": [
+      {
+        "title": "「【サンカヨウ】濡れると透明になる神秘の花 2025年6月」（現地での観察映像）",
+        "url": "https://www.youtube.com/watch?v=DIpOVMdW5ig"
+      }
+    ]
+  },
+  {
+    "id": "mus-sanshin-kunkunshi",
+    "category": "音楽",
+    "prompt": "沖縄の三線で、弦を押さえる位置を漢字で記す縦書きの楽譜は何と呼ばれる？",
+    "choices": [
+      "工工四（くんくんしー）",
+      "いろは譜",
+      "五線譜",
+      "数字譜"
+    ],
+    "answer": 0,
+    "explanation": "工工四は「合」「乙」「老」「四」などの漢字で、弦をどこで押さえるかを示します。18世紀の『屋嘉比工工四』には117曲が収録されています。",
+    "hint": "縦書きのマスに「合」や「乙」などの文字が並びます。",
+    "art": "music",
+    "reference": {
+      "title": "沖縄県「三線の楽譜 工工四」（PDF）",
+      "url": "https://www.pref.okinawa.jp/_res/projects/default_project/_page_/001/009/619/ongakunosassi7-12.pdf"
+    },
+    "videos": [
+      {
+        "title": "栗山新也「【三線入門】カラクイ・ウマ・工工四…初心者が最初に覚える基本用語5選」",
+        "url": "https://www.youtube.com/watch?v=EW1mabEOk4w"
+      }
+    ]
+  },
+  {
+    "id": "hist-ryudosui-fire-pump",
+    "category": "歴史",
+    "prompt": "江戸時代から明治時代にかけて使われた「龍吐水（りゅうどすい）」は、何のための道具？",
+    "choices": [
+      "井戸の深さを測る",
+      "火事を消す",
+      "川底の泥をすくう",
+      "雨量を記録する"
+    ],
+    "answer": 1,
+    "explanation": "龍吐水は人の力で水を噴き出す消防用の手押しポンプです。木箱から水が勢いよく出る姿を、龍が水を吐く様子に見立てた名前です。",
+    "hint": "木箱に水をため、腕木を上下に動かして使います。",
+    "art": "scroll",
+    "reference": {
+      "title": "東大阪市 東大阪デジタル博物館「龍吐水」",
+      "url": "https://adeac.jp/higashiosaka/catalog/ct00000082"
+    }
+  },
+  {
+    "id": "sci-sacla-xfel-pulse-width",
+    "category": "科学",
+    "prompt": "X線レーザー施設SACLAでは、1回の発光時間が10フェムト秒を下回ることを実測しました。10フェムト秒は1秒の何分の1？",
+    "choices": [
+      "100万分の1",
+      "100億分の1",
+      "100兆分の1",
+      "100京分の1"
+    ],
+    "answer": 2,
+    "explanation": "10フェムト秒は1秒の100兆分の1です。理化学研究所などのチームは、SACLAでX線レーザーを1回発光させたときの時間幅を直接測り、10フェムト秒より短いことを確かめました。",
+    "hint": "1フェムト秒は1秒の1,000兆分の1です。",
+    "art": "flask",
+    "reference": {
+      "title": "理化学研究所「『100兆分の1秒』のX線レーザー時間幅を実測」",
+      "url": "https://www.riken.jp/press/2022/20220325_2/"
+    },
+    "videos": [
+      {
+        "title": "科学技術振興機構 サイエンス チャンネル「生きた細胞を見る SACLAの挑戦」（施設の活用例）",
+        "url": "https://www.youtube.com/watch?v=2LvWd5ByZQU"
+      }
+    ]
+  },
+  {
+    "id": "food-chicken-ramen-tempura",
+    "category": "食と生活",
+    "prompt": "安藤百福がチキンラーメンの麺を乾燥させる方法を考えたとき、台所で見たどんな料理がヒントになった？",
+    "choices": [
+      "茶碗蒸し",
+      "焼き魚",
+      "天ぷら",
+      "おにぎり"
+    ],
+    "answer": 2,
+    "explanation": "安藤は天ぷらの衣が油の中で水分を放つのを見て、麺を油で揚げて乾かす方法を考えました。水分が抜けた跡に小さな穴が残るので、お湯が麺の中に入りやすくなります。",
+    "hint": "衣から水分が泡になって出ていく様子に着目しました。",
+    "art": "teapot",
+    "reference": {
+      "title": "日清食品グループ「安藤百福クロニクル」",
+      "url": "https://www.nissin.com/jp/company/chronicle/"
+    },
+    "videos": [
+      {
+        "title": "カップヌードルミュージアムでのチキンラーメン作り体験（見学者による記録）",
+        "url": "https://www.youtube.com/watch?v=aij4Ul_7O68"
+      }
+    ]
+  },
+  {
+    "id": "cul-edo-rebus-hanzomon",
+    "category": "言葉と文化",
+    "prompt": "江戸の判じ絵地図で、門の向こうから象が半分だけ姿を見せる絵は、どの地名を表す？",
+    "choices": [
+      "桜田門",
+      "大手門",
+      "虎ノ門",
+      "半蔵門"
+    ],
+    "answer": 3,
+    "explanation": "江戸の『無筆名所案内の図』には、地名が絵の謎解きとして描かれています。象が半分だけ見える門は、「半・象・門」の音をつないで半蔵門と読みます。",
+    "hint": "「半分」「象」「門」から、音を組み合わせてみましょう。",
+    "art": "book",
+    "reference": {
+      "title": "東京都立図書館「無筆名所案内の図」",
+      "url": "https://www.library.metro.tokyo.lg.jp/collection/features/digital_showcase/003/04/index.html"
+    }
+  },
+  {
+    "id": "bdy-nasal-cycle-alternation",
+    "category": "からだ",
+    "prompt": "鼻の左右で空気の通りやすさを比べると、数時間単位でどんな変化が起こることがある？",
+    "choices": [
+      "左右が同じ速さで広がり続ける",
+      "空気が通りやすい側が入れ替わる",
+      "右側だけが広がり続ける",
+      "空気の流れる方向が左右で逆になる"
+    ],
+    "answer": 1,
+    "explanation": "片側の粘膜がふくらむと、その側は空気が通りにくくなります。しばらくすると、通りやすい側が左右で入れ替わることがあります。この現象を鼻周期（ネーザルサイクル）といいます。",
+    "hint": "鼻の内側の粘膜のふくらみ方が、左右で交互に変わります。",
+    "art": "heart",
+    "reference": {
+      "title": "日本耳鼻咽喉科頭頸部外科学会 Web用語解説集「鼻サイクル」",
+      "url": "https://glossary.jibika.or.jp/term/?freekeyword=&search_page=82"
+    },
+    "references": [
+      {
+        "title": "日本鼻科学会会誌「鼻閉の診断における鼻腔通気性の客観的評価」（PDF）",
+        "url": "https://www.jstage.jst.go.jp/article/jjrhi/48/1/48_1_51/_pdf"
+      }
+    ]
+  },
+  {
+    "id": "astro-xrism-hot-gas-xrays",
+    "category": "天文",
+    "prompt": "観測衛星XRISMは、ペルセウス座銀河団の高温ガスの動きを、ガスから出る何を観測して調べた？",
+    "choices": [
+      "赤外線",
+      "紫外線",
+      "可視光",
+      "X線"
+    ],
+    "answer": 3,
+    "explanation": "銀河団を満たす数千万度の高温ガスはX線を出します。ガスが近づいたり遠ざかったりするときにX線のスペクトルがずれるので、そのずれからガスの速度を求められます。",
+    "hint": "病院で骨などの撮影にも使われます。",
+    "art": "moon",
+    "reference": {
+      "title": "JAXA XRISM「ブラックホールと暗黒物質が引き起こす宇宙の嵐」",
+      "url": "https://www.xrism.jaxa.jp/topics/science/1253/"
+    },
+    "videos": [
+      {
+        "title": "JAXA「X線分光撮像衛星（XRISM）紹介ビデオ」",
+        "url": "https://www.youtube.com/watch?v=OtfzauYBxFc"
+      }
+    ]
+  },
+  {
+    "id": "geo-ine-funaya-first-floor",
+    "category": "地理",
+    "prompt": "京都府の伊根湾に面して並ぶ「舟屋」。海に開いた1階は、主に何に使われてきた？",
+    "choices": [
+      "海産物の冷蔵倉庫",
+      "共同の洗い場",
+      "魚市場",
+      "舟をしまう場所"
+    ],
+    "answer": 3,
+    "explanation": "舟屋は水際に建ち、1階に舟を入れ、2階を居室などとして使う建物です。伊根湾に沿って並ぶ舟屋が、この漁村独特の景観をつくっています。",
+    "hint": "1階の海側から直接出入りさせるものを考えると分かります。",
+    "art": "compass",
+    "reference": {
+      "title": "伊根町観光協会「伊根浦地区散策マップ」（PDF）",
+      "url": "https://www.ine-kankou.jp/wp/wp-content/uploads/2024/12/ine-front-ja-20241210.pdf"
+    },
+    "videos": [
+      {
+        "title": "伊根町観光協会「京都府伊根町観光プロモーション動画」",
+        "url": "https://www.youtube.com/watch?v=PqDKeqXn-oM"
+      }
+    ]
+  },
+  {
+    "id": "sci-nict-rain-radar-10s",
+    "category": "科学",
+    "prompt": "情報通信研究機構などが2012年に発表した気象レーダーは、最短でどれくらいの間隔で雨の分布を立体的に観測できる？",
+    "choices": [
+      "約10秒",
+      "約1分",
+      "約5分",
+      "約10分"
+    ],
+    "answer": 0,
+    "explanation": "フェーズドアレイ気象レーダーは、電波を向ける角度を上下に素早く変えながら水平に1回転します。雨の広がりや高さを最短約10秒で一通り観測できます。",
+    "hint": "従来型の観測にかかった5分より、ずっと短い時間です。",
+    "art": "flask",
+    "reference": {
+      "title": "情報通信研究機構「日本初『フェーズドアレイ気象レーダ』を開発」",
+      "url": "https://www.nict.go.jp/press/2012/08/31-1.html"
+    },
+    "videos": [
+      {
+        "title": "情報通信研究機構「最新の気象用レーダ技術」",
+        "url": "https://www.youtube.com/watch?v=2xHCYOIOYqc"
+      }
+    ]
+  },
+  {
+    "id": "food-shottsuru-hatahata",
+    "category": "食と生活",
+    "prompt": "秋田県の魚醤「しょっつる」の原料としてよく知られる、秋田の県魚はどれ？",
+    "choices": [
+      "ホッケ",
+      "ハタハタ",
+      "シロギス",
+      "カツオ"
+    ],
+    "answer": 1,
+    "explanation": "しょっつるは魚を塩に漬け込んで熟成させる調味料です。ハタハタが有名ですが、イワシなどを原料にしたものもあります。しょっつる鍋の味付けにも使われます。",
+    "hint": "秋田では冬の訪れを告げる魚として知られています。",
+    "art": "teapot",
+    "reference": {
+      "title": "農林水産省 にっぽん伝統食図鑑「水産発酵食品」",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/bunrui/suisan-hakkou.html"
+    },
+    "references": [
+      {
+        "title": "秋田県「ハタハタ」",
+        "url": "https://www.pref.akita.lg.jp/pages/movie/87558"
+      }
+    ],
+    "videos": [
+      {
+        "title": "「男鹿産ハタハタのしょっつる鍋」（秋田地魚総本舗）",
+        "url": "https://www.youtube.com/watch?v=YZ_mlQonBUA"
+      }
+    ]
+  },
+  {
+    "id": "bio-upside-down-jellyfish-algae",
+    "category": "生きもの",
+    "prompt": "海底で傘を下にして過ごすサカサクラゲ。体の中で光合成し、栄養の一部を分けている生きものは？",
+    "choices": [
+      "酵母",
+      "ミジンコ",
+      "褐虫藻",
+      "ゾウリムシ"
+    ],
+    "answer": 2,
+    "explanation": "サカサクラゲの体内には褐虫藻が共生し、光合成で作った栄養の一部をクラゲが利用します。サカサクラゲは口腕で動物プランクトンも捕らえます。",
+    "hint": "光を使って栄養分を作る小さな藻類です。",
+    "art": "octopus",
+    "reference": {
+      "title": "名古屋港水族館「くらげなごりうむ【サカサクラゲ】」",
+      "url": "https://nagoyaaqua.jp/friends/south/13856/"
+    },
+    "videos": [
+      {
+        "title": "新江ノ島水族館「傘を下にして逆さまになり、落ちてくる餌を待つサカサクラゲ」（逆さまの姿勢を観察）",
+        "url": "https://www.youtube.com/watch?v=b3m4qUSHbp8"
+      }
+    ]
+  },
+  {
+    "id": "astro-vera-two-beams",
+    "category": "天文",
+    "prompt": "国立天文台の電波望遠鏡VERAは、大気の揺らぎの影響を補正するとき、一度にいくつの天体を観測する？",
+    "choices": [
+      "1つ",
+      "2つ",
+      "3つ",
+      "4つ"
+    ],
+    "answer": 1,
+    "explanation": "近くに見える2つの天体を同時に観測し、両方に共通する大気の影響を打ち消します。位置を精密に繰り返し測ることで、地球の公転による見かけの位置のずれを捉え、天体までの距離を求めます。",
+    "hint": "調べたい天体のそばに、目印になる天体を選びます。",
+    "art": "moon",
+    "reference": {
+      "title": "国立天文台 水沢VLBI観測所「VERAとは」",
+      "url": "https://www.miz.nao.ac.jp/veraserver/introduction/vera/index.html"
+    },
+    "videos": [
+      {
+        "title": "国立天文台水沢「VERAの成果・銀河系の地図」",
+        "url": "https://www.youtube.com/watch?v=THBxpgy4AE8"
+      }
+    ]
+  },
+  {
+    "id": "geo-naruto-tidal-height",
+    "category": "地理",
+    "prompt": "鳴門海峡で渦潮を生む速い潮の流れが起きるのは、海峡の両側で何が違うため？",
+    "choices": [
+      "海水の温度",
+      "海水面の高さ",
+      "海水の塩分濃度",
+      "一年間に降る雨の量"
+    ],
+    "answer": 1,
+    "explanation": "播磨灘側と紀伊水道側では干満の時刻が異なり、海面の高さに差ができます。水が高い側から低い側へ狭い海峡を通って流れ、速い潮流が周囲の遅い流れと接するところに渦が生まれます。",
+    "hint": "潮が満ちる時刻と引く時刻が、海峡の両側でずれています。",
+    "art": "compass",
+    "reference": {
+      "title": "鳴門市「鳴門の渦潮」",
+      "url": "https://www.city.naruto.lg.jp/promotion_new/docs/2026032600146/"
+    },
+    "references": [
+      {
+        "title": "南あわじ市「鳴門海峡の渦潮のしくみ」",
+        "url": "https://www.city.minamiawaji.hyogo.jp/soshiki/uzushio/shikumi.html"
+      }
+    ],
+    "videos": [
+      {
+        "title": "鳴門市「奇跡の渦潮 －鳴門海峡が生みだす絶景－」",
+        "url": "https://www.youtube.com/watch?v=lnBK1GMA5rE"
+      }
+    ]
+  },
+  {
+    "id": "plt-giant-waterlily-leaf-veins",
+    "category": "植物",
+    "prompt": "大きなオオオニバスの葉が、水に浮きながら人の重さを支えられることがあるのは、どんなつくりのおかげ？",
+    "choices": [
+      "葉が何枚も重なっている",
+      "葉の縁から細い根が水底まで伸びる",
+      "葉の表面に硬い殻がある",
+      "葉の裏に丈夫な葉脈が走り、空気がたまる"
+    ],
+    "answer": 3,
+    "explanation": "葉の裏には太く丈夫な葉脈が走ります。スポンジ状の葉脈の内部や葉脈の間の溝に空気がたまり、浮力が生まれます。",
+    "hint": "葉を裏から見ると、骨組みのような模様があります。",
+    "art": "leaf",
+    "reference": {
+      "title": "福岡市植物園「『オオオニバス』の試乗会を開催します！」（PDF）",
+      "url": "https://www.city.fukuoka.lg.jp/shisei/kouhou-hodo/hodo-happyo/2025/documents/victoriacruziana2025.pdf"
+    },
+    "videos": [
+      {
+        "title": "FBS福岡放送「『プカプカ』オオオニバスに乗ったよ 夜しか咲かない花も咲き始めました 福岡市植物園」",
+        "url": "https://www.youtube.com/watch?v=0UjUR_ROkQU"
+      }
+    ]
+  },
+  {
+    "id": "mus-marimba-curved-resonators",
+    "category": "音楽",
+    "prompt": "マリンバの低音側で、音板の下にある共鳴パイプの先をL字やU字に曲げることがあるのはなぜ？",
+    "choices": [
+      "音板を分厚くするため",
+      "高音の余韻を短くするため",
+      "長いパイプの先が床につかないようにするため",
+      "打つ位置を演奏者に示すため"
+    ],
+    "answer": 2,
+    "explanation": "低い音に対応する共鳴パイプは長くなるので、そのまま下に伸ばすと床まで届くことがあります。管を曲げれば、音板を高くせずに必要な管の長さを確保できます。",
+    "hint": "低い音を響かせるパイプほど長さが必要です。",
+    "art": "music",
+    "reference": {
+      "title": "ヤマハ 楽器解体全書「マリンバのマメ知識 低音をつくるのはむずかしい？」",
+      "url": "https://www.yamaha.com/ja/musical_instrument_guide/marimba/trivia/"
+    },
+    "videos": [
+      {
+        "title": "ソニー音楽財団「そらくんとめぐる！楽器のひみつ ～マリンバ～」（楽器と音色の紹介）",
+        "url": "https://www.youtube.com/watch?v=pkUg4Xqigzc"
+      }
+    ]
+  },
+  {
+    "id": "hist-tokyo-station-dome-zodiac",
+    "category": "歴史",
+    "prompt": "東京駅丸の内駅舎の北口と南口にあるドームには、1つのドームにつき十二支の彫刻が何種類ある？",
+    "choices": [
+      "4種類",
+      "6種類",
+      "8種類",
+      "12種類"
+    ],
+    "answer": 2,
+    "explanation": "八角形のドームの各角には、方位に対応した8種類の動物が配されています。真北・真東・真南・真西にあたる子・卯・午・酉が省かれています。現在の彫刻は、空襲前の写真や資料をもとに復原したものです。",
+    "hint": "ドームの角の数と、配置された彫刻の数が同じです。",
+    "art": "scroll",
+    "reference": {
+      "title": "東京ステーションシティ「丸の内駅舎の見どころ」",
+      "url": "https://www.tokyostationcity.com/learning/station_building/"
+    },
+    "references": [
+      {
+        "title": "東京ステーションギャラリー「建物について」",
+        "url": "https://www.ejrcf.or.jp/gallery/institution.html"
+      }
+    ],
+    "videos": [
+      {
+        "title": "TokyoStationCity「東京駅丸の内駅舎保存・復原 6 新しく生まれ変わった東京駅」",
+        "url": "https://www.youtube.com/watch?v=DEGWQKxuvVc"
+      }
+    ]
+  },
+  {
+    "id": "sci-e-defense-shake-directions",
+    "category": "科学",
+    "prompt": "防災科学技術研究所の実験施設「E－ディフェンス」は、実物大の建物にどの向きの揺れを与えられる？",
+    "choices": [
+      "左右だけ",
+      "上下だけ",
+      "前後・左右・上下",
+      "前後と左右だけ"
+    ],
+    "answer": 2,
+    "explanation": "大きな台に実物大の建物を載せ、三方向に揺らせます。建物の揺れ方や損傷の進み方を調べ、地震対策の効果を確かめます。",
+    "hint": "水平の揺れと縦揺れを合わせて再現できます。",
+    "art": "flask",
+    "reference": {
+      "title": "防災科学技術研究所「E－ディフェンス」施設紹介",
+      "url": "https://www.bosai.go.jp/study/edefense.html"
+    },
+    "videos": [
+      {
+        "title": "防災科学技術研究所「地震対策の効果があきらかに！Ｅ－ディフェンスはすごい！こんな実験も！」",
+        "url": "https://www.youtube.com/watch?v=Cq3_4nT1BC0"
+      }
+    ]
+  },
+  {
+    "id": "food-kakinoha-sushi-pressing",
+    "category": "食と生活",
+    "prompt": "奈良の柿の葉寿司は、サバと酢飯を葉で包んだ後、伝統的にどう仕上げる？",
+    "choices": [
+      "せいろで蒸す",
+      "串に刺して焼く",
+      "桶や箱に詰め、重しをのせておく",
+      "葉ごと湯に入れてゆでる"
+    ],
+    "answer": 2,
+    "explanation": "塩で締めたサバと酢飯を柿の葉で包み、桶や寿司箱にすき間なく詰めます。重しをのせて置くと、形と味がなじみます。",
+    "hint": "柿の葉寿司は、押し寿司の一種です。",
+    "art": "teapot",
+    "reference": {
+      "title": "農林水産省 うちの郷土料理「柿の葉寿司 奈良県」",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/kakinoha_zushi_nara.html"
+    },
+    "videos": [
+      {
+        "title": "農林水産省「奈良県『柿の葉寿司』レシピムービー」",
+        "url": "https://www.youtube.com/watch?v=x2-z2bnKml4"
+      }
+    ]
+  },
+  {
+    "id": "cul-edo-kiriko-nanako",
+    "category": "言葉と文化",
+    "prompt": "江戸切子の伝統文様「魚子（ななこ）」は、ガラスに光が当たったとき、何が並んだように見えることに由来する？",
+    "choices": [
+      "魚の卵",
+      "魚のひれ",
+      "貝殻",
+      "水面の泡"
+    ],
+    "answer": 0,
+    "explanation": "ガラスの表面に刻んだ細かな模様に光が当たると、反射が魚の卵の連なりのように見えます。これが、江戸切子を代表する「魚子」の名前の由来です。",
+    "hint": "小さな丸い粒が集まったように見えます。",
+    "art": "book",
+    "reference": {
+      "title": "東京都産業労働局「江戸切子」",
+      "url": "https://www.dento-tokyo.metro.tokyo.lg.jp/items/22.html"
+    },
+    "videos": [
+      {
+        "title": "東京都産業労働局「江戸切子」",
+        "url": "https://www.youtube.com/watch?v=K6HJBTHhUzs"
+      }
+    ]
+  },
+  {
+    "id": "bdy-mcgurk-lip-movements",
+    "category": "からだ",
+    "prompt": "「マガーク効果」の実験では、同じ音声でも、話し手のどんな情報を映像で見せると違う音に聞こえることがある？",
+    "choices": [
+      "発音するときの口の動き",
+      "指先の動き",
+      "髪の色",
+      "まばたきの回数"
+    ],
+    "answer": 0,
+    "explanation": "聞こえる音声と違う発音をしている口の映像を重ねると、見た情報が聞こえ方に影響します。その結果、元の音声とは別の音に感じられることがあります。",
+    "hint": "声が出てくる場所を観察します。",
+    "art": "heart",
+    "reference": {
+      "title": "NTT コミュニケーション科学基礎研究所「マガーク効果」",
+      "url": "https://illusion-forum.ilab.ntt.co.jp/mcgurk-effect/index.html"
+    },
+    "videos": [
+      {
+        "title": "東京女子大学 田中章浩研究室「The McGurk Effect / マガーク効果」",
+        "url": "https://www.youtube.com/watch?v=Cezwv5kkLwM"
+      }
+    ]
+  },
+  {
+    "id": "bio-akategani-larvae-release",
+    "category": "生きもの",
+    "prompt": "森で暮らすアカテガニのメスが、夏の大潮の晩に海辺へ降りていくのは何のため？",
+    "choices": [
+      "ふ化する幼生を海に放つため",
+      "脱皮した殻を捨てるため",
+      "海藻を巣に持ち帰るため",
+      "日光で甲羅を乾かすため"
+    ],
+    "answer": 0,
+    "explanation": "アカテガニのメスは満潮のころに海辺へ降り、ゾエアと呼ばれる幼生を海へ放ちます。幼生は海で育ち、小さなカニになって陸へ上がります。",
+    "hint": "この行動を「放仔（ほうし）」と呼びます。",
+    "art": "octopus",
+    "reference": {
+      "title": "かながわトラストみどり財団「アカテガニ放仔観察会」",
+      "url": "https://ktm.or.jp/contents/event/h28/P-08.html"
+    },
+    "references": [
+      {
+        "title": "神奈川県「小網代の森 利用案内」（PDF）",
+        "url": "https://www.pref.kanagawa.jp/documents/12433/koajironomori_leaflet.pdf"
+      }
+    ],
+    "videos": [
+      {
+        "title": "かながわトラストみどり財団「小網代の森 アカテガニ放仔（ほうし）観察」",
+        "url": "https://www.youtube.com/watch?v=HVxpGxInNSw"
+      }
+    ]
+  },
+  {
+    "id": "astro-kaguya-stereo-angles",
+    "category": "天文",
+    "prompt": "月周回衛星「かぐや」の地形カメラは、月面の起伏を立体的に測るため、進行方向に対してどちら向きに撮影した？",
+    "choices": [
+      "斜め前方と斜め後方",
+      "真下と真上",
+      "2台とも真下",
+      "2台とも進行方向と直角"
+    ],
+    "answer": 0,
+    "explanation": "斜め前方と斜め後方から撮った画像を組み合わせ、月面の起伏を復元しました。衛星が通り過ぎる前と後で同じ地形を観測するため、視点の違いから高さを求められます。",
+    "hint": "同じ場所を異なる角度から見比べます。",
+    "art": "moon",
+    "reference": {
+      "title": "JAXA「世界初、月全体の立体画像をとらえる」",
+      "url": "https://www.jaxa.jp/article/special/kaguya/haruyama_j.html"
+    },
+    "videos": [
+      {
+        "title": "JAXA「『かぐや』地形カメラによるラストショット」（地形データをもとにした映像）",
+        "url": "https://www.youtube.com/watch?v=13YbM8viHTM"
+      }
+    ]
+  },
+  {
+    "id": "geo-muroto-marine-terrace",
+    "category": "地理",
+    "prompt": "高知県・室戸岬の西側にある「海成段丘」の平らな面は、もともとどんな場所だった？",
+    "choices": [
+      "川の上流の砂州",
+      "火山の火口の底",
+      "氷河の下の谷底",
+      "波で削られた浅い海の底"
+    ],
+    "answer": 3,
+    "explanation": "浅い海の底が波の力で削られ、平らな面ができます。室戸では地面の隆起や海面の高さの変化によって、かつて波が届いた平らな面が現在の海岸より高いところに残りました。",
+    "hint": "今は高台にありますが、波が地面を平らにした跡です。",
+    "art": "compass",
+    "reference": {
+      "title": "日本ジオパークネットワーク「室戸ユネスコ世界ジオパーク」",
+      "url": "https://geopark.jp/geopark/muroto/"
+    },
+    "references": [
+      {
+        "title": "室戸ユネスコ世界ジオパーク「ジオトラベルブック」（PDF）",
+        "url": "https://www.muroto-geo.jp/wp-content/uploads/2022/06/6099e3be877647d89d28d540b6229d04.pdf"
+      }
+    ],
+    "videos": [
+      {
+        "title": "室戸ユネスコ世界ジオパーク「西山台地とだるま夕日」",
+        "url": "https://www.youtube.com/watch?v=eEvWMkPVGm4"
+      }
+    ]
+  },
+  {
+    "id": "plt-tarayou-leaf-writing",
+    "category": "植物",
+    "prompt": "タラヨウの葉の裏を先の硬いものでなぞって傷をつけると、どんな跡が残る？",
+    "choices": [
+      "触れた部分が透明になる",
+      "なぞった線が黒く浮かぶ",
+      "葉の裏全体が白くなる",
+      "鮮やかな青い点に変わる"
+    ],
+    "answer": 1,
+    "explanation": "タラヨウの葉は、傷をつけた部分が黒く変色して長く残ります。その性質を利用して、昔は文字を書き残すのに使われました。",
+    "hint": "葉を紙の代わりに使い、文字を書き残せます。",
+    "art": "leaf",
+    "reference": {
+      "title": "森林総合研究所 関西支所「タラヨウ」",
+      "url": "https://www.ffpri.go.jp/fsm/business/jumokuen/04_ta/tarayou.html"
+    },
+    "videos": [
+      {
+        "title": "川口自然探検隊「タラヨウの葉で葉書あそび」",
+        "url": "https://www.youtube.com/watch?v=w7ZSgs9O3Gg"
+      }
+    ]
+  },
+  {
+    "id": "mus-ginza-bamboo-organ",
+    "category": "音楽",
+    "prompt": "1960年代に東京・銀座のソニービル向けに作られたパイプオルガンでは、約半数のパイプに何を使った？",
+    "choices": [
+      "真鍮",
+      "竹",
+      "桜の木",
+      "ガラス"
+    ],
+    "answer": 1,
+    "explanation": "ヤマハの前身の日本楽器が、和楽器製作の専門家と協力して真竹や孟宗竹のパイプを作りました。完成したオルガンの923本のパイプのうち451本が竹製でした。",
+    "hint": "尺八などにも使われる、節のある植物です。",
+    "art": "music",
+    "reference": {
+      "title": "ヤマハ「仕事の歴史―パイプオルガン」竹製パイプオルガンの建造",
+      "url": "https://jp.yamaha.com/products/contents/keyboards/pipeorgan/history/index.html"
+    }
+  },
+  {
+    "id": "hist-diet-building-fossils",
+    "category": "歴史",
+    "prompt": "1936年に完成した国会議事堂では、一部の石材の中に何を見ることができる？",
+    "choices": [
+      "江戸時代の小判",
+      "ガラス片を並べて作った年号",
+      "石を運んだ人の名札",
+      "エビや貝などの化石"
+    ],
+    "answer": 3,
+    "explanation": "議事堂の建設では国産品をなるべく使う方針がとられ、日本各地の石材が使われました。衆議院の参観案内では、一部の石材にエビや貝などの化石を見つけられると紹介しています。",
+    "hint": "かつて海にいた生きものの痕跡です。",
+    "art": "scroll",
+    "reference": {
+      "title": "衆議院「国会参観パンフレット（小学生用）」（PDF）",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_annai.nsf/html/statics/tetuzuki/kokkaiannai_s.pdf/%24File/kokkaiannai_s.pdf"
+    },
+    "references": [
+      {
+        "title": "参議院「国会議事堂について」",
+        "url": "https://www.sangiin.go.jp/japanese/70/70.html"
+      }
+    ],
+    "videos": [
+      {
+        "title": "衆議院「Special English Diet Tour」（化石の紹介は33分25秒から。英語）",
+        "url": "https://www.youtube.com/watch?v=d2vzf6BOquc&t=2005s"
+      }
+    ]
+  },
+  {
+    "id": "sci-aist-silicon28-sphere",
+    "category": "科学",
+    "prompt": "質量の単位の見直しにつながった国際共同研究で、産総研などが使った約1キログラムの球は、どの同位体を濃縮した結晶で作られた？",
+    "choices": [
+      "炭素12",
+      "シリコン28",
+      "アルミニウム27",
+      "鉄56"
+    ],
+    "answer": 1,
+    "explanation": "高純度のシリコン28の単結晶を球に磨きました。球全体の体積や結晶内の原子の間隔などを測って原子の数を求め、アボガドロ定数の精密測定に役立てました。",
+    "hint": "元素記号はSiです。",
+    "art": "flask",
+    "reference": {
+      "title": "産業技術総合研究所「単位の基準は原器から物理定数の時代へ」",
+      "url": "https://www.aist.go.jp/aist_j/magazine/20181101.html"
+    },
+    "videos": [
+      {
+        "title": "産業技術総合研究所「新しい1キログラムの測り方－さらばキログラム原器－」",
+        "url": "https://www.youtube.com/watch?v=KARtlqNeDZk"
+      }
+    ]
+  },
+  {
+    "id": "food-oboro-konbu-shaving",
+    "category": "食と生活",
+    "prompt": "福井県の敦賀などで作られるおぼろ昆布。職人は薄い帯のような昆布をどう削り出す？",
+    "choices": [
+      "昆布を粉にしてから薄く固める",
+      "1枚の昆布の表面を手で薄く削る",
+      "重ねた昆布を機械で断面から削る",
+      "乾いた昆布を細いひも状に裂く"
+    ],
+    "answer": 1,
+    "explanation": "おぼろ昆布は、酢でやわらかくした昆布1枚の表面から手で削ります。とろろ昆布は、何枚もの昆布を重ねて固めたブロックを機械で削って作ります。",
+    "hint": "削る前に昆布を酢でやわらかくします。",
+    "art": "teapot",
+    "reference": {
+      "title": "農林水産省 にっぽん伝統食図鑑「おぼろ昆布」",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/oborokonbu.html"
+    },
+    "videos": [
+      {
+        "title": "科学技術振興機構「THE MAKING おぼろ昆布ととろろ昆布ができるまで」",
+        "url": "https://www.youtube.com/watch?v=lqN6B1F9ldU"
+      }
+    ]
+  },
+  {
+    "id": "cul-tenugui-cut-edges",
+    "category": "言葉と文化",
+    "prompt": "日本手ぬぐいの短い辺の両端を縫わず、切りっぱなしにすることには、どんな利点がある？",
+    "choices": [
+      "洗っても布が縮まなくなる",
+      "糸がまったくほつれなくなる",
+      "濡れても乾きやすい",
+      "柄が裏側から見えなくなる"
+    ],
+    "answer": 2,
+    "explanation": "縁を折り返して縫っていないので、端に布が重ならず、濡れても乾きやすくなります。使い始めには横糸が出ることがありますが、使ううちに端のほつれは次第に落ち着きます。",
+    "hint": "手や汗を拭いて濡れた後に役立ちます。",
+    "art": "book",
+    "reference": {
+      "title": "かまわぬ「てぬぐいのお手入れ方法」",
+      "url": "https://kamawanu-store.com/pages/care-guide"
+    },
+    "videos": [
+      {
+        "title": "かまわぬ「注染のてぬぐいができるまで」（染めと製造の紹介）",
+        "url": "https://www.youtube.com/watch?v=yFt2M9BiLOA"
+      }
+    ]
+  },
+  {
+    "id": "bdy-scapula-upward-rotation",
+    "category": "からだ",
+    "prompt": "腕を体の横から頭の上へ向けて上げるとき、背中の肩甲骨はどのように動く？",
+    "choices": [
+      "動かず同じ位置を保つ",
+      "下向きに回る",
+      "上向きに回る",
+      "回転せず真下へ滑る"
+    ],
+    "answer": 2,
+    "explanation": "腕を上げるときは上腕骨と肩甲骨が連動します。肩甲骨は上向きに回り、肩甲骨の下の角が背骨から遠ざかります。",
+    "hint": "肩甲骨の下の角は、背骨から離れる方向に動きます。",
+    "art": "heart",
+    "reference": {
+      "title": "日本肩関節学会『肩関節』「性差による肩甲骨上方回旋運動への影響」",
+      "url": "https://www.jstage.jst.go.jp/article/katakansetsu/40/3/40_809/_article/-char/ja"
+    },
+    "references": [
+      {
+        "title": "『理学療法の歩み』肩関節の動きと肩甲骨に関する論文（PDF）",
+        "url": "https://www.jstage.jst.go.jp/article/mpta/21/1/21_1_14/_pdf"
+      }
+    ],
+    "videos": [
+      {
+        "title": "日本タイ古式マッサージ協会「肩甲骨の解剖学」（肩甲骨の上方回旋を解説）",
+        "url": "https://www.youtube.com/watch?v=4PE-GSi7FQ0"
+      }
+    ]
+  },
+  {
+    "id": "astro-mio-spin-heat",
+    "category": "天文",
+    "prompt": "水星磁気圏探査機「みお」は、単独観測時に機体を回転させます。姿勢を安定させることのほかに、どんな目的がある？",
+    "choices": [
+      "水星の重力を弱める",
+      "水星の公転速度に合わせる",
+      "地球との通信を速くする",
+      "太陽から受ける熱を機体の各面に分散させる"
+    ],
+    "answer": 3,
+    "explanation": "回転すると、太陽の光を受ける面が次々と変わります。熱が機体の一部に集中しにくくなり、強い日射のもとでの観測に役立ちます。",
+    "hint": "水星は太陽に近く、日光を受ける面が高温になります。",
+    "art": "moon",
+    "reference": {
+      "title": "JAXA宇宙科学研究所「地球1回、金星2回、水星6回：BepiColombo 水星までの壮大な旅路」",
+      "url": "https://cosmos.isas.jaxa.jp/?p=9202"
+    },
+    "videos": [
+      {
+        "title": "JAXA相模原チャンネル「水星へ向かう8年の旅路 ～BepiColombo's cruise to Mercury～」",
+        "url": "https://www.youtube.com/watch?v=vTFFUMH7Quo"
+      }
+    ]
+  },
+  {
+    "id": "geo-kiso-waju-enclosure",
+    "category": "地理",
+    "prompt": "木曽三川の下流で見られる「輪中」。昔の人は、洪水から守るために何を堤防で囲んだ？",
+    "choices": [
+      "集落と田畑",
+      "川の水源だけ",
+      "橋を渡る道だけ",
+      "川の合流点だけ"
+    ],
+    "answer": 0,
+    "explanation": "輪中は集落や田畑の周りを堤防で囲んだ地域です。木曽川・長良川・揖斐川の下流に多く、堤防の内側にたまった水を外へ流す水路も設けられました。",
+    "hint": "人が暮らし、作物を育てる場所をまとめて囲みました。",
+    "art": "compass",
+    "reference": {
+      "title": "国土交通省「河川伝統技術データベース」堤防・輪中",
+      "url": "https://www.mlit.go.jp/river/pamphlet_jirei/kasen/rekishibunka/kasengijutsu07-01.html"
+    },
+    "videos": [
+      {
+        "title": "「田園風景広がる輪中のまち 輪之内町」（町の景観と水防施設の紹介）",
+        "url": "https://www.youtube.com/watch?v=4KydKhl19PA"
+      }
+    ]
+  },
+  {
+    "id": "sci-nims-shape-memory-polymer",
+    "category": "科学",
+    "prompt": "お湯で柔らかくして伸ばした後、冷まして形を固定した形状記憶プラスチック。物質・材料研究機構の実演では、元の形に戻すためにどうした？",
+    "choices": [
+      "氷水につけた",
+      "水気を拭き取った",
+      "上下を逆にして置いた",
+      "もう一度お湯につけた"
+    ],
+    "answer": 3,
+    "explanation": "温め直すと、材料を作る高分子の鎖が動きやすくなります。鎖同士をつないでおいた構造があるため、材料は記憶していた形に戻ります。",
+    "hint": "初めに柔らかくしたときと同じ操作をします。",
+    "art": "flask",
+    "reference": {
+      "title": "物質・材料研究機構「形状記憶ポリマー」",
+      "url": "https://www.nims.go.jp/chikara/column/polymer.html"
+    },
+    "videos": [
+      {
+        "title": "物質・材料研究機構「未来の科学者たちへ #02 形状記憶物質」",
+        "url": "https://www.youtube.com/watch?v=Aycf46ocKxA"
+      }
+    ]
+  },
+  {
+    "id": "food-karashi-renkon-filling",
+    "category": "食と生活",
+    "prompt": "熊本の「からし蓮根」を作るとき、レンコンの穴には揚げる前に何を詰める？",
+    "choices": [
+      "からしを混ぜた砂糖",
+      "からしを混ぜた米ぬか",
+      "からしを混ぜた小麦粉",
+      "からしを混ぜた味噌"
+    ],
+    "answer": 3,
+    "explanation": "ゆでたレンコンの穴に、麦味噌と粉からしを合わせたものを詰めます。ウコンなどで黄色く色づけした衣をまとわせ、丸ごと揚げてから輪切りにします。",
+    "hint": "熊本県の紹介レシピでは麦で作った調味料を使います。",
+    "art": "teapot",
+    "reference": {
+      "title": "農林水産省 うちの郷土料理「からし蓮根 熊本県」",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/karashi_renkon_kumamoto.html"
+    },
+    "videos": [
+      {
+        "title": "農林水産省「熊本県『からし蓮根』レシピムービー」",
+        "url": "https://www.youtube.com/watch?v=5nafT1c8Ew8"
+      }
+    ]
+  },
+  {
+    "id": "bio-hermit-crab-anemone-shell",
+    "category": "生きもの",
+    "prompt": "深海にすむヒメキンカライソギンチャクは、同居するヤドカリの貝殻に付着して、何をする？",
+    "choices": [
+      "殻に穴を開ける",
+      "殻の表面を磨く",
+      "殻を二つに割る",
+      "分泌物を継ぎ足して殻を大きくする"
+    ],
+    "answer": 3,
+    "explanation": "イソギンチャクは貝殻に付着し、自分が分泌した物質で、巻き貝のような形に殻を継ぎ足します。ヤドカリとイソギンチャクの珍しい共生の例です。",
+    "hint": "ヤドカリが育って体が大きくなっても、その殻を使い続けられます。",
+    "art": "octopus",
+    "reference": {
+      "title": "東京大学大気海洋研究所「ヤドカリの“宿”を作る新種のイソギンチャク！？ ―深海の驚くべき共生関係」",
+      "url": "https://www.aori.u-tokyo.ac.jp/research/news/2022/20220426.html"
+    },
+    "videos": [
+      {
+        "title": "CBCテレビ「世界が注目する新種のイソギンチャク ヤドカリに付着して『宿』の貝を増築」",
+        "url": "https://www.youtube.com/watch?v=_Mtylp8FlYg"
+      }
+    ]
+  },
+  {
+    "id": "astro-seimei-fan-mirrors",
+    "category": "天文",
+    "prompt": "京都大学岡山天文台の「せいめい望遠鏡」で、主鏡を構成する18枚の鏡はどんな形？",
+    "choices": [
+      "正六角形",
+      "正方形",
+      "扇形",
+      "円形"
+    ],
+    "answer": 2,
+    "explanation": "扇形の鏡18枚を組み合わせ、直径3.8メートルの主鏡をつくっています。それぞれの鏡の位置や傾きを調整し、全体が1枚の鏡のように光を集めるようにします。",
+    "hint": "円の中心に向かって細くなる部分があります。",
+    "art": "moon",
+    "reference": {
+      "title": "京都大学岡山天文台「日本初：分割主鏡の位相合わせ」",
+      "url": "https://www.kwasan.kyoto-u.ac.jp/general/facilities/okayama/result/release/20240809_phasing/"
+    },
+    "videos": [
+      {
+        "title": "京都大学『紅萠』「望遠鏡の回転するようす」（せいめい望遠鏡の映像）",
+        "url": "https://www.youtube.com/watch?v=40fe65thPJM"
+      }
+    ]
+  },
+  {
+    "id": "geo-notsuke-spit-deposition",
+    "category": "地理",
+    "prompt": "北海道の野付半島は細長く海へ突き出た「砂嘴（さし）」です。何が積もってこの形になった？",
+    "choices": [
+      "氷河が削った氷",
+      "海の流れが運んだ砂",
+      "山から流れた溶岩",
+      "海底から噴き出した泥"
+    ],
+    "answer": 1,
+    "explanation": "根室海峡を南へ向かう流れが運んだ砂が堆積し、長さ約26キロメートルの野付半島ができました。細長く伸びた半島の内側には、野付湾が広がっています。",
+    "hint": "根室海峡を南へ向かう流れが、時間をかけて材料を運びました。",
+    "art": "compass",
+    "reference": {
+      "title": "環境省「野付半島・野付湾」ラムサール条約湿地リーフレット（PDF）",
+      "url": "https://www.env.go.jp/nature/ramsar/conv/ramsarleaflet/5_Notsuke-hanto_and_Notsuke-wan.pdf"
+    },
+    "videos": [
+      {
+        "title": "北海道「なおみちカフェ 別海町『野付半島ネイチャーセンター』」（半島と湾の映像）",
+        "url": "https://www.youtube.com/watch?v=jAxwKEY5TJE"
+      }
+    ]
+  },
+  {
+    "id": "plt-kumagaisou-bee-exit",
+    "category": "植物",
+    "prompt": "クマガイソウの袋のような花びらに入ったハチは、ふつうどこから外へ出る？",
+    "choices": [
+      "自分が入った穴をそのまま戻る",
+      "入口とは別の、花の上部にある穴を通る",
+      "茎の中を通って地面から出る",
+      "袋の底を破って出る"
+    ],
+    "answer": 1,
+    "explanation": "ハチは袋の入口へ戻りにくいため、花の上部にある狭い穴を通ります。出るときに背中に花粉がつき、次に訪れた花へ運ばれます。",
+    "hint": "出口のすぐそばに、雄しべと雌しべがあります。",
+    "art": "leaf",
+    "reference": {
+      "title": "三重県総合博物館「クマガイソウ」",
+      "url": "https://www.bunka.pref.mie.lg.jp/MieMu/82854046541.htm"
+    },
+    "videos": [
+      {
+        "title": "HTB北海道ニュース「クマガイソウ 平家物語にも由来 絶滅危惧種」（花の形を観察）",
+        "url": "https://www.youtube.com/watch?v=NWYeKLsH_0k"
+      }
+    ]
+  },
+  {
+    "id": "mus-vibraphone-fan",
+    "category": "音楽",
+    "prompt": "ビブラフォンは共鳴管の口にある羽根をモーターで回します。これで音にどんな変化をつける？",
+    "choices": [
+      "音を一瞬で止める",
+      "音の強さを周期的に揺らす",
+      "音程を半音ずつ上げる",
+      "音板が並ぶ順番を変える"
+    ],
+    "answer": 1,
+    "explanation": "羽根が回り、管の口が周期的に開いたり閉じたりするため、音が波打つように聞こえます。羽根の回る速さを変えると、音が揺れる速さも変わります。",
+    "hint": "管の口が開いたときのほうが、閉じているときよりも音が大きく聞こえます。",
+    "art": "music",
+    "reference": {
+      "title": "ヤマハ 楽器解体全書「ファンが回るビブラフォン」",
+      "url": "https://www.yamaha.com/ja/musical_instrument_guide/marimba/trivia/trivia004.html"
+    },
+    "videos": [
+      {
+        "title": "ヤマハ「スイッチオン！パーカッション!! ～Vibモーター～」",
+        "url": "https://www.youtube.com/watch?v=joLvtYL2sXo"
+      }
+    ]
+  },
+  {
+    "id": "hist-early-payphone-coins",
+    "category": "歴史",
+    "prompt": "1900年（明治33年）に駅構内へ登場した「自働電話」は、投入された5銭と10銭の違いを交換係にどう知らせた？",
+    "choices": [
+      "別々の鐘の音で知らせた",
+      "違う色のランプをつけた",
+      "小さな旗を別々の向きに動かした",
+      "硬貨の金額を文字で表示した"
+    ],
+    "answer": 0,
+    "explanation": "上野と新橋の駅に設けられた当時の公衆電話は、5銭の硬貨を入れるとゴングを、10銭ではらせん状の鐘を鳴らしました。交換係は音の違いで硬貨を区別できました。",
+    "hint": "落ちてきた硬貨が、金額ごとに違うものに当たりました。",
+    "art": "scroll",
+    "reference": {
+      "title": "NTT東日本「公衆電話機のうつりかわり（1890年～1924年）」",
+      "url": "https://www.ntt-east.co.jp/databook/history-public-phone-1890-1924.html"
+    },
+    "videos": [
+      {
+        "title": "日テレNEWS「【公衆電話】通信障害で再注目も…“使い方知らない”」（明治の自働電話を紹介）",
+        "url": "https://www.youtube.com/watch?v=v1l5sHkCztw"
+      }
+    ]
+  },
+  {
+    "id": "sci-maglev-figure-eight-coils",
+    "category": "科学",
+    "prompt": "超電導リニアの走行路では、車両を浮かせるため側壁にどんな形のコイルを取り付けている？",
+    "choices": [
+      "三角形",
+      "8の字",
+      "星形",
+      "円が1つ"
+    ],
+    "answer": 1,
+    "explanation": "車両の超電導磁石がコイルの中心より少し下を高速で通過すると、コイルに電流が流れます。下側から押し上げる反発力と、上側から引き上げる吸引力が、車両を浮かせます。",
+    "hint": "輪が上下に1つずつ並ぶ形です。",
+    "art": "flask",
+    "reference": {
+      "title": "鉄道総合技術研究所「超電導リニアの原理」",
+      "url": "https://www.rtri.or.jp/rd/maglev/principle.html"
+    },
+    "videos": [
+      {
+        "title": "JR東海「超電導リニアの技術」",
+        "url": "https://www.youtube.com/watch?v=lU5KmGQk3mc"
+      }
+    ]
+  },
+  {
+    "id": "food-karukan-jinenjo",
+    "category": "食と生活",
+    "prompt": "鹿児島の蒸し菓子「かるかん」。昔ながらの生地では、米粉と砂糖にどんな芋を合わせる？",
+    "choices": [
+      "サツマイモ",
+      "ジャガイモ",
+      "サトイモ",
+      "自然薯"
+    ],
+    "answer": 3,
+    "explanation": "昔ながらのかるかんの生地には、粗くひいた米粉、自然薯、砂糖などを使います。生地に空気を含ませてから蒸すことで、ふんわりとした食感になります。",
+    "hint": "とろろにも使われる山芋の一種です。",
+    "art": "teapot",
+    "reference": {
+      "title": "農林水産省 にっぽん伝統食図鑑「かるかん」",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/karukan.html"
+    },
+    "videos": [
+      {
+        "title": "鹿児島テレビ「旬の自然薯（じねんじょ）で作ったできたてのかるかんをPR 鹿児島県菓子工業組合」",
+        "url": "https://www.youtube.com/watch?v=NSQuiCnU1cg"
+      }
+    ]
+  },
+  {
+    "id": "cul-edo-sashimono-joinery",
+    "category": "言葉と文化",
+    "prompt": "江戸指物では、木材をどのようにつなぎ合わせて家具を作る？",
+    "choices": [
+      "板の端を金属板で挟む",
+      "木材の接合部を削ってはめ合わせる",
+      "板に穴をあけてひもで縛る",
+      "高温で板の端を溶かしてつなぐ"
+    ],
+    "answer": 1,
+    "explanation": "江戸指物では板の接合部を細かく加工し、釘を使わずに組み合わせます。桑や桐などの木目を見せる仕上げも特徴の一つです。",
+    "hint": "一方の木材の出っ張りを、もう一方のくぼみに合わせます。",
+    "art": "book",
+    "reference": {
+      "title": "東京都産業労働局「江戸指物」",
+      "url": "https://www.dento-tokyo.metro.tokyo.lg.jp/items/16.html"
+    },
+    "videos": [
+      {
+        "title": "東京都産業労働局「江戸指物」",
+        "url": "https://www.youtube.com/watch?v=EeWR7u85JRs"
+      }
+    ]
+  },
+  {
+    "id": "bdy-baby-tooth-root-resorption",
+    "category": "からだ",
+    "prompt": "乳歯が自然に抜けるころ、歯ぐきに隠れている乳歯の根には何が起きている？",
+    "choices": [
+      "少しずつ吸収されて短くなる",
+      "永久歯の根より長く伸びる",
+      "横に曲がって歯ぐきを突き破る",
+      "途中から2本に分かれる"
+    ],
+    "answer": 0,
+    "explanation": "歯が生え変わるときは、乳歯の根が少しずつ吸収されます。根の支えが減ると乳歯がぐらつき、やがて口の中に見えていた部分が自然に抜けます。",
+    "hint": "乳歯を支える部分が少しずつ減っていきます。",
+    "art": "heart",
+    "reference": {
+      "title": "和歌山県歯科医師会「歯に関するQ＆A」乳歯から永久歯への生え変わり",
+      "url": "https://www.wda8020.org/knowledge-category/knowledge-tooth-faq"
+    },
+    "videos": [
+      {
+        "title": "ひまわり歯科「歯っぴいJOY『歯の生える時期や生え変わり』」（生え変わり全般の紹介）",
+        "url": "https://www.youtube.com/watch?v=uI8_X2w4Whs"
+      }
+    ]
+  },
+  {
+    "id": "bio-nuthatch-headfirst",
+    "category": "生きもの",
+    "prompt": "野鳥のゴジュウカラは、垂直な木の幹をどんな姿勢で降りられる？",
+    "choices": [
+      "頭を下に向け、足で幹をつかんで降りる",
+      "背中を幹に当てて滑り降りる",
+      "両翼だけで幹を挟んで降りる",
+      "足を離して尾だけで滑り降りる"
+    ],
+    "answer": 0,
+    "explanation": "ゴジュウカラは木の幹を上り下りしながら、樹皮の隙間などにいる昆虫やクモを探します。頭を下に向けたまま幹を走り降りることができます。",
+    "hint": "幹に沿って、一見すると逆立ちのような姿勢になります。",
+    "art": "octopus",
+    "reference": {
+      "title": "林野庁 中部森林管理局「ゴジュウカラ」",
+      "url": "https://www.rinya.maff.go.jp/chubu/policy/business/conservation/corridor/gozyuukara.html"
+    },
+    "videos": [
+      {
+        "title": "YAMAGATA IMAGES「逆立ちが得意技 ゴジュウカラ」",
+        "url": "https://www.youtube.com/watch?v=895nZvhBVPs"
+      }
+    ]
+  },
+  {
+    "id": "astro-ikaros-sail-thickness",
+    "category": "天文",
+    "prompt": "JAXAの宇宙ヨット「IKAROS」が広げた帆を作るフィルムの厚さは、約どれくらい？",
+    "choices": [
+      "7.5マイクロメートル",
+      "75マイクロメートル",
+      "0.75ミリメートル",
+      "7.5ミリメートル"
+    ],
+    "answer": 0,
+    "explanation": "帆は対角線が約20メートルある一方、素材のポリイミドフィルムは約7.5マイクロメートルでした。帆に当たる太陽光のごく小さな圧力を利用して航行します。",
+    "hint": "1ミリメートルの100分の1より薄いフィルムです。",
+    "art": "moon",
+    "reference": {
+      "title": "JAXA宇宙科学研究所「セイル」",
+      "url": "https://www.isas.jaxa.jp/feature/special_issues/ikaros/03.html"
+    },
+    "videos": [
+      {
+        "title": "JAXA「IKAROS展開デモ タイムラプス映像」（実寸模型の地上実験）",
+        "url": "https://www.youtube.com/watch?v=2RyuiusQ9gM"
+      }
+    ]
+  },
+  {
+    "id": "geo-tateyama-glacier-motion",
+    "category": "地理",
+    "prompt": "立山・剱岳の万年雪の中に現存する氷河があると判断する決め手になった観測はどれ？",
+    "choices": [
+      "表面の雪が白く見えた",
+      "冬に雪の層が厚くなった",
+      "内部の氷のかたまりが斜面に沿って動いた",
+      "春に表面に水たまりができた"
+    ],
+    "answer": 2,
+    "explanation": "研究チームはレーダーで氷の厚さを調べ、測量用GPSで移動を確かめました。氷が斜面を流れることが分かり、2012年、御前沢・三ノ窓・小窓の3つの雪渓が現存する氷河と認められました。",
+    "hint": "同じ地点を繰り返し測ると、位置が少しずつ変わっていました。",
+    "art": "compass",
+    "reference": {
+      "title": "立山カルデラ砂防博物館「立山・剱岳の3つの万年雪が国内初の現存する『氷河』と学術的に認められました」",
+      "url": "https://www.tatecal.or.jp/tatecal/topic/db_topic.html"
+    },
+    "references": [
+      {
+        "title": "富山県「国内初の現存する『氷河』を立山連峰で発見！」",
+        "url": "https://www.pref.toyama.jp/1711/kurashi/seikatsu/seikatsueisei/yuki/tateyama/tateyama_hyouga.html"
+      }
+    ]
+  },
+  {
+    "id": "plt-soapberry-foam-saponin",
+    "category": "植物",
+    "prompt": "ムクロジの実の皮は水と混ぜると泡立ちます。この泡立ちに関わる成分は？",
+    "choices": [
+      "デンプン",
+      "クロロフィル",
+      "サポニン",
+      "リコピン"
+    ],
+    "answer": 2,
+    "explanation": "ムクロジの果皮に含まれるサポニンは、水と混ぜると泡立ちます。果皮はかつて洗濯などに利用されました。",
+    "hint": "泡立つ性質を利用して、昔は石けん代わりに使われました。",
+    "art": "leaf",
+    "reference": {
+      "title": "厚木市「ムクロジ（皇大神社）」",
+      "url": "https://www.city.atsugi.kanagawa.jp/soshiki/bunkazaihogoka/1/6/28276.html"
+    },
+    "videos": [
+      {
+        "title": "厚木市子ども科学館「ムクロジの実でこんな実験ができるよ！」",
+        "url": "https://www.youtube.com/watch?v=BGjXV2StOmc"
+      }
+    ]
+  },
+  {
+    "id": "mus-noh-kotsuzumi-moisture",
+    "category": "音楽",
+    "prompt": "能楽の小鼓で、演奏者が革に息を吹きかけることがあるのはなぜ？",
+    "choices": [
+      "ついたほこりを取るため",
+      "胴を冷やすため",
+      "革の湿り具合を調整するため",
+      "革の色を白くするため"
+    ],
+    "answer": 2,
+    "explanation": "小鼓は胴の両側に馬の革を張った楽器です。奏者は息を吹きかけたり、裏側の革に貼る和紙に湿り気を与えたりして、演奏中も湿り具合を調整します。",
+    "hint": "空気が乾くと狙った響きが出にくくなります。",
+    "art": "music",
+    "reference": {
+      "title": "京都能楽囃子方同明会「能楽囃子方とは」",
+      "url": "https://noh-doumeikai.com/nohgakuhayashikata/"
+    },
+    "videos": [
+      {
+        "title": "京都能楽囃子方同明会「能楽囃子の楽器紹介」（小鼓などの実演）",
+        "url": "https://www.youtube.com/watch?v=olyMfAA8TJE"
+      }
+    ]
+  },
+  {
+    "id": "hist-shimazu-daguerreotype",
+    "category": "歴史",
+    "prompt": "1857年に鹿児島城で撮影された、日本人が撮影した現存唯一の銀板写真とされる肖像に写っている薩摩藩主は誰？",
+    "choices": [
+      "島津義弘",
+      "島津久光",
+      "島津斉興",
+      "島津斉彬"
+    ],
+    "answer": 3,
+    "explanation": "1857年、薩摩藩士が鹿児島城内で島津斉彬を撮影しました。この銀板写真は尚古集成館に伝わり、国の重要文化財に指定されています。",
+    "hint": "幕末に集成館事業を進めた、島津家の28代当主です。",
+    "art": "scroll",
+    "reference": {
+      "title": "文化庁 国指定文化財等データベース「銀板写真（島津斉彬像）」",
+      "url": "https://kunishitei.bunka.go.jp/heritage/detail/201/10342"
+    },
+    "references": [
+      {
+        "title": "文化庁「写真の指定と保存・活用」（写真1に作品の画像）",
+        "url": "https://www.bunka.go.jp/kindai/bijutsu/trends_01/index.html"
+      }
+    ]
+  },
+  {
+    "id": "sci-aist-spring-water-thermal-power",
+    "category": "科学",
+    "prompt": "産総研と茨城大学が実証した「湧水温度差発電」は、湧き水と何との温度差を使う？",
+    "choices": [
+      "地下の岩盤",
+      "池の底の泥",
+      "周囲の空気",
+      "遠くの温泉"
+    ],
+    "answer": 2,
+    "explanation": "湧き水と周囲の空気の温度差から、熱電素子で電気をつくります。実験では、この電気を使って水温を測り、そのデータを無線で送れました。",
+    "hint": "湧き水に比べて、昼と夜で温度が変わりやすいものです。",
+    "art": "flask",
+    "reference": {
+      "title": "産業技術総合研究所「湧水に浸すと発電できる『湧水温度差発電』」",
+      "url": "https://www.aist.go.jp/aist_j/press_release/pr2024/pr20240610/pr20240610.html"
+    },
+    "videos": [
+      {
+        "title": "経済産業省「温度差を利用して発電!? 温度と電気の実験」（熱電発電の原理）",
+        "url": "https://www.youtube.com/watch?v=ZNOqFKVrKGE"
+      }
+    ]
+  },
+  {
+    "id": "food-ise-udon-tamari",
+    "category": "食と生活",
+    "prompt": "太くてやわらかい伊勢うどんの麺に絡める濃い色のたれは、伝統的に何をベースに作る？",
+    "choices": [
+      "たまり醤油",
+      "白味噌",
+      "梅酢",
+      "ごま油"
+    ],
+    "answer": 0,
+    "explanation": "伊勢うどんは、柔らかくゆでた太い麺に、たまり醤油をだしなどで調えた濃い色のたれを少量絡めて食べます。刻みねぎを添える食べ方がよく知られています。",
+    "hint": "伊勢地方で使われてきた、色が濃い醤油の一種です。",
+    "art": "teapot",
+    "reference": {
+      "title": "伊勢市「伊勢うどん」",
+      "url": "https://www.city.ise.mie.jp/cul_spo_edu/culture/bunkazai_shiseki/iseudon.html"
+    },
+    "references": [
+      {
+        "title": "農林水産省 にっぽん伝統食図鑑「伊勢うどん」",
+        "url": "https://www.maff.go.jp/j/keikaku/syokubunka/traditional-foods/menu/ise_udon.html"
+      }
+    ],
+    "videos": [
+      {
+        "title": "みえぺこ「伊勢うどん」（伊勢の専門店とたれを紹介）",
+        "url": "https://www.youtube.com/watch?v=Iy4ZFDyzz4E"
+      }
+    ]
+  },
+  {
+    "id": "cul-ise-katagami-kiribori",
+    "category": "言葉と文化",
+    "prompt": "着物の染色などに使う伊勢型紙。「錐彫（きりぼり）」では、半円形の刃を回してどんな形の穴をあける？",
+    "choices": [
+      "円",
+      "三角形",
+      "細長い帯",
+      "星形"
+    ],
+    "answer": 0,
+    "explanation": "半円形の刃を紙の上で回すと丸い穴が開きます。職人は細かな穴を繰り返し彫り、布を染めるときに使う文様の型紙を作ります。",
+    "hint": "小さな点を並べた文様を作るのに適しています。",
+    "art": "book",
+    "reference": {
+      "title": "三重県総合博物館「特集展示『伊勢型紙 技をきわめる』を開催します」",
+      "url": "https://www.pref.mie.lg.jp/TOPICS/m0013700319.htm"
+    },
+    "videos": [
+      {
+        "title": "伊勢形紙協同組合「伊勢型紙 Ise-Katagami (long ver.)」（錐彫の実演）",
+        "url": "https://www.youtube.com/watch?v=pXfgzdkCM5s"
+      }
+    ]
+  },
+  {
+    "id": "bdy-thumb-opposition",
+    "category": "からだ",
+    "prompt": "親指の腹を小指など他の指の腹に向けて合わせる動きを、解剖学では何と呼ぶ？",
+    "choices": [
+      "側屈運動",
+      "伸展運動",
+      "回外運動",
+      "対立運動"
+    ],
+    "answer": 3,
+    "explanation": "親指は向きを変え、指の腹を他の指の腹に向かい合わせることができます。この対立運動は、小さな物をつまむときに役立ちます。",
+    "hint": "親指と他の指が向かい合う動きです。",
+    "art": "heart",
+    "reference": {
+      "title": "永竿智久『形成外科』「No.1 母指の『対立』って何？」",
+      "url": "https://webview.isho.jp/journal/detail/abs/10.18916/keisei.2023010015"
+    },
+    "references": [
+      {
+        "title": "日本リハビリテーション医学会「手指関節のバイオメカニクス」（PDF）",
+        "url": "https://www.jstage.jst.go.jp/article/jjrmc/53/10/53_765/_pdf/-char/ja"
+      }
+    ],
+    "videos": [
+      {
+        "title": "三宅リハビリテーション病院「自主トレーニング 手指の対立」（指の動きの実演）",
+        "url": "https://www.youtube.com/watch?v=rdrtk6fBDh8"
+      }
+    ]
+  },
+  {
+    "id": "astro-kagra-sapphire-mirrors",
+    "category": "天文",
+    "prompt": "岐阜県の大型低温重力波望遠鏡「KAGRA」で、極低温に冷やす鏡の基材は何？",
+    "choices": [
+      "石英",
+      "黒曜石",
+      "蛍石",
+      "サファイア"
+    ],
+    "answer": 3,
+    "explanation": "KAGRAではサファイアを基材にした鏡を約マイナス250℃まで冷やし、熱による鏡の揺れを抑えます。ごく小さな重力波の信号を捉えるための工夫です。",
+    "hint": "宝石にもなる酸化アルミニウムの結晶です。",
+    "art": "moon",
+    "reference": {
+      "title": "国立天文台「大型低温重力波望遠鏡KAGRA」",
+      "url": "https://www.nao.ac.jp/research/telescope/kagra.html"
+    },
+    "videos": [
+      {
+        "title": "KAGRA「KAGRA地下実験施設ライブツアー」",
+        "url": "https://www.youtube.com/watch?v=arup2yC6104"
+      }
+    ]
+  },
+  {
+    "id": "geo-keage-incline-boats",
+    "category": "地理",
+    "prompt": "京都の琵琶湖疏水で、上下の水路に約36メートルの高低差がある蹴上では、舟をどう運んだ？",
+    "choices": [
+      "舟を台車に載せて斜面の線路で運んだ",
+      "川の流れを一時的に逆向きにした",
+      "舟を解体して坂の上で組み立て直した",
+      "水路全体の水位を一度に上げ下げした"
+    ],
+    "answer": 0,
+    "explanation": "蹴上インクラインでは、舟を台車に載せ、ケーブルカーと同じ原理で斜面を運びました。約582メートルの傾斜鉄道で、上下の水路をつないでいました。",
+    "hint": "今も近くに線路が残っています。",
+    "art": "compass",
+    "reference": {
+      "title": "日本遺産 琵琶湖疏水「蹴上インクライン」",
+      "url": "https://biwakososui.city.kyoto.lg.jp/place/detail/23"
+    },
+    "videos": [
+      {
+        "title": "「水に浮かぶ船が、なぜ線路を走ったのか？｜琵琶湖疏水・蹴上インクライン」（仕組みの紹介）",
+        "url": "https://www.youtube.com/watch?v=zxM_LUZjTqQ"
+      }
+    ]
+  },
+  {
+    "id": "sci-kyushu-solar-pet-co2",
+    "category": "科学",
+    "prompt": "九州大学の研究チームが、太陽光と触媒を使って二酸化炭素と同時に資源へ変えた廃プラスチックはどれ？",
+    "choices": [
+      "ポリエチレン（PE）",
+      "ポリプロピレン（PP）",
+      "ポリスチレン（PS）",
+      "ポリエチレンテレフタレート（PET）"
+    ],
+    "answer": 3,
+    "explanation": "実験では1種類の光触媒を使い、二酸化炭素を一酸化炭素に変える一方、PETから酢酸やプラスチックの原料などを得ました。",
+    "hint": "飲料ボトルの通称にも使われる略称です。",
+    "art": "flask",
+    "reference": {
+      "title": "九州大学「廃棄物から資源へ：CO₂とプラスチックを太陽光で同時に有用化学品に変換する単一触媒を開発」",
+      "url": "https://www.kyushu-u.ac.jp/ja/researches/view/1415/"
+    }
+  },
+  {
+    "id": "food-shibazuke-red-shiso",
+    "category": "食と生活",
+    "prompt": "京都・大原に伝わるしば漬けでは、ナスなどの野菜と一緒に、赤紫の色のもとになるどの葉を漬ける？",
+    "choices": [
+      "サクラの葉",
+      "ミツバの葉",
+      "赤じその葉",
+      "ヨモギの葉"
+    ],
+    "answer": 2,
+    "explanation": "大原のしば漬けは、ナスなどの野菜を赤じそと塩で漬けます。赤じその色が野菜に移り、乳酸発酵で酸味が生まれます。",
+    "hint": "梅干しに色をつけるときにも使う葉です。",
+    "art": "teapot",
+    "reference": {
+      "title": "農林水産省 うちの郷土料理「しば漬け 京都府」",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/shibazuke_kyoto.html"
+    },
+    "videos": [
+      {
+        "title": "辻しば漬本舗「辻しば漬本舗の紹介」（大原の漬物店）",
+        "url": "https://www.youtube.com/watch?v=FKZHxaOaHnc"
+      }
+    ]
+  },
+  {
+    "id": "bio-japanese-green-pigeon-seawater",
+    "category": "生きもの",
+    "prompt": "森にすむアオバトが神奈川県大磯町の照ヶ崎海岸に群れで飛んでくる目的は？",
+    "choices": [
+      "波打ち際で巣を作るため",
+      "岩場にたまった海水を飲むため",
+      "波で打ち上がる魚を捕るため",
+      "岩の上でひなを育てるため"
+    ],
+    "answer": 1,
+    "explanation": "アオバトは森で暮らすハトの仲間です。照ヶ崎海岸では、群れで岩場へ飛び、岩のくぼみに入った海水を飲む姿が観察されています。",
+    "hint": "岩のくぼみにたまった海水にくちばしを近づけます。",
+    "art": "octopus",
+    "reference": {
+      "title": "神奈川県立生命の星・地球博物館「アオバトのふしぎ～森のハト、海へ行く～」",
+      "url": "https://nh.kanagawa-museum.jp/exhibition/temporary/special20190720.html"
+    },
+    "videos": [
+      {
+        "title": "日本財団 海と日本プロジェクト「アオバト」",
+        "url": "https://www.youtube.com/watch?v=ZFmEgcpj8_c"
+      }
+    ]
+  },
+  {
+    "id": "astro-arase-aurora-chorus",
+    "category": "天文",
+    "prompt": "探査衛星「あらせ」の観測で、周期的に明滅するオーロラを生むとわかった波は？",
+    "choices": [
+      "コーラス波動",
+      "太陽の表面を伝わる音波",
+      "地震のP波",
+      "銀河の重力波"
+    ],
+    "answer": 0,
+    "explanation": "コーラス波動の影響で電子が大気に降り込み、大気中の粒子と衝突して光ります。この仕組みを地上のカメラと「あらせ」の観測を組み合わせて確かめました。",
+    "hint": "波の名前には「合唱」を表す英語が入ります。",
+    "art": "moon",
+    "reference": {
+      "title": "JAXA「明滅するオーロラの起源をあらせ衛星が解明」",
+      "url": "https://www.jaxa.jp/press/2018/02/20180215_arase_j.html"
+    },
+    "videos": [
+      {
+        "title": "名古屋大学宇宙地球環境研究所「やさしく解説 Q&A 脈動オーロラってどんなオーロラ？」",
+        "url": "https://www.youtube.com/watch?v=OKht7xjvabY"
+      }
+    ]
+  },
+  {
+    "id": "geo-nishiizu-ishiki-pillow-lava",
+    "category": "地理",
+    "prompt": "静岡県西伊豆町の一色で観察できる、丸いかたまりが重なった「枕状溶岩」は、どのようにできた？",
+    "choices": [
+      "海底を流れた溶岩が海水で急に冷えた",
+      "強風で火山灰が丸く固まった",
+      "川の流れが大きな岩を丸く削った",
+      "火山の岩を氷河が削って積み上げた"
+    ],
+    "answer": 0,
+    "explanation": "海底を流れた粘り気の少ない溶岩は、外側が海水で急に冷え、表面張力も働いて丸みのある形になります。一色の崖では、そうした溶岩が積み重なった断面を観察できます。",
+    "hint": "一色の岩には、伊豆半島が海底火山だったころの痕跡が残っています。",
+    "art": "compass",
+    "reference": {
+      "title": "伊豆半島ジオパーク「一色の枕状溶岩」",
+      "url": "https://izugeopark.org/geosites/ishiki/"
+    },
+    "videos": [
+      {
+        "title": "海洋研究開発機構（JAMSTEC）「枕状溶岩 — 深海VRショート」（マリアナ海域での観察）",
+        "url": "https://www.youtube.com/watch?v=jnaKm973n_A"
+      }
+    ]
+  },
+  {
+    "id": "plt-karasuuri-night-flower",
+    "category": "植物",
+    "prompt": "白いレースのようなカラスウリの花は、主にいつ開き始める？",
+    "choices": [
+      "日の出ごろ",
+      "正午ごろ",
+      "日が暮れるころ",
+      "夜明け前"
+    ],
+    "answer": 2,
+    "explanation": "カラスウリは夕暮れごろ、縁が細かく裂けた白い花を広げます。夜に訪れるスズメガが花粉を運び、花は朝にはしぼみます。",
+    "hint": "花粉を運ぶスズメガは暗い時間帯に活動します。",
+    "art": "leaf",
+    "reference": {
+      "title": "よこはま動物園ズーラシア「カラスウリ」",
+      "url": "https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/details/2021/post-3180.php"
+    },
+    "videos": [
+      {
+        "title": "東京ズーネット・井の頭自然文化園「カラスウリの開花」",
+        "url": "https://www.youtube.com/watch?v=Vy9O6E77q40"
+      }
+    ]
+  },
+  {
+    "id": "mus-okinawa-sanba-cord",
+    "category": "音楽",
+    "prompt": "沖縄民謡で使う打楽器「三板（さんば）」の3枚の木の板は、何でつないでいる？",
+    "choices": [
+      "革張りの胴",
+      "ばね",
+      "ひも",
+      "竹の軸"
+    ],
+    "answer": 2,
+    "explanation": "三板は小さな木の板を3枚、ひもでつないだ打楽器です。片手に掛け、指で板を打ち合わせて歌や踊りのリズムを刻みます。",
+    "hint": "板を指に掛ける輪が付いています。",
+    "art": "music",
+    "reference": {
+      "title": "京都教育大学「身近な音具たち 三板（さんば）」",
+      "url": "https://kyoushien.kyokyo-u.ac.jp/taka/1089.html"
+    },
+    "videos": [
+      {
+        "title": "沖縄三板協会「2021.03.08. 三板（さんば）の日記念」",
+        "url": "https://www.youtube.com/watch?v=f_jgeEQZ6iM"
+      }
+    ]
+  },
+  {
+    "id": "hist-goryokaku-ravelin",
+    "category": "歴史",
+    "prompt": "函館の五稜郭で、星形の本体の南西側にある「半月堡（はんげつほ）」は、上から見るとどんな形？",
+    "choices": [
+      "半円形",
+      "円形",
+      "三角形",
+      "正方形"
+    ],
+    "answer": 2,
+    "explanation": "半月堡は、星形の本体の南西側にある三角形の土塁です。馬出塁（うまだしるい）とも呼ばれ、本体と同じように堀で囲まれています。",
+    "hint": "まっすぐな辺で囲まれた土塁です。",
+    "art": "scroll",
+    "reference": {
+      "title": "函館市「五稜郭の概要」",
+      "url": "https://www.city.hakodate.hokkaido.jp/docs/2014011601482/"
+    },
+    "references": [
+      {
+        "title": "函館市公式観光サイト はこぶら「半月堡」",
+        "url": "https://www.hakobura.jp/spots/927"
+      }
+    ]
+  },
+  {
+    "id": "sci-miraikan-geo-cosmos-panels",
+    "category": "科学",
+    "prompt": "日本科学未来館の球体ディスプレイ「ジオ・コスモス」で、2022年の改修で取り付けた新しい発光パネルは何枚？",
+    "choices": [
+      "362枚",
+      "1,036枚",
+      "5,181枚",
+      "10,362枚"
+    ],
+    "answer": 3,
+    "explanation": "直径約6メートルの球体に1万362枚のLEDパネルが並んでいます。人工衛星の観測データを使い、地球を覆う雲の動きなどを映し出します。",
+    "hint": "1万枚を超えます。",
+    "art": "flask",
+    "reference": {
+      "title": "日本科学未来館「Geo-Cosmos ジオ・コスモス」",
+      "url": "https://www.miraikan.jst.go.jp/exhibitions/tsunagari/geo-cosmos/"
+    },
+    "videos": [
+      {
+        "title": "日本科学未来館「10年ぶりの衣がえ　密着！ ジオ・コスモス」",
+        "url": "https://www.youtube.com/watch?v=Ud6FSgu4iDQ"
+      }
+    ]
+  },
+  {
+    "id": "food-miyagi-zunda-edamame",
+    "category": "食と生活",
+    "prompt": "宮城県の郷土菓子「ずんだ餅」の緑色のあんは、主に何をすりつぶして作る？",
+    "choices": [
+      "枝豆",
+      "小松菜",
+      "抹茶",
+      "よもぎ"
+    ],
+    "answer": 0,
+    "explanation": "茹でた枝豆をさやから出し、薄皮をむいた豆をすりつぶして砂糖などを加えます。この緑色のあんを餅にからめると、ずんだ餅になります。",
+    "hint": "熟す前の大豆を使います。",
+    "art": "teapot",
+    "reference": {
+      "title": "農林水産省「うちの郷土料理 ずんだ餅 宮城県」",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/zunda_mochi_miyagi.html"
+    },
+    "videos": [
+      {
+        "title": "松原あんこ大学「ずんだ餅の作り方」",
+        "url": "https://www.youtube.com/watch?v=FI-65ItR0aI"
+      }
+    ]
+  },
+  {
+    "id": "cul-kuwana-linked-cranes",
+    "category": "言葉と文化",
+    "prompt": "三重県桑名に伝わる「連鶴」で、つながった複数の鶴を一組折るとき、元になる紙は何枚？",
+    "choices": [
+      "2枚",
+      "4枚",
+      "鶴の数と同じ枚数",
+      "1枚"
+    ],
+    "answer": 3,
+    "explanation": "「連鶴」は1枚の紙を使い、くちばしや羽などがつながった複数の鶴を折る技法です。江戸時代に出版された『秘伝千羽鶴折形』にも登場する、桑名の伝承折り紙です。",
+    "hint": "鶴同士がつながるところを残して、折る前の紙に切れ目を入れます。",
+    "art": "book",
+    "reference": {
+      "title": "桑名市『広報くわな』令和元年10月号「新発見で広がる『連鶴』の世界」",
+      "url": "https://www.city.kuwana.lg.jp/documents/1718/20200519-111920.pdf"
+    },
+    "videos": [
+      {
+        "title": "日本折紙協会「【折り方動画】拾餌、『秘伝千羽鶴折形』より＜古典＞」",
+        "url": "https://www.youtube.com/watch?v=S9qda3Mb2-s"
+      }
+    ]
+  },
+  {
+    "id": "body-forearm-pronation-crossing",
+    "category": "からだ",
+    "prompt": "ひじを直角に曲げて前腕を前に出し、手のひらを上から下へ返すと、前腕の2本の骨はどう並ぶ？",
+    "choices": [
+      "互いに交差する",
+      "互いに平行になる",
+      "前後に一直線に並ぶ",
+      "間隔が広がるだけ"
+    ],
+    "answer": 0,
+    "explanation": "手のひらを下へ向ける回内では、橈骨（とうこつ）が尺骨（しゃっこつ）の周りを回り、2本が交差します。手のひらを上へ向ける回外では、2本はほぼ平行に並びます。",
+    "hint": "親指側の骨がもう一方の骨を回り込みます。",
+    "art": "heart",
+    "reference": {
+      "title": "神戸大学医学部 解剖学「骨学実習ガイド」",
+      "url": "https://www.med.kobe-u.ac.jp/anato1/education/files_assets/2017_Osteoguide_%2032r.pdf"
+    },
+    "videos": [
+      {
+        "title": "資格のマナビバ「【解剖生理学】回内・回外について！身体の仕組みと関節の動き」",
+        "url": "https://www.youtube.com/watch?v=xyPZUxOaevQ"
+      }
+    ]
+  },
+  {
+    "id": "bio-manatee-sensory-hairs",
+    "category": "生きもの",
+    "prompt": "マナティーの体に生え、口の周りに特に多い「感覚毛」は、何を知る手がかりになる？",
+    "choices": [
+      "水中の色の違い",
+      "日光の強さ",
+      "水中の酸素の濃さ",
+      "水の流れや餌の位置"
+    ],
+    "answer": 3,
+    "explanation": "感覚毛は全身に散らばり、口の周りに特に多く生えています。この毛で水の動きを感じたり、水中で餌を探したりできます。",
+    "hint": "水が濁っていても、周りの様子を知るのに役立ちます。",
+    "art": "octopus",
+    "reference": {
+      "title": "沖縄美ら海水族館「海のふしぎ 発見シート マナティー館編 解説」",
+      "url": "https://churaumi.okinawa/userfiles/files/topics/uminofushigi/mana_a.pdf"
+    },
+    "videos": [
+      {
+        "title": "沖縄美ら海水族館「マナティーもぐもぐTIME」（食事の映像）",
+        "url": "https://www.youtube.com/watch?v=3a0wrZtRZBE"
+      }
+    ]
+  },
+  {
+    "id": "astro-hinode-sunspot-light-bridge",
+    "category": "天文",
+    "prompt": "太陽黒点の暗い部分を横切る明るい筋で、太陽観測衛星「ひので」がプラズマの噴出を観測した場所は？",
+    "choices": [
+      "プロミネンス",
+      "ライトブリッジ",
+      "コロナホール",
+      "太陽風"
+    ],
+    "answer": 1,
+    "explanation": "ライトブリッジは太陽黒点の暗い部分に見える細長い明るい模様です。「ひので」は、ここからプラズマが1日以上にわたって噴き出す現象をとらえました。",
+    "hint": "英語で「光の橋」という意味です。",
+    "art": "moon",
+    "reference": {
+      "title": "国立天文台・JAXA「『ひので』：恒常的に発生する彩層ジェット現象を発見」",
+      "url": "https://hinode.nao.ac.jp/news/results/post-8/"
+    },
+    "videos": [
+      {
+        "title": "国立天文台・JAXA 太陽黒点形成時の噴出のシミュレーション（関連映像）",
+        "url": "https://www.youtube.com/watch?v=JRWShzzWci4"
+      }
+    ]
+  },
+  {
+    "id": "geo-urabandai-goshikinuma-landslide",
+    "category": "地理",
+    "prompt": "福島県の裏磐梯にある五色沼湖沼群ができたきっかけは？",
+    "choices": [
+      "海水が入り込んで浅い湾ができた",
+      "磐梯山の噴火で崩れた土砂が水の流れをせき止めた",
+      "水を蓄えるために用水池が造られた",
+      "氷河が山の谷を削った"
+    ],
+    "answer": 1,
+    "explanation": "1888年の噴火によって磐梯山の一部が崩れ、流れ下った岩や土砂が水の流れをせき止めました。こうして五色沼湖沼群を含む裏磐梯の湖や沼ができました。",
+    "hint": "1888年に起きた磐梯山の噴火が関係しています。",
+    "art": "compass",
+    "reference": {
+      "title": "裏磐梯ビジターセンター「五色沼湖沼群について」",
+      "url": "https://urabandai-vc.jp/attractive/goshiki_explanation/"
+    },
+    "references": [
+      {
+        "title": "環境省「磐梯朝日国立公園（磐梯吾妻・猪苗代地域）のストーリー」",
+        "url": "https://www.env.go.jp/nature/nationalparks/list/bandai-asahi/feature/story/"
+      }
+    ],
+    "videos": [
+      {
+        "title": "五色沼自然探勝路の風景をたどるウォーキング映像",
+        "url": "https://www.youtube.com/watch?v=JFlV9rP2VeU"
+      }
+    ]
+  },
+  {
+    "id": "plt-dove-tree-white-bracts",
+    "category": "植物",
+    "prompt": "ハンカチノキで白い布のように垂れる2枚は、何が変化したもの？",
+    "choices": [
+      "花びら",
+      "葉",
+      "雄しべ",
+      "樹皮"
+    ],
+    "answer": 1,
+    "explanation": "白い部分は花の集まりのそばにある特殊な葉で、苞（ほう）と呼ばれます。初めは淡い緑色で、花が咲くにつれて白くなります。",
+    "hint": "白い部分の付け根に、小さな花が集まって丸く付いています。",
+    "art": "leaf",
+    "reference": {
+      "title": "東京大学大学院理学系研究科附属 日光植物園「ハンカチノキ」",
+      "url": "https://nikko-bg.jp/ennai/hankatinoki/"
+    },
+    "videos": [
+      {
+        "title": "京都府立植物園「ハンカチノキ（2023年4月23日）」",
+        "url": "https://www.youtube.com/watch?v=6gyHJlt73hE"
+      }
+    ]
+  },
+  {
+    "id": "mus-violyre-bow",
+    "category": "音楽",
+    "prompt": "ヤマハが開発した弦楽器「ヴィオリラ」は、ピックではじくほか、どんな方法で弦を鳴らせる？",
+    "choices": [
+      "弦に息を吹きかける",
+      "弦を弓でこする",
+      "弦に鈴を付けて振る",
+      "2本の弦をこすり合わせる"
+    ],
+    "answer": 1,
+    "explanation": "ヴィオリラは、弦を弓でこする、ピックではじく、スティックで打つという3種類の奏法ができます。名前の由来は、弓で弾くヴィオールと、弦をはじく竪琴のリラです。",
+    "hint": "バイオリンを弾くときにも使う道具があります。",
+    "art": "music",
+    "reference": {
+      "title": "ヤマハ「大正琴＆ヴィオリラ誕生ストーリー」",
+      "url": "https://www.yamaha.com/ja/musical_instrument_guide/taishokoto_violyre/structure/"
+    },
+    "references": [
+      {
+        "title": "ヤマハ イノベーションロード「SH-30」",
+        "url": "https://www.yamaha.com/ja/about/experience/innovation-road/collection/detail/5008/"
+      }
+    ],
+    "videos": [
+      {
+        "title": "桂宏美「ヴィオリラの演奏法～弓弾きの基礎～」",
+        "url": "https://www.youtube.com/watch?v=z_pffE-UF9Q"
+      }
+    ]
+  },
+  {
+    "id": "hist-inubosaki-local-bricks",
+    "category": "歴史",
+    "prompt": "明治時代に犬吠埼灯台を建てたとき、輸入品に代えて使ったれんがは今のどこで作られた？",
+    "choices": [
+      "千葉県成田市",
+      "静岡県下田市",
+      "北海道函館市",
+      "長崎県長崎市"
+    ],
+    "answer": 0,
+    "explanation": "輸入れんがは高価だったため、国内での製造が進められました。現在の千葉県成田市高岡で土を採ってれんがを作り、1874年に点灯した犬吠埼灯台に使いました。",
+    "hint": "灯台と同じ千葉県内で、れんがに向く土が見つかりました。",
+    "art": "scroll",
+    "reference": {
+      "title": "海上保安庁「海上保安レポート2011 銚子市のシンボル～犬吠埼灯台～」",
+      "url": "https://www.kaiho.mlit.go.jp/info/books/report2011/html/honpen/p098_07_c10.html"
+    },
+    "references": [
+      {
+        "title": "銚子海上保安部「犬吠埼灯台」",
+        "url": "https://www.kaiho.mlit.go.jp/03kanku/choshi/page_aton/aton_inubosaki.html"
+      }
+    ],
+    "videos": [
+      {
+        "title": "日本財団 海と灯台プロジェクト「中村獅童の灯台見聞録」犬吠埼灯台編②",
+        "url": "https://www.youtube.com/watch?v=PljO5sCLdaE"
+      }
+    ]
+  },
+  {
+    "id": "sci-riken-nihonium-bismuth",
+    "category": "科学",
+    "prompt": "理化学研究所がニホニウム（原子番号113）を合成したとき、亜鉛の原子核を何の原子核と衝突させた？",
+    "choices": [
+      "スズ",
+      "銅",
+      "ビスマス",
+      "金"
+    ],
+    "answer": 2,
+    "explanation": "加速した亜鉛の原子核をビスマスの原子核に衝突させると、まれに融合が起きます。理研はこの方法で、陽子113個を持つ原子核を合成しました。",
+    "hint": "亜鉛の原子番号は30で、相手は83です。",
+    "art": "flask",
+    "reference": {
+      "title": "理化学研究所 仁科加速器科学研究センター「113番元素の発見」",
+      "url": "https://www.nishina.riken.jp/113/approach.html"
+    },
+    "videos": [
+      {
+        "title": "理化学研究所 仁科加速器科学研究センター「ニホニウムを発見した装置GARISの紹介」",
+        "url": "https://www.youtube.com/watch?v=U6Tf9ClI-s4"
+      }
+    ]
+  },
+  {
+    "id": "food-omihachiman-red-konnyaku-iron",
+    "category": "食と生活",
+    "prompt": "滋賀県近江八幡の名物「赤こんにゃく」の、芯まで赤い色は何によるもの？",
+    "choices": [
+      "赤じその色素",
+      "三二酸化鉄",
+      "トマトの色素",
+      "唐辛子の粉"
+    ],
+    "answer": 1,
+    "explanation": "赤こんにゃくの色は、着色に使う三二酸化鉄（さんにさんかてつ）という酸化鉄の一種によるものです。煮ても色が抜けにくく、煮物などに使われます。",
+    "hint": "鉄を含む赤い着色料です。",
+    "art": "teapot",
+    "reference": {
+      "title": "農林水産省「うちの郷土料理 赤こんにゃく煮 滋賀県」",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/aka_konnyaku_ni_shiga.html"
+    },
+    "videos": [
+      {
+        "title": "近江八幡市市民大学講座「近江八幡名物赤こんにゃく」",
+        "url": "https://www.youtube.com/watch?v=CLINBngOhXQ"
+      }
+    ]
+  },
+  {
+    "id": "cul-nambu-iron-kamayaki",
+    "category": "言葉と文化",
+    "prompt": "伝統的な南部鉄瓶の仕上げで、鉄瓶を炭火で焼く「釜焼き」を行うのはなぜ？",
+    "choices": [
+      "鉄を軽くするため",
+      "内側をさびにくくするため",
+      "あられ文様を深くするため",
+      "取っ手を柔らかくするため"
+    ],
+    "answer": 1,
+    "explanation": "鉄瓶を加熱すると表面に酸化被膜ができます。この膜を鉄瓶の内側に残すことで、湯を沸かすときに鉄がさびにくくなります。",
+    "hint": "熱を加えると、鉄の表面に薄い膜ができます。",
+    "art": "book",
+    "reference": {
+      "title": "虎山工房「南部鉄器について」製造工程・金気止め",
+      "url": "https://www.nanbukozan.co.jp/about/"
+    },
+    "references": [
+      {
+        "title": "堀江皓「南部鉄器」『表面技術』70巻5号 3.5節",
+        "url": "https://www.jstage.jst.go.jp/article/sfj/70/5/70_255/_article/-char/ja"
+      }
+    ],
+    "videos": [
+      {
+        "title": "幸工芸「お手入れが大変。。。？ いいえ簡単です！！ 南部鉄器 鉄瓶の使い方」",
+        "url": "https://www.youtube.com/watch?v=EpuFCrXDwxg"
+      }
+    ]
+  },
+  {
+    "id": "body-tear-drainage-nose",
+    "category": "からだ",
+    "prompt": "目の表面を潤した涙が目頭の小さな穴に入ったとき、最後はどこへ流れる？",
+    "choices": [
+      "耳の中",
+      "上あごの骨の中",
+      "まぶたの皮膚の表面",
+      "鼻の中"
+    ],
+    "answer": 3,
+    "explanation": "涙は目頭の上下にある涙点に入り、鼻涙管などを通って鼻の中に流れます。たくさん泣くと鼻水が増えるのは、この通り道があるためです。",
+    "hint": "たくさん泣いたときは、ここからも水分が出ます。",
+    "art": "heart",
+    "reference": {
+      "title": "東北大学病院「眼科医がお答えします『涙をめぐる10の質問』（後編）」",
+      "url": "https://www.life.med.tohoku.ac.jp/features/37300/"
+    }
+  },
+  {
+    "id": "astro-jasmine-near-infrared-core",
+    "category": "天文",
+    "prompt": "観測衛星JASMINEは、星間のちりで可視光が届きにくい天の川銀河の中心部を何で観測する計画？",
+    "choices": [
+      "ガンマ線",
+      "紫外線",
+      "近赤外線",
+      "可視光の青色"
+    ],
+    "answer": 2,
+    "explanation": "JASMINEは、可視光より星間のちりに遮られにくい近赤外線で星の位置を繰り返し測り、星までの距離や星の運動を調べる計画です。",
+    "hint": "可視光の赤より波長が長い光です。",
+    "art": "moon",
+    "reference": {
+      "title": "JAXA宇宙科学研究所「赤外線位置天文観測衛星 JASMINE」",
+      "url": "https://www.isas.jaxa.jp/missions/spacecraft/future/jasmine.html"
+    },
+    "videos": [
+      {
+        "title": "国立天文台「JASMINEでさぐる系外惑星と天の川」",
+        "url": "https://www.youtube.com/watch?v=bK1pbM8mHyE"
+      }
+    ]
+  },
+  {
+    "id": "geo-hakuba-snow-shape-farm-calendar",
+    "category": "地理",
+    "prompt": "春に白馬岳の山腹に現れる雪形「代掻き馬」は、地元でどの作業を始める目安とされてきた？",
+    "choices": [
+      "稲の刈り取り",
+      "収穫した米の乾燥",
+      "雪囲いの取り付け",
+      "田植えに向けた田の準備"
+    ],
+    "answer": 3,
+    "explanation": "雪解けが進むと、白馬岳の山腹では雪が消えた部分が馬のように見えます。この「代掻き馬」は、白馬村一帯で田植えに向けて田の準備を始める目安にされてきました。",
+    "hint": "雪解けが進む春に現れる形です。",
+    "art": "compass",
+    "reference": {
+      "title": "Go NAGANO 長野県公式観光サイト「雪形を見ながら巡る 安曇野～白馬の春」",
+      "url": "https://www.go-nagano.net/nature-and-outdoors/id19412"
+    }
+  },
+  {
+    "id": "sci-negative-thermal-expansion-volume",
+    "category": "科学",
+    "prompt": "東京工業大学などが2018年に発表した「温めると縮む」材料は、約200 Kから400 Kまで温めると体積が約何％減った？",
+    "choices": [
+      "0.085％",
+      "0.85％",
+      "8.5％",
+      "85％"
+    ],
+    "answer": 2,
+    "explanation": "室温を挟むこの温度範囲で結晶の構造が変化し、体積が約8.5％縮みました。温めると縮む性質は、温度による部品の寸法変化を抑える材料の開発に役立ちます。",
+    "hint": "元の体積のおよそ1割弱です。",
+    "art": "flask",
+    "reference": {
+      "title": "東京工業大学「温めると縮む材料の合成に成功 室温条件で最も体積が収縮する材料」",
+      "url": "https://www.titech.ac.jp/news/2018/041665"
+    },
+    "videos": [
+      {
+        "title": "神奈川県立産業技術総合研究所「巨大負熱膨張材料の産業化」",
+        "url": "https://www.youtube.com/watch?v=RGlw29jqQQw"
+      }
+    ]
+  },
+  {
+    "id": "food-akashiyaki-jinko-starch",
+    "category": "食と生活",
+    "prompt": "兵庫県の明石焼（玉子焼）の生地に入れる「じん粉」は、何から取り出したでんぷん？",
+    "choices": [
+      "米",
+      "じゃがいも",
+      "小麦",
+      "とうもろこし"
+    ],
+    "answer": 2,
+    "explanation": "じん粉は小麦のでんぷんです。明石焼はじん粉や小麦粉、卵を使った生地にタコを入れて焼き、だしにつけて食べます。",
+    "hint": "パンやうどんの原料になる穀物です。",
+    "art": "teapot",
+    "reference": {
+      "title": "明石観光協会「明石焼（玉子焼）の達人」",
+      "url": "https://www.yokoso-akashi.jp/akashi/akashi-yaki.html"
+    },
+    "videos": [
+      {
+        "title": "明石観光協会「明石焼（玉子焼）」",
+        "url": "https://www.youtube.com/watch?v=JKUvTDb_d_A"
+      }
+    ]
+  },
+  {
+    "id": "bio-little-grebe-back-riding",
+    "category": "生きもの",
+    "prompt": "生まれたばかりのカイツブリのひなは、よく親鳥のどこに乗って過ごす？",
+    "choices": [
+      "くちばしの上",
+      "足の甲",
+      "背中",
+      "頭の上"
+    ],
+    "answer": 2,
+    "explanation": "カイツブリのひなは、かえって間もないころに親鳥の背中によじ登り、羽の下に潜り込みます。成長すると、自分で泳いで過ごす時間が増えていきます。",
+    "hint": "親鳥の羽の下に潜り込んで、顔をのぞかせます。",
+    "art": "octopus",
+    "reference": {
+      "title": "東京動物園協会・井の頭自然文化園「カイツブリのひなが親鳥の背中から顔を出しました」",
+      "url": "https://www.tokyo-zoo.net/topics/news/ino/7059_11790_2009-06-23.html"
+    },
+    "videos": [
+      {
+        "title": "TOKYO MX「井の頭公園 野生の『カイツブリ』親子の姿に歓声！」",
+        "url": "https://www.youtube.com/watch?v=6YTISCgMcQ4"
+      }
+    ]
+  },
+  {
+    "id": "astro-eht-m87-polarization-field",
+    "category": "天文",
+    "prompt": "M87銀河の中心にあるブラックホールのすぐ近くで、EHTが電波の偏光を観測して画像化したのは何？",
+    "choices": [
+      "地球までの距離",
+      "周囲の磁場の構造",
+      "ブラックホール内部の温度",
+      "銀河内の恒星の数"
+    ],
+    "answer": 1,
+    "explanation": "電波の振動方向の偏りを偏光と呼びます。EHTは、ブラックホール近くから届く電波の偏光を測り、周囲の磁場の構造を調べました。",
+    "hint": "地上では、方位磁針の向きに関わるものです。",
+    "art": "moon",
+    "reference": {
+      "title": "EHT-Japan「M87ブラックホールごく近傍の磁場の画像化に成功」",
+      "url": "https://www.miz.nao.ac.jp/eht-j/c/pr/pr20210324.html"
+    },
+    "videos": [
+      {
+        "title": "EHT「ブラックホールの画像は磁場でどう見える？」（日本語字幕）",
+        "url": "https://www.youtube.com/watch?v=6xrJoPjfJGQ"
+      }
+    ]
+  },
+  {
+    "id": "geo-tottori-dune-ripple-dry-sand",
+    "category": "地理",
+    "prompt": "鳥取砂丘の砂に波のような「風紋」ができやすいのは、どんなとき？",
+    "choices": [
+      "乾いてほぐれた砂に、砂粒を動かすくらいの風が吹くとき",
+      "雨で濡れた砂に、ほとんど風が吹かないとき",
+      "砂が凍って固くなり、強い風が吹くとき",
+      "雪で砂がすっかり覆われるとき"
+    ],
+    "answer": 0,
+    "explanation": "風紋は、固まっていない乾いた砂の表面を、風が砂粒を動かしながら通るとできる波状の模様です。鳥取県の解説では、風速の目安は毎秒5～10メートルです。",
+    "hint": "風で動かせる砂粒が表面に必要です。",
+    "art": "compass",
+    "reference": {
+      "title": "鳥取県「砂丘はキャンバスだ！砂と風がつくりだす芸術作品」",
+      "url": "https://www.pref.tottori.lg.jp/dd.aspx?menuid=153180"
+    },
+    "videos": [
+      {
+        "title": "鳥取県公式 とっとり動画ちゃんねる「風紋（ふうもん）～手話による鳥取砂丘ガイド～」",
+        "url": "https://www.youtube.com/watch?v=iE1X0nF7yZA"
+      }
+    ]
+  },
+  {
+    "id": "plt-adonis-flower-warming",
+    "category": "植物",
+    "prompt": "フクジュソウが日なたで花びらを皿のように広げると、花の中心で何が起きる？",
+    "choices": [
+      "日差しが散って温度が下がる",
+      "風が集まって温度が下がる",
+      "風が集まって温度が上がる",
+      "日差しが集まって温度が上がる"
+    ],
+    "answer": 3,
+    "explanation": "花びらが反射した日差しが花の中心に集まり、中心部が暖まります。この暖かさは、花粉を運ぶ昆虫を呼び寄せるのに役立ちます。",
+    "hint": "開いた花びらが光を反射します。",
+    "art": "leaf",
+    "reference": {
+      "title": "国立科学博物館附属自然教育園「フクジュソウの花」",
+      "url": "https://ins.kahaku.go.jp/news-migoro/nid00004042.html"
+    },
+    "videos": [
+      {
+        "title": "足立区都市農業公園「フクジュソウ」",
+        "url": "https://www.youtube.com/watch?v=KT2aUivItAM"
+      }
+    ]
+  },
+  {
+    "id": "mus-gagaku-shoko-kikin",
+    "category": "音楽",
+    "prompt": "雅楽の打楽器「鉦鼓（しょうこ）」を「金金（ききん）」という奏法で鳴らすとき、どう打つ？",
+    "choices": [
+      "片手のばちだけで一打する",
+      "左右のばちで続けて一打ずつ打つ",
+      "ばち同士を打ち合わせる",
+      "鉦を枠ごと揺らす"
+    ],
+    "answer": 1,
+    "explanation": "鉦鼓は、木枠につるした金属の鉦をばちで打つ楽器です。片手で一打する「金」は「チン」、両手で立て続けに打つ「金金」は「チチン」と音がします。",
+    "hint": "「チチン」と二つ続いた音がします。",
+    "art": "music",
+    "reference": {
+      "title": "日本芸術文化振興会「鉦鼓の奏法と役割」",
+      "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc22/naritachi/gakki/da4.html"
+    },
+    "references": [
+      {
+        "title": "伶楽舎「雅楽の楽器」",
+        "url": "https://reigakusha.com/home/introduction"
+      }
+    ],
+    "videos": [
+      {
+        "title": "伶楽舎「＜雅楽VR動画＞管絃『越天楽』」（鉦鼓を含む合奏）",
+        "url": "https://www.youtube.com/watch?v=s9F00Ye13KU"
+      }
+    ]
+  },
+  {
+    "id": "hist-kanmon-road-tunnel",
+    "category": "歴史",
+    "prompt": "1958年に開通した関門国道トンネルで、歩行者用の通路は車道のどこにある？",
+    "choices": [
+      "車道の上",
+      "車道の両脇",
+      "車道の中央",
+      "車道の下"
+    ],
+    "answer": 3,
+    "explanation": "本州と九州を結ぶ、国道2号の海底トンネルです。1958年3月に開通したトンネルは、上の段が車道、下の段が歩行者用通路になっています。",
+    "hint": "歩行者用と車用の通路は、上下に分かれています。",
+    "art": "scroll",
+    "reference": {
+      "title": "NEXCO西日本「関門トンネルにおける現状と今後の維持管理について」",
+      "url": "https://corp.w-nexco.co.jp/activity/branch/kyushu/kammon_summary/"
+    },
+    "videos": [
+      {
+        "title": "NEXCO西日本「関門トンネルを未来につなぐ ～現状と今後の維持管理について～」",
+        "url": "https://www.youtube.com/watch?v=ydeprKbQYjY"
+      }
+    ]
+  },
+  {
+    "id": "sci-alos2-cloud-night-radar",
+    "category": "科学",
+    "prompt": "陸域観測衛星「だいち2号」は、雲の下や夜の地表を調べるため、何を地表に向けて出して反射を測る？",
+    "choices": [
+      "電波",
+      "可視光",
+      "超音波",
+      "X線"
+    ],
+    "answer": 0,
+    "explanation": "だいち2号は、地表に向けて出した電波が跳ね返ってくる様子をレーダーで測ります。使う電波は雲を通り抜け、日光のない夜にも観測できます。",
+    "hint": "気象レーダーも同じ種類の波を使います。",
+    "art": "flask",
+    "reference": {
+      "title": "JAXA「陸域観測技術衛星2号『だいち2号』（ALOS-2）」",
+      "url": "https://www.jaxa.jp/projects/sat/alos2/index_j.html"
+    },
+    "videos": [
+      {
+        "title": "JAXA「人工衛星『だいち2号』の機能」",
+        "url": "https://www.youtube.com/watch?v=53AFBN4vxD8"
+      }
+    ]
+  },
+  {
+    "id": "food-miyazaki-hiyajiru-roasted-miso",
+    "category": "食と生活",
+    "prompt": "宮崎の郷土料理「冷や汁」を作るとき、すり合わせた味噌を香ばしくする昔ながらのひと手間は？",
+    "choices": [
+      "水で何度も洗う",
+      "冷凍してから砕く",
+      "砂糖をまぶして寝かせる",
+      "表面に焼き目を付ける"
+    ],
+    "answer": 3,
+    "explanation": "焼いた魚の身やごまを味噌とすり合わせ、表面を焼いて香りを出します。だしでのばし、きゅうりや豆腐などを加え、ご飯にかけて食べます。",
+    "hint": "魚やごまと合わせた味噌に火を当てます。",
+    "art": "teapot",
+    "reference": {
+      "title": "農林水産省「うちの郷土料理 冷や汁 宮崎県」",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/hiyajiru_miyazaki.html"
+    },
+    "videos": [
+      {
+        "title": "「宮崎県郷土料理『冷や汁』」",
+        "url": "https://www.youtube.com/watch?v=v2oGCpp-KAU"
+      }
+    ]
+  },
+  {
+    "id": "cul-satsuma-kiriko-bokashi",
+    "category": "言葉と文化",
+    "prompt": "薩摩切子の「ぼかし」は、透明なガラスに重ねた色ガラスをどう加工して生まれる？",
+    "choices": [
+      "濃い色から順に塗る",
+      "色ガラスを削る深さを変える",
+      "色ガラスに細かい泡を入れる",
+      "器の底だけを焼き直す"
+    ],
+    "answer": 1,
+    "explanation": "薩摩切子では透明なガラスの外側に色ガラスを厚めに重ね、そこに模様を彫ります。削る深さによって残る色ガラスの層の厚みが変わり、色の濃淡が生まれます。",
+    "hint": "模様の場所ごとに、色の層がどのくらい残るかが関係します。",
+    "art": "book",
+    "reference": {
+      "title": "島津興業「島津薩摩切子 製造工程」",
+      "url": "https://satsumakiriko.co.jp/pages/process"
+    },
+    "videos": [
+      {
+        "title": "島津薩摩切子 制作工程映像「Satsuma Kiriko Cut Glass」",
+        "url": "https://www.youtube.com/watch?v=ljfmb9XQhXY"
+      }
+    ]
+  },
+  {
+    "id": "body-blink-attention-network",
+    "category": "からだ",
+    "prompt": "映画を見ている人の脳活動を測った大阪大学の実験で、自然なまばたきに伴い、外へ注意を向ける脳の活動はどう変わった？",
+    "choices": [
+      "一時的に弱まった",
+      "一時的に強まった",
+      "変わらなかった",
+      "映画が終わるまで弱まり続けた"
+    ],
+    "answer": 0,
+    "explanation": "映画を見る人が自然にまばたきすると、外への注意に関わる脳の活動が一時的に弱まりました。同じとき、休息時などに活動する別のネットワークの活動が上がりました。",
+    "hint": "ほんの短い間、外からの情報への注意が途切れます。",
+    "art": "heart",
+    "reference": {
+      "title": "大阪大学「まばたきの新たな機能を発見」",
+      "url": "https://resou.osaka-u.ac.jp/ja/research/2012/20121225_1"
+    },
+    "videos": [
+      {
+        "title": "日本神経科学学会 市民公開企画「瞬きから探る『脳・心・社会』」",
+        "url": "https://www.youtube.com/watch?v=iug9f71Clvo"
+      }
+    ]
+  },
+  {
+    "id": "bio-japanese-squirrel-walnut-seam",
+    "category": "生きもの",
+    "prompt": "ニホンリスが硬いオニグルミの殻を半分に割るとき、歯をどう使う？",
+    "choices": [
+      "殻の先を一度でかみ砕く",
+      "合わせ目を削り、できた隙間に歯を差し込んで開く",
+      "殻の表面全体を少しずつ削り取る",
+      "殻の真ん中を輪切りにするようにかじる"
+    ],
+    "answer": 1,
+    "explanation": "ニホンリスは殻の合わせ目をかじり、できた隙間に歯を入れてひねり、てこのようにして殻を開きます。森林総合研究所の飼育実験では、若い時期の繰り返しの経験で上達することも分かりました。",
+    "hint": "殻の左右が合わさる線に注目します。",
+    "art": "octopus",
+    "reference": {
+      "title": "森林総合研究所「ニホンリスとオニグルミ」",
+      "url": "https://www.ffpri.go.jp/snap/2012/11-risu-kurumi.html"
+    },
+    "videos": [
+      {
+        "title": "「那須どうぶつ王国 ニホンリス ～クルミが割れるまで～」",
+        "url": "https://www.youtube.com/watch?v=98HzaqUniEg"
+      }
+    ]
+  },
+  {
+    "id": "astro-hayabusa-itokawa-ll-chondrite",
+    "category": "天文",
+    "prompt": "初代「はやぶさ」が小惑星イトカワから持ち帰った粒子は、鉱物の組み合わせを調べると何に似ていた？",
+    "choices": [
+      "地球の黒曜石",
+      "月の玄武岩",
+      "LL型の普通コンドライト隕石",
+      "鉄隕石"
+    ],
+    "answer": 2,
+    "explanation": "粒子に含まれる鉱物の種類や比率は、LL型普通コンドライトに似ていました。この結果は、イトカワのようなS型小惑星と、この種の隕石を直接結び付ける証拠となりました。",
+    "hint": "石を主成分とする隕石で、名前に「普通」が入っています。",
+    "art": "moon",
+    "reference": {
+      "title": "JAXA「イトカワ微粒子のこれまでの初期分析成果」",
+      "url": "https://www.jaxa.jp/article/special/itokawa/bunseki_j.html"
+    },
+    "videos": [
+      {
+        "title": "JAXA「はやぶさの大いなる挑戦!! 〜世界初の小惑星サンプルリターン〜」",
+        "url": "https://www.youtube.com/watch?v=Z5EWhdprN1Y"
+      }
+    ]
+  },
+  {
+    "id": "geo-amanohashidate-sand-transport",
+    "category": "地理",
+    "prompt": "京都府宮津市の「天橋立」のもとになった砂や小石は、どのように運ばれた？",
+    "choices": [
+      "氷河に運ばれた",
+      "川から海に出て、海岸に沿う流れに運ばれた",
+      "風だけで内陸から運ばれた",
+      "海底の噴火で真上に吹き上げられた"
+    ],
+    "answer": 1,
+    "explanation": "世屋川などから流れ出た砂や小石が海岸に沿う流れで南へ運ばれ、野田川からの流れとぶつかるあたりにたまりました。こうして細長い砂州ができました。",
+    "hint": "世屋川などから海に流れ出たあと、岸に沿って南へ運ばれました。",
+    "art": "compass",
+    "reference": {
+      "title": "宮津市「第1回 天橋立の成り立ち」",
+      "url": "https://www.city.miyazu.kyoto.jp/site/citypro/4683.html"
+    },
+    "references": [
+      {
+        "title": "京都府「天橋立の概要」",
+        "url": "https://www.pref.kyoto.jp/tango/tango-doboku/hashitate_gaiyo.html"
+      }
+    ],
+    "videos": [
+      {
+        "title": "ドローン空撮企画ソラドリ「天橋立」（地形を上空から撮った映像）",
+        "url": "https://www.youtube.com/watch?v=j-U3y0Lq52E"
+      }
+    ]
+  },
+  {
+    "id": "plt-katsura-leaf-maltol",
+    "category": "植物",
+    "prompt": "カツラのハート形の落ち葉から漂うことがある香りは？",
+    "choices": [
+      "カラメルのような甘い香り",
+      "ハッカのような香り",
+      "柑橘の皮のような香り",
+      "酢のようなすっぱい香り"
+    ],
+    "answer": 0,
+    "explanation": "カツラの落ち葉は、マルトールという成分の甘い香りがします。筑波実験植物園の解説では、落葉期に葉が乾燥するとこの成分が放出されると考えられています。",
+    "hint": "お菓子を作るとき、砂糖を加熱した香りに似ています。",
+    "art": "leaf",
+    "reference": {
+      "title": "国立科学博物館 筑波実験植物園「カツラ」",
+      "url": "https://tbg.kahaku.go.jp/recommend/illustrated/result.php?mode=easy&name=%E3%82%AB%E3%83%84%E3%83%A9&order=st&p=1&pn=3"
+    },
+    "references": [
+      {
+        "title": "環境省 皇居外苑「カツラ（桂）の黄葉」",
+        "url": "https://www.env.go.jp/garden/kokyogaien/news/2022/06/post_486_00062.html"
+      }
+    ],
+    "videos": [
+      {
+        "title": "赤塚植物園 ガーデンチャンネル「vol.02 カツラのご紹介」",
+        "url": "https://www.youtube.com/watch?v=MBB2zW9LFus"
+      }
+    ]
+  },
+  {
+    "id": "mus-amami-sanshin-bamboo",
+    "category": "音楽",
+    "prompt": "奄美大島の島唄で、奄美三線の弦をはじく撥（ばち）は伝統的に何で作る？",
+    "choices": [
+      "水牛の角",
+      "貝殻",
+      "竹",
+      "陶器"
+    ],
+    "answer": 2,
+    "explanation": "奄美三線は細い竹の撥で弦をはじきます。鹿児島県の観光案内では、撥を下へ動かして弾いたあと、上へ弾き返す「返し撥」も特徴として紹介しています。",
+    "hint": "植物の一部を細く削り、指先でつまんで使います。",
+    "art": "music",
+    "reference": {
+      "title": "観光庁「島の暮らし 島唄と三味線」",
+      "url": "https://www.mlit.go.jp/tagengo-db/R2-00865.html"
+    },
+    "references": [
+      {
+        "title": "鹿児島県観光サイト「奄美大島」",
+        "url": "https://www.kagoshima-kankou.com/feature/shimatabi/amamioshima"
+      }
+    ],
+    "videos": [
+      {
+        "title": "元ちとせ「奄美シマ唄弾き語り 世界遺産の島・奄美大島 唄巡り『ヨイスラ節』」",
+        "url": "https://www.youtube.com/watch?v=mdNSVLK1Ip4"
+      }
+    ]
+  },
+  {
+    "id": "hist-otaru-bank-steel",
+    "category": "歴史",
+    "prompt": "1912年に完成した日本銀行旧小樽支店で、営業フロアの柱のない吹き抜けを可能にした国産鋼材は、どこの製鉄所で作られた？",
+    "choices": [
+      "八幡製鉄所",
+      "釜石製鉄所",
+      "室蘭製鉄所",
+      "呉海軍工廠"
+    ],
+    "answer": 0,
+    "explanation": "屋根裏の骨組みには、官営八幡製鐵所で初期に製造された鋼材が使われました。鉄骨の骨組みで屋根を支えることで、柱のない広い営業フロアができました。",
+    "hint": "その製鉄所は、現在の福岡県北九州市にあります。",
+    "art": "scroll",
+    "reference": {
+      "title": "日本銀行旧小樽支店金融資料館「建物紹介」",
+      "url": "https://www3.boj.or.jp/otaru-m/building/index.html"
+    },
+    "videos": [
+      {
+        "title": "十勝毎日新聞「日本銀行旧小樽支店金融資料館」",
+        "url": "https://www.youtube.com/watch?v=46ytaWvswAg"
+      }
+    ]
+  },
+  {
+    "id": "sci-ncv-cellulose-fuel-economy",
+    "category": "科学",
+    "prompt": "環境省のNCVプロジェクトでは、植物由来の繊維を使って自動車を軽くすると、燃費が何％ほど改善すると試算した？",
+    "choices": [
+      "約1％",
+      "約10％",
+      "約40％",
+      "約70％"
+    ],
+    "answer": 1,
+    "explanation": "セルロースナノファイバーは植物由来の細い繊維です。この繊維を用いた部材で既存車を軽くすると、燃費が約10％改善すると試算されました。試作車の走行試験も行われました。",
+    "hint": "燃費が少しでも良くなるよう、車体を軽くする工夫が試されました。改善幅は2桁の割合の中では小さいほうです。",
+    "art": "flask",
+    "reference": {
+      "title": "環境省「セルロースナノファイバー（CNF）」",
+      "url": "https://www.env.go.jp/earth/ondanka/cnf.html"
+    },
+    "videos": [
+      {
+        "title": "環境省「木からつくる自然なクルマ ナノセルロースヴィークル（NCV）への挑戦」",
+        "url": "https://www.youtube.com/watch?v=Oi0Ex91EJ9g"
+      }
+    ]
+  },
+  {
+    "id": "food-aizu-kozuyu-dried-scallop",
+    "category": "食と生活",
+    "prompt": "会津のお祝いの席などに出る「こづゆ」は、何からだしを取るのが特徴？",
+    "choices": [
+      "干し貝柱",
+      "煮干し",
+      "干しエビ",
+      "焼きあご"
+    ],
+    "answer": 0,
+    "explanation": "干し貝柱を水で戻してだしを取り、里芋やきくらげ、豆麩などの具材を煮ます。会津塗の浅い器に盛り、祝い事などに出されます。",
+    "hint": "ホタテなどの貝の身の一部を乾燥させたものです。",
+    "art": "teapot",
+    "reference": {
+      "title": "農林水産省「うちの郷土料理 こづゆ 福島県」",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/30_2_fukushima.html"
+    },
+    "videos": [
+      {
+        "title": "School Lunch TV「全国郷土料理レシピ【福島県 こづゆ】」",
+        "url": "https://www.youtube.com/watch?v=eXxeK0vOT8A"
+      }
+    ]
+  },
+  {
+    "id": "cul-koishiwara-tobikanna-clock",
+    "category": "言葉と文化",
+    "prompt": "福岡県の小石原焼で使う「飛び鉋（とびかんな）」の湾曲した刃には、時計のどの部品を材料にすることがある？",
+    "choices": [
+      "文字盤",
+      "長針",
+      "ゼンマイ",
+      "振り子のおもり"
+    ],
+    "answer": 2,
+    "explanation": "ろくろで器を回しながら、ゼンマイなどで作った湾曲した刃を表面に当てます。刃が繰り返しはずむことで、細かな削り跡が連なる模様になります。",
+    "hint": "巻くと元の形に戻ろうとする部品です。",
+    "art": "book",
+    "reference": {
+      "title": "小石原焼陶器協同組合「器ができるまで」",
+      "url": "https://tenku-koishiwara.com/manufacturing/"
+    },
+    "references": [
+      {
+        "title": "翁明窯元「とびかんな」",
+        "url": "https://www.020oumei.info/tableware/index.html"
+      }
+    ],
+    "videos": [
+      {
+        "title": "KBC九州朝日放送「未来に残したい ふるさとの風景」第255回（翁明窯元の飛び鉋）",
+        "url": "https://www.youtube.com/watch?v=NIUDLaHgHAU"
+      }
+    ]
+  },
+  {
+    "id": "body-pinna-up-down-sound",
+    "category": "からだ",
+    "prompt": "耳の外に見える「耳介（じかい）」のでこぼこは、音について何を見分けるのに役立つ？",
+    "choices": [
+      "音が何秒続いたか",
+      "音を出した物の重さ",
+      "周囲の気温",
+      "音が上と下のどちらから来たか"
+    ],
+    "answer": 3,
+    "explanation": "音が耳介で反射したり遮られたりすると、耳に入る音の成分が、音の来る向きに応じて変わります。脳はこの変化を、上下や前後の判断に使います。",
+    "hint": "耳介の形によって、同じ音でも入ってくる向きで聞こえ方が変わります。",
+    "art": "heart",
+    "reference": {
+      "title": "日本心理学会「音の方向知覚とその加齢変化」",
+      "url": "https://psych.or.jp/publication/world089/pw08/"
+    },
+    "references": [
+      {
+        "title": "計測自動制御学会『計測と制御』「音を聞く仕組みを探る」",
+        "url": "https://www.jstage.jst.go.jp/article/sicejl1962/43/4/43_4_294/_pdf"
+      }
+    ],
+    "videos": [
+      {
+        "title": "Rittor Base「立体音響ワークショップ#3 音楽制作におけるバイノーラル 基礎編」（耳の形を使う録音技術）",
+        "url": "https://www.youtube.com/watch?v=EIoltUmdBbk"
+      }
+    ]
+  },
+  {
+    "id": "astro-iss-maxi-orbit-scan",
+    "category": "天文",
+    "prompt": "「きぼう」の外側に設置された全天X線監視装置MAXIは、何の動きを利用して約90分で空を一回り観測する？",
+    "choices": [
+      "月の公転",
+      "太陽の自転",
+      "国際宇宙ステーションの地球周回",
+      "装置のカメラの首振り"
+    ],
+    "answer": 2,
+    "explanation": "国際宇宙ステーションが約90分で地球を1周する間に、装置の視野は宇宙の各方向を通ります。この動きで広い範囲を順に観測します。",
+    "hint": "MAXIは「きぼう」の外側に固定されています。",
+    "art": "moon",
+    "reference": {
+      "title": "JAXA「『きぼう』船外で宇宙を飛び交う光と粒子を捉える ―MAXI、CALETとは？＜前編＞」",
+      "url": "https://humans-in-space.jaxa.jp/biz-lab/case/detail/005508.html"
+    },
+    "videos": [
+      {
+        "title": "JAXA「#KiboXtalk vol.04 X線と宇宙線の観測・前編」",
+        "url": "https://www.youtube.com/watch?v=Ocsgdyv1nT0"
+      }
+    ]
+  },
+  {
+    "id": "geo-saroma-lagoon-okhotsk",
+    "category": "地理",
+    "prompt": "北海道の汽水湖「サロマ湖」は、細長い砂地を隔ててどの海とつながっている？",
+    "choices": [
+      "太平洋側の襟裳岬沖",
+      "日本海",
+      "オホーツク海",
+      "津軽海峡"
+    ],
+    "answer": 2,
+    "explanation": "サロマ湖とオホーツク海の間には、砂がたまってできた細長い砂地があります。湖口を通じて海水が入り、川からの淡水と混ざるため汽水湖になっています。",
+    "hint": "北海道の北東に広がり、冬には流氷が見られる海です。",
+    "art": "compass",
+    "reference": {
+      "title": "環境省「サロマ湖」",
+      "url": "https://www.env.go.jp/water/heisa/heisa_net/waters/saromako.html"
+    },
+    "references": [
+      {
+        "title": "北海道観光機構「サロマ湖」",
+        "url": "https://www.visit-hokkaido.jp/spot/detail_10134.html"
+      }
+    ],
+    "videos": [
+      {
+        "title": "国土交通省北海道開発局「氷の海に築くサロマ湖漁港アイスブーム工法」（湖と海を結ぶ水路の関連映像）",
+        "url": "https://www.youtube.com/watch?v=YIhUE5dDQ5c"
+      }
+    ]
+  },
+  {
+    "id": "sci-self-healing-concrete-calcium-carbonate",
+    "category": "科学",
+    "prompt": "日本大学などが研究した自己治癒コンクリートで、ひび割れを埋める物質は何？",
+    "choices": [
+      "食塩",
+      "酸化鉄",
+      "硫酸銅",
+      "炭酸カルシウム"
+    ],
+    "answer": 3,
+    "explanation": "コンクリートの中で、バクテリアが関わる反応によって炭酸カルシウムができ、ひび割れがふさがります。福島県の安積疏水の修復を想定した実証試験も行われました。",
+    "hint": "貝殻の主成分と同じ物質です。",
+    "art": "flask",
+    "reference": {
+      "title": "日本大学工学部「安積疏水の修復に向けて『自己治癒コンクリート』を活用した実証試験」",
+      "url": "https://www.ce.nihon-u.ac.jp/newinfo/230729concrete/"
+    },
+    "videos": [
+      {
+        "title": "日本大学工学部 パリーク研究室紹介「自己修復型コンクリート」研究",
+        "url": "https://www.youtube.com/watch?v=AT1Z4f4PA6k"
+      }
+    ]
+  },
+  {
+    "id": "food-hakata-okyuto-ego-seaweed",
+    "category": "食と生活",
+    "prompt": "福岡の博多で朝食のおかずとして親しまれてきた「おきゅうと」の主な原料は、どの海藻？",
+    "choices": [
+      "ワカメ",
+      "ヒジキ",
+      "メカブ",
+      "エゴ草"
+    ],
+    "answer": 3,
+    "explanation": "おきゅうとはエゴ草を煮溶かして固めた食品です。細く切り、しょうゆやおろししょうが、かつお節などを添える食べ方があります。",
+    "hint": "煮溶かしてから薄く広げ、冷まして固めます。",
+    "art": "teapot",
+    "reference": {
+      "title": "農林水産省「うちの郷土料理 おきゅうと 福岡県」",
+      "url": "https://www.maff.go.jp/j/keikaku/syokubunka/k_ryouri/search_menu/menu/oquto_fukuoka.html"
+    },
+    "references": [
+      {
+        "title": "KBC九州朝日放送「博多の朝食 おきゅうと」の取材映像",
+        "url": "https://kbc.co.jp/movie/article.php?cdid=39571&cid=204&mid=62"
+      }
+    ],
+    "videos": [
+      {
+        "title": "KBC九州朝日放送「未来に残したい ふるさとの風景」第240回（おきゅうとの製造）",
+        "url": "https://www.youtube.com/watch?v=RY_LYKhdgP8"
+      }
+    ]
+  },
+  {
+    "id": "supp-001-tokyo-bay-datum",
+    "category": "地理",
+    "prompt": "日本の標高を測る基準では、どの湾の平均海面が0mに当たる？",
+    "choices": [
+      "相模湾",
+      "大阪湾",
+      "東京湾",
+      "伊勢湾"
+    ],
+    "answer": 2,
+    "explanation": "日本の標高の基準は東京湾の平均海面（0m）です。この高さを地上で再現する基準として、日本水準原点が設けられました。",
+    "hint": "日本の首都に面した大きな湾の平均海面が基準になっています。",
+    "art": "compass",
+    "reference": {
+      "title": "国土地理院「日本水準原点」",
+      "url": "https://www.gsi.go.jp/sokuchikijun/suijun-genten.html"
+    }
+  },
+  {
+    "id": "supp-002-datum-crystal-plate",
+    "category": "地理",
+    "prompt": "日本水準原点の目盛り板に使われた、甲州産の鉱物は何？",
+    "choices": [
+      "水晶",
+      "黒曜石",
+      "翡翠",
+      "白雲母"
+    ],
+    "answer": 0,
+    "explanation": "日本水準原点では、花崗岩の台石にはめ込まれた甲州産の水晶板のゼロ目盛りが、高さの基準になっています。",
+    "hint": "山梨県（甲州）が産地として有名な、透明で硬い石英の結晶です。",
+    "art": "compass",
+    "reference": {
+      "title": "国土地理院「日本水準原点」",
+      "url": "https://www.gsi.go.jp/sokuchikijun/suijun-genten.html"
+    }
+  },
+  {
+    "id": "supp-003-datum-2011-revision",
+    "category": "地理",
+    "prompt": "2011年の東北地方太平洋沖地震の後、日本水準原点の高さは東京湾平均海面上何mに改定された？",
+    "choices": [
+      "24.4140m",
+      "24.5000m",
+      "24.2500m",
+      "24.3900m"
+    ],
+    "answer": 3,
+    "explanation": "東北地方太平洋沖地震の後、日本水準原点の高さはそれまでの24.4140mから2.4cm低い24.3900mに改定されました。",
+    "hint": "改定前の24.4140mから、2.4cmだけ低くなりました。",
+    "art": "compass",
+    "reference": {
+      "title": "国土地理院「日本水準原点」",
+      "url": "https://www.gsi.go.jp/sokuchikijun/suijun-genten.html"
+    }
+  },
+  {
+    "id": "supp-004-japan-island-count",
+    "category": "地理",
+    "prompt": "国土地理院が2022年1月時点の電子国土基本図を使って数えた日本の島はいくつ？",
+    "choices": [
+      "6,852島",
+      "14,125島",
+      "9,420島",
+      "11,280島"
+    ],
+    "answer": 1,
+    "explanation": "国土地理院が2022年1月時点の電子国土基本図を用いて数えた日本の島は14,125島です。法令上の島に加え、所定の条件を満たす自然の陸地を計数しました。",
+    "hint": "長らく知られていた約6,852島から、2倍以上の数に増えました。",
+    "art": "compass",
+    "reference": {
+      "title": "国土地理院「日本の島嶼の構成」",
+      "url": "https://www.gsi.go.jp/kihonjohochousa/islands_index.html"
+    }
+  },
+  {
+    "id": "supp-005-island-perimeter-threshold",
+    "category": "地理",
+    "prompt": "2022年1月時点の地図を使った国土地理院の島の集計で、法令等に基づく島に加えて数える自然の陸地は、海岸線の周囲長が何m以上？",
+    "choices": [
+      "50m",
+      "100m",
+      "250m",
+      "500m"
+    ],
+    "answer": 1,
+    "explanation": "基準は0.1km（100m）以上とされました。法令等に基づく島は別途、重複を除いて計数されています。",
+    "hint": "キロメートルで表すと「0.1km以上」となる長さです。",
+    "art": "compass",
+    "reference": {
+      "title": "国土地理院「日本の島嶼の構成」",
+      "url": "https://www.gsi.go.jp/kihonjohochousa/islands_index.html"
+    }
+  },
+  {
+    "id": "supp-006-lake-toya-nakajima",
+    "category": "地理",
+    "prompt": "2022年1月時点の地図を使った国土地理院の島の集計で、洞爺湖の中島はどのように扱われた？",
+    "choices": [
+      "周囲長が100m以上のため1島として数えた",
+      "北海道の付属島として別枠で数えた",
+      "湖沼の中の陸地のため集計対象外とした",
+      "面積が基準以上のため特例で含めた"
+    ],
+    "answer": 2,
+    "explanation": "洞爺湖の中島は集計に含まれませんでした。この集計は湖沼などの中にある陸地を対象外としています。",
+    "hint": "海に囲まれた島か、湖の中にある陸地かの違いに注目しましょう。",
+    "art": "compass",
+    "reference": {
+      "title": "国土地理院「日本の島嶼の構成」",
+      "url": "https://www.gsi.go.jp/kihonjohochousa/islands_index.html"
+    }
+  },
+  {
+    "id": "supp-007-ino-map-official-name",
+    "category": "歴史",
+    "prompt": "伊能忠敬の全国測量をもとに、没後の1821年に完成した地図の正式名称は？",
+    "choices": [
+      "大日本沿海輿地全図",
+      "日本国絵図総覧",
+      "大日本国実測絵図",
+      "江戸幕府全国測量図"
+    ],
+    "answer": 0,
+    "explanation": "一般に「伊能図」と呼ばれるこの地図の正式名称は「大日本沿海輿地全図」です。伊能忠敬の没後、幕府天文方が1821年に完成させました。",
+    "hint": "「沿海」と、大地を意味する「輿地（よち）」という言葉が入っています。",
+    "art": "scroll",
+    "reference": {
+      "title": "国土地理院「伊能大図彩飾図について」",
+      "url": "https://service.gsi.go.jp/kochizu/app/about/inoutaizu_saisyokuzu"
+    }
+  },
+  {
+    "id": "supp-008-ino-large-map-scale",
+    "category": "地理",
+    "prompt": "伊能図のうち、全214枚で沿海を描いた「大図」の縮尺はいくつ？",
+    "choices": [
+      "2万5千分の1",
+      "5万分の1",
+      "10万分の1",
+      "3万6千分の1"
+    ],
+    "answer": 3,
+    "explanation": "全214枚で沿海を描いた伊能図「大図」の縮尺は3万6千分の1です。この大図を縮小して、中図と小図が作られました。",
+    "hint": "江戸時代の距離単位の区切りに由来する、3万台半ばの数値です。",
+    "art": "compass",
+    "reference": {
+      "title": "国土地理院「伊能大図彩飾図について」",
+      "url": "https://service.gsi.go.jp/kochizu/app/about/inoutaizu_saisyokuzu"
+    }
+  },
+  {
+    "id": "supp-009-ino-map-loc-discovery",
+    "category": "歴史",
+    "prompt": "2001年に伊能大図の写し207枚が見つかったのは、米国のどの機関？",
+    "choices": [
+      "スミソニアン博物館",
+      "米国国立公文書館",
+      "米国議会図書館",
+      "メトロポリタン美術館"
+    ],
+    "answer": 2,
+    "explanation": "2001年に米国議会図書館で伊能大図の写し207枚が見つかりました。その中には、それまで所在が確認されていなかった148枚が含まれていました。",
+    "hint": "ワシントンD.C.にある、世界最大級の蔵書を誇るアメリカの国立図書館です。",
+    "art": "scroll",
+    "reference": {
+      "title": "国土地理院「伊能大図彩飾図について」",
+      "url": "https://service.gsi.go.jp/kochizu/app/about/inoutaizu_saisyokuzu"
+    }
+  },
+  {
+    "id": "supp-010-tax-office-map-symbol",
+    "category": "地理",
+    "prompt": "国土地理院の税務署の地図記号で、ひし形と横線のモデルになった道具は？",
+    "choices": [
+      "天秤ばかり",
+      "そろばん",
+      "分銅",
+      "金庫の鍵"
+    ],
+    "answer": 1,
+    "explanation": "税務署の地図記号は「そろばん」がモデルになっており、ひし形が珠、横線が軸を表しています。",
+    "hint": "税金などの計算に使われてきた、珠をはじいて数える昔ながらの道具です。",
+    "art": "compass",
+    "reference": {
+      "title": "国土地理院「地図記号の由来」",
+      "url": "https://www.gsi.go.jp/common/000248794.pdf"
+    }
+  },
+  {
+    "id": "supp-011-fire-station-map-symbol",
+    "category": "地理",
+    "prompt": "消防署を表すＹ字形の地図記号は、昔の何という用具に由来する？",
+    "choices": [
+      "さすまた",
+      "まとい",
+      "とび口",
+      "はしご"
+    ],
+    "answer": 0,
+    "explanation": "消防署のＹ字形の地図記号は「さすまた」に由来します。国土地理院は、昔の消防用具をかたどったものと説明しています。",
+    "hint": "長い柄の先端が二股に分かれた、昔ながらの道具です。",
+    "art": "compass",
+    "reference": {
+      "title": "国土地理院「地図記号の由来」",
+      "url": "https://www.gsi.go.jp/common/000248794.pdf"
+    }
+  },
+  {
+    "id": "supp-012-tea-field-map-symbol",
+    "category": "地理",
+    "prompt": "茶畑を表す三つの点の地図記号は、茶の何を半分に切った形がもとになった？",
+    "choices": [
+      "茶の葉",
+      "茶の茎",
+      "茶のつぼみ",
+      "茶の実"
+    ],
+    "answer": 3,
+    "explanation": "茶畑を表す三つの点の地図記号は、「茶の実」を半分に切った断面のかたちが由来とされています。",
+    "hint": "茶の木にできる丸い果実を割ると、中に種子が3つ並んでいる様子が見られます。",
+    "art": "compass",
+    "reference": {
+      "title": "国土地理院「地図記号の由来」",
+      "url": "https://www.gsi.go.jp/common/000248794.pdf"
+    }
+  },
+  {
+    "id": "supp-013-meiji-calendar-reform",
+    "category": "歴史",
+    "prompt": "明治の改暦で、旧暦の明治5年12月3日に当たる日は、新暦でいつになった？",
+    "choices": [
+      "明治5年12月15日（1872年12月15日）",
+      "明治6年1月1日（1873年1月1日）",
+      "明治6年1月15日（1873年1月15日）",
+      "明治6年2月1日（1873年2月1日）"
+    ],
+    "answer": 1,
+    "explanation": "明治政府がグレゴリオ暦を採用した改暦により、旧暦の明治5年12月3日は新暦の明治6年1月1日（1873年1月1日）となりました。",
+    "hint": "旧暦12月2日の翌日が、いきなり新しい年の元日になりました。",
+    "art": "scroll",
+    "reference": {
+      "title": "国立国会図書館「日本の暦：明治の改暦」",
+      "url": "https://www.ndl.go.jp/koyomi/chapter1/s2.html"
+    }
+  },
+  {
+    "id": "supp-014-shibukawa-harumi-calendar",
+    "category": "歴史",
+    "prompt": "日本と中国の経度差を取り入れて貞享暦を作った、幕府の初代天文方は誰？",
+    "choices": [
+      "高橋至時",
+      "関孝和",
+      "渋川春海",
+      "間重富"
+    ],
+    "answer": 2,
+    "explanation": "幕府の初代天文方を務めた渋川春海は、中国・元の授時暦を自身の観測などに基づいて改良し、貞享暦を作りました。",
+    "hint": "囲碁の名門・安井家の出身で、小説『天地明察』の主人公にもなった人物です。",
+    "art": "scroll",
+    "reference": {
+      "title": "国立国会図書館「日本の暦：貞享暦の誕生」",
+      "url": "https://www.ndl.go.jp/koyomi/chapter1/s2.html"
+    }
+  },
+  {
+    "id": "supp-015-yamato-calendar-name",
+    "category": "歴史",
+    "prompt": "渋川春海が、正式に「貞享暦」と名づけられる前に自分の暦を何と呼んでいた？",
+    "choices": [
+      "大和暦",
+      "本朝暦",
+      "東国暦",
+      "扶桑暦"
+    ],
+    "answer": 0,
+    "explanation": "渋川春海は当初、自らの暦を「大和暦」と呼んでいました。その後1684年に改暦が宣下され、「貞享暦」の暦号が与えられました。",
+    "hint": "日本の古称のひとつを使った名前です。",
+    "art": "scroll",
+    "reference": {
+      "title": "国立国会図書館「日本の暦：貞享暦の誕生」",
+      "url": "https://www.ndl.go.jp/koyomi/chapter1/s2.html"
+    }
+  },
+  {
+    "id": "supp-016-doyo-four-times",
+    "category": "言葉と文化",
+    "prompt": "暦の「土用」は、一年に何回ある？",
+    "choices": [
+      "1回",
+      "2回",
+      "3回",
+      "4回"
+    ],
+    "answer": 3,
+    "explanation": "暦の「土用」は、立春・立夏・立秋・立冬の前にそれぞれ約18日間ずつあり、一年に4回巡ってきます。",
+    "hint": "春夏秋冬それぞれの季節が始まる直前に設けられています。",
+    "art": "book",
+    "reference": {
+      "title": "国立天文台「暦Wiki／二十四節気・雑節FAQ」",
+      "url": "https://eco.mtk.nao.ac.jp/koyomi/faq/24sekki.html"
+    }
+  },
+  {
+    "id": "supp-017-higan-seven-days",
+    "category": "言葉と文化",
+    "prompt": "春または秋の彼岸は、春分・秋分の当日を含めて何日間？",
+    "choices": [
+      "5日間",
+      "7日間",
+      "9日間",
+      "3日間"
+    ],
+    "answer": 1,
+    "explanation": "春または秋の彼岸は、春分か秋分を中日（ちゅうにち）とし、その前後3日ずつを合わせた7日間です。",
+    "hint": "中日の前後に3日ずつ足して計算してみましょう。",
+    "art": "book",
+    "reference": {
+      "title": "国立天文台「暦Wiki／二十四節気・雑節FAQ」",
+      "url": "https://eco.mtk.nao.ac.jp/koyomi/faq/24sekki.html"
+    }
+  },
+  {
+    "id": "supp-018-hangesho-solar-longitude",
+    "category": "天文",
+    "prompt": "暦の「半夏生」は太陽黄経が何度になった時を指す？",
+    "choices": [
+      "100度",
+      "90度",
+      "105度",
+      "120度"
+    ],
+    "answer": 0,
+    "explanation": "「半夏生」は太陽黄経が100度になった時を指します。夏至の約10日後に当たり、伝統的には田植えを終える目安とされてきました。",
+    "hint": "夏至の太陽黄経（90度）からちょうど10度進んだキリのよい角度です。",
+    "art": "moon",
+    "reference": {
+      "title": "国立天文台「暦Wiki／二十四節気・雑節FAQ」",
+      "url": "https://eco.mtk.nao.ac.jp/koyomi/faq/24sekki.html"
+    }
+  },
+  {
+    "id": "supp-019-sakura-dozaki-rule",
+    "category": "植物",
+    "prompt": "気象庁のサクラの開花観測では、幹や根から直接出た花（「胴咲き」）を開花の判定でどう扱う？",
+    "choices": [
+      "5輪以上咲けば開花とみなす",
+      "枝先の花と合わせて開花数に数える",
+      "開花の判定には数えない",
+      "満開の判定にのみ含めて数える"
+    ],
+    "answer": 2,
+    "explanation": "幹や根から直接出た花は「胴咲き」と呼ばれ、気象庁では通常の開花と分けて記録基準を定めており、開花の判定には数えません。",
+    "hint": "通常の枝先ではなく幹などから早く咲いてしまうことがあるため、基準上は特別に区別されています。",
+    "art": "leaf",
+    "reference": {
+      "title": "気象庁「生物季節観測指針」",
+      "url": "https://www.data.jma.go.jp/sakura/data/shishin.pdf"
+    }
+  },
+  {
+    "id": "supp-020-sakura-full-bloom-ratio",
+    "category": "植物",
+    "prompt": "気象庁のサクラ観測では、標本木の花が最終的に咲きそろう数の約何％以上で満開とする？",
+    "choices": [
+      "約60％以上",
+      "約70％以上",
+      "約90％以上",
+      "約80％以上"
+    ],
+    "answer": 3,
+    "explanation": "気象庁のサクラ観測では、標本木の花が最終的に咲きそろう数の約80％以上開いた状態を満開とします。なお、対象の花すべてがその時点で同時に開いている必要はありません。",
+    "hint": "いわゆる「八分咲き」に相当する割合が基準になっています。",
+    "art": "leaf",
+    "reference": {
+      "title": "気象庁「生物季節観測指針」",
+      "url": "https://www.data.jma.go.jp/sakura/data/shishin.pdf"
+    }
+  },
+  {
+    "id": "supp-021-ginkgo-yellow-leaves-day",
+    "category": "植物",
+    "prompt": "気象庁がイチョウの「黄葉日」とするのは、標本木の葉がどのような状態になった最初の日？",
+    "choices": [
+      "標本木の葉の約半分が黄色に変わった日",
+      "葉の大部分が黄色系になり、緑色系がほとんど見られなくなった日",
+      "枝先の葉が5枚以上黄色く色づいた日",
+      "黄色くなった葉が全体の半分以上落葉した日"
+    ],
+    "answer": 1,
+    "explanation": "気象庁では、観測者が木全体を眺めて「葉の大部分が黄色系になり、緑色系がほとんど見られなくなった最初の日」をイチョウの黄葉日と判定します。",
+    "hint": "木全体を見渡したとき、緑色がほぼ消えて黄色が主役になったタイミングです。",
+    "art": "leaf",
+    "reference": {
+      "title": "気象庁「生物季節観測指針」",
+      "url": "https://www.data.jma.go.jp/sakura/data/shishin.pdf"
+    }
+  },
+  {
+    "id": "supp-022-first-japanese-postbox",
+    "category": "歴史",
+    "prompt": "1871年の郵便創業時、日本最初の木製ポストは何と呼ばれた？",
+    "choices": [
+      "書状集箱（書状集め箱）",
+      "飛脚便箱",
+      "郵便投函函",
+      "逓信木箱"
+    ],
+    "answer": 0,
+    "explanation": "1871年の郵便創業時に設置された日本最初の木製ポストは「書状集箱（書状集め箱）」と呼ばれ、東京・京都・大阪と東海道の宿場に置かれました。",
+    "hint": "手紙を意味する「書状」を集める箱、というわかりやすい名前でした。",
+    "art": "scroll",
+    "reference": {
+      "title": "郵政博物館「郵便ポストの移り変わり」",
+      "url": "https://www.postalmuseum.jp/column/transition/post_10.html"
+    }
+  },
+  {
+    "id": "supp-023-black-pillar-postbox-wood",
+    "category": "歴史",
+    "prompt": "1872年に作られた角柱型の「黒塗柱箱」で、本体の柱を組み立てるのに使った木材は？",
+    "choices": [
+      "ヒノキ板",
+      "ケヤキ板",
+      "杉板",
+      "マツ板"
+    ],
+    "answer": 2,
+    "explanation": "1872年に作られた角柱型の「黒塗柱箱」は、杉板で本体の柱を組み立て、角に鉄板を張って黒い塗料で仕上げられていました。",
+    "hint": "日本の建築や日用品に広く使われてきた針葉樹の板です。",
+    "art": "scroll",
+    "reference": {
+      "title": "郵政博物館「郵便ポストの移り変わり」",
+      "url": "https://www.postalmuseum.jp/column/transition/post_10.html"
+    }
+  },
+  {
+    "id": "supp-024-red-postbox-rotating-slot",
+    "category": "歴史",
+    "prompt": "1908年に正式に制定された鉄製の赤いポストで、手紙を入れる部分にはどんな仕掛けがあった？",
+    "choices": [
+      "引き戸式の差入口",
+      "ペダル連動式の差入口",
+      "二重扉式の差入口",
+      "回転式の差入口"
+    ],
+    "answer": 3,
+    "explanation": "1908年に正式制定された鉄製の赤いポストには回転式の差入口がありました。しかし使いづらさや故障があり、1912年には雨よけのひさしを付けた型へ切り替わりました。",
+    "hint": "手紙を入れてくるりと回して落とすような仕組みでした。",
+    "art": "scroll",
+    "reference": {
+      "title": "郵政博物館「郵便ポストの移り変わり」",
+      "url": "https://www.postalmuseum.jp/column/transition/post_10.html"
+    }
+  },
+  {
+    "id": "supp-025-airmail-postbox-cities",
+    "category": "歴史",
+    "prompt": "1929年に航空郵便専用ポストが置かれた三つの都市はどこ？",
+    "choices": [
+      "東京・名古屋・大阪",
+      "東京・大阪・福岡",
+      "東京・横浜・神戸",
+      "東京・札幌・大阪"
+    ],
+    "answer": 1,
+    "explanation": "1929年4月1日の航空郵便制度の施行に伴って、東京・大阪・福岡の三つの都市に航空郵便専用ポストが設置されました。",
+    "hint": "関東・関西の二大都市と、九州の玄関口にあたる都市の組み合わせです。",
+    "art": "scroll",
+    "reference": {
+      "title": "郵政博物館「郵便ポストの移り変わり」",
+      "url": "https://www.postalmuseum.jp/column/transition/post_10.html"
+    }
+  },
+  {
+    "id": "supp-026-holeless-5yen-coin",
+    "category": "歴史",
+    "prompt": "1948〜1949年に発行された穴のない5円硬貨の表には、何の建物が描かれていた？",
+    "choices": [
+      "国会議事堂",
+      "平等院鳳凰堂",
+      "日本銀行本店",
+      "東京駅丸の内駅舎"
+    ],
+    "answer": 0,
+    "explanation": "1948〜1949年に発行された穴のない5円硬貨の表には国会議事堂が描かれ、裏の図柄には鳩と梅の花が使われました。",
+    "hint": "戦後の民主主義を象徴する、東京都千代田区永田町にある建物です。",
+    "art": "scroll",
+    "reference": {
+      "title": "財務省「現在発行されている貨幣・発行されていない貨幣」",
+      "url": "https://www.mof.go.jp/policy/currency/coin/general_coin/list.htm"
+    }
+  },
+  {
+    "id": "supp-027-100yen-silver-coin-motif",
+    "category": "歴史",
+    "prompt": "1959〜1966年に発行された100円銀貨の表の図柄は？",
+    "choices": [
+      "鳳凰",
+      "桜の花",
+      "稲穂",
+      "菊の花"
+    ],
+    "answer": 2,
+    "explanation": "1959〜1966年に発行された100円銀貨の表の図柄は「稲穂」です。この銀貨の裏には分銅と「100」が入っています。",
+    "hint": "現在の5円硬貨にも描かれている、日本の農作物の象徴です。",
+    "art": "scroll",
+    "reference": {
+      "title": "財務省「現在発行されている貨幣・発行されていない貨幣」",
+      "url": "https://www.mof.go.jp/policy/currency/coin/general_coin/list.htm"
+    }
+  },
+  {
+    "id": "supp-028-giza-10yen-years",
+    "category": "歴史",
+    "prompt": "通称「ギザ十」に当たる10円青銅貨幣について、財務省の一覧で「発行年」は昭和何年から何年まで？",
+    "choices": [
+      "昭和23〜30年（1948〜1955年）",
+      "昭和25〜35年（1950〜1960年）",
+      "昭和28〜36年（1953〜1961年）",
+      "昭和26〜33年（1951〜1958年）"
+    ],
+    "answer": 3,
+    "explanation": "通称「ギザ十」の発行年は、財務省の一覧で昭和26〜33年（1951〜1958年）となっています。昭和34年からの貨幣でも、表の平等院鳳凰堂などの図柄は共通しています。",
+    "hint": "1950年代の初めから終わりごろにかけて、8年間発行されました。",
+    "art": "scroll",
+    "reference": {
+      "title": "財務省「現在発行されている貨幣・発行されていない貨幣」",
+      "url": "https://www.mof.go.jp/policy/currency/coin/general_coin/list.htm"
+    }
+  },
+  {
+    "id": "supp-029-500yen-coin-specs",
+    "category": "食と生活",
+    "prompt": "初代の白銅500円硬貨と2021年発行開始の500円硬貨について、財務省の一覧での「直径」と「重さ」の関係として正しいものはどれ？",
+    "choices": [
+      "重さは同じだが、直径は異なる",
+      "直径は同じだが、重さは異なる",
+      "直径も重さも両方同じ",
+      "直径も重さも両方異なる"
+    ],
+    "answer": 1,
+    "explanation": "初代の白銅500円硬貨と2021年発行開始の500円硬貨は、いずれも直径26.5mmで同じですが、重さは初代が7.20g、2021年開始のものが7.10gと異なります。",
+    "hint": "自動販売機などの投入口に通るサイズは変えず、重さがわずかに変わっています。",
+    "art": "teapot",
+    "reference": {
+      "title": "財務省「現在発行されている貨幣・発行されていない貨幣」",
+      "url": "https://www.mof.go.jp/policy/currency/coin/general_coin/list.htm"
+    }
+  },
+  {
+    "id": "supp-030-new-currency-act-1871",
+    "category": "歴史",
+    "prompt": "1871年、貨幣の単位を「円」とし、十進法を採用した明治政府の条例は？",
+    "choices": [
+      "新貨条例",
+      "貨幣法",
+      "通貨統一令",
+      "金本位制条例"
+    ],
+    "answer": 0,
+    "explanation": "1871年に制定された「新貨条例」は、貨幣の単位を「円」として十進法を採用し、金貨を基本とする金本位制も定めました。",
+    "hint": "新しい貨幣の制度を定めた、漢字4文字の条例名です。",
+    "art": "scroll",
+    "reference": {
+      "title": "国立公文書館「近代国家の形成：貨幣制度の確立」",
+      "url": "https://www.archives.go.jp/exhibition/digital/modean_state/contents/currency/index.html"
+    }
+  },
+  {
+    "id": "supp-031-takasaki-line-origin-plan",
+    "category": "歴史",
+    "prompt": "1881年に作られた東京・高崎間鉄道の計画図で、起点とされた東京側の駅はどこ？",
+    "choices": [
+      "上野駅",
+      "新橋駅",
+      "品川駅",
+      "新宿駅"
+    ],
+    "answer": 2,
+    "explanation": "1881年の計画図では、群馬方面の生糸や絹織物を横浜へ運ぶ目的があり、東京側の起点は「品川駅」とされました。なお、実際の初開業区間は上野・熊谷間でした。",
+    "hint": "横浜方面への既存の鉄道とつながりやすい、東京の南側の駅が選ばれました。",
+    "art": "scroll",
+    "reference": {
+      "title": "国立公文書館「近代国家の形成：明治の産業」",
+      "url": "https://www.archives.go.jp/exhibition/digital/modean_state/contents/meiji-industry/index.html"
+    }
+  },
+  {
+    "id": "supp-032-yaesu-jan-joosten",
+    "category": "歴史",
+    "prompt": "東京駅周辺の地名「八重洲」のもとになったとされる、リーフデ号の乗員は誰？",
+    "choices": [
+      "ウィリアム・アダムス",
+      "フィリップ・フランツ・フォン・シーボルト",
+      "エンゲルベルト・ケンペル",
+      "ヤン・ヨーステン"
+    ],
+    "answer": 3,
+    "explanation": "リーフデ号の乗員ヤン・ヨーステンは徳川家康に重用され、江戸での居住地が「八重洲河岸」と呼ばれたことが地名「八重洲」のもとになったとされています。",
+    "hint": "名前の響きが「ヤヨス」から「ヤエス」へと変化したオランダ人です。",
+    "art": "scroll",
+    "reference": {
+      "title": "国立国会図書館「日蘭交流のあけぼの」",
+      "url": "https://www.ndl.go.jp/nichiran/s1/s1_1.html"
+    }
+  },
+  {
+    "id": "supp-033-dutch-factory-hirado",
+    "category": "歴史",
+    "prompt": "1641年に長崎の出島へ移される前、オランダ商館はどこにあった？",
+    "choices": [
+      "平戸",
+      "博多",
+      "堺",
+      "下関"
+    ],
+    "answer": 0,
+    "explanation": "オランダ商館は、オランダ東インド会社の拠点として、1641年に長崎の出島へ移される前まで「平戸」に置かれていました。",
+    "hint": "同じ長崎県内の北西部に位置し、南蛮貿易でも栄えた港町です。",
+    "art": "scroll",
+    "reference": {
+      "title": "国立国会図書館「出島のオランダ商館」",
+      "url": "https://www.ndl.go.jp/nichiran/s1/s1_2.html"
+    }
+  },
+  {
+    "id": "supp-034-dejima-wakini-trade",
+    "category": "歴史",
+    "prompt": "江戸時代、出島のオランダ商館員が私的に販売を許されていた品を何と呼んだ？",
+    "choices": [
+      "御用荷（ごように）",
+      "別口荷（べつくちに）",
+      "脇荷（わきに）",
+      "私売荷（しばいに）"
+    ],
+    "answer": 2,
+    "explanation": "出島のオランダ商館員は、商館による公的な取引とは別に一部の品を個人で売ることができ、それらは「脇荷（わきに）」と呼ばれました。",
+    "hint": "公的な取引のすぐそばに添える荷物、という意味合いの言葉です。",
+    "art": "scroll",
+    "reference": {
+      "title": "国立国会図書館「出島のオランダ商館」",
+      "url": "https://www.ndl.go.jp/nichiran/s1/s1_2.html"
+    }
+  },
+  {
+    "id": "supp-035-oranda-fusetsugaki",
+    "category": "歴史",
+    "prompt": "オランダ船の入港時に提出された海外事情の報告は、何と呼ばれた？",
+    "choices": [
+      "唐船見聞録",
+      "和蘭風説書（オランダ風説書）",
+      "長崎異国日記",
+      "出島海外報告書"
+    ],
+    "answer": 1,
+    "explanation": "オランダ船の入港時に提出された海外事情の報告は「和蘭風説書（オランダ風説書）」と呼ばれ、出島の通詞が和訳して幕府のある江戸へ送られました。",
+    "hint": "世間のうわさやニュースを意味する「風説」という言葉が入っています。",
+    "art": "scroll",
+    "reference": {
+      "title": "国立国会図書館「出島のオランダ商館」",
+      "url": "https://www.ndl.go.jp/nichiran/s1/s1_2.html"
+    }
+  },
+  {
+    "id": "supp-036-washi-kozo-material",
+    "category": "言葉と文化",
+    "prompt": "ユネスコ登録の「和紙：日本の手漉和紙技術」を構成する3技術で、伝統的に原料に用いる植物は？",
+    "choices": [
+      "麻（あさ）",
+      "雁皮（がんぴ）",
+      "三椏（みつまた）",
+      "楮（こうぞ）"
+    ],
+    "answer": 3,
+    "explanation": "ユネスコ登録の3技術である石州半紙・本美濃紙・細川紙は、いずれも伝統的に「楮（こうぞ）」を原料としています。",
+    "hint": "クワ科の落葉低木で、繊維が長く丈夫な和紙づくりに欠かせない植物です。",
+    "art": "book",
+    "reference": {
+      "title": "文化庁「和紙：日本の手漉和紙技術」",
+      "url": "https://online.bunka.go.jp/special_content/intangible/209803"
+    }
+  },
+  {
+    "id": "supp-037-sekishu-banshi-washi",
+    "category": "言葉と文化",
+    "prompt": "江戸時代に大坂の商人が帳簿用紙として重用した、島根県の石見地方に伝わる和紙は？",
+    "choices": [
+      "石州半紙（せきしゅうばんし）",
+      "越前和紙（えちぜんわし）",
+      "土佐和紙（とさわし）",
+      "因州和紙（いんしゅうわし）"
+    ],
+    "answer": 0,
+    "explanation": "島根県の石見地方に伝わる「石州半紙」は、楮のあま皮を残す原料処理によって生まれる紙の強さから、江戸時代には大坂の商人に帳簿用紙として重用されました。",
+    "hint": "石見国（いわみのくに）の別称「石州」を冠した名前です。",
+    "art": "book",
+    "reference": {
+      "title": "文化庁「和紙：日本の手漉和紙技術」",
+      "url": "https://online.bunka.go.jp/special_content/intangible/209803"
+    }
+  },
+  {
+    "id": "supp-038-hon-minoshi-yokoyuri",
+    "category": "言葉と文化",
+    "prompt": "岐阜県美濃市に伝わる本美濃紙では、「縦ゆり」にどんな動きを加える？",
+    "choices": [
+      "斜めゆり",
+      "横ゆり",
+      "円ゆり",
+      "上下ゆり"
+    ],
+    "answer": 1,
+    "explanation": "岐阜県美濃市に伝わる本美濃紙の紙漉きでは、「縦ゆり」に「横ゆり」を加え、紙をすく道具を左右にも動かすことで繊維をむらなく広げます。",
+    "hint": "「縦」と対になる方向の動きです。",
+    "art": "book",
+    "reference": {
+      "title": "文化庁「和紙：日本の手漉和紙技術」",
+      "url": "https://online.bunka.go.jp/special_content/intangible/209803"
+    }
+  },
+  {
+    "id": "supp-039-choyo-september-festival",
+    "category": "言葉と文化",
+    "prompt": "江戸幕府が式日とした五節句のうち、9月9日の節句は何？",
+    "choices": [
+      "上巳（じょうし）",
+      "人日（じんじつ）",
+      "重陽（ちょうよう）",
+      "端午（たんご）"
+    ],
+    "answer": 2,
+    "explanation": "9月9日の節句は「重陽（ちょうよう）」です。五節句にはこのほか、1月7日の人日、3月3日の上巳、5月5日の端午、7月7日の七夕があります。",
+    "hint": "陽の数である「9」が重なることから名づけられ、菊の節句とも呼ばれます。",
+    "art": "book",
+    "reference": {
+      "title": "国立国会図書館「日本の暦と行事：五節句」",
+      "url": "https://www.ndl.go.jp/kaleido/entry/25/2.html"
+    }
+  },
+  {
+    "id": "supp-040-hishimochi-colors",
+    "category": "食と生活",
+    "prompt": "江戸の風俗書『守貞謾稿』で多かったとされる、三段の菱餅の色の並びは？",
+    "choices": [
+      "赤・白・緑",
+      "緑・白・緑",
+      "白・赤・白",
+      "黄・白・緑"
+    ],
+    "answer": 1,
+    "explanation": "江戸の風俗書『守貞謾稿』では、三段の菱餅は「緑・白・緑」の並びが多かったと記されています。当時の別の資料には「白・緑・白」もあり、色の組み合わせには幅がありました。",
+    "hint": "現代で定番のピンク（赤）を使わず、2色だけで三段を構成していました。",
+    "art": "teapot",
+    "reference": {
+      "title": "国立国会図書館「本の万華鏡 第25回 江戸のスイーツ 第2章」",
+      "url": "https://www.ndl.go.jp/kaleido/entry/25/2.html"
+    }
+  },
+  {
+    "id": "supp-041-kasho-wagashi-day",
+    "category": "食と生活",
+    "prompt": "江戸城で将軍が大名や旗本に菓子を与えた、6月16日の行事は何？",
+    "choices": [
+      "重陽（ちょうよう）",
+      "亥の子（いのこ）",
+      "上巳（じょうし）",
+      "嘉祥（嘉定）"
+    ],
+    "answer": 3,
+    "explanation": "6月16日に江戸城で将軍が大名や旗本に菓子を与えた行事は「嘉祥（嘉定）」です。この行事にちなみ、1979年に全国和菓子協会が6月16日を「和菓子の日」に定めました。",
+    "hint": "「めでたいしるし」を意味する言葉で、のちに「和菓子の日」の由来になりました。",
+    "art": "teapot",
+    "reference": {
+      "title": "国立国会図書館「本の万華鏡 第25回 江戸のスイーツ 第2章」",
+      "url": "https://www.ndl.go.jp/kaleido/entry/25/2.html"
+    }
+  },
+  {
+    "id": "supp-042-manju-kitte",
+    "category": "食と生活",
+    "prompt": "江戸時代の大坂の名物評判記に載る「饅頭切手」は、現代のどんなものに相当する？",
+    "choices": [
+      "郵便切手",
+      "ポイントカード",
+      "商品券",
+      "レシピ本"
+    ],
+    "answer": 2,
+    "explanation": "「饅頭切手」は現代の「商品券」に相当するもので、贈答用として広く用いられました。1777年刊行の『富貴地座位』などに大坂の例が見えます。",
+    "hint": "贈答用として相手に渡し、お店で饅頭と引き換えるために使われました。",
+    "art": "teapot",
+    "reference": {
+      "title": "国立国会図書館「本の万華鏡 第25回 江戸のスイーツ 第2章」",
+      "url": "https://www.ndl.go.jp/kaleido/entry/25/2.html"
+    }
+  },
+  {
+    "id": "supp-043-el-caracol",
+    "category": "歴史",
+    "prompt": "メキシコのチチェン・イッツァに残る円形の天文観測施設は何と呼ばれる？",
+    "choices": [
+      "エル・カラコル",
+      "エル・カスティージョ",
+      "太陽のピラミッド",
+      "戦士の神殿"
+    ],
+    "answer": 0,
+    "explanation": "チチェン・イッツァの円形の天文観測施設は「エル・カラコル」と呼ばれます。ユカタン半島に残るマヤ・トルテカ文化の代表的な遺構の一つです。",
+    "hint": "内部のらせん階段の姿から、スペイン語で「カタツムリ（巻き貝）」を意味する名がついています。",
+    "art": "scroll",
+    "reference": {
+      "title": "ユネスコ世界遺産センター「古代都市チチェン・イッツァ」",
+      "url": "https://whc.unesco.org/en/list/483/"
+    }
+  },
+  {
+    "id": "supp-044-petra-nabataeans",
+    "category": "歴史",
+    "prompt": "紅海と死海の間に位置する隊商都市ペトラを築いた人々は？",
+    "choices": [
+      "フェニキア人",
+      "ナバテア人",
+      "ヒッタイト人",
+      "アッシリア人"
+    ],
+    "answer": 1,
+    "explanation": "隊商都市ペトラを築いたのは「ナバテア人」です。岩を彫って造った建物と、地上に建てた建物が共存する独特の景観を残しています。",
+    "hint": "紀元前からアラビア半島北西部で香料交易を握り、王国を築いた民族です。",
+    "art": "scroll",
+    "reference": {
+      "title": "ユネスコ世界遺産センター「ペトラ」",
+      "url": "https://whc.unesco.org/en/list/326/"
+    }
+  },
+  {
+    "id": "supp-045-bayon-temple",
+    "category": "歴史",
+    "prompt": "カンボジアのアンコール・トムで、多数の彫刻で知られる寺院は？",
+    "choices": [
+      "バイヨン寺院",
+      "タ・プローム寺院",
+      "バンテアイ・スレイ寺院",
+      "プレア・ヴィヘア寺院"
+    ],
+    "answer": 0,
+    "explanation": "アンコール・トムで多数の彫刻で知られる中心寺院は「バイヨン寺院」です。アンコール・ワットとともにアンコール遺跡群に含まれています。",
+    "hint": "アンコール・トムの中心部に立ち、四面仏の穏やかな微笑みで知られます。",
+    "art": "scroll",
+    "reference": {
+      "title": "ユネスコ世界遺産センター「アンコール」",
+      "url": "https://whc.unesco.org/en/list/668/"
+    }
+  },
+  {
+    "id": "supp-046-borobudur-stupas",
+    "category": "歴史",
+    "prompt": "インドネシアのボロブドゥール寺院で、円形壇を囲む透かし彫りの小仏塔は何基？",
+    "choices": [
+      "36基",
+      "72基",
+      "54基",
+      "108基"
+    ],
+    "answer": 1,
+    "explanation": "ボロブドゥール寺院の円形壇を囲む透かし彫りの小仏塔は「72基」です。それぞれの小仏塔の中には仏像が納められています。",
+    "hint": "上から16基・24基・32基と3段の円形壇に並び、合計すると36の2倍になります。",
+    "art": "scroll",
+    "reference": {
+      "title": "ユネスコ世界遺産センター「ボロブドゥール寺院遺跡群」",
+      "url": "https://whc.unesco.org/en/list/592/"
+    }
+  },
+  {
+    "id": "supp-047-mont-saint-michel",
+    "category": "歴史",
+    "prompt": "フランスのモン・サン・ミシェルの修道院が捧げられた大天使は？",
+    "choices": [
+      "聖ガブリエル",
+      "聖ラファエル",
+      "聖ウリエル",
+      "聖ミカエル"
+    ],
+    "answer": 3,
+    "explanation": "モン・サン・ミシェルの修道院は「聖ミカエル」に捧げられました。潮の干満が大きい湾に立つベネディクト会の修道院として知られます。",
+    "hint": "修道院の名前「サン・ミシェル」は、この大天使のフランス語名に由来します。",
+    "art": "scroll",
+    "reference": {
+      "title": "ユネスコ世界遺産センター「モン・サン・ミシェルとその湾」",
+      "url": "https://whc.unesco.org/en/list/80/"
+    }
+  },
+  {
+    "id": "supp-048-generalife-garden",
+    "category": "歴史",
+    "prompt": "スペインのアルハンブラ宮殿の東にあり、歴代の支配者の離宮だった庭園は？",
+    "choices": [
+      "アルカサル",
+      "メスキータ",
+      "ヘネラリフェ",
+      "ブエン・レティーロ"
+    ],
+    "answer": 2,
+    "explanation": "アルハンブラ宮殿の東に位置する離宮の庭園は「ヘネラリフェ」です。アルバイシン地区とともにグラナダの世界遺産を構成しています。",
+    "hint": "水路や噴水が美しい離宮で、アルバイシン地区とともにグラナダの世界遺産を構成しています。",
+    "art": "scroll",
+    "reference": {
+      "title": "ユネスコ世界遺産センター「グラナダのアルハンブラ、ヘネラリフェ、アルバイシン」",
+      "url": "https://whc.unesco.org/en/list/314/"
+    }
+  },
+  {
+    "id": "supp-049-el-escorial-philip2",
+    "category": "歴史",
+    "prompt": "スペインのエル・エスコリアル修道院を晩年の政治の拠点とした国王は？",
+    "choices": [
+      "フェリペ2世",
+      "カルロス1世",
+      "フェルナンド2世",
+      "アルフォンソ10世"
+    ],
+    "answer": 0,
+    "explanation": "エル・エスコリアル修道院を晩年の政治の拠点としたのは「フェリペ2世」です。16世紀末に築かれた修道院で、国王の隠棲先でもありました。",
+    "hint": "16世紀後半に「太陽の沈まぬ帝国」を統治したハプスブルク家の国王です。",
+    "art": "scroll",
+    "reference": {
+      "title": "ユネスコ世界遺産センター「マドリードのエル・エスコリアル修道院と王室用地」",
+      "url": "https://whc.unesco.org/en/list/318/"
+    }
+  },
+  {
+    "id": "supp-050-nan-madol-pohnpei",
+    "category": "地理",
+    "prompt": "ミクロネシアのナン・マトール遺跡は、どの島の沖にある？",
+    "choices": [
+      "チューク諸島",
+      "ヤップ島",
+      "ポンペイ島",
+      "コスラエ島"
+    ],
+    "answer": 2,
+    "explanation": "ナン・マトール遺跡はミクロネシアの「ポンペイ島」の沖にあります。島の南東沖に人工の小島が100以上築かれた海上遺跡です。",
+    "hint": "ミクロネシア連邦の首都パリキールが置かれている島と同じ名前です。",
+    "art": "compass",
+    "reference": {
+      "title": "ユネスコ世界遺産センター「ナン・マトール：東ミクロネシアの祭祀センター」",
+      "url": "https://whc.unesco.org/en/list/1503/"
+    }
+  },
+  {
+    "id": "supp-051-rapa-nui-easter-island",
+    "category": "地理",
+    "prompt": "モアイ像で知られるイースター島の現地名は？",
+    "choices": [
+      "タヒチ・ヌイ",
+      "マルキーズ",
+      "アオテアロア",
+      "ラパ・ヌイ"
+    ],
+    "answer": 3,
+    "explanation": "イースター島の現地名は「ラパ・ヌイ」です。象徴的なモアイは、島のポリネシア系社会が残した記念像として知られています。",
+    "hint": "ポリネシア語で「大きなラパ（広い大地）」を意味する名前で、国立公園の名にも使われています。",
+    "art": "compass",
+    "reference": {
+      "title": "ユネスコ世界遺産センター「ラパ・ヌイ国立公園」",
+      "url": "https://whc.unesco.org/en/list/715/"
+    }
+  },
+  {
+    "id": "supp-052-mesa-verde-pueblo",
+    "category": "歴史",
+    "prompt": "アメリカのメサ・ヴェルデに残る崖の住居を築いたのは、どの先住民の祖先？",
+    "choices": [
+      "イロコイの人々の祖先",
+      "チェロキーの人々の祖先",
+      "イヌイットの人々の祖先",
+      "プエブロの人々の祖先"
+    ],
+    "answer": 3,
+    "explanation": "メサ・ヴェルデの崖の住居を築いたのは「プエブロの人々の祖先」です。コロラド州南西部に、崖の住居と台地上の集落跡が残されています。",
+    "hint": "アメリカ南西部で日干しレンガや石造りの集合住居に暮らしてきた先住民グループです。",
+    "art": "scroll",
+    "reference": {
+      "title": "ユネスコ世界遺産センター「メサ・ヴェルデ国立公園」",
+      "url": "https://whc.unesco.org/en/list/27/"
+    }
+  },
+  {
+    "id": "supp-053-lanse-aux-meadows",
+    "category": "地理",
+    "prompt": "11世紀のヴァイキング集落跡ランス・オ・メドーは、カナダのどの島にある？",
+    "choices": [
+      "ニューファンドランド島",
+      "バンクーバー島",
+      "バフィン島",
+      "プリンスエドワード島"
+    ],
+    "answer": 0,
+    "explanation": "ランス・オ・メドーはカナダ東部の「ニューファンドランド島」にあります。11世紀のヴァイキングによる木枠と泥炭を使った建物の跡が発掘されました。",
+    "hint": "カナダ東部の大西洋岸に位置し、大型犬の品種名としても知られる島です。",
+    "art": "compass",
+    "reference": {
+      "title": "ユネスコ世界遺産センター「ランス・オ・メドー国定史跡」",
+      "url": "https://whc.unesco.org/en/list/4/"
+    }
+  },
+  {
+    "id": "supp-054-timbuktu-mali",
+    "category": "地理",
+    "prompt": "サンコーレなど三つの大きなモスクがあり、15〜16世紀に学問の中心として栄えたマリの都市は？",
+    "choices": [
+      "ジェンネ",
+      "バマコ",
+      "トンブクトゥ",
+      "ガオ"
+    ],
+    "answer": 2,
+    "explanation": "15〜16世紀に学問の中心として栄えたマリの都市は「トンブクトゥ」です。三大モスクの一つであるサンコーレは、コーランを学ぶ教育の拠点でもありました。",
+    "hint": "サハラ砂漠の南縁に位置し、かつて「黄金の都」とも呼ばれた交易都市です。",
+    "art": "compass",
+    "reference": {
+      "title": "ユネスコ世界遺産センター「トンブクトゥ」",
+      "url": "https://whc.unesco.org/en/list/119/"
+    }
+  },
+  {
+    "id": "supp-055-lalibela-churches",
+    "category": "歴史",
+    "prompt": "エチオピアのラリベラで世界遺産を構成する中世の岩窟教会は何堂？",
+    "choices": [
+      "5堂",
+      "11堂",
+      "7堂",
+      "9堂"
+    ],
+    "answer": 1,
+    "explanation": "エチオピアのラリベラで世界遺産を構成する中世の岩窟教会は「11堂」です。岩を掘り下げて造られており、今も巡礼の地となっています。",
+    "hint": "10堂より1つ多く、十字架の形をした聖ギオルギス教会などが含まれます。",
+    "art": "scroll",
+    "reference": {
+      "title": "ユネスコ世界遺産センター「ラリベラの岩窟教会群」",
+      "url": "https://whc.unesco.org/en/list/18/"
+    }
+  },
+  {
+    "id": "supp-056-tokaj-wine-cellars",
+    "category": "食と生活",
+    "prompt": "ハンガリーのトカイ地方の世界遺産で、ブドウ畑とともに長年のワインづくりを伝える地下施設は？",
+    "choices": [
+      "地下水道",
+      "ワイン貯蔵庫",
+      "地下礼拝堂",
+      "岩塩坑"
+    ],
+    "answer": 1,
+    "explanation": "トカイ地方の世界遺産でワインづくりを伝える地下施設は「ワイン貯蔵庫」です。深い貯蔵庫が町や村の下に広がっています。",
+    "hint": "貴腐ワインを熟成させるため、町や村の下に深く張り巡らされた空間です。",
+    "art": "teapot",
+    "reference": {
+      "title": "ユネスコ世界遺産センター「トカイのワイン産地の歴史的・文化的景観」",
+      "url": "https://whc.unesco.org/en/list/1063/"
+    }
+  },
+  {
+    "id": "supp-057-lima-city-of-kings",
+    "category": "地理",
+    "prompt": "「王たちの都」と呼ばれた、現在のペルーの首都は？",
+    "choices": [
+      "リマ",
+      "クスコ",
+      "アレキパ",
+      "トルヒーリョ"
+    ],
+    "answer": 0,
+    "explanation": "「王たちの都」と呼ばれた現在のペルーの首都は「リマ」です。スペイン統治時代に南米の主要都市として栄えました。",
+    "hint": "太平洋岸に位置し、1535年にスペインの征服者ピサロによって建設されました。",
+    "art": "compass",
+    "reference": {
+      "title": "ユネスコ世界遺産センター「リマ歴史地区」",
+      "url": "https://whc.unesco.org/en/list/500/"
+    }
+  },
+  {
+    "id": "supp-058-machu-picchu-elevation",
+    "category": "地理",
+    "prompt": "アンデス山脈の東斜面にあるマチュ・ピチュは、ユネスコの紹介では標高何メートル？",
+    "choices": [
+      "2,430 m",
+      "1,430 m",
+      "1,930 m",
+      "3,430 m"
+    ],
+    "answer": 0,
+    "explanation": "マチュ・ピチュはユネスコの紹介では標高「2,430 m」とされています。段状の造成地や石壁が、山の急峻な地形に沿って巧みに築かれました。",
+    "hint": "標高約3,400 mのクスコより1,000 mほど低く、2,400 mを少し超える高さです。",
+    "art": "compass",
+    "reference": {
+      "title": "ユネスコ世界遺産センター「マチュ・ピチュの歴史保護区」",
+      "url": "https://whc.unesco.org/en/list/274/"
+    }
+  },
+  {
+    "id": "supp-059-silbo-gomero",
+    "category": "言葉と文化",
+    "prompt": "ゴメラ島の口笛言語「シルボ・ゴメロ」は、島民の何語を口笛で表す？",
+    "choices": [
+      "ポルトガル語",
+      "バスク語",
+      "ベルベル語",
+      "カスティーリャ・スペイン語"
+    ],
+    "answer": 3,
+    "explanation": "「シルボ・ゴメロ」はカナリア諸島のゴメラ島に伝わる口笛言語で、島民の「カスティーリャ・スペイン語」を口笛で表します。",
+    "hint": "カナリア諸島を領有する国の公用語を、口笛の音の高さや長さで再現します。",
+    "art": "book",
+    "reference": {
+      "title": "ユネスコ無形文化遺産「ゴメラ島の口笛言語シルボ・ゴメロ」",
+      "url": "https://ich.unesco.org/en/RL/silbo-gomero-whistled-language-of-the-island-of-la-gomera-canary-islands-00172"
+    }
+  },
+  {
+    "id": "supp-060-georgian-qvevri",
+    "category": "食と生活",
+    "prompt": "ジョージアの伝統的なワイン醸造で使う卵形の素焼きの容器は？",
+    "choices": [
+      "アンフォラ",
+      "クヴェヴリ",
+      "タジン",
+      "ピトス"
+    ],
+    "answer": 1,
+    "explanation": "ジョージアの伝統的なワイン醸造に使う卵形の素焼き容器は「クヴェヴリ」です。密封して地中に埋め、発酵させる古来の製法が受け継がれています。",
+    "hint": "「ク」から始まるジョージア語の名前で、地中に埋めて温度を一定に保ちます。",
+    "art": "teapot",
+    "reference": {
+      "title": "ユネスコ無形文化遺産「クヴェヴリを用いたジョージアの伝統的ワイン醸造法」",
+      "url": "https://ich.unesco.org/en/RL/ancient-traditional-georgian-qvevri-wine-making-method-00870"
+    }
+  },
+  {
+    "id": "supp-061-korean-kimjang",
+    "category": "食と生活",
+    "prompt": "韓国で、冬に備えてキムチをまとめて作り分け合う風習は？",
+    "choices": [
+      "チュソク",
+      "ソルラル",
+      "キムジャン",
+      "チャレ"
+    ],
+    "answer": 2,
+    "explanation": "冬に備えてキムチをまとめて作り分け合う韓国の風習は「キムジャン」です。伝統的には晩秋に行われ、家族や地域で協力して仕込みます。",
+    "hint": "キムチの「キム」に「漬ける・仕込む」という意味の言葉が続きます。",
+    "art": "teapot",
+    "reference": {
+      "title": "ユネスコ無形文化遺産「キムジャン：キムチを作り分け合う文化」",
+      "url": "https://ich.unesco.org/en/RL/kimjang-00881"
+    }
+  },
+  {
+    "id": "supp-062-french-baguette",
+    "category": "食と生活",
+    "prompt": "2022年にフランスの職人技と食文化としてユネスコ無形文化遺産の代表一覧表に記載されたパンは？",
+    "choices": [
+      "クロワッサン",
+      "ブリオッシュ",
+      "バゲット",
+      "カンパーニュ"
+    ],
+    "answer": 2,
+    "explanation": "2022年にユネスコ無形文化遺産の代表一覧表に記載されたのは「バゲット」です。職人は日々の温度や湿度に応じて仕込みを細かく調整しています。",
+    "hint": "小麦粉・水・塩・酵母の4材料だけで作られる、細長い形の定番フランスパンです。",
+    "art": "teapot",
+    "reference": {
+      "title": "ユネスコ無形文化遺産「バゲットの職人技と文化」",
+      "url": "https://ich.unesco.org/en/RL/baguette-bread-craft-knowledge-and-culture-01883"
+    }
+  },
+  {
+    "id": "supp-063-georgian-alphabets",
+    "category": "言葉と文化",
+    "prompt": "2016年に無形文化遺産の代表一覧表に記載されたジョージア文字の伝統では、何種類の書記体系が共存する？",
+    "choices": [
+      "2種類",
+      "4種類",
+      "5種類",
+      "3種類"
+    ],
+    "answer": 3,
+    "explanation": "ジョージア文字の伝統では「3種類」の書記体系が共存しており、2016年の無形文化遺産登録名にも三つの書記体系が明記されています。",
+    "hint": "アソムタヴルリ、ヌスフリ、ムヘドルリという歴史の異なる字体が並び立ちます。",
+    "art": "book",
+    "reference": {
+      "title": "ユネスコ無形文化遺産「ジョージアの無形文化遺産一覧」",
+      "url": "https://ich.unesco.org/en/state/georgia-GE?info=elements-on-the-lists"
+    }
+  },
+  {
+    "id": "supp-064-rosetta-stone-scripts",
+    "category": "言葉と文化",
+    "prompt": "ロゼッタ・ストーンに刻まれた三つの文字体系は？",
+    "choices": [
+      "ヒエログリフ、楔形文字、ギリシャ文字",
+      "ヒエログリフ、デモティック、ギリシャ文字",
+      "ヒエログリフ、ラテン文字、フェニキア文字",
+      "デモティック、コプト文字、ラテン文字"
+    ],
+    "answer": 1,
+    "explanation": "ロゼッタ・ストーンに刻まれた三つの文字体系は「ヒエログリフ、デモティック、ギリシャ文字」です。紀元前196年の勅令が、エジプト語とギリシャ語の2言語・3種類の文字体系で刻まれています。",
+    "hint": "古代エジプトの2種類の文字と、地中海世界で広く使われたもう1つの文字が刻まれています。",
+    "art": "book",
+    "reference": {
+      "title": "大英博物館「ヒエログリフ：古代エジプトの解読 ガイド」",
+      "url": "https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf"
+    }
+  },
+  {
+    "id": "supp-065-gutenberg-bible-lines",
+    "category": "歴史",
+    "prompt": "米国議会図書館所蔵のグーテンベルク聖書で、標準的なページの各段は何行？",
+    "choices": [
+      "36行",
+      "42行",
+      "48行",
+      "52行"
+    ],
+    "answer": 1,
+    "explanation": "グーテンベルク聖書の標準的なページの各段は「42行」です。1ページを二段に組んで印刷されており、「42行聖書」とも呼ばれています。",
+    "hint": "この行数にちなんだ別名で呼ばれることでも有名な、西洋初の活版印刷本です。",
+    "art": "scroll",
+    "reference": {
+      "title": "米国議会図書館「グーテンベルク聖書 展示ガイド」",
+      "url": "https://www.loc.gov/exhibits/bibles/interactives/gutenberg/page.html"
+    }
+  },
+  {
+    "id": "supp-066-dunlap-broadside",
+    "category": "歴史",
+    "prompt": "1776年にアメリカ独立宣言の初版を印刷したフィラデルフィアの印刷業者は？",
+    "choices": [
+      "ベンジャミン・フランクリン",
+      "トマス・ペイン",
+      "ジョン・ダンラップ",
+      "ウィリアム・ブラッドフォード"
+    ],
+    "answer": 2,
+    "explanation": "1776年にアメリカ独立宣言の初版を印刷したのは「ジョン・ダンラップ」です。初版の一枚刷りは彼の名にちなみ「ダンラップ・ブロードサイド」と呼ばれています。",
+    "hint": "初版の一枚刷りは、この印刷業者の姓を冠して「○○・ブロードサイド」と呼ばれます。",
+    "art": "scroll",
+    "reference": {
+      "title": "アメリカ国立公文書記録管理局「ダンラップ・ブロードサイド」",
+      "url": "https://www.archives.gov/dc/highlights/dunlap-broadside"
+    }
+  },
+  {
+    "id": "supp-067-penny-black-queen",
+    "category": "歴史",
+    "prompt": "1840年にイギリスで郵便に使われ始めた切手「ペニー・ブラック」の肖像は誰？",
+    "choices": [
+      "ジョージ3世",
+      "エリザベス1世",
+      "ウィリアム4世",
+      "ヴィクトリア女王"
+    ],
+    "answer": 3,
+    "explanation": "世界初の郵便切手「ペニー・ブラック」に描かれた肖像は「ヴィクトリア女王」です。当時は一枚のシートに240枚が印刷され、手で切り離して使っていました。",
+    "hint": "1837年に18歳で即位し、19世紀のイギリスを象徴した君主です。",
+    "art": "scroll",
+    "reference": {
+      "title": "イギリス郵便博物館「ペニー・ブラック切手 資料」",
+      "url": "https://www.postalmuseum.org/wp-content/uploads/2017/02/2-The-Penny-Black-Stamp.pdf"
+    }
+  },
+  {
+    "id": "supp-068-braille-six-dots",
+    "category": "言葉と文化",
+    "prompt": "ルイ・ブライユが考案した読書用点字で、一つのマスに設ける点の位置は最大何か所？",
+    "choices": [
+      "6か所",
+      "4か所",
+      "8か所",
+      "12か所"
+    ],
+    "answer": 0,
+    "explanation": "ルイ・ブライユが考案した読書用点字では、一つのマスに設ける点の位置は最大「6か所」です。縦3つ、横2列の配置を指先で触れて読み取ります。",
+    "hint": "縦3つ、横2列の配置で、指先ひとつで一気になぞって読み取れる数です。",
+    "art": "book",
+    "reference": {
+      "title": "米国議会図書館 NLS「点字について」",
+      "url": "https://www.loc.gov/nls/services-and-resources/informational-publications/about-braille/"
+    }
+  },
+  {
+    "id": "supp-069-first-website-hostname",
+    "category": "科学",
+    "prompt": "世界最初のウェブサイトのホスト名は？",
+    "choices": [
+      "info.cern.ch",
+      "www.w3c.org",
+      "web.mit.edu",
+      "home.cern.net"
+    ],
+    "answer": 0,
+    "explanation": "世界最初のウェブサイトのホスト名は「info.cern.ch」です。最初のサイトでは、World Wide Web自体の仕組みや使い方が説明されていました。",
+    "hint": "ウェブが誕生した欧州原子核研究機構の略称と、スイスの国別コードが含まれます。",
+    "art": "flask",
+    "reference": {
+      "title": "CERN「ウェブの簡潔な歴史」",
+      "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
+    }
+  },
+  {
+    "id": "supp-070-first-web-server-next",
+    "category": "科学",
+    "prompt": "世界最初のウェブサーバーが動いたコンピューターは、どのメーカーの製品だった？",
+    "choices": [
+      "IBM",
+      "Sun Microsystems",
+      "DEC",
+      "NeXT"
+    ],
+    "answer": 3,
+    "explanation": "世界最初のウェブサーバーが動いたのは「NeXT」社のコンピューターでした。ティム・バーナーズ＝リーがCERNの執務室で開発に使った一台です。",
+    "hint": "スティーブ・ジョブズがAppleを離れた後に設立した会社です。",
+    "art": "flask",
+    "reference": {
+      "title": "CERN「ウェブの簡潔な歴史」",
+      "url": "https://home.cern/science/computing/the-birth-of-the-web/short-history-web/"
+    }
+  },
+  {
+    "id": "supp-071-web-public-domain-1993",
+    "category": "科学",
+    "prompt": "CERNがウェブのソフトウェアをパブリックドメインに置いたのは何年？",
+    "choices": [
+      "1989年",
+      "1991年",
+      "1995年",
+      "1993年"
+    ],
+    "answer": 3,
+    "explanation": "CERNがウェブのソフトウェアをパブリックドメインに置いたのは「1993年」です。同年4月30日のこの決定が、世界中でウェブが自由に普及する大きな後押しとなりました。",
+    "hint": "1990年代前半、Windows 95が発売される2年前の出来事です。",
+    "art": "flask",
+    "reference": {
+      "title": "CERN「ウェブのライセンス公開」",
+      "url": "https://home.cern/science/computing/the-birth-of-the-web/licensing-web/"
+    }
+  },
+  {
+    "id": "supp-072-qr-code-finder-ratio",
+    "category": "科学",
+    "prompt": "QRコードの位置検出マークの中心を水平または垂直に横切るとき、黒・白・黒・白・黒の幅の比は？",
+    "choices": [
+      "1：1：2：1：1",
+      "1：1：3：1：1",
+      "1：2：3：2：1",
+      "2：1：3：1：2"
+    ],
+    "answer": 1,
+    "explanation": "QRコードの位置検出マーク（切り出しシンボル）を横切る黒・白・黒・白・黒の幅の比は「1：1：3：1：1」です。一般的な印刷物の中にめったに現れない比率を開発チームが選びました。",
+    "hint": "中央の黒い正方形だけ幅が3で、その周囲の白と黒はすべて同じ幅です。",
+    "art": "flask",
+    "reference": {
+      "title": "デンソーウェーブ「QRコードの歴史」",
+      "url": "https://www.qrcode.com/en/history/"
+    }
+  },
+  {
+    "id": "supp-073-qr-code-1994",
+    "category": "科学",
+    "prompt": "デンソーウェーブの前身の部門がQRコードを発表したのは何年？",
+    "choices": [
+      "1994年",
+      "1988年",
+      "1999年",
+      "2002年"
+    ],
+    "answer": 0,
+    "explanation": "デンソーウェーブの前身の部門がQRコードを発表したのは「1994年」です。普及の初期には、自動車業界の電子かんばんシステムに採用されました。",
+    "hint": "CERNがウェブをパブリックドメイン化した翌年に発表されました。",
+    "art": "flask",
+    "reference": {
+      "title": "デンソーウェーブ「QRコードの歴史」",
+      "url": "https://www.qrcode.com/en/history/"
+    }
+  },
+  {
+    "id": "supp-074-rfc2606-example-domains",
+    "category": "科学",
+    "prompt": "資料の例示用としてRFC 2606で予約された、exampleで始まる三つのドメイン名は？",
+    "choices": [
+      "example.com、example.jp、example.org",
+      "example.com、example.edu、example.gov",
+      "example.com、example.net、example.org",
+      "example.net、example.org、example.info"
+    ],
+    "answer": 2,
+    "explanation": "RFC 2606で資料の例示用に予約されているのは「example.com、example.net、example.org」の三つです。これにより、説明書やサンプルに実在する第三者のドメイン名を書き込まずに済みます。",
+    "hint": "インターネット初期から使われてきた代表的な3つの汎用トップレベルドメインの組み合わせです。",
+    "art": "flask",
+    "reference": {
+      "title": "IETF「RFC 2606 予約済みトップレベルDNS名」",
+      "url": "https://datatracker.ietf.org/doc/rfc2606/"
+    }
+  },
+  {
+    "id": "supp-075-rfc2606-invalid-tld",
+    "category": "科学",
+    "prompt": "RFC 2606で、無効であることがひと目で分かる例に使うため予約された最上位ドメインは？",
+    "choices": [
+      ".test",
+      ".example",
+      ".invalid",
+      ".localhost"
+    ],
+    "answer": 2,
+    "explanation": "RFC 2606で無効な例を示すために予約された最上位ドメインは「.invalid」です。これは用途別に予約された四つの最上位ドメイン（.test、.example、.invalid、.localhost）の一つです。",
+    "hint": "英語で「無効な」を意味する単語そのものが使われています。",
+    "art": "flask",
+    "reference": {
+      "title": "IETF「RFC 2606 予約済みトップレベルDNS名」",
+      "url": "https://datatracker.ietf.org/doc/rfc2606/"
+    }
+  },
+  {
+    "id": "supp-076-http-206-partial-content",
+    "category": "科学",
+    "prompt": "HTTPで、Range を指定した GET に対して、要求された範囲のデータを返したときのステータスコードは？",
+    "choices": [
+      "200",
+      "206",
+      "204",
+      "202"
+    ],
+    "answer": 1,
+    "explanation": "Rangeを指定したGETに対して要求範囲のデータを返すときのHTTPステータスコードは「206」です。動画や大きなファイルの一部だけを取得する場面などで使われます。",
+    "hint": "成功を表す200番台のコードで、「Partial Content（部分的な内容）」を意味します。",
+    "art": "flask",
+    "reference": {
+      "title": "IETF「RFC 9110 HTTP Semantics セクション15.3.7」",
+      "url": "https://datatracker.ietf.org/doc/html/rfc9110#section-15.3.7"
+    }
+  },
+  {
+    "id": "supp-077-http-304-not-modified",
+    "category": "科学",
+    "prompt": "HTTPの条件付きGETなどで、保存済みのデータを引き続き使えることを示すステータスコードは？",
+    "choices": [
+      "304",
+      "301",
+      "302",
+      "307"
+    ],
+    "answer": 0,
+    "explanation": "条件付きGETなどで保存済みデータを引き続き使えることを示すコードは「304」です。応答本体を再送せずに済むため、利用者側は手元のキャッシュデータを再利用できます。",
+    "hint": "300番台のコードで、「Not Modified（未更新）」を意味します。",
+    "art": "flask",
+    "reference": {
+      "title": "IETF「RFC 9110 HTTP Semantics セクション15.4.5」",
+      "url": "https://datatracker.ietf.org/doc/html/rfc9110#section-15.4.5"
+    }
+  },
+  {
+    "id": "supp-078-utf8-max-bytes",
+    "category": "科学",
+    "prompt": "UTF-8でUnicodeの一つのスカラー値を符号化すると、最大何バイト必要？",
+    "choices": [
+      "2バイト",
+      "3バイト",
+      "4バイト",
+      "6バイト"
+    ],
+    "answer": 2,
+    "explanation": "UTF-8でUnicodeの一つのスカラー値を符号化する場合、使用する長さは1〜4バイトで、最大「4バイト」が必要です。なお、画面上の一文字が複数のスカラー値で構成されることもあります。",
+    "hint": "ASCII文字は1バイト、ひらがなや多くの漢字は3バイトですが、絵文字などにはさらに1バイト多く使います。",
+    "art": "flask",
+    "reference": {
+      "title": "Unicode Consortium「UTF-8, UTF-16, UTF-32 & BOM FAQ」",
+      "url": "https://www.unicode.org/faq/utf_bom.html"
+    }
+  },
+  {
+    "id": "supp-079-utf8-bom",
+    "category": "科学",
+    "prompt": "UTF-8のファイル先頭にBOM（バイトオーダーマーク）を置く場合、その3バイトを16進数で表すとどれ？",
+    "choices": [
+      "FE FF 00",
+      "FF FE 00",
+      "EF BB BF",
+      "00 FE FF"
+    ],
+    "answer": 2,
+    "explanation": "UTF-8のBOMは16進数で「EF BB BF」の3バイトです。本来UTF-8にはバイト順の違いはありませんが、符号化方式を見分ける目印としてファイル先頭に付けられることがあります。",
+    "hint": "UTF-16の「FE FF」「FF FE」とは異なり、3バイトともEやBで始まる16進数です。",
+    "art": "flask",
+    "reference": {
+      "title": "Unicode Consortium「UTF-8, UTF-16, UTF-32 & BOM FAQ」",
+      "url": "https://www.unicode.org/faq/utf_bom.html"
+    }
+  },
+  {
+    "id": "supp-080-iec-mib",
+    "category": "科学",
+    "prompt": "IECの二進接頭語を使った「1 MiB（メビバイト）」は何バイト？",
+    "choices": [
+      "1,048,576バイト",
+      "1,000,000バイト",
+      "1,024,000バイト",
+      "2,097,152バイト"
+    ],
+    "answer": 0,
+    "explanation": "1 MiBは1,048,576バイトです。二進接頭語の「mebi（メビ）」は2の20乗（1,024 × 1,024）を表し、10進の100万を表すMB（メガバイト）と区別して使われます。",
+    "hint": "1,024を2回掛け合わせた2の20乗の数値になります。",
+    "art": "flask",
+    "reference": {
+      "title": "国際電気標準会議（IEC）「単位と記号のスタイルガイド」",
+      "url": "https://styleguide.iec.ch/?docs=iec%2Ftypographic%2Funits-and-symbols"
+    }
+  },
+  {
+    "id": "supp-081-si-prefix-quetta-quecto",
+    "category": "科学",
+    "prompt": "記号が同じ文字の大文字・小文字であるSI接頭語「Q」と「q」は、それぞれ何倍を表す？",
+    "choices": [
+      "Qは10の24乗倍、qは10のマイナス24乗倍",
+      "Qは10の27乗倍、qは10のマイナス27乗倍",
+      "Qは10の33乗倍、qは10のマイナス33乗倍",
+      "Qは10の30乗倍、qは10のマイナス30乗倍"
+    ],
+    "answer": 3,
+    "explanation": "Q（クエタ：quetta）は10の30乗倍、q（クエクト：quecto）は10のマイナス30乗倍を表します。10の27乗倍・マイナス27乗倍のR・rとともに、2022年の国際度量衡総会で新たに採択されました。",
+    "hint": "従来の最大だったヨタ（10の24乗）から2段階さらに進んだ倍率です。",
+    "art": "flask",
+    "reference": {
+      "title": "国際度量衡局（BIPM）「新しいSI接頭語の採択（2022年）」",
+      "url": "https://www.bipm.org/en/-/2022-12-19-si-prefixes"
+    }
+  },
+  {
+    "id": "supp-082-si-prefix-deca",
+    "category": "科学",
+    "prompt": "SI接頭語のうち、記号がアルファベット2文字の「da」が表す倍率は？",
+    "choices": [
+      "100倍",
+      "10倍",
+      "10分の1",
+      "100分の1"
+    ],
+    "answer": 1,
+    "explanation": "「da」はデカ（deca）の記号で、10倍を表します。同じ頭文字の「d」が10分の1を表すデシ（deci）に割り当てられているため、デカは2文字の「da」になっています。",
+    "hint": "1文字の「d（デシ）」が10分の1を表すため、その逆側の倍率に2文字が使われています。",
+    "art": "flask",
+    "reference": {
+      "title": "国際度量衡局（BIPM）「SI接頭語一覧」",
+      "url": "https://www.bipm.org/en/measurement-units/si-prefixes"
+    }
+  },
+  {
+    "id": "supp-083-si-unit-candela",
+    "category": "科学",
+    "prompt": "国際単位系（SI）で、光度の基本単位として使われる単位名と記号は？",
+    "choices": [
+      "ルーメン（lm）",
+      "ルクス（lx）",
+      "カンデラ（cd）",
+      "ワット（W）"
+    ],
+    "answer": 2,
+    "explanation": "光度のSI基本単位はカンデラ（cd）で、1954年に基本単位になりました。名称はラテン語でろうそくを意味する言葉に由来します。",
+    "hint": "ろうそく（キャンドル）を語源に持つ単位名です。",
+    "art": "flask",
+    "reference": {
+      "title": "国際度量衡局（BIPM）「カンデラの歴史」",
+      "url": "https://www.bipm.org/en/history-si/candela"
+    }
+  },
+  {
+    "id": "supp-084-kilogram-planck",
+    "category": "科学",
+    "prompt": "2019年に発効した国際単位系（SI）の定義で、キログラムの基準となる物理定数は？",
+    "choices": [
+      "プランク定数",
+      "ボルツマン定数",
+      "万有引力定数",
+      "電気素量"
+    ],
+    "answer": 0,
+    "explanation": "2019年の改定により、キログラムは国際キログラム原器ではなく、プランク定数hの値をジュール秒（J・s）で厳密に固定することで定義されるようになりました。",
+    "hint": "量子力学の基本定数で、記号は小文字の「h」で表されます。",
+    "art": "flask",
+    "reference": {
+      "title": "国際度量衡局（BIPM）「SI基本単位」",
+      "url": "https://www.bipm.org/en/measurement-units/si-base-units"
+    }
+  },
+  {
+    "id": "supp-085-metre-speed-of-light",
+    "category": "科学",
+    "prompt": "国際単位系（SI）で、1メートルは真空中の光が何秒で進む距離として定義されている？",
+    "choices": [
+      "300,000,000分の1秒",
+      "299,792,458分の1秒",
+      "299,792,000分の1秒",
+      "186,282分の1秒"
+    ],
+    "answer": 1,
+    "explanation": "1メートルは、真空中の光が299,792,458分の1秒の間に進む距離と定義されています。これは真空中の光速を299,792,458 m/sと厳密に定めているためです。",
+    "hint": "およそ秒速30万kmですが、厳密な数値は3億よりわずかに小さい9桁の整数です。",
+    "art": "flask",
+    "reference": {
+      "title": "国際度量衡局（BIPM）「SI基本単位：メートル」",
+      "url": "https://www.bipm.org/en/si-base-units/metre"
+    }
+  },
+  {
+    "id": "supp-086-litre-symbol",
+    "category": "科学",
+    "prompt": "リットルの単位記号として、1979年の国際度量衡総会が併用を認めた二つの表記は？",
+    "choices": [
+      "小文字のlと筆記体のℓ",
+      "大文字のLと筆記体のℓ",
+      "大文字のLと2文字のlt",
+      "大文字のLと小文字のl"
+    ],
+    "answer": 3,
+    "explanation": "1979年の第16回国際度量衡総会では、リットルの記号として大文字の「L」と小文字の「l」の併用が認められました。大文字のLは、小文字のlと数字の1を見分けやすくするための措置です。",
+    "hint": "筆記体ではなく、通常のアルファベットの大小2種類が正式に併用を認められています。",
+    "art": "flask",
+    "reference": {
+      "title": "国際度量衡局（BIPM）「第16回国際度量衡総会 決議6（リットルの記号）」",
+      "url": "https://www.bipm.org/en/committees/cg/cgpm/16-1979/resolution-6"
+    }
+  },
+  {
+    "id": "supp-087-second-cesium-133",
+    "category": "科学",
+    "prompt": "国際単位系（SI）で、時間の単位「秒」の定義に用いられる原子の同位体は？",
+    "choices": [
+      "セシウム133",
+      "ルビジウム87",
+      "ストロンチウム88",
+      "炭素12"
+    ],
+    "answer": 0,
+    "explanation": "1秒は、セシウム133原子の非摂動の基底状態における超微細遷移周波数を9,192,631,770 Hzと定めることで定義されています。",
+    "hint": "原子時計の代表格として広く知られるアルカリ金属元素の同位体です。",
+    "art": "flask",
+    "reference": {
+      "title": "国際度量衡局（BIPM）「国際単位系（SI）」",
+      "url": "https://www.bipm.org/en/measurement-units/"
+    }
+  },
+  {
+    "id": "supp-088-mole-avogadro",
+    "category": "科学",
+    "prompt": "国際単位系（SI）の物質量の単位「モル」を定義するために、数値を厳密に固定している定数は？",
+    "choices": [
+      "気体定数",
+      "ファラデー定数",
+      "アボガドロ定数",
+      "リュードベリ定数"
+    ],
+    "answer": 2,
+    "explanation": "モルは、アボガドロ定数を正確に6.022 140 76 × 10の23乗 mol⁻¹と固定することで定義されています。つまり1モルにはちょうどその個数の粒子が含まれます。",
+    "hint": "1モルあたりの粒子数「約6.02×10の23乗」で知られるイタリアの科学者の名を冠した定数です。",
+    "art": "flask",
+    "reference": {
+      "title": "国際度量衡局（BIPM）「SI基本単位」",
+      "url": "https://www.bipm.org/en/measurement-units/si-base-units"
+    }
+  },
+  {
+    "id": "supp-089-synodic-month",
+    "category": "天文",
+    "prompt": "月が恒星を基準に地球を1周する期間は約27.3日ですが、新月から次の新月までの期間はおよそ何日？",
+    "choices": [
+      "約24.5日",
+      "約29.5日",
+      "約27.3日（同じ）",
+      "約31.5日"
+    ],
+    "answer": 1,
+    "explanation": "新月から次の新月までの期間（朔望月）は約29.5日で、恒星を基準とした公転周期（約27.3日）より約2.2日長くなります。地球自身も太陽の周りを公転しているため、太陽に対する月の位置が元に戻るには余分な時間がかかるからです。",
+    "hint": "地球も太陽の周りを進んでいるため、27.3日よりおよそ2日ほど長くなります。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「月に関するよくある質問」",
+      "url": "https://science.nasa.gov/moon/top-moon-questions/"
+    }
+  },
+  {
+    "id": "supp-090-moon-tidal-locking",
+    "category": "天文",
+    "prompt": "地球から月のほぼ同じ面ばかりが見えるのは、月の公転周期と何が等しいから？",
+    "choices": [
+      "地球の自転周期",
+      "太陽の自転周期",
+      "月の満ち欠けの周期",
+      "月の自転周期"
+    ],
+    "answer": 3,
+    "explanation": "地球から月のほぼ同じ側しか見えないのは、月の公転周期と月の自転周期が一致しているためです。地球の周りを1周する間に月自身も自転軸の周りをちょうど1回転しています。",
+    "hint": "月は地球を1周するあいだに、自分自身もきっかり1回転しています。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「月に関するよくある質問」",
+      "url": "https://science.nasa.gov/moon/top-moon-questions/"
+    }
+  },
+  {
+    "id": "supp-091-new-moon-far-side",
+    "category": "天文",
+    "prompt": "新月のころ、地球から見えない「月の裏側」の大部分はどのような状態にある？",
+    "choices": [
+      "太陽光が当たる「昼」になっている",
+      "太陽光が当たらない「夜」になっている",
+      "地球の影に入って真っ暗になっている",
+      "月の満ち欠けに関係なく常に夜である"
+    ],
+    "answer": 0,
+    "explanation": "新月のころは月が地球と太陽の間にあるため、太陽光を受ける面の大部分が地球の反対側（月の裏側）に向きます。そのため月の裏側は「昼」になっています。",
+    "hint": "地球から見て月が暗いとき、太陽の光はその反対側の面に当たっています。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「月に関するよくある質問」",
+      "url": "https://science.nasa.gov/moon/top-moon-questions/"
+    }
+  },
+  {
+    "id": "supp-092-lunar-libration",
+    "category": "天文",
+    "prompt": "地球から見た月がわずかに首を振るように見え、普段見えない縁の部分まで少し見える現象を何という？",
+    "choices": [
+      "歳差（さいさ）",
+      "章動（しょうどう）",
+      "秤動（ひょうどう）",
+      "共鳴（きょうめい）"
+    ],
+    "answer": 2,
+    "explanation": "月がわずかに首を振るように見える現象は「秤動（ひょうどう）」と呼ばれます。月の楕円軌道や自転軸の傾きなどの影響により、月の縁の見える範囲が少しずつ変化します。",
+    "hint": "「はかり（天秤）」がゆらゆら揺れる様子になぞらえた漢字が使われます。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「月の満ち欠け」",
+      "url": "https://science.nasa.gov/moon/moon-phases/"
+    }
+  },
+  {
+    "id": "supp-093-earthshine",
+    "category": "天文",
+    "prompt": "細い三日月のとき、暗い側までうっすら見える「地球照」は、太陽光がどこで反射して月に届くため？",
+    "choices": [
+      "金星",
+      "地球",
+      "太陽のコロナ",
+      "小惑星帯の塵"
+    ],
+    "answer": 1,
+    "explanation": "地球照は、太陽の光が地球の大気や海・雲などで反射し、月の夜側を弱く照らすことで起こります。月から見れば「満地球」が月面を照らしている状態です。",
+    "hint": "現象の名前そのものに、光を反射している天体が含まれています。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「月の満ち欠け」",
+      "url": "https://science.nasa.gov/moon/moon-phases/"
+    }
+  },
+  {
+    "id": "supp-094-venus-rotation-vs-orbit",
+    "category": "天文",
+    "prompt": "金星が恒星を基準に1回自転する時間と、太陽の周りを1周公転する時間を比べると、どちらが長い？",
+    "choices": [
+      "自転1回の方が長い",
+      "公転1周の方が長い",
+      "自転1回と公転1周はほぼ同じ",
+      "太陽との距離によって毎年逆転する"
+    ],
+    "answer": 0,
+    "explanation": "金星の恒星を基準とした自転周期は約243地球日、公転周期は約225地球日であり、1回の自転の方が1周の公転よりも長いという珍しい特徴を持っています。",
+    "hint": "金星はとてもゆっくり自転しており、太陽の周りを1周する間に1回転しきれません。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「金星の基礎データ」",
+      "url": "https://science.nasa.gov/venus/venus-facts/"
+    }
+  },
+  {
+    "id": "supp-095-venus-sunrise-direction",
+    "category": "天文",
+    "prompt": "もし金星の地表から太陽を見られたとしたら、太陽はどの方角から昇る？",
+    "choices": [
+      "東",
+      "北",
+      "南",
+      "西"
+    ],
+    "answer": 3,
+    "explanation": "金星の地表では太陽は西から昇って東に沈みます。金星の自転の向きが地球などの多くの惑星とは逆（逆行自転）だからです。",
+    "hint": "金星の自転の向きは地球とは反対です。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「金星の基礎データ」",
+      "url": "https://science.nasa.gov/venus/venus-facts/"
+    }
+  },
+  {
+    "id": "supp-096-venus-morning-evening",
+    "category": "天文",
+    "prompt": "地球から見た金星が真夜中には見えず、明け方や夕方に見えやすいのはなぜ？",
+    "choices": [
+      "地球より太陽から遠い軌道を回っているから",
+      "自転の向きが地球と逆だから",
+      "地球より太陽に近い軌道を回っているから",
+      "厚い雲が真夜中だけ光を遮るから"
+    ],
+    "answer": 2,
+    "explanation": "金星は地球より太陽に近い内側（内惑星）の軌道を回っているため、地球から見た空では太陽から大きく離れることがありません。そのため明け方や夕方の空に見えやすくなります。",
+    "hint": "地球から見て常に太陽の近くの方向に見える軌道の位置関係を考えてみましょう。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「金星の基礎データ」",
+      "url": "https://science.nasa.gov/venus/venus-facts/"
+    }
+  },
+  {
+    "id": "supp-097-ceres-asteroid-belt",
+    "category": "天文",
+    "prompt": "火星と木星の間に広がる小惑星帯（メインベルト）で最大の天体は？",
+    "choices": [
+      "ベスタ",
+      "セレス",
+      "パラス",
+      "エリス"
+    ],
+    "answer": 1,
+    "explanation": "小惑星帯で最大の天体はセレスです。1801年に小惑星帯で最初に発見され、現在は準惑星に分類されています。",
+    "hint": "小惑星帯の中で唯一「準惑星」に分類されている天体です。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「準惑星セレスの基礎データ」",
+      "url": "https://science.nasa.gov/dwarf-planets/ceres/facts/"
+    }
+  },
+  {
+    "id": "supp-098-dawn-ceres",
+    "category": "天文",
+    "prompt": "2015年に準惑星セレスに到達し、探査機として初めて準惑星を訪れたNASAの探査機は？",
+    "choices": [
+      "ニュー・ホライズンズ",
+      "ジュノー",
+      "カッシーニ",
+      "ドーン"
+    ],
+    "answer": 3,
+    "explanation": "2015年3月にセレスへ到達したのはNASAの探査機「ドーン（Dawn）」です。これによりセレスは、探査機が訪れた最初の準惑星となりました。",
+    "hint": "英語で「夜明け」を意味する名前を持つ探査機で、その前に小惑星ベスタも探査しました。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「準惑星セレスの基礎データ」",
+      "url": "https://science.nasa.gov/dwarf-planets/ceres/facts/"
+    }
+  },
+  {
+    "id": "supp-099-neptune-prediction",
+    "category": "天文",
+    "prompt": "天王星の軌道のずれを手がかりに、数学的な計算によって存在と位置が予測された惑星は？",
+    "choices": [
+      "海王星",
+      "土星",
+      "木星",
+      "水星"
+    ],
+    "answer": 0,
+    "explanation": "天王星の軌道のずれから計算で予測されたのは海王星です。フランスの天文学者ルヴェリエの予測を受け、ドイツのガレが1846年に観測して発見しました。",
+    "hint": "天王星のすぐ外側を公転している、太陽系で最も外側の惑星です。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「海王星の基礎データ」",
+      "url": "https://science.nasa.gov/neptune/neptune-facts/"
+    }
+  },
+  {
+    "id": "supp-100-neptune-pluto-resonance",
+    "category": "天文",
+    "prompt": "海王星が太陽の周りを3周する間に、準惑星の冥王星はおよそ何周する？",
+    "choices": [
+      "およそ1周",
+      "およそ1.5周",
+      "およそ2周",
+      "およそ4周"
+    ],
+    "answer": 2,
+    "explanation": "海王星が3周する間に冥王星はおよそ2周します。両者は「3対2の軌道共鳴」という安定した関係にあり、軌道が交差して見えても衝突しない仕組みになっています。",
+    "hint": "冥王星は海王星より外側にあり公転が遅いため、3周より少ない整数比になります。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「海王星の基礎データ」",
+      "url": "https://science.nasa.gov/neptune/neptune-facts/"
+    }
+  },
+  {
+    "id": "supp-101-voyager2-neptune",
+    "category": "天文",
+    "prompt": "1989年に海王星に接近し、当時の巨大な嵐「大暗斑」を撮影した探査機は？",
+    "choices": [
+      "ボイジャー1号",
+      "ボイジャー2号",
+      "パイオニア10号",
+      "ガリレオ"
+    ],
+    "answer": 1,
+    "explanation": "1989年に海王星へ接近して大暗斑を撮影したのはボイジャー2号です。なお、後のハッブル宇宙望遠鏡などによる観測では、当時の大暗斑は消失していました。",
+    "hint": "木星・土星・天王星・海王星の4つの巨大惑星すべてに接近した探査機です。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「海王星の基礎データ」",
+      "url": "https://science.nasa.gov/neptune/neptune-facts/"
+    }
+  },
+  {
+    "id": "supp-102-uranus-axial-tilt",
+    "category": "天文",
+    "prompt": "自転軸の傾きが約98度もあり、横倒しのように転がりながら回転する太陽系の惑星は？",
+    "choices": [
+      "海王星",
+      "土星",
+      "金星",
+      "天王星"
+    ],
+    "answer": 3,
+    "explanation": "公転軌道面に垂直な方向から約98度も自転軸が傾いているのは天王星です。そのため、極が交互に長い夏と冬を迎える独特な季節変化が起こります。",
+    "hint": "土星と海王星の間の軌道を公転している青白い氷巨大惑星です。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「天王星の基礎データ」",
+      "url": "https://science.nasa.gov/Uranus/facts/"
+    }
+  },
+  {
+    "id": "supp-103-herschel-uranus",
+    "category": "天文",
+    "prompt": "1781年、望遠鏡を使って人類史上初めて発見された惑星・天王星を見つけたのは誰？",
+    "choices": [
+      "ウィリアム・ハーシェル",
+      "ガリレオ・ガリレイ",
+      "ヨハネス・ケプラー",
+      "エドモンド・ハレー"
+    ],
+    "answer": 0,
+    "explanation": "1781年に望遠鏡で天王星を発見したのは、イギリスで活躍した天文学者ウィリアム・ハーシェルです。天王星は肉眼ではなく望遠鏡で発見された最初の惑星となりました。",
+    "hint": "赤外線の発見者としても知られる18世紀の天文学者です。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「天王星の基礎データ」",
+      "url": "https://science.nasa.gov/Uranus/facts/"
+    }
+  },
+  {
+    "id": "supp-104-mars-sol",
+    "category": "天文",
+    "prompt": "火星表面で太陽が同じ方向に戻るまでの1日（太陽日）を表す呼称は？",
+    "choices": [
+      "ルナ（luna）",
+      "マーズデイ（marsday）",
+      "ソル（sol）",
+      "ノヴァ（nova）"
+    ],
+    "answer": 2,
+    "explanation": "火星の1太陽日は「ソル（sol）」と呼ばれます。火星探査車の運用日数を数える際などに地球日と区別して使われ、1ソルは約24時間39分です。",
+    "hint": "ラテン語で「太陽」を意味する短い3文字の言葉です。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「火星の基礎データ」",
+      "url": "https://science.nasa.gov/mars/facts/"
+    }
+  },
+  {
+    "id": "supp-105-mars-moon-phobos",
+    "category": "天文",
+    "prompt": "火星の衛星のうち、火星本体に最も近い軌道を回っているのはどれ？",
+    "choices": [
+      "フォボス",
+      "ダイモス",
+      "イオ",
+      "エンケラドス"
+    ],
+    "answer": 0,
+    "explanation": "火星の2つの衛星フォボスとダイモスのうち、火星に近い軌道を回っているのはフォボスです。もう一方のダイモスの軌道はフォボスより約2.5倍遠くにあります。",
+    "hint": "ギリシャ神話の軍神アレスの息子たちにちなむ2つの衛星のうち、より大きい方です。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「火星の基礎データ」",
+      "url": "https://science.nasa.gov/mars/facts/"
+    }
+  },
+  {
+    "id": "supp-106-valles-marineris-length",
+    "category": "天文",
+    "prompt": "火星にある太陽系最大級の大峡谷群「マリネリス峡谷」の長さは、およそどのくらい？",
+    "choices": [
+      "約40 km",
+      "約400 km",
+      "約40,000 km",
+      "約4,000 km"
+    ],
+    "answer": 3,
+    "explanation": "マリネリス峡谷の長さは約4,000 km（NASAのデータでは約3,870 km）にも達します。アメリカ合衆国本土を東西に横断する距離に匹敵するスケールです。",
+    "hint": "地球のグランドキャニオン（約450 km）の約10倍近い長さに及びます。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「火星の基礎データ」",
+      "url": "https://science.nasa.gov/mars/facts/"
+    }
+  },
+  {
+    "id": "supp-107-hayabusa2-australia",
+    "category": "天文",
+    "prompt": "2020年、探査機はやぶさ2が小惑星リュウグウから持ち帰った試料カプセルが着陸した国は？",
+    "choices": [
+      "アメリカ合衆国",
+      "オーストラリア",
+      "カザフスタン",
+      "日本"
+    ],
+    "answer": 1,
+    "explanation": "リュウグウの試料を収めたカプセルは、2020年12月にオーストラリアの南オーストラリア州にあるウーメラ砂漠へ着陸し、無事に回収されました。",
+    "hint": "初代「はやぶさ」のカプセルも同じ国の広大な砂漠地帯に着陸しました。",
+    "art": "moon",
+    "reference": {
+      "title": "JAXA 地球外試料キュレーションセンター「リュウグウ試料」",
+      "url": "https://curation.isas.jaxa.jp/sample-curation/ryugu/"
+    }
+  },
+  {
+    "id": "supp-108-hayabusa2-crater-purpose",
+    "category": "天文",
+    "prompt": "探査機はやぶさ2が小惑星リュウグウに人工クレーターを作った主な科学目的は？",
+    "choices": [
+      "小惑星の公転軌道を変える実験をするため",
+      "小惑星の内部に液体の水があるか確かめるため",
+      "地下の物質を露出させて採取するため",
+      "着陸時の足場を平らにならすため"
+    ],
+    "answer": 2,
+    "explanation": "人工クレーターを作った主な目的は、宇宙風化の影響を受けにくい地下の物質を露出させて採取することでした。形成後の2回目の着地で、地下由来の試料の採取に成功しています。",
+    "hint": "表面だけでなく、宇宙線などにさらされていない「内側」のサンプルを得るための作戦でした。",
+    "art": "moon",
+    "reference": {
+      "title": "JAXA 地球外試料キュレーションセンター「リュウグウ試料」",
+      "url": "https://curation.isas.jaxa.jp/sample-curation/ryugu/"
+    }
+  },
+  {
+    "id": "supp-109-hayabusa2-sample-mass",
+    "category": "天文",
+    "prompt": "探査機はやぶさ2が小惑星リュウグウから地球へ持ち帰った試料の総量は、およそどのくらい？",
+    "choices": [
+      "約0.1 g",
+      "約5 g",
+      "約500 g",
+      "約5 kg"
+    ],
+    "answer": 1,
+    "explanation": "はやぶさ2が持ち帰ったリュウグウの試料の総量は約5 g（約5.4 g）です。ミッションの最小要件だった0.1 gを50倍以上も上回る成果でした。",
+    "hint": "最小目標の0.1 gを大きく上回り、1円玉およそ5枚分の重さに相当します。",
+    "art": "moon",
+    "reference": {
+      "title": "JAXA 地球外試料キュレーションセンター「リュウグウ試料」",
+      "url": "https://curation.isas.jaxa.jp/sample-curation/ryugu/"
+    }
+  },
+  {
+    "id": "supp-110-lunar-eclipse-plane",
+    "category": "天文",
+    "prompt": "月食が満月のたびに起こらないのは、月の公転軌道面と何の軌道面が傾き合っているため？",
+    "choices": [
+      "金星の公転軌道面",
+      "火星の公転軌道面",
+      "銀河系の円盤面",
+      "地球の公転軌道面"
+    ],
+    "answer": 3,
+    "explanation": "月の公転軌道面と地球の公転軌道面（黄道面）が約5度傾いているため、ふつうの満月では月が地球の影の北側か南側を通り抜けてしまい、毎回は月食になりません。",
+    "hint": "太陽と地球と月が一直線に並ぶには、地球が太陽の周りを回る面との交点付近に月が来る必要があります。",
+    "art": "moon",
+    "reference": {
+      "title": "国立天文台「月食とは」",
+      "url": "https://www.nao.ac.jp/astro/basic/lunar-eclipse.html"
+    }
+  },
+  {
+    "id": "supp-111-annular-solar-eclipse",
+    "category": "天文",
+    "prompt": "月の周囲に太陽が細い光の輪のようにはみ出して見える日食を何という？",
+    "choices": [
+      "金環日食",
+      "皆既日食",
+      "部分日食",
+      "半影日食"
+    ],
+    "answer": 0,
+    "explanation": "月の外側に太陽が輪のように見える現象は「金環日食」と呼ばれます。観測地点から見た太陽の見かけの直径が月よりわずかに大きいときに、太陽と月が重なると起こります。",
+    "hint": "太陽の光が黄金色の「指輪」のように見えることから付いた名前です。",
+    "art": "moon",
+    "reference": {
+      "title": "国立天文台「日食とは」",
+      "url": "https://www.nao.ac.jp/astro/basic/solar-eclipse.html"
+    }
+  },
+  {
+    "id": "supp-112-hr-diagram",
+    "category": "天文",
+    "prompt": "恒星の表面温度や色と、その明るさ（絶対等級）の関係を示す図は？",
+    "choices": [
+      "ハッブル図",
+      "ドレーク図",
+      "ヘルツシュプルング・ラッセル図（HR図）",
+      "ケプラー図"
+    ],
+    "answer": 2,
+    "explanation": "横軸に恒星の表面温度やスペクトル型（色）、縦軸に絶対等級や光度を取って恒星の性質を分類する図は「ヘルツシュプルング・ラッセル図（HR図）」と呼ばれます。",
+    "hint": "2人の天文学者の頭文字を取って、アルファベット2文字の略称でも呼ばれます。",
+    "art": "moon",
+    "reference": {
+      "title": "国立天文台「質問6-1：HR図とは何ですか？」",
+      "url": "https://www.nao.ac.jp/faq/a0601.html"
+    }
+  },
+  {
+    "id": "supp-113-earthquake-epicenter",
+    "category": "科学",
+    "prompt": "地震の破壊が始まった地下の点（震源）の真上にあたる、地表の点を何という？",
+    "choices": [
+      "震度",
+      "震央",
+      "震域",
+      "断層面"
+    ],
+    "answer": 1,
+    "explanation": "地下の起点を「震源」、その真上の地表の点を「震央」と呼びます。ニュースなどで「震源地」として地図上に×印で示されるのは、この震央の位置です。",
+    "hint": "「震」に、真ん中を意味する漢字1文字を組み合わせた言葉です。",
+    "art": "flask",
+    "reference": {
+      "title": "アメリカ地質調査所（USGS）「地震の科学」",
+      "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes"
+    }
+  },
+  {
+    "id": "supp-114-earthquake-p-wave",
+    "category": "科学",
+    "prompt": "同じ地震で発生した地震波のうち、観測点に通常もっとも早く到着するのはどれ？",
+    "choices": [
+      "P波",
+      "S波",
+      "表面波",
+      "津波"
+    ],
+    "answer": 0,
+    "explanation": "地震波のうち、最初に観測点へ到着するのは通常「P波」です。P波は進行方向に振動する縦波で、横波のS波よりも地中を速く伝わります。",
+    "hint": "英語で「最初の（Primary）」を意味する頭文字が付いた波です。",
+    "art": "flask",
+    "reference": {
+      "title": "アメリカ地質調査所（USGS）「地震の科学」",
+      "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes"
+    }
+  },
+  {
+    "id": "supp-115-earthquake-ps-time",
+    "category": "科学",
+    "prompt": "P波とS波の到着時刻の差が大きい観測点は、一般に震源との関係はどうなっている？",
+    "choices": [
+      "震源に近い",
+      "震源の真上にある",
+      "震源の距離とは無関係である",
+      "震源から遠い"
+    ],
+    "answer": 3,
+    "explanation": "P波とS波では伝わる速さが異なるため、波が伝わる距離が長いほど到着時刻の差が広がります。したがって、到着時刻の差が大きい観測点ほど一般に震源から遠いことになります。",
+    "hint": "足の速い人と遅い人が同時にスタートしたとき、遠くへ走るほど2人の差は広がります。",
+    "art": "flask",
+    "reference": {
+      "title": "アメリカ地質調査所（USGS）「地震の科学」",
+      "url": "https://www.usgs.gov/programs/earthquake-hazards/science-earthquakes"
+    }
+  },
+  {
+    "id": "supp-116-volcanic-glass",
+    "category": "科学",
+    "prompt": "火山灰に含まれる「火山ガラス」は、何が急激に冷えて固まったもの？",
+    "choices": [
+      "火口付近の石英の結晶",
+      "大気中の水蒸気と火山ガス",
+      "マグマの液体部分",
+      "海底に積もった石灰岩"
+    ],
+    "answer": 2,
+    "explanation": "火山ガラスは、マグマの液体部分が結晶化する前に急激に冷えて固まったものです。噴火で吹き飛ばされたマグマのしぶきが急冷されることでガラス状の粒子になります。",
+    "hint": "高温でどろどろに溶けた岩石の液体が、結晶を作る時間もなく急冷されてできます。",
+    "art": "flask",
+    "reference": {
+      "title": "アメリカ地質調査所（USGS）「火山灰の成分」",
+      "url": "https://volcanoes.usgs.gov/volcanic_ash/components_ash.html"
+    }
+  },
+  {
+    "id": "supp-117-earthquake-intensity",
+    "category": "科学",
+    "prompt": "一つの地震でも、震源からの距離や地盤の違いによって観測地点ごとに異なる値になるのはどれ？",
+    "choices": [
+      "マグニチュード",
+      "震度",
+      "震源の深さ",
+      "地震の発生時刻"
+    ],
+    "answer": 1,
+    "explanation": "その地点の揺れの強さを表す「震度」は、震源からの距離や地盤の硬さなどによって場所ごとに異なります。一方、地震そのものの規模を表すマグニチュードは原則として一つの地震に一つの値です。",
+    "hint": "地震そのもののエネルギー規模ではなく、各地点の「揺れの強さ」を表す指標です。",
+    "art": "flask",
+    "reference": {
+      "title": "アメリカ地質調査所（USGS）「地震のマグニチュードと震度」",
+      "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity"
+    }
+  },
+  {
+    "id": "supp-118-earthquake-magnitude-energy",
+    "category": "科学",
+    "prompt": "地震のマグニチュードが1大きくなると、放出されるエネルギーはおよそ何倍になる？",
+    "choices": [
+      "約2倍",
+      "約10倍",
+      "約32倍",
+      "約100倍"
+    ],
+    "answer": 2,
+    "explanation": "マグニチュードが1増えると、地震によって放出されるエネルギーは約32倍になります。約10倍は地震波の振幅の倍率であり、エネルギーと振幅では倍率が異なります。",
+    "hint": "地震波の振幅は約10倍ですが、エネルギーの増え方はそれよりさらに大きくなります。",
+    "art": "flask",
+    "reference": {
+      "title": "米国地質調査所（USGS）「地震のマグニチュード・エネルギー放出と揺れの強さ」",
+      "url": "https://www.usgs.gov/programs/earthquake-hazards/earthquake-magnitude-energy-release-and-shaking-intensity"
+    }
+  },
+  {
+    "id": "supp-119-soil-liquefaction",
+    "category": "科学",
+    "prompt": "地震の揺れで水を含んだ地盤が一時的に強度を失い、液体のように振る舞う現象は？",
+    "choices": [
+      "液状化",
+      "地すべり",
+      "圧密沈下",
+      "共振現象"
+    ],
+    "answer": 0,
+    "explanation": "水で飽和した砂などの堆積物が強い地震動を受けると、土粒子の結び付きが緩んで一時的に液体のように振る舞う「液状化」が起こることがあります。",
+    "hint": "地盤がまるで水や泥のような状態に変わることをそのまま表した言葉です。",
+    "art": "flask",
+    "reference": {
+      "title": "米国地質調査所（USGS）「地震ハザード用語集」",
+      "url": "https://www.usgs.gov/glossary/earthquake-hazards-program"
+    }
+  },
+  {
+    "id": "supp-120-typhoon-intensity-criteria",
+    "category": "科学",
+    "prompt": "気象庁が台風の「強さ」を分類するときに基準として使うのはどれ？",
+    "choices": [
+      "強風域の半径",
+      "最大風速",
+      "中心気圧",
+      "進行速度"
+    ],
+    "answer": 1,
+    "explanation": "気象庁は台風の「強さ」を最大風速によって分類しています。一方、「大きさ」の分類には風速15 m/s以上の風が吹くおそれのある強風域の半径を使います。",
+    "hint": "「大きさ」は風の広がる範囲で決まりますが、「強さ」は風の勢いそのものを見ます。",
+    "art": "flask",
+    "reference": {
+      "title": "気象庁「台風に関するよくある質問」",
+      "url": "https://www.jma.go.jp/jma/kishou/know/faq/faq14.html"
+    }
+  },
+  {
+    "id": "supp-121-typhoon-number-reset",
+    "category": "科学",
+    "prompt": "気象庁が北西太平洋で発生する台風に付ける年ごとの番号は、何月何日から数え直す？",
+    "choices": [
+      "4月1日",
+      "6月1日",
+      "3月1日",
+      "1月1日"
+    ],
+    "answer": 3,
+    "explanation": "気象庁は毎年1月1日以降、北西太平洋で最初に発生した台風を第1号とし、年の初めから発生順に番号を付けています。",
+    "hint": "日本の年度初めではなく、暦の上で1年が始まる日にリセットされます。",
+    "art": "flask",
+    "reference": {
+      "title": "気象庁「台風に関するよくある質問」",
+      "url": "https://www.jma.go.jp/jma/kishou/know/faq/faq14.html"
+    }
+  },
+  {
+    "id": "supp-122-extratropical-cyclone-front",
+    "category": "科学",
+    "prompt": "台風が温帯低気圧へ移行したと判断する目安の一つは、何が中心まで到達すること？",
+    "choices": [
+      "ジェット気流",
+      "前線",
+      "高気圧の尾根",
+      "積乱雲の壁"
+    ],
+    "answer": 1,
+    "explanation": "台風はもともと前線を伴いませんが、北上して冷たい空気が流入し、中心まで前線が達すると温帯低気圧に変わったと判断されます。",
+    "hint": "天気図で暖かい空気と冷たい空気の境目として描かれる線状の構造です。",
+    "art": "flask",
+    "reference": {
+      "title": "気象庁「台風に関するよくある質問」",
+      "url": "https://www.jma.go.jp/jma/kishou/know/faq/faq14.html"
+    }
+  },
+  {
+    "id": "supp-123-weather-radar-radio-waves",
+    "category": "科学",
+    "prompt": "気象レーダーは、雨粒や雪に当たって戻ってくる何を観測する？",
+    "choices": [
+      "音波",
+      "赤外線",
+      "電波",
+      "放射線"
+    ],
+    "answer": 2,
+    "explanation": "気象レーダーはアンテナから電波を発射し、雨粒や雪に当たって反射して戻ってきた電波を解析することで、降水の分布や強さを調べます。",
+    "hint": "レーダーという機器全般で、遠くの物体の位置や様子を探るために使われる波です。",
+    "art": "flask",
+    "reference": {
+      "title": "気象庁「気象観測について」",
+      "url": "https://www.jma.go.jp/jma/kishou/know/kansoku/weather_obs.html"
+    }
+  },
+  {
+    "id": "supp-124-drizzle-droplet-diameter",
+    "category": "科学",
+    "prompt": "気象庁の予報用語で、霧雨に当たる非常に小さな雨滴の直径は何mm未満？",
+    "choices": [
+      "0.5 mm",
+      "1.0 mm",
+      "2.0 mm",
+      "0.1 mm"
+    ],
+    "answer": 0,
+    "explanation": "気象庁の予報用語では、直径0.5 mm未満の非常に小さな雨滴による弱い雨を「霧雨」と呼びます。",
+    "hint": "1 mmの半分が境界の目安になっています。",
+    "art": "flask",
+    "reference": {
+      "title": "気象庁「予報用語：降水」",
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"
+    }
+  },
+  {
+    "id": "supp-125-linear-rainband",
+    "category": "科学",
+    "prompt": "次々に発達する積乱雲が列を作り、同じ地域に長い間強い雨をもたらす帯状の雨域は？",
+    "choices": [
+      "停滞前線",
+      "寒冷渦",
+      "集中豪雨帯",
+      "線状降水帯"
+    ],
+    "answer": 3,
+    "explanation": "発達した積乱雲が同じ場所を次々と通過したり停滞したりして列をなす帯状の雨域は「線状降水帯」と呼ばれ、大雨災害の原因になります。",
+    "hint": "雨の降る範囲が細い「線」のように並んだ「帯」であることを表す気象用語です。",
+    "art": "flask",
+    "reference": {
+      "title": "気象庁「予報用語：降水」",
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kousui.html"
+    }
+  },
+  {
+    "id": "supp-126-spring-tide-moon-phase",
+    "category": "天文",
+    "prompt": "一般に大潮が起こりやすい月の満ち欠けの段階は？",
+    "choices": [
+      "上弦と下弦",
+      "新月と満月",
+      "三日月と十三夜",
+      "満月と下弦"
+    ],
+    "answer": 1,
+    "explanation": "新月と満月のころは太陽・地球・月がほぼ一直線に並び、太陽と月の引力が重なり合うため、干満の差が大きい「大潮」が起こりやすくなります。",
+    "hint": "太陽と地球と月がまっすぐ一直線に並ぶときの月の姿です。",
+    "art": "moon",
+    "reference": {
+      "title": "米国海洋大気庁（NOAA）「大潮とは何か」",
+      "url": "https://oceanservice.noaa.gov/facts/springtide.html"
+    }
+  },
+  {
+    "id": "supp-127-neap-tide-moon-phase",
+    "category": "天文",
+    "prompt": "一般に小潮が起こりやすい月の満ち欠けの段階は？",
+    "choices": [
+      "新月と満月",
+      "三日月と満月",
+      "上弦と下弦",
+      "新月と上弦"
+    ],
+    "answer": 2,
+    "explanation": "上弦と下弦のころは地球から見た太陽と月の方向がほぼ直角になり、引力が打ち消し合うため、干満の差が小さい「小潮」が起こりやすくなります。",
+    "hint": "月がちょうど半月に見える2つのタイミングです。",
+    "art": "moon",
+    "reference": {
+      "title": "米国海洋大気庁（NOAA）「大潮とは何か」",
+      "url": "https://oceanservice.noaa.gov/facts/springtide.html"
+    }
+  },
+  {
+    "id": "supp-128-tidal-range",
+    "category": "地理",
+    "prompt": "満潮時の海面の高さと干潮時の海面の高さの差を何という？",
+    "choices": [
+      "潮差",
+      "潮目",
+      "潮流",
+      "高潮"
+    ],
+    "answer": 0,
+    "explanation": "満潮時と干潮時の海面の高さの差は「潮差」と呼ばれ、英語では tidal range といいます。",
+    "hint": "「潮」の高さの「差」をそのまま二字熟語にした言葉です。",
+    "art": "compass",
+    "reference": {
+      "title": "米国海洋大気庁（NOAA）「潮汐の基礎」",
+      "url": "https://oceanservice.noaa.gov/facts/tides.html"
+    }
+  },
+  {
+    "id": "supp-129-sound-speed-in-ocean",
+    "category": "科学",
+    "prompt": "海中での音の伝わる速さ（音速）の目安は、およそどれくらい？",
+    "choices": [
+      "約340 m/s",
+      "約750 m/s",
+      "約3,000 m/s",
+      "約1,500 m/s"
+    ],
+    "answer": 3,
+    "explanation": "海中の音速は条件によって変化しますが、目安は約1,500 m/sです。約340 m/sは空気中での目安で、水中では空気中のおよそ4倍以上の速さで伝わります。",
+    "hint": "空気中の約340 m/sよりもずっと速く、4倍を超えるスピードで伝わります。",
+    "art": "flask",
+    "reference": {
+      "title": "米国海洋大気庁（NOAA）「海中の音速」",
+      "url": "https://oceanservice.noaa.gov/facts/sound.html"
+    }
+  },
+  {
+    "id": "supp-130-why-ocean-is-blue",
+    "category": "科学",
+    "prompt": "澄んだ海が青く見える理由の一つは、水が可視光のうちどの色の側の光をよく吸収するため？",
+    "choices": [
+      "青い側の光",
+      "赤い側の光",
+      "緑の側の光",
+      "紫の側の光"
+    ],
+    "answer": 1,
+    "explanation": "水は可視光のうち波長の長い赤い側の光をよりよく吸収します。その結果、吸収されにくい青い側の光が散乱して目に届きやすくなり、澄んだ海は青く見えます。",
+    "hint": "目に見えている「青」とは反対側の波長の光が水に取り込まれます。",
+    "art": "flask",
+    "reference": {
+      "title": "米国海洋大気庁（NOAA）「海はなぜ青いのか」",
+      "url": "https://oceanservice.noaa.gov/facts/oceanblue.html"
+    }
+  },
+  {
+    "id": "supp-131-coral-bleaching-zooxanthellae",
+    "category": "生きもの",
+    "prompt": "サンゴが白化するとき、水温などのストレスで組織から失われる共生生物は？",
+    "choices": [
+      "ケイ藻",
+      "シアノバクテリア",
+      "褐虫藻（共生藻）",
+      "ワムシ"
+    ],
+    "answer": 2,
+    "explanation": "サンゴは組織内にすむ褐虫藻（共生藻）から色や栄養を得ています。水温上昇などのストレスで褐虫藻が失われると白化が起きますが、条件が戻れば回復する場合もあります。",
+    "hint": "サンゴに色と栄養を与えている、名前に「藻」が付く小さな生きものです。",
+    "art": "octopus",
+    "reference": {
+      "title": "米国海洋大気庁（NOAA）「サンゴの白化とは」",
+      "url": "https://oceanservice.noaa.gov/facts/coral_bleach.html"
+    }
+  },
+  {
+    "id": "supp-132-hydrothermal-chemosynthesis",
+    "category": "生きもの",
+    "prompt": "深海の熱水噴出孔で、微生物が太陽光の代わりに化学反応のエネルギーで有機物を作る過程は？",
+    "choices": [
+      "化学合成",
+      "光合成",
+      "発酵",
+      "窒素固定"
+    ],
+    "answer": 0,
+    "explanation": "太陽光の届かない深海の熱水噴出孔では、微生物が硫化水素などの化学反応のエネルギーを使って有機物を作る「化学合成」を行い、独自の食物網の基盤となっています。",
+    "hint": "植物が行う「光合成」の「光」の部分が、別のエネルギー源に置き換わった言葉です。",
+    "art": "octopus",
+    "reference": {
+      "title": "米国海洋大気庁（NOAA）「熱水噴出孔ファクトシート」",
+      "url": "https://oceanexplorer.noaa.gov/wp-content/uploads/2022/10/hydrothermal-vents-fact-sheet.pdf"
+    }
+  },
+  {
+    "id": "supp-133-bioluminescence",
+    "category": "生きもの",
+    "prompt": "ホタルや一部の深海生物が自ら光を作る現象は？",
+    "choices": [
+      "蛍光反射",
+      "熱放射",
+      "蓄光現象",
+      "生物発光"
+    ],
+    "answer": 3,
+    "explanation": "ホタルや一部の深海生物などが体内の化学反応によって自ら光を生み出す現象を「生物発光」といいます。",
+    "hint": "生きもの自身が光を発することをそのまま表した用語です。",
+    "art": "octopus",
+    "reference": {
+      "title": "米国海洋大気庁（NOAA）「生物発光とは」",
+      "url": "https://oceanservice.noaa.gov/facts/biolum.html"
+    }
+  },
+  {
+    "id": "supp-134-lux-and-lumen",
+    "category": "科学",
+    "prompt": "照度のSI単位「ルクス」は、1平方メートル当たり何という光束の単位に相当する？",
+    "choices": [
+      "カンデラ",
+      "ルーメン",
+      "ワット",
+      "ヘルツ"
+    ],
+    "answer": 1,
+    "explanation": "照度の単位ルクス（lx）は、1平方メートル当たり1ルーメン（lm）の光束が当たる明るさに相当し、1 lx = 1 lm/m² と定義されます。",
+    "hint": "LED電球やプロジェクターの明るさ表示でもよく見かける「lm」で表される単位です。",
+    "art": "flask",
+    "reference": {
+      "title": "米国国立標準技術研究所（NIST）「国際単位系（SI）特別刊行物330 第2章」",
+      "url": "https://www.nist.gov/pml/special-publication-330/sp-330-section-2"
+    }
+  },
+  {
+    "id": "supp-135-pascal-definition",
+    "category": "科学",
+    "prompt": "圧力の単位1 Pa（パスカル）は、1平方メートル当たり何ニュートンに相当する？",
+    "choices": [
+      "10 N",
+      "100 N",
+      "1 N",
+      "0.1 N"
+    ],
+    "answer": 2,
+    "explanation": "1 Pa（パスカル）は1平方メートル当たり1ニュートンの力が働く圧力で、1 Pa = 1 N/m² と表される組立単位です。",
+    "hint": "SI単位の定義では、最もシンプルな整数値がそのまま使われています。",
+    "art": "flask",
+    "reference": {
+      "title": "米国国立標準技術研究所（NIST）「国際単位系（SI）特別刊行物330 第2章」",
+      "url": "https://www.nist.gov/pml/special-publication-330/sp-330-section-2"
+    }
+  },
+  {
+    "id": "supp-136-platypus-electroreceptors",
+    "category": "生きもの",
+    "prompt": "カモノハシが水中で餌を探すとき、微弱な電気を感知する受容器は体のどこにある？",
+    "choices": [
+      "くちばし",
+      "後ろ足の水かき",
+      "平たい尾",
+      "耳の後ろ"
+    ],
+    "answer": 0,
+    "explanation": "カモノハシは水中に入ると目や耳、鼻を閉じ、くちばしに並ぶ圧力受容器と電気受容器を使って獲物の動きや微弱な電気を感知します。",
+    "hint": "カモノハシの顔の中でも、カモに似た特徴的なパーツにあります。",
+    "art": "octopus",
+    "reference": {
+      "title": "オーストラリア博物館「カモノハシ」",
+      "url": "https://australian.museum/learn/animals/mammals/platypus/"
+    }
+  },
+  {
+    "id": "supp-137-octopus-hemocyanin",
+    "category": "生きもの",
+    "prompt": "タコの青い血液で酸素を運ぶタンパク質は？",
+    "choices": [
+      "ヘモグロビン",
+      "ミオグロビン",
+      "クロロフィル",
+      "ヘモシアニン"
+    ],
+    "answer": 3,
+    "explanation": "タコの血液に含まれる「ヘモシアニン」は鉄ではなく銅を含んでおり、酸素と結び付くと青色を示します。",
+    "hint": "名前に青緑色を意味する「シアン」に由来する部分が入っています。",
+    "art": "octopus",
+    "reference": {
+      "title": "ロンドン自然史博物館「タコの驚くべき8つの特徴」",
+      "url": "https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html"
+    }
+  },
+  {
+    "id": "supp-138-octopus-three-hearts",
+    "category": "生きもの",
+    "prompt": "タコの心臓は、全身に血液を送るものを含めて合計いくつ？",
+    "choices": [
+      "2つ",
+      "3つ",
+      "4つ",
+      "8つ"
+    ],
+    "answer": 1,
+    "explanation": "タコには合計3つの心臓があります。そのうち2つはえらへ血液を送る専用で、残りの1つが全身へ血液を送り出します。",
+    "hint": "えら用の2つに、全身用の1つを足した数です。",
+    "art": "octopus",
+    "reference": {
+      "title": "ロンドン自然史博物館「タコの驚くべき8つの特徴」",
+      "url": "https://www.nhm.ac.uk/discover/octopuses-keep-surprising-us-here-are-eight-examples-how.html"
+    }
+  },
+  {
+    "id": "supp-139-orchid-seeds-fungi",
+    "category": "植物",
+    "prompt": "自然界で多くのランの種が発芽や初期の成長で栄養を得る相手は？",
+    "choices": [
+      "アリ",
+      "コケ植物",
+      "菌類（菌根菌）",
+      "ミミズ"
+    ],
+    "answer": 2,
+    "explanation": "ランの種は非常に小さく胚乳などの栄養の貯蔵が乏しいため、自然界では発芽や初期の成長に必要な栄養を菌類（菌根菌）から得ます。",
+    "hint": "キノコやカビの仲間で、植物の根などと共生する生きものです。",
+    "art": "leaf",
+    "reference": {
+      "title": "キュー王立植物園「ランの種：自然の小さな宝物」",
+      "url": "https://www.kew.org/read-and-watch/orchid-seeds-natures-tiny-treasures"
+    }
+  },
+  {
+    "id": "supp-140-orchid-wind-dispersal",
+    "category": "植物",
+    "prompt": "ランの微小で軽い種を広く運ぶ主なものは？",
+    "choices": [
+      "風",
+      "鳥のふん",
+      "川の流れ",
+      "動物の体毛"
+    ],
+    "answer": 0,
+    "explanation": "ランの種は薄い種皮が胚を包む非常に軽い構造をしており、ほこりのように舞い上がって風によって遠くまで運ばれます。",
+    "hint": "タンポポの綿毛と同じように、空気の流れを利用して旅をします。",
+    "art": "leaf",
+    "reference": {
+      "title": "キュー王立植物園「ランの種：自然の小さな宝物」",
+      "url": "https://www.kew.org/read-and-watch/orchid-seeds-natures-tiny-treasures"
+    }
+  },
+  {
+    "id": "supp-141-ginkgo-butyric-acid",
+    "category": "植物",
+    "prompt": "イチョウの種の外側の層に含まれ、独特な臭いに関わる有機酸は？",
+    "choices": [
+      "クエン酸",
+      "酪酸",
+      "酢酸",
+      "ギ酸"
+    ],
+    "answer": 1,
+    "explanation": "銀杏（イチョウの種）の肉質の外層には「酪酸」が含まれており、あの強烈で独特な臭いの原因の一つになっています。",
+    "hint": "バターなどの乳製品の古くなった臭いにも関わる、漢字で「酪」の字を使う酸です。",
+    "art": "leaf",
+    "reference": {
+      "title": "ハーバード大学アーノルド樹木園「イチョウ」",
+      "url": "https://arboretum.harvard.edu/plant-bios/ginkgo/"
+    }
+  },
+  {
+    "id": "supp-142-water-max-density-4c",
+    "category": "科学",
+    "prompt": "通常の気圧のもとで、純水の密度が最大になる温度はおよそ何度？",
+    "choices": [
+      "約0℃",
+      "約10℃",
+      "約20℃",
+      "約4℃"
+    ],
+    "answer": 3,
+    "explanation": "通常の気圧では、純水の密度は約4℃で最大になります。それよりさらに冷やして0℃に近づけると、水分子の配置の影響でかえって密度は低下します。",
+    "hint": "凍り始める0℃よりも少しだけ暖かい温度です。",
+    "art": "flask",
+    "reference": {
+      "title": "米国地質調査所（USGS）「水の密度」",
+      "url": "https://www.usgs.gov/water-science-school/science/water-density"
+    }
+  },
+  {
+    "id": "supp-143-why-ice-floats",
+    "category": "科学",
+    "prompt": "氷が液体の水に浮く理由として正しいものはどれ？",
+    "choices": [
+      "氷の密度が液体の水より小さいため",
+      "氷の密度が液体の水より大きいため",
+      "氷は表面張力だけで支えられているため",
+      "凍るときに水の質量が減るため"
+    ],
+    "answer": 0,
+    "explanation": "水が凍ると分子の並び方が変わり、同じ質量でも占める体積が大きくなります。その結果、氷は液体の水より密度が小さくなり、水に浮きます。",
+    "hint": "同じ重さでも体積が増えると、密度は大きくなるか小さくなるか考えてみましょう。",
+    "art": "flask",
+    "reference": {
+      "title": "米国地質調査所（USGS）「水の密度」",
+      "url": "https://www.usgs.gov/water-science-school/science/water-density"
+    }
+  },
+  {
+    "id": "supp-144-sublimation-snow-ice",
+    "category": "科学",
+    "prompt": "雪や氷が液体を経ずに直接水蒸気になる変化は？",
+    "choices": [
+      "融解",
+      "昇華",
+      "凝縮",
+      "凝固"
+    ],
+    "answer": 1,
+    "explanation": "雪や氷などの固体が、液体にならず直接気体（水蒸気）へ移る相変化を「昇華」といいます。",
+    "hint": "ドライアイスが溶けずに気体になる現象と同じ名前で呼ばれます。",
+    "art": "flask",
+    "reference": {
+      "title": "米国地質調査所（USGS）「昇華と水循環」",
+      "url": "https://www.usgs.gov/water-science-school/science/sublimation-and-water-cycle"
+    }
+  },
+  {
+    "id": "supp-145-triangulation-station-symbol",
+    "category": "地理",
+    "prompt": "国土地理院の地図記号「三角点」の形は、測量に使う何をもとにしたもの？",
+    "choices": [
+      "山の頂上の形",
+      "測量用の三脚",
+      "三角測量に使う三角網",
+      "方位磁針の針"
+    ],
+    "answer": 2,
+    "explanation": "三角点は地上の位置を正確に決めるための基準点で、地図記号の三角形は、三角測量でつくる三角形のつながり（三角網）の一部を表しています。",
+    "hint": "地上の点をいくつもの三角形で結んで測る手法そのものに由来します。",
+    "art": "compass",
+    "reference": {
+      "title": "国土地理院「地図記号：三角点」",
+      "url": "https://web1.gsi.go.jp/KIDS/map-sign-tizukigou-2022sankakuten.htm"
+    }
+  },
+  {
+    "id": "supp-146-nihyakutoka-risshun",
+    "category": "言葉と文化",
+    "prompt": "雑節の「二百十日」は、どの二十四節気の日を1日目として数える？",
+    "choices": [
+      "冬至",
+      "春分",
+      "夏至",
+      "立春"
+    ],
+    "answer": 3,
+    "explanation": "「二百十日」は立春を1日目として数えて210日目にあたり、9月1日ごろになります。稲の花が咲くころの台風への警戒の目安とされてきました。",
+    "hint": "二十四節気の1番目で、暦の上で春が始まる日です。",
+    "art": "book",
+    "reference": {
+      "title": "国立天文台「暦Wiki：雑節とは？」",
+      "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/B5A8C0E12FBBA8C0E1A4C8A4CFA1A9.html"
+    }
+  },
+  {
+    "id": "supp-147-sunrise-definition-upper-limb",
+    "category": "天文",
+    "prompt": "国立天文台が定義する「日の出」とは、太陽のどの部分が地平線に一致する瞬間？",
+    "choices": [
+      "上辺",
+      "中心",
+      "下辺",
+      "コロナの外縁"
+    ],
+    "answer": 0,
+    "explanation": "国立天文台の定義では、太陽の上辺が地平線に一致して顔を出した瞬間が「日の出」、逆に上辺が地平線の下に沈みきる瞬間が「日の入り」です。",
+    "hint": "太陽の姿がほんの少しでも見え始めた瞬間を基準にしています。",
+    "art": "moon",
+    "reference": {
+      "title": "国立天文台「よくある質問：日の出・日の入りの定義」",
+      "url": "https://www.nao.ac.jp/faq/a0102.html"
+    }
+  },
+  {
+    "id": "supp-148-first-japanese-railway-stations",
+    "category": "歴史",
+    "prompt": "1872年に日本最初の鉄道が正式に開業したとき、両端の駅はどこ？",
+    "choices": [
+      "東京駅と横浜駅",
+      "新橋駅と横浜駅",
+      "品川駅と川崎駅",
+      "上野駅と横浜駅"
+    ],
+    "answer": 1,
+    "explanation": "品川・横浜間での仮営業を経て、1872年10月14日（新暦）に新橋駅と横浜駅の間で日本初の鉄道が正式開業しました。なお、当時の横浜駅は現在の桜木町駅の場所にありました。",
+    "hint": "東京駅がまだ存在しなかった時代で、現在の港区にある駅と港町を結びました。",
+    "art": "scroll",
+    "reference": {
+      "title": "横浜市中央図書館デジタルアーカイブ「新橋・横浜間鉄道開業」",
+      "url": "https://archive.lib.city.yokohama.lg.jp/museweb/detail?cls=web_gallery&pkey=00000001"
+    }
+  },
+  {
+    "id": "supp-149-satsuma-kiriko-bokashi",
+    "category": "言葉と文化",
+    "prompt": "薩摩切子のカット面に現れる、色の濃淡がなだらかに変わる表現は何と呼ばれる？",
+    "choices": [
+      "かすり",
+      "にじみ",
+      "ぼかし",
+      "うすずみ"
+    ],
+    "answer": 2,
+    "explanation": "薩摩切子では透明なガラスに厚く重ねた色ガラスを削り、削る深さを加減することで色の濃淡がなめらかに移り変わる「ぼかし」を生み出します。",
+    "hint": "浮世絵や染色などでも使われる、色の境目をやわらかく変化させる技法名と同じです。",
+    "art": "book",
+    "reference": {
+      "title": "薩摩ガラス工芸「薩摩切子の製造工程」",
+      "url": "https://satsumakiriko.co.jp/pages/process"
+    }
+  },
+  {
+    "id": "supp-150-sigiriya-lion-statue",
+    "category": "歴史",
+    "prompt": "スリランカの古都シーギリヤで、岩山へ向かう階段の入口に造られた巨大な像は、何の動物だった？",
+    "choices": [
+      "ゾウ",
+      "コブラ",
+      "クジャク",
+      "ライオン"
+    ],
+    "answer": 3,
+    "explanation": "シーギリヤではレンガとしっくいで造られた巨大なライオン像の口から階段が続いていました。現在も前足が残っており、岩山は「ライオンの岩」とも呼ばれます。",
+    "hint": "「百獣の王」と呼ばれる動物で、岩山の別名にもその名が付いています。",
+    "art": "scroll",
+    "reference": {
+      "title": "ユネスコ世界遺産センター「古都シーギリヤ」",
+      "url": "https://whc.unesco.org/en/list/202/"
+    }
+  },
+  {
+    "id": "supp-151-rietveld-schroder-house-partitions",
+    "category": "歴史",
+    "prompt": "オランダのリートフェルト・シュレーダー邸では、上階を開放的な居間から寝室に分けるため、何を動かした？",
+    "choices": [
+      "スライド式の間仕切り",
+      "天井から下ろすカーテン",
+      "回転式の本棚",
+      "床からせり上がる衝立"
+    ],
+    "answer": 0,
+    "explanation": "1924年に建てられたリートフェルト・シュレーダー邸では、上階を昼間は一続きの開放的な空間として使い、夜はスライド式の間仕切り（可動式の壁）を動かして寝室に仕切りました。",
+    "hint": "レールに沿って滑らせて空間を区切る、可動式の壁のことです。",
+    "art": "scroll",
+    "reference": {
+      "title": "リートフェルト・シュレーダー邸「邸宅の物語」",
+      "url": "https://www.rietveldschroderhuis.nl/en/explore/biography-of-the-house"
+    }
+  },
+  {
+    "id": "supp-152-hunminjeongeum",
+    "category": "言葉と文化",
+    "prompt": "朝鮮王朝の世宗が創制した、現在のハングルに当たる文字は当時何と呼ばれた？",
+    "choices": [
+      "吏読（りとう）",
+      "訓民正音（くんみんせいおん）",
+      "諺文（おんもん）",
+      "郷札（きょうさつ）"
+    ],
+    "answer": 1,
+    "explanation": "1443年に創制された文字は「訓民正音（民を教える正しい音）」と呼ばれ、1446年に編纂された同名の書物には文字を作った目的や字形の原理が記されました。",
+    "hint": "「民を教える正しい音」という意味の四字熟語です。",
+    "art": "book",
+    "reference": {
+      "title": "国立ハングル博物館「ハングルの歩み」",
+      "url": "https://www.hangeul.go.kr/lang/jp/html/traceHangeul/traceHangeul1List.do"
+    }
+  },
+  {
+    "id": "supp-153-http-head-method",
+    "category": "科学",
+    "prompt": "HTTPで、応答本文を受け取らずにヘッダー情報を確認するためのメソッドは？",
+    "choices": [
+      "GET",
+      "OPTIONS",
+      "HEAD",
+      "PATCH"
+    ],
+    "answer": 2,
+    "explanation": "HTTPのHEADメソッドはGETと同じヘッダー情報を返しますが、応答本文（ボディ）は含まれません。Content-Lengthヘッダーなどから本文のサイズを事前に確認できます。",
+    "hint": "データの「頭（ヘッダー）」だけを取り出すことを表す英語4文字です。",
+    "art": "flask",
+    "reference": {
+      "title": "RFC 9110「HTTP Semantics：HEADメソッド」",
+      "url": "https://www.rfc-editor.org/rfc/rfc9110.html#section-9.3.2"
+    }
+  },
+  {
+    "id": "supp-154-titan-atmosphere-nitrogen",
+    "category": "天文",
+    "prompt": "土星の衛星タイタンの大気を最も多く占める気体は？",
+    "choices": [
+      "メタン",
+      "二酸化炭素",
+      "水素",
+      "窒素"
+    ],
+    "answer": 3,
+    "explanation": "NASAによると、タイタンの大気は約95%が窒素、約5%がメタンで構成されており、地球と同じく窒素が主成分です。",
+    "hint": "実は地球の大気でも最も高い割合を占めている気体と同じです。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「土星の衛星タイタン：基本データ」",
+      "url": "https://science.nasa.gov/saturn/moons/titan/facts/"
+    }
+  },
+  {
+    "id": "supp-155-jma-ice-day-definition",
+    "category": "科学",
+    "prompt": "気象庁の予報用語で「真冬日」とは、何が0℃未満の日のこと？",
+    "choices": [
+      "日最高気温",
+      "日最低気温",
+      "日平均気温",
+      "正午の気温"
+    ],
+    "answer": 0,
+    "explanation": "「真冬日」は1日の最も高い気温（日最高気温）すら0℃未満の日を指します。一方、日最低気温が0℃未満の日は「冬日」と呼びます。",
+    "hint": "1日中ずっと氷点下のままだったことを意味する指標です。",
+    "art": "flask",
+    "reference": {
+      "title": "気象庁「予報用語：気温・湿度」",
+      "url": "https://www.jma.go.jp/jma/kishou/know/yougo_hp/kion.html"
+    }
+  },
+  {
+    "id": "supp-156-bat-wing-fingers",
+    "category": "生きもの",
+    "prompt": "コウモリの翼の薄い膜は、前足のどの部分の長く伸びた骨の間に張っている？",
+    "choices": [
+      "手首",
+      "指",
+      "ひじ",
+      "鎖骨"
+    ],
+    "answer": 1,
+    "explanation": "コウモリの翼は、前足の長く伸びた「指」の骨の間に柔軟な皮膚の膜が張られてできています。指などの関節を動かして翼の形を細かく変えながら飛べます。",
+    "hint": "人間が手のひらを広げたときに放射状に伸びる部分と同じ場所です。",
+    "art": "octopus",
+    "reference": {
+      "title": "米国国立公園局（NPS）「コウモリはどうやって飛ぶのか」",
+      "url": "https://www.nps.gov/subjects/bats/how-bats-fly.htm"
     }
   }
 ]

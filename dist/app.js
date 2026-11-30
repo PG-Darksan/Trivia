@@ -599,24 +599,63 @@
     return `${y}/${m}/${day} ${hh}:${mm}`;
   }
 
+  function getQuestionReferences(question) {
+    if (!question) return [];
+    const list = [];
+    if (isValidReference(question.reference)) {
+      list.push(question.reference);
+    }
+    if (Array.isArray(question.references)) {
+      for (const ref of question.references) {
+        if (isValidReference(ref)) list.push(ref);
+      }
+    }
+    return list;
+  }
+
+  function getQuestionVideos(question) {
+    if (!question || !Array.isArray(question.videos)) return [];
+    return question.videos.filter(isValidReference);
+  }
+
+  function appendReferenceEntries(container, question) {
+    const refs = getQuestionReferences(question);
+    const videos = getQuestionVideos(question);
+    if (refs.length === 0 && videos.length === 0) return false;
+
+    const appendItem = (badgeText, badgeClass, item) => {
+      const entry = document.createElement('div');
+      entry.className = 'reference-entry';
+
+      const badge = document.createElement('span');
+      badge.className = badgeClass;
+      badge.textContent = badgeText;
+
+      const link = document.createElement('a');
+      link.className = 'reference-link';
+      link.href = item.url;
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.textContent = item.title;
+
+      entry.appendChild(badge);
+      entry.appendChild(link);
+      container.appendChild(entry);
+    };
+
+    for (const ref of refs) {
+      appendItem('参考文献', 'reference-badge', ref);
+    }
+    for (const video of videos) {
+      appendItem('YouTube動画', 'reference-badge is-video', video);
+    }
+    return true;
+  }
+
   function createReferenceRow(question) {
-    if (!question || !isValidReference(question.reference)) return null;
     const row = document.createElement('div');
     row.className = 'reference-row';
-
-    const badge = document.createElement('span');
-    badge.className = 'reference-badge';
-    badge.textContent = '参考文献';
-
-    const link = document.createElement('a');
-    link.className = 'reference-link';
-    link.href = question.reference.url;
-    link.target = '_blank';
-    link.rel = 'noopener noreferrer';
-    link.textContent = question.reference.title;
-
-    row.appendChild(badge);
-    row.appendChild(link);
+    if (!appendReferenceEntries(row, question)) return null;
     return row;
   }
 
@@ -840,10 +879,9 @@
 
       dom.feedbackExplanation.textContent = q.explanation;
 
-      if (isValidReference(q.reference)) {
+      dom.feedbackReferenceRow.innerHTML = '';
+      if (appendReferenceEntries(dom.feedbackReferenceRow, q)) {
         dom.feedbackReferenceRow.hidden = false;
-        dom.feedbackReferenceLink.href = q.reference.url;
-        dom.feedbackReferenceLink.textContent = q.reference.title;
       } else {
         dom.feedbackReferenceRow.hidden = true;
       }
@@ -852,6 +890,7 @@
     } else {
       dom.feedbackBox.hidden = true;
       dom.feedbackBox.classList.remove('is-correct', 'is-wrong');
+      dom.feedbackReferenceRow.innerHTML = '';
       dom.feedbackReferenceRow.hidden = true;
     }
 

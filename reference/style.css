@@ -817,10 +817,17 @@ button {
 .reference-row {
   margin-top: 10px;
   display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  font-size: 0.82rem;
+}
+
+.reference-entry {
+  display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 6px 8px;
-  font-size: 0.82rem;
 }
 
 .reference-badge {
@@ -831,6 +838,11 @@ button {
   color: var(--ink-muted);
   font-size: 0.74rem;
   font-weight: 800;
+}
+
+.reference-badge.is-video {
+  background-color: rgba(185, 28, 28, 0.1);
+  color: #991B1B;
 }
 
 .reference-link {
