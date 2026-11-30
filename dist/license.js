@@ -104,7 +104,9 @@
   }
 
   async function verifyToken(rawToken) {
-    const token = String(rawToken || '').trim();
+    // Tokens are long and often pick up line breaks/spaces when copied from
+    // mail or PDFs; base64url never contains whitespace, so strip all of it.
+    const token = String(rawToken || '').replace(/\s+/g, '');
     if (!token) {
       return {
         ok: false,

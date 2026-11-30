@@ -365,8 +365,10 @@
       return { ok: false, error: 'ブラウザの保存領域が利用できないため登録できません。' };
     }
 
-    if (migrateGuest) {
-      const guestRaw = safeRead(window.localStorage, BASE_QUIZ_KEY);
+    // Carry over the records of the profile in use (default guest or a legacy
+    // passwordless player); a signed-in account has nothing to migrate.
+    if (migrateGuest && !currentPlayer.hasPassword) {
+      const guestRaw = safeRead(window.localStorage, storageKey);
       if (guestRaw) {
         const okMigrate = safeWrite(window.localStorage, getQuizKeyForId(id), guestRaw);
         if (!okMigrate) {

@@ -52,6 +52,7 @@
   const STORAGE_KEY = playersApi.storageKey;
 
   const dom = {
+    siteHeader: document.querySelector('.site-header'),
     brandLink: document.getElementById('brand-link'),
     navQuiz: document.getElementById('nav-quiz'),
     navCatalog: document.getElementById('nav-catalog'),
@@ -716,7 +717,8 @@
   function renderReviewNavBadge() {
     if (!dom.navReviewBadge) return;
     const wrongCount = getWrongQuestionIds().length;
-    dom.navReviewBadge.textContent = String(wrongCount);
+    // Cap the label so a large backlog can't widen the nav tab and push the row off-screen
+    dom.navReviewBadge.textContent = wrongCount > 99 ? '99+' : String(wrongCount);
     dom.navReviewBadge.hidden = wrongCount === 0;
   }
 
@@ -1407,9 +1409,12 @@
     const statusHead = document.createElement('div');
     statusHead.className = 'account-status-head';
 
+    // Legacy passwordless "simple player" (its switcher lived in the removed Study Notes dialog)
+    const isSimplePlayer = !isLoggedIn && !cp.isGuest;
+
     const badge = document.createElement('span');
     badge.className = 'account-status-badge' + (isLoggedIn ? '' : ' is-guest');
-    badge.textContent = isLoggedIn ? 'ログイン中' : 'ゲストモード';
+    badge.textContent = isLoggedIn ? 'ログイン中' : isSimplePlayer ? '簡易プレイヤー' : 'ゲストモード';
     statusHead.appendChild(badge);
 
     if (isLoggedIn) {
@@ -1422,6 +1427,17 @@
         playersApi.logoutToGuest();
       });
       statusHead.appendChild(logoutBtn);
+    } else if (isSimplePlayer && typeof playersApi.logoutToGuest === 'function') {
+      // Without this, such players had no way back to the default guest profile.
+      const guestBtn = document.createElement('button');
+      guestBtn.type = 'button';
+      guestBtn.className = 'btn btn-secondary btn-sm';
+      guestBtn.id = 'account-switch-guest-btn';
+      guestBtn.textContent = 'ゲスト（プレイヤー1）に戻る';
+      guestBtn.addEventListener('click', function () {
+        playersApi.logoutToGuest();
+      });
+      statusHead.appendChild(guestBtn);
     }
 
     const nameP = document.createElement('p');
@@ -1648,7 +1664,7 @@
       confirmField.appendChild(confirmInput);
 
       let migrateCheck = null;
-      if (cp.isGuest && (answeredCount > 0 || state.history.length > 0)) {
+      if (!isLoggedIn && (answeredCount > 0 || state.history.length > 0)) {
         const migLabel = document.createElement('label');
         migLabel.className = 'form-check-row';
         migrateCheck = document.createElement('input');
@@ -1656,7 +1672,7 @@
         migrateCheck.id = 'reg-migrate-guest';
         migrateCheck.checked = true;
         const migText = document.createElement('span');
-        migText.textContent = `現在のゲスト記録（回答済み${answeredCount}問）をこのアカウントに引き継ぐ`;
+        migText.textContent = `現在の${isSimplePlayer ? 'プレイヤー' : 'ゲスト'}記録（回答済み${answeredCount}問）をこのアカウントに引き継ぐ`;
         migLabel.appendChild(migrateCheck);
         migLabel.appendChild(migText);
         form.appendChild(userField);
@@ -2169,10 +2185,19 @@
     return pages;
   }
 
+  function getStickyHeaderOffset() {
+    if (!dom.siteHeader) return 0;
+    const position = window.getComputedStyle(dom.siteHeader).position;
+    if (position !== 'sticky' && position !== 'fixed') return 0;
+    return dom.siteHeader.getBoundingClientRect().height;
+  }
+
   function scrollCatalogToTop() {
     if (!dom.viewCatalog) return;
     const rect = dom.viewCatalog.getBoundingClientRect();
-    const targetTop = Math.max(0, window.scrollY + rect.top - 84);
+    // The sticky header's height varies by breakpoint, so measure it instead of
+    // assuming a fixed offset (which hid the search box behind it on mobile).
+    const targetTop = Math.max(0, window.scrollY + rect.top - getStickyHeaderOffset() - 12);
     window.scrollTo({ top: targetTop, behavior: 'smooth' });
   }
 
