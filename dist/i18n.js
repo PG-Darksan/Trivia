@@ -212,11 +212,14 @@
           : q.choices,
       explanation: tr ? pick(tr.e, q.explanation) : q.explanation,
       hint: tr ? pick(tr.h, q.hint) : q.hint,
-      // Short notes for the wrong choices (null at the correct answer's index)
+      // Short notes for the wrong choices (null at the correct answer's index).
+      // The Japanese source decides which choices get a note (only meaningful ones are
+      // kept); a translation supplies the text but cannot bring back a dropped note.
       choiceNotes: (q.choices || []).map((_, i) => {
         const base = Array.isArray(q.choiceNotes) ? q.choiceNotes[i] : null;
+        if (typeof base !== 'string' || !base.trim()) return null;
         const local = tr && Array.isArray(tr.n) ? tr.n[i] : null;
-        return pick(local, typeof base === 'string' && base.trim() ? base : null);
+        return pick(local, base);
       }),
       refTitles: refs.map((r, i) => (tr && Array.isArray(tr.r) ? pick(tr.r[i], r && r.title) : r && r.title)),
       videoTitles: (Array.isArray(q.videos) ? q.videos : []).map((v, i) =>
