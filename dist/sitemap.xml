@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://trivia.hisator-notebook.com/</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trivia.hisator-notebook.com/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trivia.hisator-notebook.com/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://trivia.hisator-notebook.com/?lang=zh-Hans"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://trivia.hisator-notebook.com/?lang=zh-Hant"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trivia.hisator-notebook.com/?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trivia.hisator-notebook.com/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trivia.hisator-notebook.com/"/>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://trivia.hisator-notebook.com/?lang=ja</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trivia.hisator-notebook.com/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trivia.hisator-notebook.com/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://trivia.hisator-notebook.com/?lang=zh-Hans"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://trivia.hisator-notebook.com/?lang=zh-Hant"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trivia.hisator-notebook.com/?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trivia.hisator-notebook.com/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trivia.hisator-notebook.com/"/>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://trivia.hisator-notebook.com/?lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trivia.hisator-notebook.com/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trivia.hisator-notebook.com/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://trivia.hisator-notebook.com/?lang=zh-Hans"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://trivia.hisator-notebook.com/?lang=zh-Hant"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trivia.hisator-notebook.com/?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trivia.hisator-notebook.com/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trivia.hisator-notebook.com/"/>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://trivia.hisator-notebook.com/?lang=zh-Hans</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trivia.hisator-notebook.com/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trivia.hisator-notebook.com/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://trivia.hisator-notebook.com/?lang=zh-Hans"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://trivia.hisator-notebook.com/?lang=zh-Hant"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trivia.hisator-notebook.com/?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trivia.hisator-notebook.com/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trivia.hisator-notebook.com/"/>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://trivia.hisator-notebook.com/?lang=zh-Hant</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trivia.hisator-notebook.com/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trivia.hisator-notebook.com/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://trivia.hisator-notebook.com/?lang=zh-Hans"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://trivia.hisator-notebook.com/?lang=zh-Hant"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trivia.hisator-notebook.com/?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trivia.hisator-notebook.com/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trivia.hisator-notebook.com/"/>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://trivia.hisator-notebook.com/?lang=ko</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trivia.hisator-notebook.com/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trivia.hisator-notebook.com/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://trivia.hisator-notebook.com/?lang=zh-Hans"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://trivia.hisator-notebook.com/?lang=zh-Hant"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trivia.hisator-notebook.com/?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trivia.hisator-notebook.com/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trivia.hisator-notebook.com/"/>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://trivia.hisator-notebook.com/?lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://trivia.hisator-notebook.com/?lang=ja"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://trivia.hisator-notebook.com/?lang=en"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://trivia.hisator-notebook.com/?lang=zh-Hans"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://trivia.hisator-notebook.com/?lang=zh-Hant"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://trivia.hisator-notebook.com/?lang=ko"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://trivia.hisator-notebook.com/?lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://trivia.hisator-notebook.com/"/>
+    <changefreq>weekly</changefreq>
+  </url>
+</urlset>

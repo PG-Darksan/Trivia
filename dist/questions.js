@@ -34074,3 +34074,5 @@ window.QUIZ_QUESTIONS = [
     ]
   }
 ]
+
+window.QUIZ_QUESTION_IMAGES = {};

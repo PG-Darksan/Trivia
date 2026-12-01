@@ -4,9 +4,26 @@ const path = require('node:path');
 // 1) Japanese source questions → dist/questions.js
 fs.mkdirSync('dist', { recursive: true });
 const json = fs.readFileSync(path.join('materials', 'questions.json'), 'utf8');
-fs.writeFileSync(path.join('dist', 'questions.js'), 'window.QUIZ_QUESTIONS = ' + json);
 const questions = JSON.parse(json);
 const questionIds = new Set(questions.map((q) => q.id));
+
+// Per-question illustrations (materials/question-images.json: id → Noto Emoji name or null).
+// The SVGs in dist/art/q/ are made by tools/make-question-art.cjs.
+const imagesPath = path.join('materials', 'question-images.json');
+const images = {};
+if (fs.existsSync(imagesPath)) {
+  const raw = JSON.parse(fs.readFileSync(imagesPath, 'utf8'));
+  for (const [id, name] of Object.entries(raw)) {
+    if (!questionIds.has(id)) console.warn(`[images] unknown question id: ${id}`);
+    else if (name && !fs.existsSync(path.join('dist', 'art', 'q', name + '.svg'))) console.warn(`[images] missing dist/art/q/${name}.svg (run tools/make-question-art.cjs)`);
+    else if (name) images[id] = name;
+  }
+}
+fs.writeFileSync(
+  path.join('dist', 'questions.js'),
+  'window.QUIZ_QUESTIONS = ' + json + '\nwindow.QUIZ_QUESTION_IMAGES = ' + JSON.stringify(images) + ';\n'
+);
+console.log(`questions.js: ${questions.length} questions, ${Object.keys(images).length} with their own illustration`);
 
 // 2) UI dictionaries (materials/i18n/ui/<lang>.json) → dist/i18n-strings.js
 const uiDir = path.join('materials', 'i18n', 'ui');

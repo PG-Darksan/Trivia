@@ -162,7 +162,30 @@
     });
     const htmlLang = (LANGUAGES.find((l) => l.code === currentLang) || LANGUAGES[0]).htmlLang;
     document.documentElement.lang = htmlLang;
-    document.title = t('app.title');
+    document.title = t('app.title', params);
+    applySeoTags(params);
+  }
+
+  // Search engines: title/description in the shown language, and a canonical URL that matches
+  // the language page (/?lang=xx, listed as hreflang alternates in index.html). The plain URL
+  // picks the language from the browser, so it stays the x-default page.
+  const SITE_URL = 'https://trivia.hisator-notebook.com/';
+  function applySeoTags(params) {
+    const desc = document.querySelector('meta[name="description"]');
+    if (desc) desc.setAttribute('content', t('app.description', params));
+    let urlLang = null;
+    try {
+      urlLang = normalizeLang(new URLSearchParams(window.location.search).get('lang'));
+    } catch (_) {
+      urlLang = null;
+    }
+    let link = document.querySelector('link[rel="canonical"]');
+    if (!link) {
+      link = document.createElement('link');
+      link.rel = 'canonical';
+      document.head.appendChild(link);
+    }
+    link.href = urlLang ? SITE_URL + '?lang=' + urlLang : SITE_URL;
   }
 
   let staticParams = {};

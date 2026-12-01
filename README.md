@@ -6,7 +6,7 @@
 
 - **全1,304問・10ジャンル収録**:
   - 生き物 (119) / 天文 (148) / 地理 (136) / 植物 (118) / 音楽 (112) / 歴史 (146) / 科学 (161) / 食と生活 (126) / 言葉と文化 (126) / 体 (112)
-  - 各ジャンル専用の銅版画風挿絵（10種）
+  - **問題ごとの挿絵**: 問題文に出てくるもの（リスの問題ならリス、ピアノの問題ならピアノ）の絵を表示（Google の Noto Emoji、Apache License 2.0）。答えが分かってしまう絵や、ゴキブリ・クモ・ヘビ・内臓など不快に感じる人が多い絵は使わない。合う絵がない問題（数・年・言葉の問題など）は各ジャンル専用の銅版画風挿絵（10種）を表示
 - **多言語対応（6言語）**:
   - ヘッダーの言語メニュー（🌐）でいつでも切り替え可能。選んだ言語はブラウザに保存され、初回はブラウザの言語設定から自動判定（未対応言語は English）
   - `?lang=en` / `?lang=zh-Hant` などの URL パラメータで言語を指定して共有可能
@@ -23,6 +23,8 @@
 - **進行状況の保存・引き継ぎ（ログイン不要）**: 回答記録・成績はブラウザ（localStorage）に自動保存。右上の「設定」→「引き継ぎ・バックアップ」の引き継ぎコード／JSONバックアップで別端末へ復元・統合
   - 「設定」→「引き継ぎ・バックアップ」の「進行状況のリセット」で、回答記録・成績・復習リスト・途中のラウンドを消して最初からやり直せる（確認あり。言語・広告非表示の設定は保持）
   - 以前のログイン機能（端末内アカウント）は廃止。ログイン中だったアカウントの記録は初回起動時に自動で統合し、他のアカウントの記録は「以前のアカウントの記録」から統合可能（元データは削除しない）
+- **来訪者数カウンター（フッター）**: [Abacus](https://github.com/JasonLovesDoggo/abacus) の数え上げ API（`abacus.jasoncameron.dev`、カウンター名 `trivia-hisator-notebook/visitors`）で、同じブラウザは1日1回だけ数える。表示する数は実数に `VISITOR_COUNT_OFFSET`（`dist/app.js`、現在 310）を足したもの。API に接続できないとき（オフライン・`file://` など）は表示しない
+- **検索エンジン対策（SEO）**: 6言語のタイトル・説明文（`app.title` / `app.description`）、OGP・Twitter カード（`og-image.png`）、言語別 URL（`?lang=ja` など）の hreflang と canonical（言語指定なしの URL はブラウザの言語で表示する x-default）、構造化データ（JSON-LD `WebApplication`）、`robots.txt`、`sitemap.xml`
 - **オフライン・キーボード対応**: `A`〜`D` / `1`〜`4` / `Esc` キー操作、別タブ同期、完全オフライン動作（翻訳データも同梱）
 - **広告（30分に1回、画面中央に表示）**:
   - HisatorNotebook の広告（ロゴ付き）を**画面中央**にポップアップ表示
@@ -52,13 +54,24 @@ python3 tools/make-zh-hant.py
 - **他の選択肢の解説（`choiceNotes`）**: 正解の解説にない具体的な情報（その選択肢が何か・何で知られるか・その数値や用語の由来・よくある混同の理由）がある場合だけ書き、それ以外は `null` にします。「〜ではありません」「多すぎます／少なすぎます」だけのもの、正解や解説の言い換え、誰でも知っている説明は書きません。日本語原本が `null` の選択肢は、翻訳（`n`）に文があっても表示されません
 - **表記**: 「他」「全て」「分かる」「様々」「頃」「時」「既に」「更に」「又は」「生き物」など、常用漢字で書ける語は漢字で書きます。「ください」「できる」「こと」「もの」「ため」「など」「ほど」などの補助的な語、常用外の漢字の語（ほとんど・およそ・かつて など）、固有名詞・引用・読み仮名は仮名のままにします
 
+## 問題ごとの挿絵の編集
+
+- `materials/question-images.json` に問題IDごとの絵の名前（Noto Emoji の名前。例: `chipmunk`、`mouse`、`musical-keyboard`）を書きます。`null` はジャンルの銅版画を表示します（生き物ジャンルの銅版画はタコなので、`null` にするのはタコの問題だけ）
+- 答えそのものや、選択肢の1つだけに当てはまる絵は選ばない（問題文に出てくるものか、答えを明かさない周辺の絵にする）。不快に感じる人が多い絵（ゴキブリ・クモ・ヘビ・ミミズ・ネズミ（ドブネズミの絵）・細菌・内臓・血・注射・骸骨など）は使わず、その題材の問題には中立的な絵を選ぶ
+- 編集後に SVG を書き出して `dist/` を再生成します:
+
+```bash
+npm install --no-save @iconify-json/noto @iconify/utils
+node tools/make-question-art.cjs && node prepare.cjs
+```
+
 ## ディレクトリ構成
 
-- `materials/`: 全1,304問の原本 (`questions.json`)、翻訳データ (`i18n/ui/`, `i18n/questions/`)、ジャンル挿絵10種 (`art/`)、`favicon.svg`
+- `materials/`: 全1,304問の原本 (`questions.json`)、問題ごとの挿絵の割り当て (`question-images.json`)、翻訳データ (`i18n/ui/`, `i18n/questions/`)、ジャンル挿絵10種 (`art/`)、`favicon.svg`
 - `reference/`: 画面を構成する HTML / CSS の原本 (`index.html`, `style.css`)
 - `prepare.cjs`: `materials/` から `dist/questions.js`・`dist/i18n-strings.js`・`dist/i18n/questions.<言語>.js` を生成するスクリプト
-- `tools/`: 繁體中文生成スクリプト
-- `dist/`: 実行用静的ファイル一式 (`index.html`, `style.css`, `favicon.svg`, `art/`, `questions.js`, `i18n-strings.js`, `i18n.js`, `i18n/`, `players.js`, `license.js`, `app.js`)
+- `tools/`: 繁體中文生成スクリプト、問題ごとの挿絵の書き出しスクリプト (`make-question-art.cjs`)
+- `dist/`: 実行用静的ファイル一式 (`index.html`, `style.css`, `favicon.svg`, `og-image.png`, `robots.txt`, `sitemap.xml`, `art/`（`art/q/` は問題ごとの挿絵とそのライセンス）, `questions.js`, `i18n-strings.js`, `i18n.js`, `i18n/`, `players.js`, `license.js`, `app.js`)
 
 ## ローカル起動
 

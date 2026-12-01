@@ -3,6 +3,9 @@
 
   const QUESTIONS = Array.isArray(window.QUIZ_QUESTIONS) ? window.QUIZ_QUESTIONS : [];
   const QUESTION_MAP = new Map(QUESTIONS.map((q) => [q.id, q]));
+  // Per-question illustration names (materials/question-images.json → dist/art/q/<name>.svg)
+  const QUESTION_IMAGES =
+    window.QUIZ_QUESTION_IMAGES && typeof window.QUIZ_QUESTION_IMAGES === 'object' ? window.QUIZ_QUESTION_IMAGES : {};
   const QUESTION_INDEX_MAP = new Map(QUESTIONS.map((q, idx) => [q.id, idx + 1]));
   const CATEGORIES = Array.from(new Set(QUESTIONS.map((q) => q.category)));
   const TOTAL_QUESTIONS = QUESTIONS.length;
@@ -14,6 +17,12 @@
   const CONTACT_TIMEOUT_MS = 20000;
   const CONTACT_MESSAGE_MIN = 5;
   const CONTACT_MESSAGE_MAX = 4500;
+  // Footer visitor counter: each browser is counted once per day with the Abacus counting API.
+  // VISITOR_COUNT_OFFSET is added to the number shown (set it to 0 to show the raw count).
+  const VISITOR_API = 'https://abacus.jasoncameron.dev';
+  const VISITOR_COUNTER = 'trivia-hisator-notebook/visitors';
+  const VISITOR_COUNT_OFFSET = 310;
+  const VISITOR_DAY_KEY = 'trivia-lab.visitor-day';
   // `label` stays Japanese on purpose: it is only used in the metadata sent to the developer inbox.
   const CONTACT_CATEGORY_META = Object.freeze({
     'question-error': { label: '問題の誤り・誤字の報告', labelKey: 'contact.catQuestionError', apiCategory: 'bug' },
@@ -190,6 +199,8 @@
     dialogAdPopup: document.getElementById('dialog-ad-popup'),
     headerAdBtns: document.querySelectorAll('[data-open-ad]'),
     footerLicenseBtn: document.getElementById('footer-license-btn'),
+    footerVisitors: document.getElementById('footer-visitors'),
+    footerVisitorsCount: document.getElementById('footer-visitors-count'),
     footerCatalogBtn: document.getElementById('footer-catalog-btn'),
     footerContactBtn: document.getElementById('footer-contact-btn'),
     adPopupLicenseBtn: document.getElementById('ad-popup-license-btn'),
@@ -961,7 +972,10 @@
     const promptWidth = visualLength(tq.prompt);
     dom.questionPrompt.classList.toggle('is-long', promptWidth > 135 && promptWidth <= 185);
     dom.questionPrompt.classList.toggle('is-xlong', promptWidth > 185);
-    dom.questionArt.src = './art/' + q.art + '.png';
+    // The question's own illustration (Noto Emoji, chosen per question) or else the genre engraving
+    const subjectArt = QUESTION_IMAGES[q.id];
+    dom.questionArt.src = subjectArt ? './art/q/' + subjectArt + '.svg' : './art/' + q.art + '.png';
+    dom.questionArt.classList.toggle('is-subject-art', Boolean(subjectArt));
     dom.questionArt.alt = t('quiz.artAlt', { cat: catLabel(q.category) });
 
     dom.answerHeading.textContent = answered
@@ -3873,8 +3887,68 @@
     }
   }
 
+  // Visitor counter (footer) ----------------------------------------------------
+  let visitorCount = null;
+
+  function renderVisitorCount() {
+    if (!dom.footerVisitors || !dom.footerVisitorsCount) return;
+    if (visitorCount === null) {
+      dom.footerVisitors.hidden = true;
+      return;
+    }
+    let text;
+    try {
+      text = visitorCount.toLocaleString(i18n.getLanguage());
+    } catch (_) {
+      text = String(visitorCount);
+    }
+    dom.footerVisitorsCount.textContent = text;
+    dom.footerVisitors.hidden = false;
+  }
+
+  // Counts this browser once per day (later visits that day only read the total).
+  // If the counter can't be reached (offline, file://, blocked) it simply stays hidden.
+  function loadVisitorCount() {
+    if (!dom.footerVisitors || typeof window.fetch !== 'function') return;
+    if (!/^https?:$/.test(window.location.protocol)) return;
+    const now = new Date();
+    const today = now.getFullYear() + '-' + (now.getMonth() + 1) + '-' + now.getDate();
+    let lastDay = null;
+    try {
+      lastDay = window.localStorage.getItem(VISITOR_DAY_KEY);
+    } catch (_) {
+      lastDay = null;
+    }
+    const alreadyCounted = lastDay === today;
+    const url = VISITOR_API + (alreadyCounted ? '/get/' : '/hit/') + VISITOR_COUNTER;
+    const controller = typeof AbortController === 'function' ? new AbortController() : null;
+    const timer = controller ? window.setTimeout(() => controller.abort(), 8000) : 0;
+    window
+      .fetch(url, { cache: 'no-store', credentials: 'omit', signal: controller ? controller.signal : undefined })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        const raw = data ? (data.value !== undefined ? data.value : data.count) : undefined;
+        const n = Number(raw);
+        if (raw === undefined || raw === null || !Number.isFinite(n) || n < 0) return;
+        if (!alreadyCounted) {
+          try {
+            window.localStorage.setItem(VISITOR_DAY_KEY, today);
+          } catch (_) {
+            // ignore (private mode etc.)
+          }
+        }
+        visitorCount = Math.floor(n) + VISITOR_COUNT_OFFSET;
+        renderVisitorCount();
+      })
+      .catch(() => {})
+      .then(() => {
+        if (timer) window.clearTimeout(timer);
+      });
+  }
+
   function handleLanguageChanged() {
     populateLanguageSelects();
+    renderVisitorCount();
     applyLicenseUi();
     renderAll();
     if (currentMainView === 'contact') {
@@ -3951,6 +4025,7 @@
     applyLicenseUi();
     renderAll();
     updateContactCharCount();
+    loadVisitorCount();
 
     // Keep the page hidden briefly while the selected language's questions load, so players
     // don't see the Japanese originals flash first (CSS also reveals it after 3 s as a fallback).
