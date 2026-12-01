@@ -186,7 +186,7 @@
     dialogReferences: document.getElementById('dialog-references'),
     dialogContact: document.getElementById('dialog-contact'),
     dialogAdPopup: document.getElementById('dialog-ad-popup'),
-    footerAdLink: document.getElementById('footer-ad-link'),
+    headerAdBtn: document.getElementById('header-ad-btn'),
     footerLicenseBtn: document.getElementById('footer-license-btn'),
     footerCatalogBtn: document.getElementById('footer-catalog-btn'),
     adPopupLicenseBtn: document.getElementById('ad-popup-license-btn'),
@@ -225,6 +225,18 @@
     refsSitesSummary: document.getElementById('refs-sites-summary'),
     refsSitesList: document.getElementById('refs-sites-list'),
 
+    feedbackChoiceNotes: document.getElementById('feedback-choice-notes'),
+    feedbackAiBtn: document.getElementById('feedback-ai-btn'),
+    dialogAi: document.getElementById('dialog-ai'),
+    aiPrompt: document.getElementById('ai-prompt'),
+    aiServices: document.getElementById('ai-services'),
+    aiFeedback: document.getElementById('ai-feedback'),
+    aiCopyBtn: document.getElementById('ai-copy-btn'),
+    aiBuiltin: document.getElementById('ai-builtin'),
+    aiBuiltinBtn: document.getElementById('ai-builtin-btn'),
+    aiBuiltinStatus: document.getElementById('ai-builtin-status'),
+    aiBuiltinOutput: document.getElementById('ai-builtin-output'),
+
     langSelects: document.querySelectorAll('[data-lang-select]'),
     langNotice: document.getElementById('lang-notice'),
   };
@@ -235,6 +247,7 @@
     references: dom.dialogReferences,
     contact: dom.dialogContact,
     ad: dom.dialogAdPopup,
+    ai: dom.dialogAi,
   };
 
   let storageAvailable = checkStorageAvailable();
@@ -746,8 +759,8 @@
     const lic = getLicenseStatus();
     const adFree = Boolean(lic.isAdFree);
 
-    if (dom.footerAdLink) {
-      dom.footerAdLink.hidden = adFree;
+    if (dom.headerAdBtn) {
+      dom.headerAdBtn.hidden = adFree;
     }
     if (dom.footerLicenseBtn) {
       dom.footerLicenseBtn.textContent = adFree
@@ -956,6 +969,17 @@
 
       dom.feedbackExplanation.textContent = tq.explanation;
 
+      if (dom.feedbackChoiceNotes) {
+        dom.feedbackChoiceNotes.innerHTML = '';
+        const notes = buildChoiceNotes(q, { order: item.order, selected: item.selected });
+        if (notes) {
+          while (notes.firstChild) dom.feedbackChoiceNotes.appendChild(notes.firstChild);
+          dom.feedbackChoiceNotes.hidden = false;
+        } else {
+          dom.feedbackChoiceNotes.hidden = true;
+        }
+      }
+
       dom.feedbackReferenceRow.innerHTML = '';
       if (appendReferenceEntries(dom.feedbackReferenceRow, q)) {
         dom.feedbackReferenceRow.hidden = false;
@@ -1153,8 +1177,12 @@
       li.appendChild(answersEl);
       li.appendChild(expEl);
 
+      const notes = buildChoiceNotes(q, { order: item.order, selected: item.selected });
+      if (notes) li.appendChild(notes);
+
       const refRow = createReferenceRow(q);
       if (refRow) li.appendChild(refRow);
+      li.appendChild(makeAiAskButton({ question: q, order: item.order, selected: item.selected }));
 
       dom.resultReviewList.appendChild(li);
     });
@@ -1353,6 +1381,8 @@
 
       body.appendChild(ansLine);
       body.appendChild(expLine);
+      const reviewNotes = buildChoiceNotes(q, { selected: prevSelected });
+      if (reviewNotes) body.appendChild(reviewNotes);
 
       const footer = document.createElement('div');
       footer.className = 'catalog-details-footer';
@@ -1367,6 +1397,7 @@
       reportBtn.addEventListener('click', function () {
         openContactDialog({ question: q, openerEl: reportBtn });
       });
+      footer.appendChild(makeAiAskButton({ question: q, selected: prevSelected }));
       footer.appendChild(reportBtn);
       body.appendChild(footer);
 
@@ -2242,6 +2273,12 @@
             tag.textContent = t('catalog.tagPrevious');
             cEl.appendChild(tag);
           }
+          if (!isAnswer && tq.choiceNotes[cIdx]) {
+            const noteEl = document.createElement('span');
+            noteEl.className = 'catalog-choice-note';
+            noteEl.textContent = tq.choiceNotes[cIdx];
+            cEl.appendChild(noteEl);
+          }
 
           choicesGrid.appendChild(cEl);
         });
@@ -2274,6 +2311,10 @@
         reportBtn.addEventListener('click', function () {
           openContactDialog({ question: q, openerEl: reportBtn });
         });
+        // Asking an AI is offered once the question has been answered (graded)
+        if (status !== 'unanswered') {
+          footer.appendChild(makeAiAskButton({ question: q, selected: prevSelected }));
+        }
         footer.appendChild(reportBtn);
 
         detailsBody.appendChild(footer);
@@ -2541,6 +2582,289 @@
         refsFilter.category = dom.refsCategory.value || 'all';
         renderReferencesDialog();
       });
+    }
+  }
+
+  // Notes for the choices that are not the answer ----------------------------
+  // order: display order of the original choice indexes; selected: the player's pick (original index)
+  function buildChoiceNotes(q, options) {
+    const opts = options || {};
+    const tq = qt(q);
+    const order = Array.isArray(opts.order) ? opts.order : [0, 1, 2, 3];
+    const list = document.createElement('ul');
+    list.className = 'choice-notes-list';
+    order.forEach((origIdx, displayIdx) => {
+      if (origIdx === q.answer) return;
+      const note = tq.choiceNotes[origIdx];
+      if (!note) return;
+      const li = document.createElement('li');
+      li.className = 'choice-note' + (origIdx === opts.selected ? ' is-picked' : '');
+      const head = document.createElement('span');
+      head.className = 'choice-note-head';
+      const letter = document.createElement('span');
+      letter.className = 'choice-note-letter';
+      letter.textContent = LETTERS[displayIdx] || String(displayIdx + 1);
+      const name = document.createElement('span');
+      name.className = 'choice-note-name';
+      name.textContent = tq.choices[origIdx];
+      head.appendChild(letter);
+      head.appendChild(name);
+      if (origIdx === opts.selected) {
+        const tag = document.createElement('span');
+        tag.className = 'choice-note-tag';
+        tag.textContent = t('quiz.yourPick');
+        head.appendChild(tag);
+      }
+      const body = document.createElement('span');
+      body.className = 'choice-note-text';
+      body.textContent = note;
+      li.appendChild(head);
+      li.appendChild(body);
+      list.appendChild(li);
+    });
+    if (list.children.length === 0) return null;
+    const wrap = document.createElement('div');
+    wrap.className = 'choice-notes';
+    const title = document.createElement('p');
+    title.className = 'choice-notes-title';
+    title.textContent = t('quiz.otherChoices');
+    wrap.appendChild(title);
+    wrap.appendChild(list);
+    return wrap;
+  }
+
+  // Ask an AI about a graded question --------------------------------------------
+  const AI_SERVICES = [
+    { id: 'chatgpt', name: 'ChatGPT', base: 'https://chatgpt.com/', query: (p) => 'https://chatgpt.com/?q=' + p },
+    { id: 'claude', name: 'Claude', base: 'https://claude.ai/new', query: (p) => 'https://claude.ai/new?q=' + p },
+    { id: 'gemini', name: 'Gemini', base: 'https://gemini.google.com/app', query: null },
+    { id: 'perplexity', name: 'Perplexity', base: 'https://www.perplexity.ai/', query: (p) => 'https://www.perplexity.ai/search?q=' + p },
+    { id: 'copilot', name: 'Copilot', base: 'https://copilot.microsoft.com/', query: (p) => 'https://copilot.microsoft.com/?q=' + p },
+  ];
+  const AI_MAX_URL_LENGTH = 7000;
+  const BUILTIN_AI_LANGS = ['en', 'ja', 'es'];
+  let aiContext = null;
+  let aiBuiltinRunning = false;
+
+  function buildAiPrompt(q, options) {
+    const opts = options || {};
+    const tq = qt(q);
+    const order = Array.isArray(opts.order) ? opts.order : [0, 1, 2, 3];
+    const letterOf = (origIdx) => LETTERS[order.indexOf(origIdx)] || '';
+    const lines = [t('ai.promptIntro'), '', t('ai.promptQuestion', { text: tq.prompt.replace(/\n+/g, '') }), t('ai.promptChoices')];
+    order.forEach((origIdx, displayIdx) => {
+      lines.push(`${LETTERS[displayIdx]}. ${tq.choices[origIdx]}`);
+    });
+    lines.push(t('ai.promptCorrect', { text: `${letterOf(q.answer)}. ${tq.choices[q.answer]}` }));
+    if (isValidChoiceIndex(opts.selected)) {
+      const verdict = opts.selected === q.answer ? t('ai.verdictCorrect') : t('ai.verdictWrong');
+      lines.push(t('ai.promptMine', { text: `${letterOf(opts.selected)}. ${tq.choices[opts.selected]}`, verdict: verdict }));
+    }
+    lines.push(t('ai.promptExplanation', { text: tq.explanation }));
+    lines.push('', t('ai.promptAsk'));
+    return lines.join('\n');
+  }
+
+  function setAiFeedback(text) {
+    if (!dom.aiFeedback) return;
+    dom.aiFeedback.textContent = text || '';
+    dom.aiFeedback.hidden = !text;
+  }
+
+  function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text);
+    }
+    return new Promise(function (resolve, reject) {
+      try {
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        const ok = document.execCommand('copy');
+        ta.remove();
+        if (ok) resolve();
+        else reject(new Error('copy failed'));
+      } catch (err) {
+        reject(err);
+      }
+    });
+  }
+
+  function currentAiPromptText() {
+    return dom.aiPrompt ? dom.aiPrompt.value : '';
+  }
+
+  // Service links: prefilled where the service supports it; otherwise (or when too long) copy + open
+  function renderAiServices() {
+    if (!dom.aiServices) return;
+    const promptText = currentAiPromptText();
+    const encoded = encodeURIComponent(promptText);
+    dom.aiServices.innerHTML = '';
+    for (const svc of AI_SERVICES) {
+      const link = document.createElement('a');
+      link.className = 'ai-service-btn';
+      link.target = '_blank';
+      link.rel = 'noopener noreferrer';
+      link.dataset.service = svc.id;
+      const prefilled = svc.query ? svc.query(encoded) : null;
+      const usePrefill = prefilled && prefilled.length <= AI_MAX_URL_LENGTH;
+      link.href = usePrefill ? prefilled : svc.base;
+      const name = document.createElement('span');
+      name.className = 'ai-service-name';
+      name.textContent = svc.name;
+      const hint = document.createElement('span');
+      hint.className = 'ai-service-hint';
+      hint.textContent = usePrefill ? t('ai.opensWithText') : t('ai.copyAndOpen');
+      link.appendChild(name);
+      link.appendChild(hint);
+      if (!usePrefill) {
+        link.addEventListener('click', function () {
+          copyText(currentAiPromptText()).then(
+            function () {
+              setAiFeedback(t('ai.pasteHint', { name: svc.name }));
+            },
+            function () {
+              setAiFeedback(t('ai.copyFailed'));
+            }
+          );
+        });
+      }
+      dom.aiServices.appendChild(link);
+    }
+  }
+
+  function getBuiltinAi() {
+    return typeof window.LanguageModel !== 'undefined' ? window.LanguageModel : null;
+  }
+
+  function builtinAiOptions() {
+    const lang = i18n.getLanguage();
+    const out = BUILTIN_AI_LANGS.includes(lang) ? lang : null;
+    if (!out) return null;
+    return {
+      expectedInputs: [{ type: 'text', languages: [out] }],
+      expectedOutputs: [{ type: 'text', languages: [out] }],
+    };
+  }
+
+  async function refreshBuiltinAi() {
+    if (!dom.aiBuiltin) return;
+    const LM = getBuiltinAi();
+    const opts = builtinAiOptions();
+    let state = 'unavailable';
+    if (LM && opts && typeof LM.availability === 'function') {
+      try {
+        state = await LM.availability(opts);
+      } catch (_) {
+        state = 'unavailable';
+      }
+    }
+    dom.aiBuiltin.hidden = state === 'unavailable';
+  }
+
+  async function runBuiltinAi() {
+    const LM = getBuiltinAi();
+    const opts = builtinAiOptions();
+    if (!LM || !opts || aiBuiltinRunning) return;
+    aiBuiltinRunning = true;
+    if (dom.aiBuiltinBtn) dom.aiBuiltinBtn.disabled = true;
+    if (dom.aiBuiltinOutput) {
+      dom.aiBuiltinOutput.hidden = false;
+      dom.aiBuiltinOutput.textContent = '';
+    }
+    if (dom.aiBuiltinStatus) dom.aiBuiltinStatus.textContent = t('ai.builtinThinking');
+    try {
+      const session = await LM.create(
+        Object.assign({}, opts, {
+          monitor: function (m) {
+            m.addEventListener('downloadprogress', function (e) {
+              if (dom.aiBuiltinStatus) {
+                dom.aiBuiltinStatus.textContent = t('ai.builtinDownloading', { pct: Math.round((e.loaded || 0) * 100) });
+              }
+            });
+          },
+        })
+      );
+      if (dom.aiBuiltinStatus) dom.aiBuiltinStatus.textContent = t('ai.builtinThinking');
+      let out = '';
+      const stream = session.promptStreaming(currentAiPromptText());
+      for await (const chunk of stream) {
+        // Older builds stream the whole text so far, newer ones only the new part
+        out = typeof chunk === 'string' && chunk.startsWith(out) ? chunk : out + chunk;
+        if (dom.aiBuiltinOutput) dom.aiBuiltinOutput.textContent = out;
+      }
+      if (dom.aiBuiltinStatus) dom.aiBuiltinStatus.textContent = t('ai.builtinDone');
+      if (typeof session.destroy === 'function') session.destroy();
+    } catch (_) {
+      if (dom.aiBuiltinStatus) dom.aiBuiltinStatus.textContent = t('ai.builtinFailed');
+    } finally {
+      aiBuiltinRunning = false;
+      if (dom.aiBuiltinBtn) dom.aiBuiltinBtn.disabled = false;
+    }
+  }
+
+  // context: { question, order, selected }
+  function openAiDialog(context, openerEl) {
+    if (!context || !context.question) return;
+    aiContext = context;
+    if (dom.aiPrompt) dom.aiPrompt.value = buildAiPrompt(context.question, context);
+    setAiFeedback('');
+    if (dom.aiBuiltinOutput) {
+      dom.aiBuiltinOutput.hidden = true;
+      dom.aiBuiltinOutput.textContent = '';
+    }
+    if (dom.aiBuiltinStatus) dom.aiBuiltinStatus.textContent = t('ai.builtinHint');
+    renderAiServices();
+    refreshBuiltinAi();
+    openDialog('ai', openerEl || document.activeElement);
+  }
+
+  function makeAiAskButton(context) {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'ai-ask-btn ai-ask-btn-sm';
+    btn.textContent = t('ai.ask');
+    btn.addEventListener('click', function () {
+      openAiDialog(context, btn);
+    });
+    return btn;
+  }
+
+  function bindAiControls() {
+    if (dom.feedbackAiBtn) {
+      dom.feedbackAiBtn.addEventListener('click', function () {
+        const activeRound = state.practice || state.round;
+        const item = activeRound && activeRound.items[activeRound.index];
+        const q = item ? QUESTION_MAP.get(item.id) : null;
+        if (q && item.selected !== null) {
+          openAiDialog({ question: q, order: item.order, selected: item.selected }, dom.feedbackAiBtn);
+        }
+      });
+    }
+    if (dom.aiPrompt) {
+      dom.aiPrompt.addEventListener('input', function () {
+        renderAiServices();
+      });
+    }
+    if (dom.aiCopyBtn) {
+      dom.aiCopyBtn.addEventListener('click', function () {
+        copyText(currentAiPromptText()).then(
+          function () {
+            setAiFeedback(t('ai.copied'));
+          },
+          function () {
+            if (dom.aiPrompt) dom.aiPrompt.select();
+            setAiFeedback(t('ai.copyFailed'));
+          }
+        );
+      });
+    }
+    if (dom.aiBuiltinBtn) {
+      dom.aiBuiltinBtn.addEventListener('click', runBuiltinAi);
     }
   }
 
@@ -3119,12 +3443,15 @@
     }
   }
 
+  // options.preview: settings preview (doesn't count as shown)
+  // options.manual: opened from the header ad button (counts as shown; opens over other dialogs)
   function showAdPopupDialog(options) {
     const preview = Boolean(options && options.preview);
-    if (!preview && getLicenseStatus().isAdFree) return;
+    const manual = Boolean(options && options.manual);
+    if (!preview && !manual && getLicenseStatus().isAdFree) return;
 
     if (activeDialogName && activeDialogName !== 'ad') {
-      if (preview) {
+      if (preview || manual) {
         closeDialog({ restoreFocus: false, suppressPendingAd: true });
       } else {
         pendingAdPopup = true;
@@ -3137,8 +3464,8 @@
     if (dom.adPopupDismissBtn) {
       dom.adPopupDismissBtn.textContent = preview ? t('ad.dismissPreview') : t('ad.dismiss');
     }
-    openDialog('ad', document.activeElement);
-    // The hourly schedule counts from the moment the ad is actually on screen
+    openDialog('ad', (options && options.openerEl) || document.activeElement);
+    // The 30-minute schedule counts from the moment the ad is actually on screen
     if (!preview && licenseApi && typeof licenseApi.recordAdShown === 'function') {
       licenseApi.recordAdShown();
     }
@@ -3284,6 +3611,12 @@
         openDialog('account', btn);
       });
     });
+
+    if (dom.headerAdBtn) {
+      dom.headerAdBtn.addEventListener('click', function () {
+        showAdPopupDialog({ manual: true, openerEl: dom.headerAdBtn });
+      });
+    }
 
     if (dom.adPopupLicenseBtn) {
       dom.adPopupLicenseBtn.addEventListener('click', function () {
@@ -3499,6 +3832,7 @@
 
     bindEvents();
     bindReferencesControls();
+    bindAiControls();
     bindLanguageSelects();
     applyLicenseUi();
     renderAll();

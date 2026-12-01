@@ -23,6 +23,12 @@
             <span class="brand-name" data-i18n="app.name">トリビアラボ</span>
           </a>
 
+          <button type="button" class="ad-header-btn" id="header-ad-btn" data-i18n-attr="aria-label:nav.adAria;title:nav.adAria" aria-label="広告：HisatorNotebook のご紹介を見る" title="広告：HisatorNotebook のご紹介を見る">
+            <img class="ad-header-logo" src="./ad/hisator-logo.webp" width="22" height="22" alt="" decoding="async">
+            <span class="ad-header-name">HisatorNotebook</span>
+            <span class="ad-header-tag" data-i18n="nav.adTag">広告</span>
+          </button>
+
           <div class="header-tools-mobile">
             <label class="lang-switch lang-switch-mobile">
               <svg class="lang-icon" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -196,7 +202,15 @@
                 <span class="feedback-answer-line" id="feedback-answer-line"></span>
               </div>
               <p class="feedback-explanation" id="feedback-explanation"></p>
+              <div class="choice-notes" id="feedback-choice-notes" hidden></div>
               <div class="reference-row" id="feedback-reference-row" hidden></div>
+              <button type="button" class="ai-ask-btn" id="feedback-ai-btn">
+                <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M10 2.5l1.6 4.1 4.1 1.6-4.1 1.6L10 13.9l-1.6-4.1-4.1-1.6 4.1-1.6Z"/>
+                  <path d="M15.5 13l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7Z"/>
+                </svg>
+                <span data-i18n="ai.ask">AIに詳しく聞く</span>
+              </button>
               <div class="feedback-actions">
                 <button type="button" class="feedback-report-btn" id="feedback-report-btn" data-i18n="quiz.report">この問題について問い合わせ</button>
                 <button type="button" class="btn btn-primary" id="next-btn">次の問題へ</button>
@@ -258,7 +272,7 @@
           </div>
 
           <div class="result-actions">
-            <button type="button" class="btn btn-primary" id="retry-btn" data-i18n="result.retry">もう一度挑戦する</button>
+            <button type="button" class="btn btn-primary" id="retry-btn" data-i18n="result.retry">次に進む</button>
             <button type="button" class="btn btn-primary" id="result-back-quiz-btn" hidden>通常クイズに戻る</button>
             <button type="button" class="btn btn-secondary" id="result-review-btn" hidden>間違えた問題を復習する</button>
           </div>
@@ -346,7 +360,6 @@
           <span>TRIVIA LAB</span>
         </div>
         <div class="footer-links">
-          <a class="footer-ad" id="footer-ad-link" href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer"><img class="footer-ad-logo" src="./ad/hisator-logo.webp" width="18" height="18" alt="" decoding="async" loading="lazy"><span data-i18n="footer.ad">広告・HisatorNotebook</span></a>
           <button type="button" class="footer-link-btn" id="footer-license-btn" data-open-license>広告非表示</button>
           <button type="button" class="footer-link-btn" id="footer-catalog-btn" data-i18n="footer.catalog">問題一覧</button>
           <button type="button" class="footer-link-btn" id="footer-refs-btn" data-dialog-open="references" data-i18n="footer.refs">参考文献</button>
@@ -510,6 +523,39 @@
     </div>
   </div>
 
+  <!-- Dialog: AI に詳しく聞く（採点後の問題・選択肢を AI に渡す） -->
+  <div class="modal-overlay" id="dialog-ai" role="dialog" aria-modal="true" aria-labelledby="dialog-ai-title" hidden>
+    <div class="modal-panel ai-modal-panel">
+      <div class="modal-header">
+        <h2 class="modal-title" id="dialog-ai-title" tabindex="-1" data-i18n="ai.title">AIに詳しく聞く</h2>
+        <button type="button" class="modal-close" data-dialog-close data-i18n-attr="aria-label:common.close" aria-label="閉じる">
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M5 5l10 10M15 5 5 15"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-lead" data-i18n="ai.lead"></p>
+        <div class="ai-builtin" id="ai-builtin" hidden>
+          <button type="button" class="btn btn-primary btn-sm" id="ai-builtin-btn" data-i18n="ai.builtin">ブラウザ内蔵AIで解説する</button>
+          <p class="field-hint" id="ai-builtin-status" data-i18n="ai.builtinHint"></p>
+          <div class="ai-builtin-output" id="ai-builtin-output" aria-live="polite" hidden></div>
+        </div>
+        <p class="ai-section-label" data-i18n="ai.openWith">AI サービスで開く</p>
+        <div class="ai-services" id="ai-services"></div>
+        <p class="ai-feedback" id="ai-feedback" role="status" hidden></p>
+        <div class="form-field ai-prompt-field">
+          <div class="form-label-row">
+            <label class="form-label" for="ai-prompt" data-i18n="ai.promptLabel">AI に渡す内容（編集できます）</label>
+            <button type="button" class="btn btn-secondary btn-sm" id="ai-copy-btn" data-i18n="ai.copy">コピー</button>
+          </div>
+          <textarea id="ai-prompt" class="form-textarea ai-prompt" rows="10"></textarea>
+        </div>
+        <p class="ai-note" data-i18n="ai.note"></p>
+      </div>
+    </div>
+  </div>
+
   <!-- Dialog: 30分に1回、画面中央に表示する広告 -->
   <div class="modal-overlay ad-overlay" id="dialog-ad-popup" role="dialog" aria-modal="true" aria-labelledby="dialog-ad-title" hidden>
     <div class="modal-panel ad-modal-panel">
@@ -537,10 +583,10 @@
       <div class="modal-body ad-body">
         <p class="ad-promo-desc" data-i18n-html="ad.descHtml"></p>
         <ul class="ad-features">
-          <li><img src="./ad/feature-mindmap.webp" width="36" height="36" alt="" decoding="async" loading="lazy"><span data-i18n="ad.feature1">マインドマップ</span></li>
-          <li><img src="./ad/feature-notes.webp" width="36" height="36" alt="" decoding="async" loading="lazy"><span data-i18n="ad.feature2">ノート・PDF編集</span></li>
-          <li><img src="./ad/feature-video.webp" width="36" height="36" alt="" decoding="async" loading="lazy"><span data-i18n="ad.feature3">動画メモ</span></li>
-          <li><img src="./ad/feature-ai.webp" width="36" height="36" alt="" decoding="async" loading="lazy"><span data-i18n="ad.feature4">AI連携</span></li>
+          <li data-i18n="ad.feature1">マインドマップ</li>
+          <li data-i18n="ad.feature2">ノート・PDF編集</li>
+          <li data-i18n="ad.feature3">動画メモ</li>
+          <li data-i18n="ad.feature4">AI連携</li>
         </ul>
         <div class="ad-promo-actions">
           <a class="btn btn-primary" id="ad-popup-visit-link" href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer" data-i18n="ad.visit">HisatorNotebook を詳しく見る ↗</a>

@@ -212,6 +212,12 @@
           : q.choices,
       explanation: tr ? pick(tr.e, q.explanation) : q.explanation,
       hint: tr ? pick(tr.h, q.hint) : q.hint,
+      // Short notes for the wrong choices (null at the correct answer's index)
+      choiceNotes: (q.choices || []).map((_, i) => {
+        const base = Array.isArray(q.choiceNotes) ? q.choiceNotes[i] : null;
+        const local = tr && Array.isArray(tr.n) ? tr.n[i] : null;
+        return pick(local, typeof base === 'string' && base.trim() ? base : null);
+      }),
       refTitles: refs.map((r, i) => (tr && Array.isArray(tr.r) ? pick(tr.r[i], r && r.title) : r && r.title)),
       videoTitles: (Array.isArray(q.videos) ? q.videos : []).map((v, i) =>
         tr && Array.isArray(tr.v) ? pick(tr.v[i], v && v.title) : v && v.title
