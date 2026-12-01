@@ -21,7 +21,7 @@ if (fs.existsSync(imagesPath)) {
 }
 fs.writeFileSync(
   path.join('dist', 'questions.js'),
-  'window.QUIZ_QUESTIONS = ' + json + '\nwindow.QUIZ_QUESTION_IMAGES = ' + JSON.stringify(images) + ';\n'
+  'window.QUIZ_QUESTIONS = ' + json.trimEnd() + ';\nwindow.QUIZ_QUESTION_IMAGES = ' + JSON.stringify(images) + ';\n'
 );
 console.log(`questions.js: ${questions.length} questions, ${Object.keys(images).length} with their own illustration`);
 
