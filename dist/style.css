@@ -1786,9 +1786,20 @@ button {
   user-select: none;
 }
 
-/* Contact Dialog (お問い合わせ) */
-.contact-modal-panel {
-  max-width: 560px;
+/* Contact View (お問い合わせ：画面として表示) */
+.view-contact {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contact-card {
+  max-width: 680px;
+  background-color: var(--surface);
+  border: 1.8px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  padding: 20px 22px;
 }
 
 .contact-destination-note {
@@ -2654,8 +2665,20 @@ button {
   margin-top: 10px;
 }
 
-.review-modal-panel {
-  max-width: 600px;
+/* Review View (復習：画面として表示) */
+.view-review {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.view-review .review-summary-card {
+  margin-bottom: 0;
+  background-color: var(--surface);
+  border: 1.8px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  padding: 18px 20px;
 }
 
 .review-summary-card {
@@ -3021,6 +3044,14 @@ kbd {
     height: 15px;
     padding: 0 4px;
     font-size: 0.62rem;
+  }
+
+  .contact-card {
+    padding: 16px 14px;
+  }
+
+  .view-review .review-summary-card {
+    padding: 14px 14px;
   }
 
   .contact-form-actions {

@@ -35,6 +35,7 @@
   "hero.reviewSubtitleOne": "Retry the questions you got wrong one at a time. Your regular score is kept.",
   "common.backToQuiz": "Back to quiz",
   "common.backToCatalog": "Back to questions",
+  "common.backToReview": "Back to review",
   "common.close": "Close",
   "common.cancel": "Cancel",
   "score.label": "Score",

@@ -35,6 +35,7 @@
   "hero.reviewSubtitleOne": "逐题重新挑战你答错的题目。常规得分将保持不变。",
   "common.backToQuiz": "返回答题",
   "common.backToCatalog": "返回题库",
+  "common.backToReview": "返回复习",
   "common.close": "关闭",
   "common.cancel": "取消",
   "score.label": "得分",

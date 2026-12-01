@@ -182,13 +182,16 @@
 
     dialogAccount: document.getElementById('dialog-account'),
     accountDialogBody: document.getElementById('account-dialog-body'),
-    dialogReview: document.getElementById('dialog-review'),
+    viewReview: document.getElementById('view-review'),
     dialogReferences: document.getElementById('dialog-references'),
-    dialogContact: document.getElementById('dialog-contact'),
+    viewContact: document.getElementById('view-contact'),
+    contactCancelBtn: document.getElementById('contact-cancel-btn'),
+    contactDoneBtn: document.getElementById('contact-done-btn'),
     dialogAdPopup: document.getElementById('dialog-ad-popup'),
     headerAdBtns: document.querySelectorAll('[data-open-ad]'),
     footerLicenseBtn: document.getElementById('footer-license-btn'),
     footerCatalogBtn: document.getElementById('footer-catalog-btn'),
+    footerContactBtn: document.getElementById('footer-contact-btn'),
     adPopupLicenseBtn: document.getElementById('ad-popup-license-btn'),
     adPopupDismissBtn: document.getElementById('ad-popup-dismiss-btn'),
 
@@ -241,11 +244,10 @@
     langNotice: document.getElementById('lang-notice'),
   };
 
+  // 復習・お問い合わせはクイズ・問題一覧と同じ「画面」（currentMainView）で、ポップアップではない
   const DIALOGS = {
     account: dom.dialogAccount,
-    review: dom.dialogReview,
     references: dom.dialogReferences,
-    contact: dom.dialogContact,
     ad: dom.dialogAdPopup,
     ai: dom.dialogAi,
   };
@@ -261,6 +263,9 @@
   let currentMainView = 'quiz';
   let practiceOrigin = null;
   let catalogReturnContext = null;
+  // Where "back" from the contact screen goes (the screen and spot the report was sent from)
+  let contactReturn = null;
+  let lastRenderedView = 'quiz';
   let reviewCategoryFilter = 'all';
   let contactContextQuestion = null;
   let contactSubmitting = false;
@@ -820,15 +825,34 @@
     renderReviewNavBadge();
 
     const isCatalog = currentMainView === 'catalog';
-    if (dom.navQuiz) {
-      dom.navQuiz.classList.toggle('is-active', !isCatalog);
-      if (!isCatalog) dom.navQuiz.setAttribute('aria-current', 'page');
-      else dom.navQuiz.removeAttribute('aria-current');
+    const navByView = { quiz: dom.navQuiz, catalog: dom.navCatalog, review: dom.navReview, contact: dom.navContact };
+    for (const [view, btn] of Object.entries(navByView)) {
+      if (!btn) continue;
+      const active = view === currentMainView;
+      btn.classList.toggle('is-active', active);
+      if (active) btn.setAttribute('aria-current', 'page');
+      else btn.removeAttribute('aria-current');
     }
-    if (dom.navCatalog) {
-      dom.navCatalog.classList.toggle('is-active', isCatalog);
-      if (isCatalog) dom.navCatalog.setAttribute('aria-current', 'page');
-      else dom.navCatalog.removeAttribute('aria-current');
+
+    if (currentMainView === 'review') {
+      dom.heroEyebrowText.textContent = 'REVIEW';
+      dom.heroTitle.textContent = t('review.title');
+      dom.heroSubtitle.textContent = t('review.lead');
+      setPracticeBackButtonLabel(t('common.backToQuiz'));
+      dom.practiceBackBtn.hidden = false;
+      dom.scoreCard.hidden = true;
+      return;
+    }
+
+    if (currentMainView === 'contact') {
+      dom.heroEyebrowText.textContent = 'CONTACT';
+      dom.heroTitle.textContent = t('contact.title');
+      dom.heroSubtitle.textContent = htmlToText(t('contact.noteHtml'));
+      setPracticeBackButtonLabel(contactBackLabel());
+      dom.practiceBackBtn.hidden = false;
+      dom.scoreCard.hidden = true;
+      if (dom.contactDoneBtn) dom.contactDoneBtn.textContent = contactBackLabel();
+      return;
     }
 
     if (isCatalog) {
@@ -1211,7 +1235,7 @@
     });
   }
 
-  function renderReviewDialog() {
+  function renderReviewView() {
     if (!dom.reviewWrongList) return;
 
     const allWrongIds = getWrongQuestionIds();
@@ -1304,9 +1328,9 @@
       goBtn.className = 'btn btn-primary btn-sm';
       goBtn.textContent = t('review.goQuiz');
       goBtn.addEventListener('click', function () {
-        closeDialog({ restoreFocus: false });
         currentMainView = 'quiz';
         renderAll();
+        window.scrollTo(0, 0);
       });
       box.appendChild(goBtn);
 
@@ -1395,7 +1419,7 @@
       reportBtn.className = 'catalog-report-btn';
       reportBtn.textContent = t('quiz.report');
       reportBtn.addEventListener('click', function () {
-        openContactDialog({ question: q, openerEl: reportBtn });
+        openContactView({ question: q });
       });
       footer.appendChild(makeAiAskButton({ question: q, selected: prevSelected }));
       footer.appendChild(reportBtn);
@@ -2381,7 +2405,7 @@
         reportBtn.className = 'catalog-report-btn';
         reportBtn.textContent = t('quiz.report');
         reportBtn.addEventListener('click', function () {
-          openContactDialog({ question: q, openerEl: reportBtn });
+          openContactView({ question: q });
         });
         // Asking an AI is offered once the question has been answered (graded)
         if (status !== 'unanswered') {
@@ -3002,10 +3026,64 @@
     updateContactCharCount();
   }
 
-  function openContactDialog(options) {
+  function htmlToText(html) {
+    const box = document.createElement('div');
+    box.innerHTML = String(html || '');
+    return box.textContent || '';
+  }
+
+  function contactBackLabel() {
+    const view = contactReturn ? contactReturn.view : 'quiz';
+    if (view === 'catalog') return t('common.backToCatalog');
+    if (view === 'review') return t('common.backToReview');
+    return t('common.backToQuiz');
+  }
+
+  // Open the contact screen (from the tab, the footer, or a question's "report" button)
+  function openContactView(options) {
     const opts = options || {};
+    if (activeDialogName) closeDialog({ restoreFocus: false });
+    if (currentMainView !== 'contact') {
+      contactReturn = {
+        view: opts.question ? currentMainView : 'quiz',
+        scrollY: window.scrollY,
+        questionId: opts.question ? opts.question.id : null,
+      };
+    }
     prepareContactDialog({ question: opts.question || null });
-    openDialog('contact', opts.openerEl || document.activeElement);
+    currentMainView = 'contact';
+    renderAll();
+    window.scrollTo(0, 0);
+  }
+
+  // Back from the contact screen to where the report was sent from
+  function leaveContactView() {
+    const back = contactReturn || { view: 'quiz', scrollY: 0, questionId: null };
+    contactReturn = null;
+    currentMainView = back.view === 'contact' ? 'quiz' : back.view;
+    renderAll();
+    if (back.view === 'catalog' && back.questionId) {
+      catalogReturnContext = { questionId: back.questionId, scrollY: back.scrollY };
+      restoreCatalogPosition();
+    } else if (back.view === 'quiz') {
+      window.scrollTo(0, back.scrollY || 0);
+    } else {
+      window.scrollTo(0, back.scrollY || 0);
+    }
+  }
+
+  function openReviewView(options) {
+    if (activeDialogName) closeDialog({ restoreFocus: false });
+    syncFromStorageIfChanged();
+    // Leaving a finished practice for the review list: that result is done with
+    if (options && options.fromResult && state.practice && state.practice.finished) {
+      state.practice = null;
+      practiceOrigin = null;
+      saveState();
+    }
+    currentMainView = 'review';
+    renderAll();
+    window.scrollTo(0, 0);
   }
 
   async function handleContactSubmit(event) {
@@ -3174,7 +3252,16 @@
 
     renderHeaderAndHero(isPractice, activeRound);
 
-    if (currentMainView === 'catalog') {
+    if (dom.viewReview) dom.viewReview.hidden = currentMainView !== 'review';
+    if (dom.viewContact) dom.viewContact.hidden = currentMainView !== 'contact';
+
+    if (currentMainView === 'review' || currentMainView === 'contact') {
+      dom.viewQuiz.hidden = true;
+      dom.viewResult.hidden = true;
+      dom.viewComplete.hidden = true;
+      if (dom.viewCatalog) dom.viewCatalog.hidden = true;
+      if (currentMainView === 'review') renderReviewView();
+    } else if (currentMainView === 'catalog') {
       dom.viewQuiz.hidden = true;
       dom.viewResult.hidden = true;
       dom.viewComplete.hidden = true;
@@ -3200,13 +3287,17 @@
       }
     }
 
-    if (activeDialogName === 'review') {
-      renderReviewDialog();
-    } else if (activeDialogName === 'account') {
+    if (activeDialogName === 'account') {
       renderAccountDialog();
     } else if (activeDialogName === 'references') {
       renderReferencesDialog();
     }
+
+    // The 30-minute ad waits while a message is being written on the contact screen
+    if (lastRenderedView === 'contact' && currentMainView !== 'contact') {
+      showPendingAdIfAny();
+    }
+    lastRenderedView = currentMainView;
   }
 
   function focusElement(el) {
@@ -3402,7 +3493,11 @@
 
   function handleExitPractice() {
     syncFromStorageIfChanged();
-    if (currentMainView === 'catalog') {
+    if (currentMainView === 'contact') {
+      leaveContactView();
+      return;
+    }
+    if (currentMainView === 'catalog' || currentMainView === 'review') {
       if (state.practice && state.practice.finished) {
         state.practice = null;
         practiceOrigin = null;
@@ -3469,9 +3564,7 @@
     activeDialogName = name;
     dialogOpener = inheritedOpener || openerEl || document.activeElement;
 
-    if (name === 'review') {
-      renderReviewDialog();
-    } else if (name === 'account') {
+    if (name === 'account') {
       renderAccountDialog();
     } else if (name === 'references') {
       renderReferencesDialog();
@@ -3522,6 +3615,10 @@
     const manual = Boolean(options && options.manual);
     if (!preview && !manual && getLicenseStatus().isAdFree) return;
 
+    if (!preview && !manual && currentMainView === 'contact') {
+      pendingAdPopup = true;
+      return;
+    }
     if (activeDialogName && activeDialogName !== 'ad') {
       if (preview || manual) {
         closeDialog({ restoreFocus: false, suppressPendingAd: true });
@@ -3540,6 +3637,16 @@
     // The 30-minute schedule counts from the moment the ad is actually on screen
     if (!preview && licenseApi && typeof licenseApi.recordAdShown === 'function') {
       licenseApi.recordAdShown();
+    }
+  }
+
+  function showPendingAdIfAny() {
+    if (!pendingAdPopup || activeDialogName) return;
+    pendingAdPopup = false;
+    if (!getLicenseStatus().isAdFree) {
+      window.setTimeout(function () {
+        showAdPopupDialog({ preview: false });
+      }, 0);
     }
   }
 
@@ -3595,6 +3702,28 @@
       });
     }
 
+    if (dom.navReview) {
+      dom.navReview.addEventListener('click', function () {
+        openReviewView();
+      });
+    }
+    if (dom.navContact) {
+      dom.navContact.addEventListener('click', function () {
+        openContactView({ question: null });
+      });
+    }
+    if (dom.footerContactBtn) {
+      dom.footerContactBtn.addEventListener('click', function () {
+        openContactView({ question: null });
+      });
+    }
+    if (dom.contactCancelBtn) {
+      dom.contactCancelBtn.addEventListener('click', leaveContactView);
+    }
+    if (dom.contactDoneBtn) {
+      dom.contactDoneBtn.addEventListener('click', leaveContactView);
+    }
+
     if (dom.catalogSearchInput) {
       dom.catalogSearchInput.addEventListener('input', function () {
         catalogState.query = dom.catalogSearchInput.value;
@@ -3640,7 +3769,7 @@
         const activeRound = state.practice || state.round;
         const item = activeRound && activeRound.items[activeRound.index];
         const q = item ? QUESTION_MAP.get(item.id) : null;
-        openContactDialog({ question: q, openerEl: dom.feedbackReportBtn });
+        openContactView({ question: q });
       });
     }
 
@@ -3668,12 +3797,7 @@
 
     document.querySelectorAll('[data-dialog-open]').forEach((btn) => {
       btn.addEventListener('click', function () {
-        const name = btn.getAttribute('data-dialog-open');
-        if (name === 'contact') {
-          openContactDialog({ question: null, openerEl: btn });
-          return;
-        }
-        openDialog(name, btn);
+        openDialog(btn.getAttribute('data-dialog-open'), btn);
       });
     });
 
@@ -3732,13 +3856,13 @@
 
     if (dom.resultReviewBtn) {
       dom.resultReviewBtn.addEventListener('click', function () {
-        openDialog('review', dom.resultReviewBtn);
+        openReviewView({ fromResult: true });
       });
     }
     if (dom.reviewCategorySelect) {
       dom.reviewCategorySelect.addEventListener('change', function () {
         reviewCategoryFilter = dom.reviewCategorySelect.value || 'all';
-        renderReviewDialog();
+        renderReviewView();
       });
     }
     if (dom.reviewStart5Btn) {
@@ -3837,7 +3961,7 @@
     populateLanguageSelects();
     applyLicenseUi();
     renderAll();
-    if (activeDialogName === 'contact') {
+    if (currentMainView === 'contact') {
       renderContactQuestionBanner();
     }
     updateContactCharCount();
@@ -3876,7 +4000,7 @@
   }
 
   function init() {
-    i18n.setStaticParams({ total: TOTAL_QUESTIONS, round: ROUND_SIZE });
+    i18n.setStaticParams({ total: TOTAL_QUESTIONS, round: ROUND_SIZE, min: CONTACT_MESSAGE_MIN });
     i18n.applyStatic();
     populateLanguageSelects();
 

@@ -35,6 +35,7 @@
   "hero.reviewSubtitleOne": "通常のスコアを保ったまま、間違えた問題を1問ずつ解き直せます。",
   "common.backToQuiz": "クイズに戻る",
   "common.backToCatalog": "問題一覧に戻る",
+  "common.backToReview": "復習に戻る",
   "common.close": "閉じる",
   "common.cancel": "キャンセル",
   "score.label": "スコア",

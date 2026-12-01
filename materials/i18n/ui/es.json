@@ -35,6 +35,7 @@
   "hero.reviewSubtitleOne": "Vuelve a intentar las preguntas que fallaste, una a una. Tu puntuación normal no cambia.",
   "common.backToQuiz": "Volver al quiz",
   "common.backToCatalog": "Volver a las preguntas",
+  "common.backToReview": "Volver al repaso",
   "common.close": "Cerrar",
   "common.cancel": "Cancelar",
   "score.label": "Puntos",
