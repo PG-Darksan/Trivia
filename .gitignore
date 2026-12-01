@@ -3,3 +3,5 @@ Thumbs.db
 *.log
 *.pem
 secrets/
+node_modules/
+package-lock.json
