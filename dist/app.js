@@ -1935,8 +1935,11 @@
       importBlock.appendChild(impArea);
       importBlock.appendChild(impBtnRow);
 
-      tabPanel.appendChild(exportBlock);
-      tabPanel.appendChild(importBlock);
+      const transferGrid = document.createElement('div');
+      transferGrid.className = 'transfer-grid';
+      transferGrid.appendChild(exportBlock);
+      transferGrid.appendChild(importBlock);
+      tabPanel.appendChild(transferGrid);
 
       // Reset all progress (answers, scores, review list, current round) — with a confirmation step
       const resetBlock = document.createElement('div');
