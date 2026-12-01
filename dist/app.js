@@ -15,32 +15,86 @@
   const CONTACT_TIMEOUT_MS = 20000;
   const CONTACT_MESSAGE_MIN = 5;
   const CONTACT_MESSAGE_MAX = 4500;
+  // `label` stays Japanese on purpose: it is only used in the metadata sent to the developer inbox.
   const CONTACT_CATEGORY_META = Object.freeze({
-    'question-error': { label: '問題の誤り・誤字の報告', apiCategory: 'bug' },
-    bug: { label: 'アプリの不具合・バグ報告', apiCategory: 'bug' },
-    request: { label: '問題のリクエスト・機能要望', apiCategory: 'request' },
-    other: { label: 'その他のお問い合わせ', apiCategory: 'other' },
+    'question-error': { label: '問題の誤り・誤字の報告', labelKey: 'contact.catQuestionError', apiCategory: 'bug' },
+    bug: { label: 'アプリの不具合・バグ報告', labelKey: 'contact.catBug', apiCategory: 'bug' },
+    request: { label: '問題のリクエスト・機能要望', labelKey: 'contact.catRequest', apiCategory: 'request' },
+    other: { label: 'その他のお問い合わせ', labelKey: 'contact.catOther', apiCategory: 'other' },
   });
 
-  const QUESTION_SEARCH_INDEX = QUESTIONS.map((q, idx) => {
-    const num = idx + 1;
-    const numPadded = String(num).padStart(3, '0');
-    const searchText = [
-      String(num),
-      numPadded,
-      'no.' + num,
-      'no.' + numPadded,
-      q.id,
-      q.category,
-      q.prompt,
-      ...(Array.isArray(q.choices) ? q.choices : []),
-      q.explanation || '',
-      q.hint || '',
-    ]
-      .join(' ')
-      .toLowerCase();
-    return { question: q, index: idx, number: num, searchText: searchText };
-  });
+  // i18n (dist/i18n.js). The fallback keeps the app usable in Japanese if it failed to load.
+  const i18n = window.triviaI18n || {
+    LANGUAGES: [{ code: 'ja', label: '日本語' }],
+    SOURCE_LANG: 'ja',
+    t: function (key) { return key; },
+    getLanguage: function () { return 'ja'; },
+    setLanguage: function () { return Promise.resolve(true); },
+    onChange: function () {},
+    applyStatic: function () {},
+    setStaticParams: function () {},
+    categoryLabel: function (c) { return c; },
+    questionText: function (q) {
+      return {
+        translated: false,
+        prompt: q.prompt,
+        choices: q.choices,
+        explanation: q.explanation,
+        hint: q.hint,
+        refTitles: [q.reference].concat(q.references || []).map((r) => r && r.title),
+        videoTitles: (q.videos || []).map((v) => v && v.title),
+      };
+    },
+    hasQuestionPack: function () { return true; },
+    loadQuestionPack: function () { return Promise.resolve(true); },
+    initialPackReady: Promise.resolve(true),
+  };
+  const t = i18n.t;
+  const catLabel = i18n.categoryLabel;
+  const qt = i18n.questionText;
+
+  // Lowercase + strip accents/full-width digits so "cancion" finds "canción" and "４２" finds "42"
+  function foldSearchText(raw) {
+    let s = String(raw || '').replace(/[０-９]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0xfee0));
+    try {
+      s = s.normalize('NFKD').replace(/[̀-ͯ]/g, '');
+    } catch (_) {
+      // older browsers without String.prototype.normalize
+    }
+    return s.toLowerCase();
+  }
+
+  // Search index per display language: translated text + the Japanese original
+  const searchIndexCache = {};
+  function getSearchIndex() {
+    const lang = i18n.getLanguage();
+    const cacheKey = lang + (i18n.hasQuestionPack(lang) ? ':full' : ':ja');
+    if (searchIndexCache[cacheKey]) return searchIndexCache[cacheKey];
+    const index = QUESTIONS.map((q, idx) => {
+      const num = idx + 1;
+      const numPadded = String(num).padStart(3, '0');
+      const tr = qt(q);
+      const parts = [
+        String(num),
+        numPadded,
+        'no.' + num,
+        'no.' + numPadded,
+        q.id,
+        q.category,
+        catLabel(q.category),
+        q.prompt,
+        ...(Array.isArray(q.choices) ? q.choices : []),
+        q.explanation || '',
+        q.hint || '',
+      ];
+      if (tr.translated) {
+        parts.push(tr.prompt, ...tr.choices, tr.explanation || '', tr.hint || '');
+      }
+      return { question: q, index: idx, number: num, searchText: foldSearchText(parts.join(' ')) };
+    });
+    searchIndexCache[cacheKey] = index;
+    return index;
+  }
 
   const playersApi = window.quizPlayers || {
     storageKey: 'hirameki-lab.quiz.v1',
@@ -48,6 +102,15 @@
     appendControls: function () {},
     getRegisteredAccounts: function () { return []; },
   };
+
+  // The built-in guest profile is stored as "プレイヤー1"; show it in the current language.
+  function displayPlayerName(player) {
+    if (!player) return t('player.defaultName');
+    if (player.id === 'default' && (!player.name || player.name === 'プレイヤー1')) {
+      return t('player.defaultName');
+    }
+    return player.name;
+  }
   const licenseApi = window.hisatorLicense || null;
   const STORAGE_KEY = playersApi.storageKey;
 
@@ -163,6 +226,9 @@
     contactSubmitBtn: document.getElementById('contact-submit-btn'),
     contactSuccessMeta: document.getElementById('contact-success-meta'),
     contactAnotherBtn: document.getElementById('contact-another-btn'),
+
+    langSelects: document.querySelectorAll('[data-lang-select]'),
+    langNotice: document.getElementById('lang-notice'),
   };
 
   const DIALOGS = {
@@ -573,6 +639,15 @@
     return wrong;
   }
 
+  // Approximate rendered width: CJK/Hangul/full-width characters count double
+  function visualLength(text) {
+    let width = 0;
+    for (const ch of String(text || '')) {
+      width += /[　-鿿가-힯＀-￯]/.test(ch) ? 2 : 1;
+    }
+    return width;
+  }
+
   function formatQuestionNumber(index) {
     return 'Q.' + String(index + 1).padStart(2, '0');
   }
@@ -587,31 +662,35 @@
     return `${y}/${m}/${day} ${hh}:${mm}`;
   }
 
+  // References with their display titles (translated titles line up with [reference, ...references])
   function getQuestionReferences(question) {
     if (!question) return [];
+    const titles = qt(question).refTitles;
+    const all = [question.reference].concat(Array.isArray(question.references) ? question.references : []);
     const list = [];
-    if (isValidReference(question.reference)) {
-      list.push(question.reference);
-    }
-    if (Array.isArray(question.references)) {
-      for (const ref of question.references) {
-        if (isValidReference(ref)) list.push(ref);
-      }
-    }
+    all.forEach((ref, i) => {
+      if (isValidReference(ref)) list.push({ url: ref.url, title: titles[i] || ref.title });
+    });
     return list;
   }
 
   function getQuestionVideos(question) {
     if (!question || !Array.isArray(question.videos)) return [];
-    return question.videos.filter(isValidReference);
+    const titles = qt(question).videoTitles;
+    const list = [];
+    question.videos.forEach((video, i) => {
+      if (isValidReference(video)) list.push({ url: video.url, title: titles[i] || video.title });
+    });
+    return list;
   }
 
   function appendReferenceEntries(container, question) {
     const refs = getQuestionReferences(question);
     const videos = getQuestionVideos(question);
     if (refs.length === 0 && videos.length === 0) return false;
+    const langNote = t('ref.inJapanese');
 
-    const appendItem = (badgeText, badgeClass, item) => {
+    const appendItem = (badgeText, badgeClass, item, noteText) => {
       const entry = document.createElement('div');
       entry.className = 'reference-entry';
 
@@ -628,14 +707,20 @@
 
       entry.appendChild(badge);
       entry.appendChild(link);
+      if (noteText) {
+        const note = document.createElement('span');
+        note.className = 'reference-lang';
+        note.textContent = noteText;
+        entry.appendChild(note);
+      }
       container.appendChild(entry);
     };
 
     for (const ref of refs) {
-      appendItem('参考文献', 'reference-badge', ref);
+      appendItem(t('ref.badge'), 'reference-badge', ref, langNote);
     }
     for (const video of videos) {
-      appendItem('YouTube動画', 'reference-badge is-video', video);
+      appendItem(t('ref.video'), 'reference-badge is-video', video, '');
     }
     return true;
   }
@@ -669,8 +754,8 @@
     }
     if (dom.footerLicenseBtn) {
       dom.footerLicenseBtn.textContent = adFree
-        ? `Hisator ${lic.plan.toUpperCase()}（広告非表示）`
-        : '広告非表示';
+        ? t('footer.adFreeActive', { plan: lic.plan.toUpperCase() })
+        : t('footer.adFree');
     }
 
     renderAccountNavBadges();
@@ -685,10 +770,10 @@
   }
 
   function renderAccountNavBadges() {
-    const cp = playersApi.currentPlayer || { name: 'プレイヤー1', isGuest: true, hasPassword: false };
+    const cp = playersApi.currentPlayer || { id: 'default', name: 'プレイヤー1', isGuest: true, hasPassword: false };
     const lic = getLicenseStatus();
     const isLoggedIn = Boolean(cp.hasPassword);
-    const label = isLoggedIn ? cp.name : 'ログイン';
+    const label = isLoggedIn ? cp.name : t('nav.login');
     dom.accountLabels.forEach((el) => {
       el.textContent = label;
     });
@@ -741,12 +826,12 @@
 
     if (isCatalog) {
       dom.heroEyebrowText.textContent = 'QUESTION CATALOG';
-      dom.heroTitle.textContent = '問題一覧';
-      dom.heroSubtitle.textContent = `全${TOTAL_QUESTIONS}問・${CATEGORIES.length}ジャンルを検索・絞り込みして確認できます。`;
-      setPracticeBackButtonLabel('クイズに戻る');
+      dom.heroTitle.textContent = t('hero.catalogTitle');
+      dom.heroSubtitle.textContent = t('hero.catalogSubtitle', { total: TOTAL_QUESTIONS, cats: CATEGORIES.length });
+      setPracticeBackButtonLabel(t('common.backToQuiz'));
       dom.practiceBackBtn.hidden = false;
       dom.scoreCard.hidden = false;
-      dom.scoreLabel.textContent = '回答済み';
+      dom.scoreLabel.textContent = t('score.answered');
       dom.scoreValue.textContent = String(Object.keys(state.answers).length);
       dom.scoreTotal.textContent = '/ ' + String(TOTAL_QUESTIONS);
       return;
@@ -755,32 +840,31 @@
     if (isPractice) {
       if (practiceOrigin === 'catalog') {
         dom.heroEyebrowText.textContent = 'SINGLE QUESTION';
-        dom.heroTitle.textContent = 'ピックアップ挑戦';
-        dom.heroSubtitle.textContent = '通常のスコア・成績を保ったまま、問題一覧から選んだ1問に挑戦しています。';
-        setPracticeBackButtonLabel('問題一覧に戻る');
-        dom.scoreLabel.textContent = '挑戦スコア';
+        dom.heroTitle.textContent = t('hero.pickupTitle');
+        dom.heroSubtitle.textContent = t('hero.pickupSubtitle');
+        setPracticeBackButtonLabel(t('common.backToCatalog'));
+        dom.scoreLabel.textContent = t('score.pickup');
       } else {
         const count = activeRound ? activeRound.items.length : 1;
         dom.heroEyebrowText.textContent = 'REVIEW MODE';
-        dom.heroTitle.textContent = '間違えた問題の復習';
+        dom.heroTitle.textContent = t('hero.reviewTitle');
         dom.heroSubtitle.textContent =
-          count > 1
-            ? `通常のスコアを保ったまま、間違えた${count}問を続けて復習しています。`
-            : '通常のスコアを保ったまま、間違えた問題を1問ずつ解き直せます。';
-        setPracticeBackButtonLabel('クイズに戻る');
-        dom.scoreLabel.textContent = '復習スコア';
+          count > 1 ? t('hero.reviewSubtitleMany', { n: count }) : t('hero.reviewSubtitleOne');
+        setPracticeBackButtonLabel(t('common.backToQuiz'));
+        dom.scoreLabel.textContent = t('score.review');
       }
       dom.practiceBackBtn.hidden = false;
     } else {
       dom.heroEyebrowText.textContent = 'TRIVIA QUIZ';
-      dom.heroTitle.textContent = '雑学チャレンジ';
+      dom.heroTitle.textContent = t('hero.quizTitle');
       const filterSuffix =
         state.categoryFilter && state.categoryFilter !== 'all'
-          ? `（出題設定：${state.categoryFilter}）`
+          ? t('hero.filterSuffix', { cat: catLabel(state.categoryFilter) })
           : '';
-      dom.heroSubtitle.textContent = `全${TOTAL_QUESTIONS}問から、1回最大${ROUND_SIZE}問の腕試し。${filterSuffix}`;
+      dom.heroSubtitle.textContent =
+        t('hero.quizSubtitle', { total: TOTAL_QUESTIONS, round: ROUND_SIZE }) + filterSuffix;
       dom.practiceBackBtn.hidden = true;
-      dom.scoreLabel.textContent = 'スコア';
+      dom.scoreLabel.textContent = t('score.label');
     }
 
     if (activeRound) {
@@ -800,18 +884,25 @@
     const answered = item.selected !== null;
     const isCorrect = answered && item.selected === q.answer;
     const isLast = activeRound.index === activeRound.items.length - 1;
+    const tq = qt(q);
 
     dom.questionNumber.textContent = formatQuestionNumber(activeRound.index);
-    dom.questionCategoryText.textContent = q.category;
-    dom.questionPrompt.textContent = q.prompt;
+    dom.questionCategoryText.textContent = catLabel(q.category);
+    // Japanese prompts carry manual line breaks; translations wrap naturally
+    dom.questionPrompt.textContent = tq.prompt;
+    dom.questionPrompt.classList.toggle('is-translated', tq.translated);
+    // Shrink long prompts (Latin-script translations run longer than the Japanese originals)
+    const promptWidth = visualLength(tq.prompt);
+    dom.questionPrompt.classList.toggle('is-long', promptWidth > 135 && promptWidth <= 185);
+    dom.questionPrompt.classList.toggle('is-xlong', promptWidth > 185);
     dom.questionArt.src = './art/' + q.art + '.png';
-    dom.questionArt.alt = q.category + 'の挿絵';
+    dom.questionArt.alt = t('quiz.artAlt', { cat: catLabel(q.category) });
 
     dom.answerHeading.textContent = answered
       ? isCorrect
-        ? '正解です！'
-        : '残念、不正解です'
-      : '答えを選んでください';
+        ? t('quiz.correctHeading')
+        : t('quiz.wrongHeading')
+      : t('quiz.choose');
 
     dom.choicesList.innerHTML = '';
     item.order.forEach((origIdx, displayIdx) => {
@@ -827,7 +918,7 @@
 
       const labelEl = document.createElement('span');
       labelEl.className = 'choice-label';
-      labelEl.textContent = q.choices[origIdx];
+      labelEl.textContent = tq.choices[origIdx];
 
       const markEl = document.createElement('span');
       markEl.className = 'choice-mark';
@@ -860,15 +951,16 @@
       dom.feedbackBox.hidden = false;
       dom.feedbackBox.classList.toggle('is-correct', isCorrect);
       dom.feedbackBox.classList.toggle('is-wrong', !isCorrect);
-      dom.feedbackBadge.textContent = isCorrect ? '✓ 正解' : '× 不正解';
+      dom.feedbackBadge.textContent = isCorrect ? t('quiz.badgeCorrect') : t('quiz.badgeWrong');
 
       const correctDisplayIdx = item.order.indexOf(q.answer);
       const correctPrefix = correctDisplayIdx >= 0 ? LETTERS[correctDisplayIdx] + ' ' : '';
+      const answerText = correctPrefix + tq.choices[q.answer];
       dom.feedbackAnswerLine.textContent = isCorrect
-        ? `正解：${correctPrefix}${q.choices[q.answer]}`
-        : `正解は「${correctPrefix}${q.choices[q.answer]}」です`;
+        ? t('quiz.answerLineCorrect', { answer: answerText })
+        : t('quiz.answerLineWrong', { answer: answerText });
 
-      dom.feedbackExplanation.textContent = q.explanation;
+      dom.feedbackExplanation.textContent = tq.explanation;
 
       dom.feedbackReferenceRow.innerHTML = '';
       if (appendReferenceEntries(dom.feedbackReferenceRow, q)) {
@@ -877,7 +969,7 @@
         dom.feedbackReferenceRow.hidden = true;
       }
 
-      dom.nextBtn.textContent = isLast ? '結果を見る' : '次の問題へ';
+      dom.nextBtn.textContent = isLast ? t('quiz.seeResult') : t('quiz.next');
     } else {
       dom.feedbackBox.hidden = true;
       dom.feedbackBox.classList.remove('is-correct', 'is-wrong');
@@ -886,9 +978,9 @@
     }
 
     dom.hintToggle.setAttribute('aria-expanded', item.hintOpen ? 'true' : 'false');
-    dom.hintToggleLabel.textContent = item.hintOpen ? 'ヒントを隠す' : 'ヒントを見る';
+    dom.hintToggleLabel.textContent = item.hintOpen ? t('quiz.hintHide') : t('quiz.hintShow');
     dom.hintBody.hidden = !item.hintOpen;
-    dom.hintText.textContent = q.hint;
+    dom.hintText.textContent = tq.hint;
 
     dom.progressSegments.innerHTML = '';
     if (activeRound.items.length > 20) {
@@ -915,15 +1007,15 @@
           seg.dataset.state = segAnswered ? 'current-answered' : 'current';
           seg.setAttribute(
             'aria-label',
-            `第${idx + 1}問: ${segAnswered ? '出題中・回答済み' : '出題中'}`
+            t(segAnswered ? 'progress.segCurrentAnswered' : 'progress.segCurrent', { n: idx + 1 })
           );
         } else if (segAnswered) {
           seg.classList.add('is-answered');
           seg.dataset.state = 'answered';
-          seg.setAttribute('aria-label', `第${idx + 1}問: 回答済み`);
+          seg.setAttribute('aria-label', t('progress.segAnswered', { n: idx + 1 }));
         } else {
           seg.dataset.state = 'unanswered';
-          seg.setAttribute('aria-label', `第${idx + 1}問: 未回答`);
+          seg.setAttribute('aria-label', t('progress.segUnanswered', { n: idx + 1 }));
         }
 
         if (segCurrent && segAnswered) {
@@ -934,9 +1026,10 @@
       });
     }
 
+    const progressParams = { current: activeRound.index + 1, total: activeRound.items.length };
     dom.progressText.textContent = isPractice
-      ? `${practiceOrigin === 'catalog' ? 'ピックアップ' : '復習'} ${activeRound.index + 1} / ${activeRound.items.length} 問`
-      : `${activeRound.index + 1} / ${activeRound.items.length} 問`;
+      ? t(practiceOrigin === 'catalog' ? 'progress.textPickup' : 'progress.textReview', progressParams)
+      : t('progress.text', progressParams);
   }
 
   function renderResultView(activeRound, isPractice) {
@@ -950,67 +1043,63 @@
       dom.resultEyebrow.textContent = fromCatalog ? 'CHALLENGE RESULT' : 'REVIEW RESULT';
       dom.resultHeading.textContent = fromCatalog
         ? score === 1
-          ? '正解！'
-          : '挑戦結果'
+          ? t('result.pickupCorrectHeading')
+          : t('result.pickupHeading')
         : score === total
           ? total > 1
-            ? '全問復習クリア！'
-            : '復習クリア！'
-          : '復習結果';
+            ? t('result.reviewClearAll')
+            : t('result.reviewClear')
+          : t('result.reviewHeading');
       dom.resultMessage.textContent = fromCatalog
         ? score === 1
-          ? '正解しました！回答記録を更新しました。'
-          : '今回は不正解でした。解説を確認して、また問題一覧や復習から挑戦できます。'
+          ? t('result.pickupCorrectMsg')
+          : t('result.pickupWrongMsg')
         : score === total
           ? total > 1
-            ? `全${total}問に正解しました！これらの問題は「復習」一覧から外れています。`
-            : '正解しました！この問題は「復習」一覧から外れています。'
+            ? t('result.reviewAllMsg', { total: total, n: total })
+            : t('result.reviewOneMsg')
           : score > 0
-            ? `${total}問中 ${score}問に正解しました！正解した問題は「復習」一覧から外れています。`
-            : '今回は不正解でした。解説を確認して、また「復習」から挑戦できます。';
+            ? t('result.reviewSomeMsg', { total: total, score: score, n: score })
+            : t('result.reviewNoneMsg');
       dom.resultScoreNum.textContent = String(score);
-      dom.resultScoreDen.textContent = `/ ${total} 問正解`;
+      dom.resultScoreDen.textContent = t('result.scoreDen', { total: total, n: total });
       dom.resultCompleteBanner.hidden = true;
       dom.retryBtn.hidden = true;
       dom.resultBackQuizBtn.hidden = false;
-      dom.resultBackQuizBtn.textContent = fromCatalog ? '問題一覧に戻る' : '通常クイズに戻る';
+      dom.resultBackQuizBtn.textContent = fromCatalog ? t('common.backToCatalog') : t('result.backToNormal');
       if (dom.resultReviewBtn) {
         dom.resultReviewBtn.hidden = wrongCountNow === 0;
-        dom.resultReviewBtn.textContent = `残りの間違いを復習（${wrongCountNow}問）`;
+        dom.resultReviewBtn.textContent = t('result.reviewRemaining', { n: wrongCountNow });
       }
       dom.resultReviewTitle.textContent = fromCatalog
-        ? '挑戦した問題の振り返り'
-        : '復習した問題の振り返り';
+        ? t('result.reviewTitlePickup')
+        : t('result.reviewTitleReview');
     } else {
       dom.resultEyebrow.textContent = 'ROUND RESULT';
-      dom.resultHeading.textContent = 'ラウンド結果';
+      dom.resultHeading.textContent = t('result.roundHeading');
       if (score === total) {
-        dom.resultMessage.textContent = '全問正解です！素晴らしい知識ですね。';
+        dom.resultMessage.textContent = t('result.allCorrect');
       } else if (score >= Math.ceil(total * 0.6)) {
-        dom.resultMessage.textContent = 'ナイスチャレンジ！間違えた問題は「復習」から解き直せます。';
+        dom.resultMessage.textContent = t('result.good');
       } else {
-        dom.resultMessage.textContent = 'お疲れさまでした！解説を読んで、「復習」から解き直してみましょう。';
+        dom.resultMessage.textContent = t('result.tryAgain');
       }
       dom.resultScoreNum.textContent = String(score);
-      dom.resultScoreDen.textContent = `/ ${total} 問正解`;
+      dom.resultScoreDen.textContent = t('result.scoreDen', { total: total, n: total });
 
       const remaining = getUnansweredQuestions(state.answers, state.categoryFilter).length;
       const allCompletedAndExcluded = state.excludeAnswered && remaining === 0;
       dom.resultCompleteBanner.hidden = !allCompletedAndExcluded;
       if (allCompletedAndExcluded) {
-        const scopeLabel =
-          state.categoryFilter === 'all'
-            ? `全${TOTAL_QUESTIONS}問`
-            : `「${state.categoryFilter}」の全問題`;
-        dom.resultCompleteTitle.textContent = `${scopeLabel}に回答済みです！`;
+        dom.resultCompleteTitle.textContent = t('result.completeTitle', { scope: getScopeLabel() });
       }
       dom.retryBtn.hidden = allCompletedAndExcluded;
       dom.resultBackQuizBtn.hidden = true;
       if (dom.resultReviewBtn) {
         dom.resultReviewBtn.hidden = wrongCountNow === 0;
-        dom.resultReviewBtn.textContent = `間違えた問題を復習（${wrongCountNow}問）`;
+        dom.resultReviewBtn.textContent = t('result.reviewWrong', { n: wrongCountNow });
       }
-      dom.resultReviewTitle.textContent = '全問の振り返り';
+      dom.resultReviewTitle.textContent = t('result.reviewTitle');
     }
 
     dom.resultReviewList.innerHTML = '';
@@ -1018,6 +1107,7 @@
       const q = QUESTION_MAP.get(item.id);
       if (!q) return;
       const isCorrect = item.selected === q.answer;
+      const tq = qt(q);
 
       const li = document.createElement('li');
       li.className = 'review-item ' + (isCorrect ? 'is-correct' : 'is-wrong');
@@ -1031,19 +1121,19 @@
 
       const cat = document.createElement('span');
       cat.className = 'review-category';
-      cat.textContent = q.category;
+      cat.textContent = catLabel(q.category);
 
       const judge = document.createElement('span');
       judge.className = 'review-judge ' + (isCorrect ? 'is-correct' : 'is-wrong');
-      judge.textContent = isCorrect ? '✓ 正解' : '× 不正解';
+      judge.textContent = isCorrect ? t('quiz.badgeCorrect') : t('quiz.badgeWrong');
 
       head.appendChild(qnum);
       head.appendChild(cat);
       head.appendChild(judge);
 
       const promptEl = document.createElement('p');
-      promptEl.className = 'review-prompt';
-      promptEl.textContent = q.prompt;
+      promptEl.className = 'review-prompt' + (tq.translated ? ' is-translated' : '');
+      promptEl.textContent = tq.prompt;
 
       const answersEl = document.createElement('div');
       answersEl.className = 'review-answers';
@@ -1051,18 +1141,18 @@
       if (!isCorrect && isValidChoiceIndex(item.selected)) {
         const chosenSpan = document.createElement('span');
         chosenSpan.className = 'review-answer-chosen';
-        chosenSpan.textContent = 'あなたの回答：' + q.choices[item.selected];
+        chosenSpan.textContent = t('result.yourAnswer', { answer: tq.choices[item.selected] });
         answersEl.appendChild(chosenSpan);
       }
 
       const correctSpan = document.createElement('span');
       correctSpan.className = 'review-answer-correct';
-      correctSpan.textContent = '正解：' + q.choices[q.answer];
+      correctSpan.textContent = t('result.correctAnswer', { answer: tq.choices[q.answer] });
       answersEl.appendChild(correctSpan);
 
       const expEl = document.createElement('p');
       expEl.className = 'review-explanation';
-      expEl.textContent = q.explanation;
+      expEl.textContent = tq.explanation;
 
       li.appendChild(head);
       li.appendChild(promptEl);
@@ -1076,115 +1166,16 @@
     });
   }
 
+  function getScopeLabel() {
+    return state.categoryFilter === 'all'
+      ? t('result.scopeAll', { total: TOTAL_QUESTIONS })
+      : t('result.scopeCat', { cat: catLabel(state.categoryFilter) });
+  }
+
   function renderCompleteView() {
     const answeredCount = Object.keys(state.answers).length;
-    const scopeLabel =
-      state.categoryFilter === 'all'
-        ? `全${TOTAL_QUESTIONS}問`
-        : `「${state.categoryFilter}」の全問題`;
-    dom.completeHeading.textContent = `${scopeLabel}に回答完了！`;
-    dom.completeDesc.textContent = `回答済み ${answeredCount} / ${TOTAL_QUESTIONS} 問。「回答済みも含めて挑戦する」を選ぶと、回答記録を残したまま除外設定をオフにして再開します。`;
-  }
-
-  function populateCategoryFilterOptions() {
-    dom.categoryFilterSelect.innerHTML = '';
-    const allOpt = document.createElement('option');
-    allOpt.value = 'all';
-    allOpt.textContent = `すべてのジャンル（全${TOTAL_QUESTIONS}問）`;
-    dom.categoryFilterSelect.appendChild(allOpt);
-
-    for (const cat of CATEGORIES) {
-      const count = QUESTIONS.filter((q) => q.category === cat).length;
-      const opt = document.createElement('option');
-      opt.value = cat;
-      opt.textContent = `${cat}（${count}問）`;
-      dom.categoryFilterSelect.appendChild(opt);
-    }
-  }
-
-  function renderNotesDialog() {
-    updateStorageWarning();
-
-    const answeredCount = Object.keys(state.answers).length;
-    dom.notesAnsweredCount.textContent = `回答済み ${answeredCount} / ${TOTAL_QUESTIONS} 問`;
-
-    // Category progress breakdown
-    dom.categoryProgressGrid.innerHTML = '';
-    for (const cat of CATEGORIES) {
-      const catQuestions = QUESTIONS.filter((q) => q.category === cat);
-      let catAnswered = 0;
-      for (const q of catQuestions) {
-        if (Object.prototype.hasOwnProperty.call(state.answers, q.id)) catAnswered += 1;
-      }
-      const pct = catQuestions.length ? Math.round((catAnswered / catQuestions.length) * 100) : 0;
-
-      const card = document.createElement('div');
-      card.className = 'cat-prog-item';
-      card.innerHTML = '';
-
-      const top = document.createElement('div');
-      top.className = 'cat-prog-top';
-      const nameSpan = document.createElement('span');
-      nameSpan.textContent = cat;
-      const cntSpan = document.createElement('span');
-      cntSpan.textContent = `${catAnswered} / ${catQuestions.length}`;
-      top.appendChild(nameSpan);
-      top.appendChild(cntSpan);
-
-      const bar = document.createElement('div');
-      bar.className = 'cat-prog-bar';
-      const fill = document.createElement('div');
-      fill.className = 'cat-prog-fill';
-      fill.style.width = `${pct}%`;
-      bar.appendChild(fill);
-
-      card.appendChild(top);
-      card.appendChild(bar);
-      dom.categoryProgressGrid.appendChild(card);
-    }
-
-    dom.excludeCheckbox.checked = state.excludeAnswered;
-    dom.categoryFilterSelect.value = state.categoryFilter || 'all';
-
-    const wrongIds = getWrongQuestionIds();
-    if (dom.notesWrongTitle) {
-      dom.notesWrongTitle.textContent = `間違えた問題（${wrongIds.length}問）`;
-    }
-    if (dom.notesOpenReviewBtn) {
-      dom.notesOpenReviewBtn.textContent =
-        wrongIds.length > 0 ? `復習を開く（${wrongIds.length}問）` : '復習を開く';
-    }
-    renderHistoryList();
-  }
-
-  function renderHistoryList() {
-    if (!dom.historyList) return;
-    dom.historyList.innerHTML = '';
-
-    if (state.history.length === 0) {
-      const empty = document.createElement('p');
-      empty.className = 'empty-state';
-      empty.textContent = 'まだラウンドの記録がありません。通常クイズを最後まで回答すると記録されます。';
-      dom.historyList.appendChild(empty);
-      return;
-    }
-
-    for (const entry of state.history) {
-      const row = document.createElement('div');
-      row.className = 'history-item';
-
-      const dateEl = document.createElement('span');
-      dateEl.className = 'history-date';
-      dateEl.textContent = formatDateTime(entry.date);
-
-      const scoreEl = document.createElement('span');
-      scoreEl.className = 'history-score';
-      scoreEl.textContent = `${entry.score} / ${entry.total} 問正解`;
-
-      row.appendChild(dateEl);
-      row.appendChild(scoreEl);
-      dom.historyList.appendChild(row);
-    }
+    dom.completeHeading.textContent = t('complete.heading', { scope: getScopeLabel() });
+    dom.completeDesc.textContent = t('complete.desc', { answered: answeredCount, total: TOTAL_QUESTIONS });
   }
 
   function getFilteredReviewWrongIds() {
@@ -1219,14 +1210,14 @@
         dom.reviewCategorySelect.innerHTML = '';
         const allOpt = document.createElement('option');
         allOpt.value = 'all';
-        allOpt.textContent = `すべてのジャンル（${allWrongIds.length}問）`;
+        allOpt.textContent = t('review.filterAll', { n: allWrongIds.length });
         dom.reviewCategorySelect.appendChild(allOpt);
         for (const cat of CATEGORIES) {
           const cnt = catCounts.get(cat);
           if (!cnt) continue;
           const opt = document.createElement('option');
           opt.value = cat;
-          opt.textContent = `${cat}（${cnt}問）`;
+          opt.textContent = t('review.catOption', { cat: catLabel(cat), n: cnt });
           dom.reviewCategorySelect.appendChild(opt);
         }
         dom.reviewCategorySelect.value = reviewCategoryFilter;
@@ -1239,9 +1230,13 @@
 
     if (dom.reviewWrongCount) {
       if (reviewCategoryFilter !== 'all') {
-        dom.reviewWrongCount.textContent = `間違えた問題：${filteredIds.length}問（${reviewCategoryFilter} ／ 全体 ${allWrongIds.length}問）`;
+        dom.reviewWrongCount.textContent = t('review.countFiltered', {
+          n: filteredIds.length,
+          cat: catLabel(reviewCategoryFilter),
+          total: allWrongIds.length,
+        });
       } else {
-        dom.reviewWrongCount.textContent = `間違えた問題：${allWrongIds.length}問`;
+        dom.reviewWrongCount.textContent = t('review.countAll', { n: allWrongIds.length });
       }
     }
 
@@ -1253,7 +1248,7 @@
         if (dom.reviewStart5Btn) {
           if (filteredIds.length > ROUND_SIZE) {
             dom.reviewStart5Btn.hidden = false;
-            dom.reviewStart5Btn.textContent = `まとめて復習（最大${ROUND_SIZE}問）`;
+            dom.reviewStart5Btn.textContent = t('review.start5', { n: ROUND_SIZE });
           } else {
             dom.reviewStart5Btn.hidden = true;
           }
@@ -1265,8 +1260,8 @@
               : 'btn btn-primary btn-sm';
           dom.reviewStartAllBtn.textContent =
             filteredIds.length === 1
-              ? 'この1問を復習する'
-              : `すべて続けて復習（全${filteredIds.length}問）`;
+              ? t('review.startOne')
+              : t('review.startAll', { n: filteredIds.length });
         }
       }
     }
@@ -1279,14 +1274,13 @@
 
       const empty = document.createElement('p');
       empty.className = 'empty-state';
-      empty.textContent =
-        '現在、間違えた問題はありません。クイズに挑戦して間違えた問題があると、ここに自動で集まります。';
+      empty.textContent = t('review.empty');
       box.appendChild(empty);
 
       const goBtn = document.createElement('button');
       goBtn.type = 'button';
       goBtn.className = 'btn btn-primary btn-sm';
-      goBtn.textContent = 'クイズに挑戦する';
+      goBtn.textContent = t('review.goQuiz');
       goBtn.addEventListener('click', function () {
         closeDialog({ restoreFocus: false });
         currentMainView = 'quiz';
@@ -1302,6 +1296,7 @@
     for (const id of filteredIds) {
       const q = QUESTION_MAP.get(id);
       if (!q) continue;
+      const tq = qt(q);
       const prevSelected = state.answers[id];
       const qNo = QUESTION_INDEX_MAP.get(id);
 
@@ -1323,13 +1318,13 @@
 
       const catSpan = document.createElement('span');
       catSpan.className = 'catalog-cat';
-      catSpan.textContent = q.category;
+      catSpan.textContent = catLabel(q.category);
       badges.appendChild(catSpan);
 
       const retryPracticeBtn = document.createElement('button');
       retryPracticeBtn.type = 'button';
       retryPracticeBtn.className = 'btn btn-primary btn-sm';
-      retryPracticeBtn.textContent = '解き直す';
+      retryPracticeBtn.textContent = t('review.retry');
       retryPracticeBtn.dataset.practiceId = id;
       retryPracticeBtn.addEventListener('click', function () {
         handleStartPractice(id, { origin: 'review' });
@@ -1340,27 +1335,27 @@
 
       const promptP = document.createElement('p');
       promptP.className = 'wrong-item-prompt';
-      promptP.textContent = q.prompt.replace(/\n+/g, '');
+      promptP.textContent = tq.prompt.replace(/\n+/g, '');
 
       const prevP = document.createElement('p');
       prevP.className = 'wrong-item-prev';
-      prevP.textContent = '前回の回答：' + q.choices[prevSelected];
+      prevP.textContent = t('review.previous', { answer: tq.choices[prevSelected] });
 
       const details = document.createElement('details');
       details.className = 'wrong-details';
 
       const summary = document.createElement('summary');
-      summary.textContent = '正解・解説・参考文献を見る';
+      summary.textContent = t('review.showDetails');
 
       const body = document.createElement('div');
       body.className = 'wrong-details-body';
 
       const ansLine = document.createElement('div');
       ansLine.className = 'wrong-detail-correct';
-      ansLine.textContent = '正解：' + q.choices[q.answer];
+      ansLine.textContent = t('review.correct', { answer: tq.choices[q.answer] });
 
       const expLine = document.createElement('div');
-      expLine.textContent = '解説：' + q.explanation;
+      expLine.textContent = t('review.explanation', { text: tq.explanation });
 
       body.appendChild(ansLine);
       body.appendChild(expLine);
@@ -1374,7 +1369,7 @@
       const reportBtn = document.createElement('button');
       reportBtn.type = 'button';
       reportBtn.className = 'catalog-report-btn';
-      reportBtn.textContent = 'この問題について問い合わせ';
+      reportBtn.textContent = t('quiz.report');
       reportBtn.addEventListener('click', function () {
         openContactDialog({ question: q, openerEl: reportBtn });
       });
@@ -1415,7 +1410,11 @@
 
     const badge = document.createElement('span');
     badge.className = 'account-status-badge' + (isLoggedIn ? '' : ' is-guest');
-    badge.textContent = isLoggedIn ? 'ログイン中' : isSimplePlayer ? '簡易プレイヤー' : 'ゲストモード';
+    badge.textContent = isLoggedIn
+      ? t('account.statusLoggedIn')
+      : isSimplePlayer
+        ? t('account.statusSimple')
+        : t('account.statusGuest');
     statusHead.appendChild(badge);
 
     if (isLoggedIn) {
@@ -1423,7 +1422,7 @@
       logoutBtn.type = 'button';
       logoutBtn.className = 'btn btn-danger btn-sm';
       logoutBtn.id = 'account-logout-btn';
-      logoutBtn.textContent = 'ログアウト';
+      logoutBtn.textContent = t('account.logout');
       logoutBtn.addEventListener('click', function () {
         playersApi.logoutToGuest();
       });
@@ -1432,11 +1431,16 @@
 
     const nameP = document.createElement('p');
     nameP.className = 'account-status-name';
-    nameP.textContent = cp.name;
+    nameP.textContent = displayPlayerName(cp);
 
     const metaP = document.createElement('p');
     metaP.className = 'account-status-meta';
-    metaP.textContent = `回答済み ${answeredCount} / ${TOTAL_QUESTIONS} 問 ・ 間違えた問題 ${wrongCount} 問 ・ 成績 ${state.history.length} 件`;
+    metaP.textContent = t('account.meta', {
+      answered: answeredCount,
+      total: TOTAL_QUESTIONS,
+      wrong: wrongCount,
+      history: state.history.length,
+    });
 
     statusCard.appendChild(statusHead);
     statusCard.appendChild(nameP);
@@ -1457,7 +1461,7 @@
       const switchLabel = document.createElement('label');
       switchLabel.className = 'genre-filter-label';
       switchLabel.htmlFor = 'account-player-select';
-      switchLabel.textContent = 'この端末のプレイヤーを切り替える（パスワードなし）';
+      switchLabel.textContent = t('account.switchLabel');
 
       const switchSelect = document.createElement('select');
       switchSelect.id = 'account-player-select';
@@ -1465,7 +1469,7 @@
       for (const p of passwordlessPlayers) {
         const opt = document.createElement('option');
         opt.value = p.id;
-        opt.textContent = p.isGuest ? `${p.name}（ゲスト）` : p.name;
+        opt.textContent = p.isGuest ? t('account.guestSuffix', { name: displayPlayerName(p) }) : p.name;
         if (p.id === cp.id) opt.selected = true;
         switchSelect.appendChild(opt);
       }
@@ -1474,7 +1478,7 @@
       switchBtn.type = 'button';
       switchBtn.className = 'btn btn-secondary btn-sm';
       switchBtn.id = 'account-player-switch-btn';
-      switchBtn.textContent = '切り替える';
+      switchBtn.textContent = t('account.switch');
 
       const switchError = document.createElement('p');
       switchError.className = 'player-error';
@@ -1504,17 +1508,17 @@
     // Tabs
     const tabList = isLoggedIn
       ? [
-          { id: 'profile', label: 'アカウント設定' },
-          { id: 'license', label: 'ライセンス' },
-          { id: 'transfer', label: '引き継ぎ・バックアップ' },
-          { id: 'login', label: '別アカウントへ切替' },
-          { id: 'register', label: '新規登録' },
+          { id: 'profile', label: t('account.tabProfile') },
+          { id: 'license', label: t('account.tabLicense') },
+          { id: 'transfer', label: t('account.tabTransfer') },
+          { id: 'login', label: t('account.tabSwitch') },
+          { id: 'register', label: t('account.tabRegister') },
         ]
       : [
-          { id: 'login', label: 'ログイン' },
-          { id: 'register', label: '新規登録' },
-          { id: 'license', label: 'ライセンス' },
-          { id: 'transfer', label: '引き継ぎ・バックアップ' },
+          { id: 'login', label: t('account.tabLogin') },
+          { id: 'register', label: t('account.tabRegister') },
+          { id: 'license', label: t('account.tabLicense') },
+          { id: 'transfer', label: t('account.tabTransfer') },
         ];
 
     if (!tabList.some((t) => t.id === accountActiveTab)) {
@@ -1570,7 +1574,7 @@
         const chipsRow = document.createElement('div');
         chipsRow.className = 'auth-chips';
         const hintSpan = document.createElement('span');
-        hintSpan.textContent = 'この端末の登録済みID:';
+        hintSpan.textContent = t('login.registeredIds');
         chipsRow.appendChild(hintSpan);
         for (const acc of accounts) {
           const chip = document.createElement('button');
@@ -1591,14 +1595,14 @@
       const userLabel = document.createElement('label');
       userLabel.className = 'form-label';
       userLabel.htmlFor = 'login-username';
-      userLabel.textContent = 'ユーザーID';
+      userLabel.textContent = t('login.username');
       const userInput = document.createElement('input');
       userInput.id = 'login-username';
       userInput.className = 'form-input';
       userInput.type = 'text';
       userInput.maxLength = 24;
       userInput.autocomplete = 'username';
-      userInput.placeholder = '登録したユーザーID';
+      userInput.placeholder = t('login.usernamePlaceholder');
       userField.appendChild(userLabel);
       userField.appendChild(userInput);
 
@@ -1607,13 +1611,13 @@
       const passLabel = document.createElement('label');
       passLabel.className = 'form-label';
       passLabel.htmlFor = 'login-password';
-      passLabel.textContent = 'パスワード';
+      passLabel.textContent = t('login.password');
       const passInput = document.createElement('input');
       passInput.id = 'login-password';
       passInput.className = 'form-input';
       passInput.type = 'password';
       passInput.autocomplete = 'current-password';
-      passInput.placeholder = 'パスワード';
+      passInput.placeholder = t('login.passwordPlaceholder');
       passField.appendChild(passLabel);
       passField.appendChild(passInput);
 
@@ -1624,7 +1628,7 @@
       remCheck.id = 'login-remember';
       remCheck.checked = true;
       const remText = document.createElement('span');
-      remText.textContent = '次回以降もログイン状態を保持する';
+      remText.textContent = t('login.remember');
       remLabel.appendChild(remCheck);
       remLabel.appendChild(remText);
 
@@ -1632,7 +1636,7 @@
       submitBtn.type = 'submit';
       submitBtn.className = 'btn btn-primary';
       submitBtn.id = 'login-submit-btn';
-      submitBtn.textContent = 'ログインする';
+      submitBtn.textContent = t('login.submit');
 
       form.appendChild(userField);
       form.appendChild(passField);
@@ -1667,14 +1671,14 @@
       const userLabel = document.createElement('label');
       userLabel.className = 'form-label';
       userLabel.htmlFor = 'reg-username';
-      userLabel.textContent = 'ユーザーID（24文字まで）';
+      userLabel.textContent = t('register.username', { max: 24 });
       const userInput = document.createElement('input');
       userInput.id = 'reg-username';
       userInput.className = 'form-input';
       userInput.type = 'text';
       userInput.maxLength = 24;
       userInput.autocomplete = 'username';
-      userInput.placeholder = '例: taro_quiz';
+      userInput.placeholder = t('register.usernamePlaceholder');
       userField.appendChild(userLabel);
       userField.appendChild(userInput);
 
@@ -1683,13 +1687,13 @@
       const passLabel = document.createElement('label');
       passLabel.className = 'form-label';
       passLabel.htmlFor = 'reg-password';
-      passLabel.textContent = 'パスワード（4文字以上）';
+      passLabel.textContent = t('register.password', { min: 4 });
       const passInput = document.createElement('input');
       passInput.id = 'reg-password';
       passInput.className = 'form-input';
       passInput.type = 'password';
       passInput.autocomplete = 'new-password';
-      passInput.placeholder = '4文字以上で設定';
+      passInput.placeholder = t('register.passwordPlaceholder', { min: 4 });
       passField.appendChild(passLabel);
       passField.appendChild(passInput);
 
@@ -1698,13 +1702,13 @@
       const confirmLabel = document.createElement('label');
       confirmLabel.className = 'form-label';
       confirmLabel.htmlFor = 'reg-password-confirm';
-      confirmLabel.textContent = 'パスワード（確認用）';
+      confirmLabel.textContent = t('register.confirm');
       const confirmInput = document.createElement('input');
       confirmInput.id = 'reg-password-confirm';
       confirmInput.className = 'form-input';
       confirmInput.type = 'password';
       confirmInput.autocomplete = 'new-password';
-      confirmInput.placeholder = 'もう一度入力';
+      confirmInput.placeholder = t('register.confirmPlaceholder');
       confirmField.appendChild(confirmLabel);
       confirmField.appendChild(confirmInput);
 
@@ -1717,7 +1721,7 @@
         migrateCheck.id = 'reg-migrate-guest';
         migrateCheck.checked = true;
         const migText = document.createElement('span');
-        migText.textContent = `現在の${isSimplePlayer ? 'プレイヤー' : 'ゲスト'}記録（回答済み${answeredCount}問）をこのアカウントに引き継ぐ`;
+        migText.textContent = t(isSimplePlayer ? 'register.migratePlayer' : 'register.migrateGuest', { n: answeredCount });
         migLabel.appendChild(migrateCheck);
         migLabel.appendChild(migText);
         form.appendChild(userField);
@@ -1734,7 +1738,7 @@
       submitBtn.type = 'submit';
       submitBtn.className = 'btn btn-primary';
       submitBtn.id = 'reg-submit-btn';
-      submitBtn.textContent = 'アカウントを作成してログイン';
+      submitBtn.textContent = t('register.submit');
 
       form.appendChild(feedbackP);
       form.appendChild(submitBtn);
@@ -1742,7 +1746,7 @@
       form.addEventListener('submit', async function (e) {
         e.preventDefault();
         if (passInput.value !== confirmInput.value) {
-          setMessage('error', '確認用パスワードが一致しません。');
+          setMessage('error', t('register.mismatch'));
           return;
         }
         submitBtn.disabled = true;
@@ -1768,7 +1772,7 @@
 
       const title = document.createElement('h3');
       title.className = 'transfer-title';
-      title.textContent = 'パスワード変更';
+      title.textContent = t('profile.title');
       form.appendChild(title);
 
       const curField = document.createElement('div');
@@ -1776,7 +1780,7 @@
       const curLabel = document.createElement('label');
       curLabel.className = 'form-label';
       curLabel.htmlFor = 'pw-current';
-      curLabel.textContent = '現在のパスワード';
+      curLabel.textContent = t('profile.current');
       const curInput = document.createElement('input');
       curInput.id = 'pw-current';
       curInput.className = 'form-input';
@@ -1790,7 +1794,7 @@
       const newLabel = document.createElement('label');
       newLabel.className = 'form-label';
       newLabel.htmlFor = 'pw-new';
-      newLabel.textContent = '新しいパスワード（4文字以上）';
+      newLabel.textContent = t('profile.new', { min: 4 });
       const newInput = document.createElement('input');
       newInput.id = 'pw-new';
       newInput.className = 'form-input';
@@ -1803,7 +1807,7 @@
       saveBtn.type = 'submit';
       saveBtn.className = 'btn btn-primary btn-sm';
       saveBtn.id = 'pw-change-btn';
-      saveBtn.textContent = 'パスワードを更新する';
+      saveBtn.textContent = t('profile.submit');
 
       form.appendChild(curField);
       form.appendChild(newField);
@@ -1824,7 +1828,7 @@
         }
         curInput.value = '';
         newInput.value = '';
-        setMessage('success', 'パスワードを更新しました。');
+        setMessage('success', t('profile.updated'));
       });
 
       tabPanel.appendChild(form);
@@ -1840,8 +1844,8 @@
       planBadge.className = 'license-plan-badge';
       planBadge.id = 'license-plan-badge';
       planBadge.textContent = lic.isAdFree
-        ? `✓ HisatorNotebook ${lic.plan.toUpperCase()} 認証済み`
-        : 'Free（未認証）';
+        ? t('license.badgeActive', { plan: lic.plan.toUpperCase() })
+        : t('license.badgeFree');
       head.appendChild(planBadge);
 
       if (lic.isAdFree) {
@@ -1849,7 +1853,7 @@
         clearBtn.type = 'button';
         clearBtn.className = 'btn btn-danger btn-sm';
         clearBtn.id = 'license-clear-btn';
-        clearBtn.textContent = 'ライセンス解除';
+        clearBtn.textContent = t('license.clear');
         clearBtn.addEventListener('click', function () {
           if (licenseApi) licenseApi.clearLicense();
         });
@@ -1859,11 +1863,11 @@
       const desc = document.createElement('p');
       desc.className = 'license-status-desc';
       if (lic.isAdFree) {
-        desc.textContent = '広告非表示が有効です。フッター広告および1時間ごとの広告ポップアップは表示されません。';
+        desc.textContent = t('license.descActive');
       } else if (lic.reason === 'expired') {
-        desc.textContent = '登録されていたライセンスの有効期限が切れたため、広告表示に戻りました。新しいトークンを認証してください。';
+        desc.textContent = t('license.descExpired');
       } else {
-        desc.textContent = 'HisatorNotebook の Pro 版以上（Pro / Max）の署名付きライセンストークンを認証すると、広告がすべて非表示になります。';
+        desc.textContent = t('license.descFree');
       }
 
       statusBox.appendChild(head);
@@ -1874,17 +1878,17 @@
       if (lic.isAdFree) {
         if (lic.sub) {
           const liSub = document.createElement('li');
-          liSub.textContent = 'ライセンス保持者：' + lic.sub;
+          liSub.textContent = t('license.holder', { sub: lic.sub });
           metaList.appendChild(liSub);
         }
         const liExp = document.createElement('li');
         liExp.textContent = lic.exp
-          ? '有効期限：' + formatDateTime(lic.exp * 1000)
-          : '有効期限：無期限';
+          ? t('license.expires', { date: formatDateTime(lic.exp * 1000) })
+          : t('license.expiresNever');
         metaList.appendChild(liExp);
 
         const liSig = document.createElement('li');
-        liSig.textContent = '検証方式：ECDSA P-256 公開鍵署名検証済み';
+        liSig.textContent = t('license.method');
         metaList.appendChild(liSig);
       } else if (licenseApi) {
         const nextAt = licenseApi.getNextAdAt();
@@ -1892,10 +1896,7 @@
           const mins = Math.max(0, Math.ceil((nextAt - Date.now()) / 60000));
           const liNext = document.createElement('li');
           liNext.id = 'license-next-ad-info';
-          liNext.textContent =
-            mins === 0
-              ? '次回の広告ポップアップ：まもなく表示されます（1時間間隔）'
-              : `次回の広告ポップアップまで：約 ${mins} 分（1時間間隔）`;
+          liNext.textContent = mins === 0 ? t('license.nextAdSoon') : t('license.nextAdIn', { min: mins });
           metaList.appendChild(liNext);
         }
       }
@@ -1910,7 +1911,7 @@
         previewBtn.type = 'button';
         previewBtn.className = 'btn btn-secondary btn-sm';
         previewBtn.id = 'ad-preview-btn';
-        previewBtn.textContent = '1時間ごとの広告ポップアップをプレビュー';
+        previewBtn.textContent = t('license.preview');
         previewBtn.addEventListener('click', function () {
           licenseApi.triggerAdPreview();
         });
@@ -1929,7 +1930,7 @@
       const tokenLabel = document.createElement('label');
       tokenLabel.className = 'form-label';
       tokenLabel.htmlFor = 'license-token-input';
-      tokenLabel.textContent = 'HisatorNotebook ライセンストークン（HNLIC1....）';
+      tokenLabel.textContent = t('license.tokenLabel');
       const tokenInput = document.createElement('textarea');
       tokenInput.id = 'license-token-input';
       tokenInput.className = 'form-textarea';
@@ -1941,7 +1942,7 @@
       verifyBtn.type = 'submit';
       verifyBtn.className = 'btn btn-primary';
       verifyBtn.id = 'license-verify-btn';
-      verifyBtn.textContent = 'ライセンスを認証して広告を非表示にする';
+      verifyBtn.textContent = t('license.verify');
 
       form.appendChild(tokenField);
       form.appendChild(feedbackP);
@@ -1950,21 +1951,21 @@
       form.addEventListener('submit', async function (e) {
         e.preventDefault();
         if (!licenseApi) {
-          setMessage('error', 'ライセンス検証モジュールが読み込まれていません。');
+          setMessage('error', t('license.moduleMissing'));
           return;
         }
         verifyBtn.disabled = true;
         const res = await licenseApi.applyToken(tokenInput.value);
         verifyBtn.disabled = false;
         if (!res.ok) {
-          setMessage('error', res.error || 'ライセンス認証に失敗しました。');
+          setMessage('error', res.error || t('license.failed'));
           return;
         }
         if (activeDialogName === 'account' && accountActiveTab === 'license') {
           const afterMsg = body.querySelector('.auth-message');
           if (afterMsg) {
             afterMsg.className = 'auth-message is-success';
-            afterMsg.textContent = `HisatorNotebook ${res.status.plan.toUpperCase()} ライセンスを認証しました！広告を非表示にしました。`;
+            afterMsg.textContent = t('license.success', { plan: res.status.plan.toUpperCase() });
             afterMsg.hidden = false;
           }
         }
@@ -1978,17 +1979,17 @@
 
       const expTitle = document.createElement('h3');
       expTitle.className = 'transfer-title';
-      expTitle.textContent = '進行状況を書き出す（別端末へ引き継ぎ）';
+      expTitle.textContent = t('transfer.exportTitle');
 
       const expDesc = document.createElement('p');
       expDesc.className = 'transfer-desc';
-      expDesc.textContent = '現在のアカウントの回答記録・成績・途中経過を引き継ぎコードまたはJSONファイルとして保存できます。';
+      expDesc.textContent = t('transfer.exportDesc');
 
       const codeArea = document.createElement('textarea');
       codeArea.id = 'transfer-export-code';
       codeArea.className = 'form-textarea';
       codeArea.readOnly = true;
-      codeArea.placeholder = '「引き継ぎコードを発行」を押すとここに表示されます';
+      codeArea.placeholder = t('transfer.codePlaceholder');
 
       const expBtnRow = document.createElement('div');
       expBtnRow.className = 'transfer-btn-row';
@@ -1997,27 +1998,27 @@
       genBtn.type = 'button';
       genBtn.className = 'btn btn-primary btn-sm';
       genBtn.id = 'transfer-generate-btn';
-      genBtn.textContent = '引き継ぎコードを発行';
+      genBtn.textContent = t('transfer.generate');
 
       const copyBtn = document.createElement('button');
       copyBtn.type = 'button';
       copyBtn.className = 'btn btn-secondary btn-sm';
       copyBtn.id = 'transfer-copy-btn';
-      copyBtn.textContent = 'コードをコピー';
+      copyBtn.textContent = t('transfer.copy');
 
       const dlBtn = document.createElement('button');
       dlBtn.type = 'button';
       dlBtn.className = 'btn btn-secondary btn-sm';
       dlBtn.id = 'transfer-download-btn';
-      dlBtn.textContent = 'JSONファイルを保存';
+      dlBtn.textContent = t('transfer.download');
 
       genBtn.addEventListener('click', async function () {
         try {
           const code = await playersApi.encodeTransferCode(state);
           codeArea.value = code;
-          setMessage('success', '引き継ぎコードを発行しました。別端末で貼り付けて復元できます。');
+          setMessage('success', t('transfer.generated'));
         } catch (_) {
-          setMessage('error', '引き継ぎコードの発行に失敗しました。JSONファイルの保存をお試しください。');
+          setMessage('error', t('transfer.generateFailed'));
         }
       });
 
@@ -2027,7 +2028,7 @@
             codeArea.value = await playersApi.encodeTransferCode(state);
           }
         } catch (_) {
-          setMessage('error', '引き継ぎコードの発行に失敗しました。JSONファイルの保存をお試しください。');
+          setMessage('error', t('transfer.generateFailed'));
           return;
         }
         try {
@@ -2037,17 +2038,17 @@
             codeArea.select();
             document.execCommand('copy');
           }
-          setMessage('success', '引き継ぎコードをクリップボードにコピーしました。');
+          setMessage('success', t('transfer.copied'));
         } catch (_) {
           codeArea.select();
-          setMessage('error', '自動コピーに失敗しました。枠内を選択して手動でコピーしてください。');
+          setMessage('error', t('transfer.copyFailed'));
         }
       });
 
       dlBtn.addEventListener('click', function () {
         const payload = {
           version: 1,
-          app: 'hirameki-lab',
+          app: 'trivia-lab',
           exportedAt: Date.now(),
           accountName: cp.name,
           data: state,
@@ -2059,12 +2060,12 @@
         const d = new Date();
         const stamp = `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`;
         a.href = url;
-        a.download = `hirameki-lab-${safeName}-${stamp}.json`;
+        a.download = `trivia-lab-${safeName}-${stamp}.json`;
         document.body.appendChild(a);
         a.click();
         a.remove();
         setTimeout(() => URL.revokeObjectURL(url), 1000);
-        setMessage('success', 'バックアップファイル（JSON）を保存しました。');
+        setMessage('success', t('transfer.downloaded'));
       });
 
       expBtnRow.appendChild(genBtn);
@@ -2081,16 +2082,16 @@
 
       const impTitle = document.createElement('h3');
       impTitle.className = 'transfer-title';
-      impTitle.textContent = '進行状況を読み込む（復元・統合）';
+      impTitle.textContent = t('transfer.importTitle');
 
       const impDesc = document.createElement('p');
       impDesc.className = 'transfer-desc';
-      impDesc.textContent = '別端末で発行した引き継ぎコード、または保存したJSONファイルを読み込みます。';
+      impDesc.textContent = t('transfer.importDesc');
 
       const impArea = document.createElement('textarea');
       impArea.id = 'transfer-import-input';
       impArea.className = 'form-textarea';
-      impArea.placeholder = 'HLAB1Z-... または JSON テキストを貼り付け';
+      impArea.placeholder = t('transfer.importPlaceholder');
 
       const fileInput = document.createElement('input');
       fileInput.type = 'file';
@@ -2103,11 +2104,11 @@
         reader.onload = function () {
           impArea.value = String(reader.result || '');
           fileInput.value = '';
-          setMessage('success', 'ファイルを読み込みました。「復元」または「統合」を押してください。');
+          setMessage('success', t('transfer.fileLoaded'));
         };
         reader.onerror = function () {
           fileInput.value = '';
-          setMessage('error', 'ファイルの読み込みに失敗しました。ファイル内容をご確認のうえ再度お試しください。');
+          setMessage('error', t('transfer.fileFailed'));
         };
         reader.readAsText(file);
       });
@@ -2119,13 +2120,13 @@
       replaceBtn.type = 'button';
       replaceBtn.className = 'btn btn-primary btn-sm';
       replaceBtn.id = 'transfer-restore-btn';
-      replaceBtn.textContent = '上書き復元する';
+      replaceBtn.textContent = t('transfer.restore');
 
       const mergeBtn = document.createElement('button');
       mergeBtn.type = 'button';
       mergeBtn.className = 'btn btn-secondary btn-sm';
       mergeBtn.id = 'transfer-merge-btn';
-      mergeBtn.textContent = '現在の記録と統合する';
+      mergeBtn.textContent = t('transfer.merge');
 
       async function applyImport(mode) {
         const res = await playersApi.decodeTransferInput(impArea.value);
@@ -2166,10 +2167,9 @@
         const afterMsg = body.querySelector('.auth-message');
         if (afterMsg) {
           afterMsg.className = 'auth-message is-success';
-          afterMsg.textContent =
-            mode === 'replace'
-              ? `進行状況を復元しました（回答済み ${Object.keys(state.answers).length} 問）。`
-              : `進行状況を統合しました（回答済み ${Object.keys(state.answers).length} 問）。`;
+          afterMsg.textContent = t(mode === 'replace' ? 'transfer.restored' : 'transfer.merged', {
+            n: Object.keys(state.answers).length,
+          });
           afterMsg.hidden = false;
         }
       }
@@ -2204,10 +2204,7 @@
   }
 
   function normalizeSearchText(raw) {
-    return String(raw || '')
-      .replace(/[０-９]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0xfee0))
-      .trim()
-      .toLowerCase();
+    return foldSearchText(raw).trim();
   }
 
   function formatCatalogNumber(num) {
@@ -2275,7 +2272,7 @@
       categoryCounts.set(cat, 0);
     }
 
-    for (const entry of QUESTION_SEARCH_INDEX) {
+    for (const entry of getSearchIndex()) {
       const q = entry.question;
       const status = getQuestionAnswerStatus(q);
       if (catalogState.status !== 'all' && status !== catalogState.status) {
@@ -2305,7 +2302,7 @@
       allChip.dataset.catalogCategory = 'all';
 
       const allText = document.createElement('span');
-      allText.textContent = 'すべて';
+      allText.textContent = t('catalog.chipAll');
       const allCnt = document.createElement('span');
       allCnt.className = 'catalog-chip-count';
       allCnt.textContent = String(baseMatched.length);
@@ -2327,7 +2324,7 @@
         chip.dataset.catalogCategory = cat;
 
         const labelSpan = document.createElement('span');
-        labelSpan.textContent = cat;
+        labelSpan.textContent = catLabel(cat);
         const cntSpan = document.createElement('span');
         cntSpan.className = 'catalog-chip-count';
         cntSpan.textContent = String(categoryCounts.get(cat) || 0);
@@ -2380,9 +2377,15 @@
 
     if (dom.catalogCount) {
       if (totalMatched === 0) {
-        dom.catalogCount.textContent = `該当する問題がありません（全${TOTAL_QUESTIONS}問）`;
+        dom.catalogCount.textContent = t('catalog.countNone', { total: TOTAL_QUESTIONS });
       } else {
-        dom.catalogCount.textContent = `該当 ${totalMatched} 問中 ${startIdx + 1}〜${endIdx} 問を表示（全${TOTAL_QUESTIONS}問）`;
+        dom.catalogCount.textContent = t('catalog.count', {
+          matched: totalMatched,
+          start: startIdx + 1,
+          end: endIdx,
+          total: TOTAL_QUESTIONS,
+          n: totalMatched,
+        });
       }
     }
 
@@ -2392,13 +2395,13 @@
       emptyBox.className = 'catalog-empty';
 
       const emptyText = document.createElement('p');
-      emptyText.textContent = '条件に一致する問題が見つかりませんでした。';
+      emptyText.textContent = t('catalog.empty');
       emptyBox.appendChild(emptyText);
 
       const resetBtn = document.createElement('button');
       resetBtn.type = 'button';
       resetBtn.className = 'btn btn-secondary btn-sm';
-      resetBtn.textContent = '絞り込みをリセット';
+      resetBtn.textContent = t('catalog.resetFilters');
       resetBtn.addEventListener('click', function () {
         catalogState.query = '';
         catalogState.category = 'all';
@@ -2412,6 +2415,7 @@
       const listFrag = document.createDocumentFragment();
       for (const item of pageItems) {
         const q = item.entry.question;
+        const tq = qt(q);
         const status = item.status;
         const prevSelected =
           status === 'unanswered' ? null : state.answers[q.id];
@@ -2434,14 +2438,18 @@
 
         const catEl = document.createElement('span');
         catEl.className = 'catalog-cat';
-        catEl.textContent = q.category;
+        catEl.textContent = catLabel(q.category);
 
         const statusEl = document.createElement('span');
         statusEl.className =
           'catalog-status' +
           (status === 'correct' ? ' is-correct' : status === 'wrong' ? ' is-wrong' : '');
         statusEl.textContent =
-          status === 'correct' ? '✓ 正解済み' : status === 'wrong' ? '× 不正解' : '未回答';
+          status === 'correct'
+            ? t('catalog.badgeCorrect')
+            : status === 'wrong'
+              ? t('catalog.badgeWrong')
+              : t('catalog.badgeUnanswered');
 
         badges.appendChild(numEl);
         badges.appendChild(catEl);
@@ -2450,7 +2458,7 @@
         const solveBtn = document.createElement('button');
         solveBtn.type = 'button';
         solveBtn.className = 'btn btn-secondary btn-sm catalog-solve-btn';
-        solveBtn.textContent = status === 'unanswered' ? 'この問題を解く' : '解き直す';
+        solveBtn.textContent = status === 'unanswered' ? t('catalog.solve') : t('catalog.retry');
         solveBtn.addEventListener('click', function () {
           handleStartPractice(q.id, { origin: 'catalog' });
         });
@@ -2460,7 +2468,7 @@
 
         const promptP = document.createElement('p');
         promptP.className = 'catalog-prompt';
-        promptP.textContent = q.prompt.replace(/\n+/g, '');
+        promptP.textContent = tq.prompt.replace(/\n+/g, '');
 
         const details = document.createElement('details');
         details.className = 'catalog-details';
@@ -2469,14 +2477,14 @@
         }
 
         const summary = document.createElement('summary');
-        summary.textContent = '選択肢・答え・解説を見る';
+        summary.textContent = t('catalog.showDetails');
 
         const detailsBody = document.createElement('div');
         detailsBody.className = 'catalog-details-body';
 
         const choicesGrid = document.createElement('div');
         choicesGrid.className = 'catalog-choices-grid';
-        q.choices.forEach((choiceText, cIdx) => {
+        tq.choices.forEach((choiceText, cIdx) => {
           const isAnswer = cIdx === q.answer;
           const isUserWrong = prevSelected !== null && cIdx === prevSelected && !isAnswer;
 
@@ -2498,12 +2506,12 @@
           if (isAnswer) {
             const tag = document.createElement('span');
             tag.className = 'catalog-choice-tag';
-            tag.textContent = '✓ 正解';
+            tag.textContent = t('catalog.tagCorrect');
             cEl.appendChild(tag);
           } else if (isUserWrong) {
             const tag = document.createElement('span');
             tag.className = 'catalog-choice-tag';
-            tag.textContent = '前回の回答';
+            tag.textContent = t('catalog.tagPrevious');
             cEl.appendChild(tag);
           }
 
@@ -2511,16 +2519,16 @@
         });
         detailsBody.appendChild(choicesGrid);
 
-        if (q.hint) {
+        if (tq.hint) {
           const hintP = document.createElement('p');
           hintP.className = 'catalog-hint-line';
-          hintP.textContent = 'ヒント：' + q.hint;
+          hintP.textContent = t('catalog.hintLine', { text: tq.hint });
           detailsBody.appendChild(hintP);
         }
 
         const expP = document.createElement('p');
         expP.className = 'catalog-explanation';
-        expP.textContent = '解説：' + q.explanation;
+        expP.textContent = t('catalog.explanationLine', { text: tq.explanation });
         detailsBody.appendChild(expP);
 
         const footer = document.createElement('div');
@@ -2534,7 +2542,7 @@
         const reportBtn = document.createElement('button');
         reportBtn.type = 'button';
         reportBtn.className = 'catalog-report-btn';
-        reportBtn.textContent = 'この問題について問い合わせ';
+        reportBtn.textContent = t('quiz.report');
         reportBtn.addEventListener('click', function () {
           openContactDialog({ question: q, openerEl: reportBtn });
         });
@@ -2565,7 +2573,7 @@
         const prevBtn = document.createElement('button');
         prevBtn.type = 'button';
         prevBtn.className = 'page-btn';
-        prevBtn.textContent = '前へ';
+        prevBtn.textContent = t('catalog.prev');
         prevBtn.disabled = catalogState.page <= 1;
         prevBtn.addEventListener('click', function () {
           if (catalogState.page > 1) {
@@ -2606,7 +2614,7 @@
         const nextBtn = document.createElement('button');
         nextBtn.type = 'button';
         nextBtn.className = 'page-btn';
-        nextBtn.textContent = '次へ';
+        nextBtn.textContent = t('catalog.next');
         nextBtn.disabled = catalogState.page >= totalPages;
         nextBtn.addEventListener('click', function () {
           if (catalogState.page < totalPages) {
@@ -2651,9 +2659,13 @@
     }
     const qNo = QUESTION_INDEX_MAP.get(contactContextQuestion.id);
     const noPrefix = qNo ? formatCatalogNumber(qNo) + ' ' : '';
-    const promptFlat = contactContextQuestion.prompt.replace(/\n+/g, '');
+    const promptFlat = qt(contactContextQuestion).prompt.replace(/\n+/g, '');
     const clipped = promptFlat.length > 44 ? promptFlat.slice(0, 44) + '…' : promptFlat;
-    dom.contactQuestionSummary.textContent = `${noPrefix}（${contactContextQuestion.category}）「${clipped}」`;
+    dom.contactQuestionSummary.textContent = t('contact.bannerSummary', {
+      no: noPrefix.trim(),
+      cat: catLabel(contactContextQuestion.category),
+      prompt: clipped,
+    });
     dom.contactQuestionBanner.hidden = false;
   }
 
@@ -2704,52 +2716,56 @@
     const gotchaValue = dom.contactGotcha ? dom.contactGotcha.value : '';
 
     if (!nameValue) {
-      setContactFeedback('error', 'お名前（ニックネーム可）を入力してください。');
+      setContactFeedback('error', t('contact.errName'));
       focusElement(dom.contactName);
       return;
     }
     if (!emailValue) {
-      setContactFeedback('error', '返信先メールアドレスを入力してください。');
+      setContactFeedback('error', t('contact.errEmail'));
       focusElement(dom.contactEmail);
       return;
     }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailValue)) {
-      setContactFeedback('error', '正しい形式のメールアドレスを入力してください。');
+      setContactFeedback('error', t('contact.errEmailFormat'));
       focusElement(dom.contactEmail);
       return;
     }
     const catMeta = CONTACT_CATEGORY_META[categoryKey];
     if (!catMeta) {
-      setContactFeedback('error', 'お問い合わせの種類を選択してください。');
+      setContactFeedback('error', t('contact.errCategory'));
       focusElement(dom.contactCategory);
       return;
     }
     if (!messageValue) {
-      setContactFeedback('error', 'お問い合わせ内容を入力してください。');
+      setContactFeedback('error', t('contact.errMessage'));
       focusElement(dom.contactMessage);
       return;
     }
     if (messageValue.length < CONTACT_MESSAGE_MIN) {
-      setContactFeedback('error', `お問い合わせ内容は${CONTACT_MESSAGE_MIN}文字以上で入力してください。`);
+      setContactFeedback('error', t('contact.errMin', { min: CONTACT_MESSAGE_MIN }));
       focusElement(dom.contactMessage);
       return;
     }
     if (messageValue.length > CONTACT_MESSAGE_MAX) {
-      setContactFeedback('error', `お問い合わせ内容は${CONTACT_MESSAGE_MAX}文字以内で入力してください。`);
+      setContactFeedback('error', t('contact.errMax', { max: CONTACT_MESSAGE_MAX }));
       focusElement(dom.contactMessage);
       return;
     }
 
+    // Metadata for the developer inbox stays in Japanese (the developer's language);
+    // the display language is added so replies can be written in the sender's language.
     const metaLines = [
-      '[アプリ] ひらめきラボ — 雑学チャレンジ',
+      '[アプリ] トリビアラボ — 雑学チャレンジ',
       `[種別] ${catMeta.label}`,
+      `[表示言語] ${i18n.getLanguage()}`,
     ];
     let targetSummaryText = '';
     if (contactContextQuestion) {
       const qNo = QUESTION_INDEX_MAP.get(contactContextQuestion.id);
       const noLabel = qNo ? `${formatCatalogNumber(qNo)} / ` : '';
       const shortPrompt = contactContextQuestion.prompt.replace(/\n+/g, '');
-      targetSummaryText = `${noLabel}${contactContextQuestion.category}「${shortPrompt}」`;
+      const shownPrompt = qt(contactContextQuestion).prompt.replace(/\n+/g, '');
+      targetSummaryText = `${noLabel}${catLabel(contactContextQuestion.category)} “${shownPrompt}”`;
       metaLines.push(
         `[対象問題] ${noLabel}id:${contactContextQuestion.id}（${contactContextQuestion.category}） ${shortPrompt}`
       );
@@ -2773,7 +2789,7 @@
     setContactFeedback(null, '');
     if (dom.contactSubmitBtn) {
       dom.contactSubmitBtn.disabled = true;
-      dom.contactSubmitBtn.textContent = '送信中...';
+      dom.contactSubmitBtn.textContent = t('contact.sending');
     }
 
     const controller = typeof AbortController === 'function' ? new AbortController() : null;
@@ -2804,12 +2820,12 @@
       if (response.ok && data && data.ok) {
         if (dom.contactSuccessMeta) {
           const lines = [
-            `送信先：HisatorNotebook 開発者モード受信箱`,
-            `種類：${catMeta.label}`,
-            `返信先：${emailValue}`,
+            t('contact.metaDest'),
+            t('contact.metaType', { type: t(catMeta.labelKey) }),
+            t('contact.metaReply', { email: emailValue }),
           ];
           if (targetSummaryText) {
-            lines.push(`対象問題：${targetSummaryText}`);
+            lines.push(t('contact.metaTarget', { target: targetSummaryText }));
           }
           dom.contactSuccessMeta.textContent = '';
           lines.forEach((line, idx) => {
@@ -2824,42 +2840,27 @@
         if (dom.contactFormPanel) dom.contactFormPanel.hidden = true;
         if (dom.contactSuccessPanel) dom.contactSuccessPanel.hidden = false;
       } else if (response.status === 429) {
-        setContactFeedback(
-          'error',
-          '送信回数の上限に達しました。1時間ほど時間を空けてから再度お試しください。'
-        );
+        setContactFeedback('error', t('contact.errRateLimit'));
       } else if (response.status === 413) {
-        setContactFeedback(
-          'error',
-          '送信内容が長すぎます。メッセージを短くして再度お試しください。'
-        );
+        setContactFeedback('error', t('contact.errTooLong'));
       } else if (response.status === 400 && data && data.error === 'invalid email') {
-        setContactFeedback('error', '正しい形式のメールアドレスを入力してください。');
+        setContactFeedback('error', t('contact.errEmailFormat'));
         focusElement(dom.contactEmail);
       } else {
-        setContactFeedback(
-          'error',
-          '送信に失敗しました。しばらく時間を空けて再度お試しください。'
-        );
+        setContactFeedback('error', t('contact.errFailed'));
       }
     } catch (err) {
       if (err && err.name === 'AbortError') {
-        setContactFeedback(
-          'error',
-          '通信がタイムアウトしました。ネットワーク環境を確認して再度お試しください。'
-        );
+        setContactFeedback('error', t('contact.errTimeout'));
       } else {
-        setContactFeedback(
-          'error',
-          '通信エラーが発生しました。インターネット接続を確認して再度お試しください。'
-        );
+        setContactFeedback('error', t('contact.errNetwork'));
       }
     } finally {
       if (timeoutId !== null) window.clearTimeout(timeoutId);
       contactSubmitting = false;
       if (dom.contactSubmitBtn) {
         dom.contactSubmitBtn.disabled = false;
-        dom.contactSubmitBtn.textContent = '送信する';
+        dom.contactSubmitBtn.textContent = t('contact.submit');
       }
     }
   }
@@ -3228,11 +3229,13 @@
 
     currentAdIsPreview = preview;
     if (dom.adPopupDismissBtn) {
-      dom.adPopupDismissBtn.textContent = preview
-        ? '閉じる（プレビュー）'
-        : '閉じる（1時間後に再表示）';
+      dom.adPopupDismissBtn.textContent = preview ? t('ad.dismissPreview') : t('ad.dismiss');
     }
     openDialog('ad', document.activeElement);
+    // The hourly schedule counts from the moment the ad is actually on screen
+    if (!preview && licenseApi && typeof licenseApi.recordAdShown === 'function') {
+      licenseApi.recordAdShown();
+    }
   }
 
   function isEditableElement(target) {
@@ -3490,7 +3493,78 @@
     });
   }
 
+  // Language switcher (header) ------------------------------------------------
+  function populateLanguageSelects() {
+    const current = i18n.getLanguage();
+    dom.langSelects.forEach((select) => {
+      if (select.options.length !== i18n.LANGUAGES.length) {
+        select.innerHTML = '';
+        for (const lang of i18n.LANGUAGES) {
+          const opt = document.createElement('option');
+          opt.value = lang.code;
+          opt.textContent = lang.label;
+          opt.lang = lang.htmlLang || lang.code;
+          select.appendChild(opt);
+        }
+      }
+      select.value = current;
+    });
+  }
+
+  function setLangNotice(text) {
+    if (!dom.langNotice) return;
+    dom.langNotice.textContent = text || '';
+    dom.langNotice.hidden = !text;
+  }
+
+  function refreshLanguageNotice() {
+    const lang = i18n.getLanguage();
+    if (lang === i18n.SOURCE_LANG || i18n.hasQuestionPack(lang)) {
+      setLangNotice('');
+    }
+  }
+
+  function handleLanguageChanged() {
+    populateLanguageSelects();
+    applyLicenseUi();
+    renderAll();
+    if (activeDialogName === 'contact') {
+      renderContactQuestionBanner();
+    }
+    updateContactCharCount();
+    if (dom.adPopupDismissBtn) {
+      dom.adPopupDismissBtn.textContent = currentAdIsPreview ? t('ad.dismissPreview') : t('ad.dismiss');
+    }
+    refreshLanguageNotice();
+  }
+
+  function bindLanguageSelects() {
+    dom.langSelects.forEach((select) => {
+      select.addEventListener('change', function () {
+        const lang = select.value;
+        if (lang === i18n.getLanguage()) return;
+        if (lang !== i18n.SOURCE_LANG && !i18n.hasQuestionPack(lang)) {
+          setLangNotice(t('lang.loading'));
+        }
+        i18n.setLanguage(lang).then(function (ok) {
+          if (i18n.getLanguage() !== lang) return;
+          if (ok) setLangNotice('');
+          else setLangNotice(t('lang.loadFailed'));
+        });
+      });
+    });
+    i18n.onChange(handleLanguageChanged);
+  }
+
+  function revealPage() {
+    document.documentElement.classList.remove('i18n-pending');
+  }
+
   function init() {
+    i18n.setStaticParams({ total: TOTAL_QUESTIONS, round: ROUND_SIZE });
+    i18n.applyStatic();
+    populateLanguageSelects();
+
     const res = safeGetRaw(STORAGE_KEY);
     const parsed = parseAndNormalizeState(res.ok ? res.value : null);
     state = parsed.state;
@@ -3511,8 +3585,28 @@
     }
 
     bindEvents();
+    bindLanguageSelects();
     applyLicenseUi();
     renderAll();
+    updateContactCharCount();
+
+    // Keep the page hidden briefly while the selected language's questions load, so players
+    // don't see the Japanese originals flash first (CSS also reveals it after 3 s as a fallback).
+    const lang = i18n.getLanguage();
+    if (lang === i18n.SOURCE_LANG || i18n.hasQuestionPack(lang)) {
+      revealPage();
+    } else {
+      const revealTimer = window.setTimeout(revealPage, 2500);
+      i18n.initialPackReady.then(function (ok) {
+        window.clearTimeout(revealTimer);
+        if (ok) {
+          handleLanguageChanged();
+        } else {
+          setLangNotice(t('lang.loadFailed'));
+        }
+        revealPage();
+      });
+    }
   }
 
   init();

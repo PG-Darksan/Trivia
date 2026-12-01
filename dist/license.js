@@ -3,10 +3,17 @@
 
   const LICENSE_STORAGE_KEY = 'hirameki-lab.license.v1';
   const AD_SCHEDULE_KEY = 'hirameki-lab.ad-schedule.v1';
-  const AD_INTERVAL_MS = 60 * 60 * 1000; // 1 hour
+  const AD_INTERVAL_MS = 60 * 60 * 1000; // 1 hour: the ad is shown once an hour, in the center of the screen
+  // When no ad has been shown in the last hour (incl. a first visit), show one shortly after the page opens.
+  const AD_INITIAL_DELAY_MS = 5 * 1000;
   const TOKEN_PREFIX = 'HNLIC1';
   const EXPECTED_ISSUER = 'hisator-notebook';
   const AD_FREE_PLANS = new Set(['pro', 'max']);
+
+  // Localized message via dist/i18n.js (loaded before this file)
+  function tr(key, params) {
+    return window.triviaI18n ? window.triviaI18n.t(key, params) : key;
+  }
 
   // Public ECDSA P-256 verification key (safe to publish; private signing key is never stored here)
   const PUBLIC_KEY_JWK = Object.freeze({
@@ -111,7 +118,7 @@
       return {
         ok: false,
         reason: 'empty',
-        error: 'ライセンストークン（HNLIC1....）を入力してください。',
+        error: tr('licenseErr.empty'),
       };
     }
 
@@ -120,7 +127,7 @@
       return {
         ok: false,
         reason: 'format',
-        error: 'トークン形式が正しくありません（HNLIC1.xxxx.yyyy 形式）。',
+        error: tr('licenseErr.format'),
       };
     }
 
@@ -128,7 +135,7 @@
       return {
         ok: false,
         reason: 'no-webcrypto',
-        error: 'この閲覧環境では暗号署名検証（Web Crypto API）を利用できません。HTTPS またはローカルサーバー経由で開いてください。',
+        error: tr('licenseErr.noWebcrypto'),
       };
     }
 
@@ -143,7 +150,7 @@
       return {
         ok: false,
         reason: 'malformed',
-        error: 'トークンの読み取りに失敗しました。正しいライセンストークンを入力してください。',
+        error: tr('licenseErr.malformed'),
       };
     }
 
@@ -151,7 +158,7 @@
       return {
         ok: false,
         reason: 'bad-signature',
-        error: '署名の検証に失敗しました。トークンが改ざんされているか無効です。',
+        error: tr('licenseErr.badSignature'),
       };
     }
 
@@ -173,20 +180,20 @@
       return {
         ok: false,
         reason: 'bad-signature',
-        error: '署名の検証に失敗しました。トークンが改ざんされているか、別の鍵で発行されたものです。',
+        error: tr('licenseErr.badSignature'),
       };
     }
 
     if (!payload || typeof payload !== 'object' || Array.isArray(payload)) {
-      return { ok: false, reason: 'bad-payload', error: 'ライセンス内容が不正です。' };
+      return { ok: false, reason: 'bad-payload', error: tr('licenseErr.badPayload') };
     }
     if (payload.ver !== 1 || payload.iss !== EXPECTED_ISSUER) {
-      return { ok: false, reason: 'bad-issuer', error: 'HisatorNotebook の有効なライセンスではありません。' };
+      return { ok: false, reason: 'bad-issuer', error: tr('licenseErr.badIssuer') };
     }
 
     const plan = typeof payload.plan === 'string' ? payload.plan.toLowerCase() : '';
     if (!['free', 'pro', 'max'].includes(plan)) {
-      return { ok: false, reason: 'bad-plan', error: '不明なプラン種別が含まれています。' };
+      return { ok: false, reason: 'bad-plan', error: tr('licenseErr.badPlan') };
     }
 
     const nowSec = Math.floor(Date.now() / 1000);
@@ -194,7 +201,7 @@
       return {
         ok: false,
         reason: 'not-yet-valid',
-        error: 'このライセンスはまだ有効開始前です。',
+        error: tr('licenseErr.notYetValid'),
       };
     }
     if (typeof payload.exp === 'number' && Number.isFinite(payload.exp) && nowSec >= payload.exp) {
@@ -204,7 +211,7 @@
         plan: plan,
         exp: payload.exp,
         sub: typeof payload.sub === 'string' ? payload.sub : null,
-        error: 'このライセンスは有効期限が切れています。',
+        error: tr('licenseErr.expired'),
       };
     }
 
@@ -269,7 +276,8 @@
       return existing;
     }
     if (memoryNextAdAt !== null) return memoryNextAdAt;
-    const next = Date.now() + AD_INTERVAL_MS;
+    // No ad shown yet on this browser: show the first one shortly after opening
+    const next = Date.now() + AD_INITIAL_DELAY_MS;
     writeNextAdAt(next);
     return next;
   }
@@ -294,6 +302,10 @@
     }, waitMs);
   }
 
+  function isPageHidden() {
+    return typeof document.visibilityState === 'string' && document.visibilityState === 'hidden';
+  }
+
   async function fireAdPopupIfEligible() {
     // Re-verify stored license right before displaying ad popup (handles expiry while tab stays open)
     await refreshLicenseFromStorage(false);
@@ -301,18 +313,41 @@
       clearAdTimer();
       return;
     }
+    // Another tab may have just shown the ad (and moved the schedule forward)
+    const stored = readNextAdAt();
+    if (stored !== null && stored > Date.now()) {
+      memoryNextAdAt = stored;
+      scheduleAdCheck();
+      return;
+    }
+    // Wait until the tab is visible so the ad is actually seen (re-checked on visibilitychange)
+    if (isPageHidden()) return;
     if (typeof adTriggerHandler === 'function') {
       adTriggerHandler({ preview: false });
     }
   }
 
+  // Called by the app when the ad is actually on screen: the next one comes one hour later.
+  function recordAdShown() {
+    if (currentStatus.isAdFree) {
+      clearAdTimer();
+      return;
+    }
+    writeNextAdAt(Date.now() + AD_INTERVAL_MS);
+    scheduleAdCheck();
+  }
+
+  // Closing the ad does not move the schedule (it is counted from when it was shown);
+  // it only makes sure the next check is armed.
   function recordAdDismissed() {
     if (currentStatus.isAdFree) {
       clearAdTimer();
       return;
     }
-    const next = Date.now() + AD_INTERVAL_MS;
-    writeNextAdAt(next);
+    const nextAt = readNextAdAt();
+    if (nextAt === null || nextAt <= Date.now()) {
+      writeNextAdAt(Date.now() + AD_INTERVAL_MS);
+    }
     scheduleAdCheck();
   }
 
@@ -374,7 +409,7 @@
         ok: false,
         reason: 'plan-below-pro',
         status: status,
-        error: 'Freeプランの正規ライセンスを確認しました。広告を非表示にするには HisatorNotebook Pro 版以上のライセンスが必要です。',
+        error: tr('licenseErr.belowPro'),
       };
     }
 
@@ -382,7 +417,7 @@
       return {
         ok: false,
         reason: 'storage-unavailable',
-        error: 'ブラウザの保存領域が利用できないため、ライセンスを保存できません。',
+        error: tr('licenseErr.storage'),
       };
     }
 
@@ -467,6 +502,7 @@
     applyToken: applyToken,
     clearLicense: clearLicense,
     getNextAdAt: getNextAdAt,
+    recordAdShown: recordAdShown,
     recordAdDismissed: recordAdDismissed,
     setAdTriggerHandler: setAdTriggerHandler,
     triggerAdPreview: triggerAdPreview,

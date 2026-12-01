@@ -16,6 +16,11 @@
   const MIN_PASSWORD_LENGTH = 4;
   const PBKDF2_ITERATIONS = 100000;
 
+  // Localized message via dist/i18n.js (loaded before this file)
+  function tr(key, params) {
+    return window.triviaI18n ? window.triviaI18n.t(key, params) : key;
+  }
+
   function normalizeName(name) {
     return String(name).trim().normalize('NFKC').toLowerCase();
   }
@@ -121,7 +126,7 @@
       return {
         hash: null,
         algo: 'pbkdf2-sha256',
-        error: 'このアカウントの認証には安全な接続（HTTPS等）に対応したブラウザが必要です。',
+        error: tr('playersErr.noSecureCrypto'),
       };
     }
 
@@ -151,7 +156,7 @@
           return {
             hash: null,
             algo: 'pbkdf2-sha256',
-            error: 'このアカウントの認証処理に失敗しました。HTTPS環境や対応ブラウザで再度お試しください。',
+            error: tr('playersErr.hashFailed'),
           };
         }
         // fall through to JS fallback
@@ -287,10 +292,10 @@
   function switchToPasswordlessPlayer(id) {
     const target = getAllPlayers().find((p) => p.id === id && !p.hasPassword);
     if (!target) {
-      return { ok: false, error: '選択したプレイヤーが見つかりません。' };
+      return { ok: false, error: tr('playersErr.playerNotFound') };
     }
     if (!setCurrentPlayerId(target.id, true)) {
-      return { ok: false, error: '保存領域が利用できないため、プレイヤーを切り替えられません。' };
+      return { ok: false, error: tr('playersErr.switchStorage') };
     }
     window.location.reload();
     return { ok: true };
@@ -339,19 +344,19 @@
   async function registerAccount({ username, password, migrateGuest, remember }) {
     const trimmed = String(username || '').trim();
     if (!trimmed) {
-      return { ok: false, error: 'ユーザーIDを入力してください。' };
+      return { ok: false, error: tr('playersErr.usernameRequired') };
     }
     if (trimmed.length > MAX_NAME_LENGTH) {
-      return { ok: false, error: `ユーザーIDは${MAX_NAME_LENGTH}文字以内で入力してください。` };
+      return { ok: false, error: tr('playersErr.usernameTooLong', { max: MAX_NAME_LENGTH }) };
     }
     if (String(password || '').length < MIN_PASSWORD_LENGTH) {
-      return { ok: false, error: `パスワードは${MIN_PASSWORD_LENGTH}文字以上で入力してください。` };
+      return { ok: false, error: tr('playersErr.passwordTooShort', { min: MIN_PASSWORD_LENGTH }) };
     }
 
     const latestAll = getAllPlayers();
     const norm = normalizeName(trimmed);
     if (latestAll.some((p) => normalizeName(p.name) === norm)) {
-      return { ok: false, error: 'そのユーザーIDはすでに登録されています。' };
+      return { ok: false, error: tr('playersErr.usernameTaken') };
     }
 
     const id = generateUuid();
@@ -381,7 +386,7 @@
         accountsMap.delete(id);
         saveAccountsMap(accountsMap);
       }
-      return { ok: false, error: 'ブラウザの保存領域が利用できないため登録できません。' };
+      return { ok: false, error: tr('playersErr.registerStorage') };
     }
 
     // Carry over the records of the profile in use (default guest or a legacy
@@ -395,13 +400,13 @@
           saveAccountsMap(accountsMap);
           if (prevLegacyRaw === null) safeRemove(window.localStorage, PLAYERS_KEY);
           else safeWrite(window.localStorage, PLAYERS_KEY, prevLegacyRaw);
-          return { ok: false, error: 'ゲスト記録の引き継ぎ保存に失敗しました。保存領域の空き容量をご確認ください。' };
+          return { ok: false, error: tr('playersErr.migrateFailed') };
         }
       }
     }
 
     if (!setCurrentPlayerId(id, remember !== false)) {
-      return { ok: false, error: 'ログイン状態の保存に失敗しました。' };
+      return { ok: false, error: tr('playersErr.sessionSaveFailed') };
     }
 
     return { ok: true, id, name: trimmed };
@@ -410,10 +415,10 @@
   async function loginAccount({ username, password, remember }) {
     const trimmed = String(username || '').trim();
     if (!trimmed) {
-      return { ok: false, error: 'ユーザーIDを入力してください。' };
+      return { ok: false, error: tr('playersErr.usernameRequired') };
     }
     if (!password) {
-      return { ok: false, error: 'パスワードを入力してください。' };
+      return { ok: false, error: tr('playersErr.passwordRequired') };
     }
 
     const norm = normalizeName(trimmed);
@@ -427,7 +432,7 @@
     }
 
     if (!matched) {
-      return { ok: false, error: 'ユーザーIDまたはパスワードが正しくありません。' };
+      return { ok: false, error: tr('playersErr.badCredentials') };
     }
 
     const hashed = await hashPassword(password, matched.salt, matched.algo);
@@ -435,11 +440,11 @@
       return { ok: false, error: hashed.error };
     }
     if (hashed.hash !== matched.hash) {
-      return { ok: false, error: 'ユーザーIDまたはパスワードが正しくありません。' };
+      return { ok: false, error: tr('playersErr.badCredentials') };
     }
 
     if (!setCurrentPlayerId(matched.id, remember !== false)) {
-      return { ok: false, error: 'ログイン状態の保存に失敗しました。' };
+      return { ok: false, error: tr('playersErr.sessionSaveFailed') };
     }
 
     return { ok: true, id: matched.id, name: matched.name };
@@ -447,21 +452,21 @@
 
   async function changePassword({ currentPassword, newPassword }) {
     if (currentPlayer.isGuest || !currentPlayer.hasPassword) {
-      return { ok: false, error: 'パスワード付きアカウントでログイン中にのみ変更できます。' };
+      return { ok: false, error: tr('playersErr.passwordOnlyLoggedIn') };
     }
     if (String(newPassword || '').length < MIN_PASSWORD_LENGTH) {
-      return { ok: false, error: `新しいパスワードは${MIN_PASSWORD_LENGTH}文字以上で入力してください。` };
+      return { ok: false, error: tr('playersErr.newPasswordTooShort', { min: MIN_PASSWORD_LENGTH }) };
     }
 
     const accountsMap = loadAccountsMap();
     const acc = accountsMap.get(currentPlayer.id);
     if (!acc) {
-      return { ok: false, error: 'アカウント情報が見つかりません。' };
+      return { ok: false, error: tr('playersErr.accountNotFound') };
     }
 
     const check = await hashPassword(currentPassword || '', acc.salt, acc.algo);
     if (check.hash !== acc.hash) {
-      return { ok: false, error: '現在のパスワードが正しくありません。' };
+      return { ok: false, error: tr('playersErr.currentPasswordWrong') };
     }
 
     const nextSalt = randomHex(16);
@@ -472,7 +477,7 @@
     accountsMap.set(acc.id, acc);
 
     if (!saveAccountsMap(accountsMap)) {
-      return { ok: false, error: 'パスワードの保存に失敗しました。' };
+      return { ok: false, error: tr('playersErr.passwordSaveFailed') };
     }
     return { ok: true };
   }
@@ -534,7 +539,7 @@
   async function decodeTransferInput(rawInput) {
     const trimmed = String(rawInput || '').trim();
     if (!trimmed) {
-      return { ok: false, error: '引き継ぎコードまたはバックアップJSONを入力してください。' };
+      return { ok: false, error: tr('playersErr.importEmpty') };
     }
 
     // Codes run to thousands of characters and get wrapped/indented by mail and
@@ -546,7 +551,7 @@
         const bytes = base64UrlToBytes(compact.slice(7));
         const inflated = await decompressBytes(bytes);
         if (!inflated) {
-          return { ok: false, error: 'このブラウザでは圧縮コードの復号に対応していません。JSONファイルをご利用ください。' };
+          return { ok: false, error: tr('playersErr.noDecompress') };
         }
         const parsed = JSON.parse(new TextDecoder().decode(inflated));
         return unwrapTransferObject(parsed);
@@ -559,7 +564,7 @@
       const jsonParsed = JSON.parse(trimmed);
       return unwrapTransferObject(jsonParsed);
     } catch (_) {
-      return { ok: false, error: 'コードまたはファイルの形式が正しくありません。' };
+      return { ok: false, error: tr('playersErr.badFormat') };
     }
   }
 
@@ -569,13 +574,13 @@
 
   function unwrapTransferObject(obj) {
     if (!isPlainObject(obj)) {
-      return { ok: false, error: '読み込める進行データが含まれていません。' };
+      return { ok: false, error: tr('playersErr.noProgress') };
     }
-    if (obj.app === 'hirameki-lab') {
+    if (obj.app === 'trivia-lab' || obj.app === 'hirameki-lab') {
       if (isPlainObject(obj.data) && (isPlainObject(obj.data.answers) || Array.isArray(obj.data.history) || isPlainObject(obj.data.round))) {
         return { ok: true, data: obj.data };
       }
-      return { ok: false, error: '進行データの形式が正しくありません。' };
+      return { ok: false, error: tr('playersErr.badProgress') };
     }
     if (obj.v === 1 && isPlainObject(obj.a)) {
       return {
@@ -593,7 +598,7 @@
     if (isPlainObject(obj.answers) || isPlainObject(obj.round) || Array.isArray(obj.history)) {
       return { ok: true, data: obj };
     }
-    return { ok: false, error: '有効な進行データが見つかりませんでした。' };
+    return { ok: false, error: tr('playersErr.noValidProgress') };
   }
 
   function appendControls(container) {
@@ -610,7 +615,7 @@
     summary.className = 'player-summary';
 
     const summaryLabel = document.createElement('span');
-    summaryLabel.textContent = active.hasPassword ? 'ログイン中' : 'プレイヤー';
+    summaryLabel.textContent = active.hasPassword ? tr('players.loggedIn') : tr('players.player');
 
     const summaryName = document.createElement('span');
     summaryName.className = 'player-summary-name';
@@ -630,8 +635,8 @@
     accountBtn.type = 'button';
     accountBtn.className = 'btn btn-primary btn-sm';
     accountBtn.textContent = active.hasPassword
-      ? 'アカウント管理・引き継ぎを開く'
-      : 'ID/パスワードでログイン・登録する';
+      ? tr('players.openAccount')
+      : tr('players.loginOrRegister');
     accountBtn.addEventListener('click', function () {
       const trigger = document.getElementById('nav-account') || document.getElementById('nav-account-mobile');
       if (trigger) trigger.click();
@@ -661,7 +666,7 @@
       const switchLabel = document.createElement('label');
       switchLabel.className = 'player-label';
       switchLabel.htmlFor = 'player-select-input';
-      switchLabel.textContent = '簡易プレイヤーを切り替える';
+      switchLabel.textContent = tr('players.switchSimple');
 
       const select = document.createElement('select');
       select.id = 'player-select-input';
@@ -679,7 +684,7 @@
       switchBtn.type = 'button';
       switchBtn.className = 'btn btn-secondary btn-sm';
       switchBtn.id = 'player-switch-btn';
-      switchBtn.textContent = '切り替える';
+      switchBtn.textContent = tr('account.switch');
 
       switchBtn.addEventListener('click', function () {
         clearError();
@@ -688,7 +693,7 @@
         const exists = latest.some((p) => p.id === targetId);
         const nextId = exists ? targetId : DEFAULT_PLAYER.id;
         if (!setCurrentPlayerId(nextId, true)) {
-          showError('保存領域が利用できないため、プレイヤーを切り替えられません。');
+          showError(tr('playersErr.switchStorage'));
           return;
         }
         window.location.reload();
@@ -707,21 +712,21 @@
     const createLabel = document.createElement('label');
     createLabel.className = 'player-label';
     createLabel.htmlFor = 'player-create-input';
-    createLabel.textContent = '簡易プレイヤーを追加（パスワードなし・24文字まで）';
+    createLabel.textContent = tr('players.addSimple', { max: MAX_NAME_LENGTH });
 
     const input = document.createElement('input');
     input.id = 'player-create-input';
     input.className = 'player-input';
     input.type = 'text';
     input.maxLength = MAX_NAME_LENGTH;
-    input.placeholder = '例: さくら';
+    input.placeholder = tr('players.addPlaceholder');
     input.autocomplete = 'off';
 
     const addBtn = document.createElement('button');
     addBtn.type = 'submit';
     addBtn.className = 'btn btn-secondary btn-sm';
     addBtn.id = 'player-add-btn';
-    addBtn.textContent = '追加して切り替える';
+    addBtn.textContent = tr('players.addAndSwitch');
 
     createForm.addEventListener('submit', function (event) {
       event.preventDefault();
@@ -729,12 +734,12 @@
 
       const trimmed = input.value.trim();
       if (!trimmed) {
-        showError('プレイヤー名を入力してください。');
+        showError(tr('playersErr.nameRequired'));
         input.focus();
         return;
       }
       if (trimmed.length > MAX_NAME_LENGTH) {
-        showError('プレイヤー名は24文字以内で入力してください。');
+        showError(tr('playersErr.nameTooLong', { max: MAX_NAME_LENGTH }));
         input.focus();
         return;
       }
@@ -742,7 +747,7 @@
       const latestAll = getAllPlayers();
       const normalized = normalizeName(trimmed);
       if (latestAll.some((p) => normalizeName(p.name) === normalized)) {
-        showError('同じ名前のプレイヤーがすでに登録されています。');
+        showError(tr('playersErr.nameTaken'));
         input.focus();
         return;
       }
@@ -756,7 +761,7 @@
       const savedList = safeWrite(window.localStorage, PLAYERS_KEY, JSON.stringify(latestLegacy));
       const savedCurrent = setCurrentPlayerId(newPlayer.id, true);
       if (!savedList || !savedCurrent) {
-        showError('保存領域が利用できないため、プレイヤーを追加できません。');
+        showError(tr('playersErr.addStorage'));
         return;
       }
 
