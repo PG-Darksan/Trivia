@@ -396,6 +396,45 @@
     };
   }
 
+  // Older versions always saved this fixed first round (choices unshuffled)
+  const LEGACY_FIXED_ROUND_IDS = ['octopus', 'moon-cycle', 'equator', 'potato', 'piano-hammer'];
+
+  // Run once per page open, so a saved round does not bring back the same questions every visit:
+  // - a round with no answers yet holds no progress → replaced by a fresh random round
+  // - the old fixed round (octopus → moon-cycle → …) with some answers → its unanswered
+  //   questions are replaced by random ones (answered ones and the score so far are kept)
+  // Returns true if the round changed.
+  function refreshSavedRoundOnOpen() {
+    const round = state.round;
+    if (!round || round.finished) return false;
+    const answered = round.items.filter((it) => it.selected !== null);
+    const roundIds = round.items.map((it) => it.id);
+
+    if (answered.length === 0) {
+      const fresh = buildNormalRound(state.answers, state.excludeAnswered, roundIds, state.categoryFilter);
+      if (!fresh) return false;
+      state.round = fresh;
+      return true;
+    }
+
+    const isLegacyFixed =
+      roundIds.length === LEGACY_FIXED_ROUND_IDS.length &&
+      roundIds.every((id, i) => id === LEGACY_FIXED_ROUND_IDS[i]);
+    if (!isLegacyFixed) return false;
+    const used = new Set(roundIds);
+    const candidates = getPoolByCategory(state.categoryFilter).filter(
+      (q) =>
+        !used.has(q.id) &&
+        !(state.excludeAnswered && Object.prototype.hasOwnProperty.call(state.answers, q.id))
+    );
+    const needed = round.items.length - answered.length;
+    if (candidates.length < needed) return false;
+    const extra = fisherYatesShuffle(candidates).slice(0, needed).map((q) => createRoundItem(q.id, true));
+    // Answered items are always the leading ones, so round.index stays valid
+    state.round = { index: round.index, finished: false, items: answered.concat(extra) };
+    return true;
+  }
+
   function buildPracticeRound(questionIds) {
     const ids = Array.isArray(questionIds) ? questionIds : [questionIds];
     const validIds = [];
@@ -2867,7 +2906,8 @@
       if (contactContextQuestion) {
         dom.contactCategory.value = 'question-error';
       } else if (!hasDraftMessage || !CONTACT_CATEGORY_META[dom.contactCategory.value]) {
-        dom.contactCategory.value = 'bug';
+        // Most inquiries are requests for new questions, so that is the default
+        dom.contactCategory.value = 'request';
       }
     }
 
@@ -3892,6 +3932,9 @@
 
     // Login was removed: keep the logged-in account's progress by merging it in (once)
     const migratedName = migrateActiveLegacyProfile();
+
+    // Every visit starts on a random question (not the same saved first question each time)
+    if (refreshSavedRoundOnOpen()) saveState();
 
     if (licenseApi) {
       licenseApi.setAdTriggerHandler(function (opts) {
