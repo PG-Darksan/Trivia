@@ -1,46 +1,36 @@
 (function () {
   'use strict';
 
-  const LICENSE_STORAGE_KEY = 'hirameki-lab.license.v1';
+  // Ad-free via HisatorNotebook: a player enters their HisatorNotebook "User ID (UID)".
+  // The HisatorNotebook server answers whether that UID is on Pro or higher (Pro / Max)
+  // via GET /adfree?uid=… → { adFree, plan }. Nothing else about the account is returned.
+  const ADFREE_ENDPOINT = 'https://api.hisator-notebook.com/adfree';
+  const ADFREE_STORAGE_KEY = 'trivia-lab.adfree-uid.v1';
   const AD_SCHEDULE_KEY = 'hirameki-lab.ad-schedule.v1';
-  const AD_INTERVAL_MS = 60 * 60 * 1000; // 1 hour: the ad is shown once an hour, in the center of the screen
-  // When no ad has been shown in the last hour (incl. a first visit), show one shortly after the page opens.
+  const AD_INTERVAL_MS = 30 * 60 * 1000; // the ad is shown once every 30 minutes, in the center of the screen
+  // When no ad has been shown in the last 30 minutes (incl. a first visit), show one shortly after the page opens.
   const AD_INITIAL_DELAY_MS = 5 * 1000;
-  const TOKEN_PREFIX = 'HNLIC1';
-  const EXPECTED_ISSUER = 'hisator-notebook';
+  // Re-check the registered UID in the background this often (plans can be cancelled)…
+  const REVERIFY_INTERVAL_MS = 12 * 60 * 60 * 1000;
+  // …and keep it ad-free while offline for up to this long after the last successful check.
+  const OFFLINE_GRACE_MS = 14 * 24 * 60 * 60 * 1000;
+  const REQUEST_TIMEOUT_MS = 15000;
+  const UID_PATTERN = /^[A-Za-z0-9._-]{1,128}$/;
   const AD_FREE_PLANS = new Set(['pro', 'max']);
 
-  // Localized message via dist/i18n.js (loaded before this file)
-  function tr(key, params) {
-    return window.triviaI18n ? window.triviaI18n.t(key, params) : key;
-  }
-
-  // Public ECDSA P-256 verification key (safe to publish; private signing key is never stored here)
-  const PUBLIC_KEY_JWK = Object.freeze({
-    kty: 'EC',
-    crv: 'P-256',
-    x: 'kxZ7qX8yxmW2cMxjLq5AUVSb6nFalsXSh4MLHL-iH0c',
-    y: 'awGI5NQ3a0R1KAz1npU27uXHT2Lq7IO31NtmLk06b90',
-    ext: true,
-    key_ops: ['verify'],
-  });
-
-  let importedPubKeyPromise = null;
-  let currentStatus = createFreeStatus(null);
+  let currentStatus = createFreeStatus(null, null);
   let adTimerId = null;
   let adTriggerHandler = null;
+  let verifying = null;
   const changeListeners = new Set();
 
-  function createFreeStatus(extra) {
+  function createFreeStatus(uid, reason) {
     return Object.freeze({
       plan: 'free',
       isAdFree: false,
-      verified: false,
-      sub: null,
-      iat: null,
-      exp: null,
-      token: null,
-      reason: (extra && extra.reason) || null,
+      uid: uid || null,
+      verifiedAt: null,
+      reason: reason || null,
     });
   }
 
@@ -70,165 +60,137 @@
     }
   }
 
-  function base64UrlToBytes(b64url) {
-    if (typeof b64url !== 'string' || !/^[A-Za-z0-9_-]+$/.test(b64url)) {
-      throw new Error('Invalid base64url');
-    }
-    const padded = b64url.replace(/-/g, '+').replace(/_/g, '/') + '==='.slice((b64url.length + 3) % 4);
-    const binary = atob(padded);
-    const bytes = new Uint8Array(binary.length);
-    for (let i = 0; i < binary.length; i++) {
-      bytes[i] = binary.charCodeAt(i);
-    }
-    return bytes;
+  function normalizeUid(raw) {
+    return String(raw || '').replace(/\s+/g, '');
   }
 
-  function isSubtleAvailable() {
-    return Boolean(
-      typeof window.crypto !== 'undefined' &&
-        window.crypto.subtle &&
-        typeof window.crypto.subtle.importKey === 'function' &&
-        typeof window.crypto.subtle.verify === 'function'
-    );
-  }
-
-  function getPublicKey() {
-    if (!importedPubKeyPromise) {
-      importedPubKeyPromise = window.crypto.subtle
-        .importKey(
-          'jwk',
-          PUBLIC_KEY_JWK,
-          { name: 'ECDSA', namedCurve: 'P-256' },
-          false,
-          ['verify']
-        )
-        .catch(function (err) {
-          importedPubKeyPromise = null;
-          throw err;
-        });
-    }
-    return importedPubKeyPromise;
-  }
-
-  async function verifyToken(rawToken) {
-    // Tokens are long and often pick up line breaks/spaces when copied from
-    // mail or PDFs; base64url never contains whitespace, so strip all of it.
-    const token = String(rawToken || '').replace(/\s+/g, '');
-    if (!token) {
-      return {
-        ok: false,
-        reason: 'empty',
-        error: tr('licenseErr.empty'),
-      };
-    }
-
-    const parts = token.split('.');
-    if (parts.length !== 3 || parts[0] !== TOKEN_PREFIX) {
-      return {
-        ok: false,
-        reason: 'format',
-        error: tr('licenseErr.format'),
-      };
-    }
-
-    if (!isSubtleAvailable()) {
-      return {
-        ok: false,
-        reason: 'no-webcrypto',
-        error: tr('licenseErr.noWebcrypto'),
-      };
-    }
-
-    let payloadBytes;
-    let sigBytes;
-    let payload;
+  function readRecord() {
+    const raw = safeGet(ADFREE_STORAGE_KEY);
+    if (!raw) return null;
     try {
-      payloadBytes = base64UrlToBytes(parts[1]);
-      sigBytes = base64UrlToBytes(parts[2]);
-      payload = JSON.parse(new TextDecoder().decode(payloadBytes));
+      const rec = JSON.parse(raw);
+      if (!rec || typeof rec.uid !== 'string' || !UID_PATTERN.test(rec.uid)) return null;
+      return {
+        uid: rec.uid,
+        plan: AD_FREE_PLANS.has(rec.plan) ? rec.plan : null,
+        verifiedAt: Number.isFinite(rec.verifiedAt) ? rec.verifiedAt : null,
+        checkedAt: Number.isFinite(rec.checkedAt) ? rec.checkedAt : null,
+        lapsed: rec.lapsed === true,
+      };
     } catch (_) {
-      return {
-        ok: false,
-        reason: 'malformed',
-        error: tr('licenseErr.malformed'),
-      };
+      return null;
     }
+  }
 
-    if (sigBytes.length !== 64) {
-      return {
-        ok: false,
-        reason: 'bad-signature',
-        error: tr('licenseErr.badSignature'),
-      };
+  function writeRecord(rec) {
+    return safeSet(ADFREE_STORAGE_KEY, JSON.stringify(rec));
+  }
+
+  function statusFromRecord(rec) {
+    if (!rec) return createFreeStatus(null, null);
+    if (rec.lapsed || !rec.plan) return createFreeStatus(rec.uid, 'lapsed');
+    if (!rec.verifiedAt || Date.now() - rec.verifiedAt > OFFLINE_GRACE_MS) {
+      return createFreeStatus(rec.uid, 'unverified');
     }
+    return Object.freeze({
+      plan: rec.plan,
+      isAdFree: true,
+      uid: rec.uid,
+      verifiedAt: rec.verifiedAt,
+      reason: null,
+    });
+  }
 
-    let validSig = false;
+  // Ask the HisatorNotebook server. Resolves to {ok:true, adFree, plan} or {ok:false, reason}.
+  async function lookupUid(uid) {
+    const controller = typeof AbortController === 'function' ? new AbortController() : null;
+    const timer = controller ? window.setTimeout(() => controller.abort(), REQUEST_TIMEOUT_MS) : null;
     try {
-      const pubKey = await getPublicKey();
-      const signingInput = new TextEncoder().encode(TOKEN_PREFIX + '.' + parts[1]);
-      validSig = await window.crypto.subtle.verify(
-        { name: 'ECDSA', hash: 'SHA-256' },
-        pubKey,
-        sigBytes,
-        signingInput
-      );
+      const res = await fetch(ADFREE_ENDPOINT + '?uid=' + encodeURIComponent(uid), {
+        method: 'GET',
+        headers: { Accept: 'application/json' },
+        cache: 'no-store',
+        signal: controller ? controller.signal : undefined,
+      });
+      if (res.status === 400) return { ok: false, reason: 'format' };
+      if (res.status === 429) return { ok: false, reason: 'rate-limit' };
+      if (!res.ok) return { ok: false, reason: 'network' };
+      const data = await res.json().catch(() => null);
+      if (!data || typeof data.adFree !== 'boolean') return { ok: false, reason: 'network' };
+      const plan = AD_FREE_PLANS.has(data.plan) ? data.plan : 'free';
+      return { ok: true, adFree: data.adFree === true && plan !== 'free', plan: plan };
     } catch (_) {
-      validSig = false;
+      return { ok: false, reason: 'network' };
+    } finally {
+      if (timer !== null) window.clearTimeout(timer);
     }
+  }
 
-    if (!validSig) {
-      return {
-        ok: false,
-        reason: 'bad-signature',
-        error: tr('licenseErr.badSignature'),
-      };
-    }
+  function setStatus(next) {
+    const changed =
+      next.plan !== currentStatus.plan ||
+      next.isAdFree !== currentStatus.isAdFree ||
+      next.uid !== currentStatus.uid ||
+      next.reason !== currentStatus.reason ||
+      next.verifiedAt !== currentStatus.verifiedAt;
+    currentStatus = next;
+    if (currentStatus.isAdFree) clearAdTimer();
+    else scheduleAdCheck();
+    if (changed) notifyListeners();
+  }
 
-    if (!payload || typeof payload !== 'object' || Array.isArray(payload)) {
-      return { ok: false, reason: 'bad-payload', error: tr('licenseErr.badPayload') };
+  // Register a UID entered by the player
+  async function applyUid(rawUid) {
+    const uid = normalizeUid(rawUid);
+    if (!uid) return { ok: false, reason: 'empty' };
+    if (!UID_PATTERN.test(uid)) return { ok: false, reason: 'format' };
+    const result = await lookupUid(uid);
+    if (!result.ok) return result;
+    if (!result.adFree) return { ok: false, reason: 'not-pro' };
+    const now = Date.now();
+    if (!writeRecord({ uid: uid, plan: result.plan, verifiedAt: now, checkedAt: now, lapsed: false })) {
+      return { ok: false, reason: 'storage' };
     }
-    if (payload.ver !== 1 || payload.iss !== EXPECTED_ISSUER) {
-      return { ok: false, reason: 'bad-issuer', error: tr('licenseErr.badIssuer') };
-    }
+    setStatus(statusFromRecord(readRecord()));
+    return { ok: true, status: currentStatus };
+  }
 
-    const plan = typeof payload.plan === 'string' ? payload.plan.toLowerCase() : '';
-    if (!['free', 'pro', 'max'].includes(plan)) {
-      return { ok: false, reason: 'bad-plan', error: tr('licenseErr.badPlan') };
-    }
+  function clearUid() {
+    safeRemove(ADFREE_STORAGE_KEY);
+    setStatus(createFreeStatus(null, null));
+    return currentStatus;
+  }
 
-    const nowSec = Math.floor(Date.now() / 1000);
-    if (typeof payload.nbf === 'number' && Number.isFinite(payload.nbf) && nowSec < payload.nbf) {
-      return {
-        ok: false,
-        reason: 'not-yet-valid',
-        error: tr('licenseErr.notYetValid'),
-      };
+  // Background re-check of the registered UID (plan cancelled → ads come back)
+  function reverify(force) {
+    const rec = readRecord();
+    if (!rec) return Promise.resolve(currentStatus);
+    if (!force && rec.checkedAt && Date.now() - rec.checkedAt < REVERIFY_INTERVAL_MS) {
+      return Promise.resolve(currentStatus);
     }
-    if (typeof payload.exp === 'number' && Number.isFinite(payload.exp) && nowSec >= payload.exp) {
-      return {
-        ok: false,
-        reason: 'expired',
-        plan: plan,
-        exp: payload.exp,
-        sub: typeof payload.sub === 'string' ? payload.sub : null,
-        error: tr('licenseErr.expired'),
-      };
-    }
-
-    const isAdFree = AD_FREE_PLANS.has(plan);
-    return {
-      ok: true,
-      status: Object.freeze({
-        plan: plan,
-        isAdFree: isAdFree,
-        verified: true,
-        sub: typeof payload.sub === 'string' ? payload.sub : null,
-        iat: typeof payload.iat === 'number' ? payload.iat : null,
-        exp: typeof payload.exp === 'number' ? payload.exp : null,
-        token: token,
-        reason: isAdFree ? null : 'plan-below-pro',
-      }),
-    };
+    if (verifying) return verifying;
+    verifying = lookupUid(rec.uid)
+      .then(function (result) {
+        const latest = readRecord();
+        if (!latest || latest.uid !== rec.uid) return currentStatus; // changed meanwhile
+        const now = Date.now();
+        if (result.ok) {
+          writeRecord(
+            result.adFree
+              ? { uid: rec.uid, plan: result.plan, verifiedAt: now, checkedAt: now, lapsed: false }
+              : { uid: rec.uid, plan: null, verifiedAt: latest.verifiedAt, checkedAt: now, lapsed: true }
+          );
+        } else {
+          // Offline / server trouble: keep the last result (statusFromRecord applies the grace period)
+          writeRecord(Object.assign({}, latest, { checkedAt: now }));
+        }
+        setStatus(statusFromRecord(readRecord()));
+        return currentStatus;
+      })
+      .finally(function () {
+        verifying = null;
+      });
+    return verifying;
   }
 
   function notifyListeners() {
@@ -241,6 +203,9 @@
     }
   }
 
+  // ---------------------------------------------------------------------------
+  // Ad schedule: once every 30 minutes, counted from when the ad was shown
+  // ---------------------------------------------------------------------------
   function clearAdTimer() {
     if (adTimerId !== null) {
       window.clearTimeout(adTimerId);
@@ -254,6 +219,13 @@
     try {
       const parsed = JSON.parse(raw);
       if (parsed && typeof parsed.nextShowAt === 'number' && Number.isFinite(parsed.nextShowAt) && parsed.nextShowAt > 0) {
+        // Schedules written by the older hourly version may sit up to an hour ahead:
+        // cap them once (and save the cap, so it doesn't slide forward on every read)
+        const cap = Date.now() + AD_INTERVAL_MS;
+        if (parsed.nextShowAt > cap) {
+          safeSet(AD_SCHEDULE_KEY, JSON.stringify({ nextShowAt: cap }));
+          return cap;
+        }
         return parsed.nextShowAt;
       }
     } catch (_) {
@@ -294,23 +266,22 @@
       return;
     }
 
-    // Clamp timeout safely (also re-checked on expiry & visibilitychange)
-    const waitMs = Math.min(delay, AD_INTERVAL_MS);
+    // Clamp timeout safely (also re-checked on visibilitychange)
     adTimerId = window.setTimeout(function () {
       adTimerId = null;
-      recheckNow();
-    }, waitMs);
+      scheduleAdCheck();
+    }, Math.min(delay, AD_INTERVAL_MS));
   }
 
   function isPageHidden() {
     return typeof document.visibilityState === 'string' && document.visibilityState === 'hidden';
   }
 
-  async function fireAdPopupIfEligible() {
-    // Re-verify stored license right before displaying ad popup (handles expiry while tab stays open)
-    await refreshLicenseFromStorage(false);
-    if (currentStatus.isAdFree) {
-      clearAdTimer();
+  function fireAdPopupIfEligible() {
+    // Re-read the stored ad-free state right before showing (another tab may have registered a UID)
+    const fresh = statusFromRecord(readRecord());
+    if (fresh.isAdFree) {
+      setStatus(fresh);
       return;
     }
     // Another tab may have just shown the ad (and moved the schedule forward)
@@ -327,7 +298,7 @@
     }
   }
 
-  // Called by the app when the ad is actually on screen: the next one comes one hour later.
+  // Called by the app when the ad is actually on screen: the next one comes 30 minutes later.
   function recordAdShown() {
     if (currentStatus.isAdFree) {
       clearAdTimer();
@@ -357,93 +328,13 @@
     }
   }
 
-  async function refreshLicenseFromStorage(shouldSchedule) {
-    const raw = safeGet(LICENSE_STORAGE_KEY);
-    let nextStatus = createFreeStatus(null);
-
-    if (raw) {
-      try {
-        const parsed = JSON.parse(raw);
-        if (parsed && typeof parsed.token === 'string') {
-          const check = await verifyToken(parsed.token);
-          if (check.ok) {
-            nextStatus = check.status;
-          } else {
-            nextStatus = createFreeStatus({ reason: check.reason });
-          }
-        }
-      } catch (_) {
-        nextStatus = createFreeStatus({ reason: 'corrupted' });
-      }
-    }
-
-    const changed =
-      nextStatus.plan !== currentStatus.plan ||
-      nextStatus.isAdFree !== currentStatus.isAdFree ||
-      nextStatus.token !== currentStatus.token ||
-      nextStatus.reason !== currentStatus.reason;
-
-    currentStatus = nextStatus;
-
-    if (currentStatus.isAdFree) {
-      clearAdTimer();
-    } else if (shouldSchedule !== false) {
-      scheduleAdCheck();
-    }
-
-    if (changed) {
-      notifyListeners();
-    }
-    return currentStatus;
-  }
-
-  async function applyToken(rawToken) {
-    const check = await verifyToken(rawToken);
-    if (!check.ok) {
-      return check;
-    }
-
-    const status = check.status;
-    if (!status.isAdFree) {
-      return {
-        ok: false,
-        reason: 'plan-below-pro',
-        status: status,
-        error: tr('licenseErr.belowPro'),
-      };
-    }
-
-    if (!safeSet(LICENSE_STORAGE_KEY, JSON.stringify({ token: status.token }))) {
-      return {
-        ok: false,
-        reason: 'storage-unavailable',
-        error: tr('licenseErr.storage'),
-      };
-    }
-
-    currentStatus = status;
-    clearAdTimer();
-    notifyListeners();
-    return { ok: true, status: currentStatus };
-  }
-
-  function clearLicense() {
-    safeRemove(LICENSE_STORAGE_KEY);
-    currentStatus = createFreeStatus(null);
-    scheduleAdCheck();
-    notifyListeners();
-    return currentStatus;
-  }
-
   function getNextAdAt() {
     if (currentStatus.isAdFree) return null;
     return ensureNextAdAt();
   }
 
   function onChange(fn) {
-    if (typeof fn === 'function') {
-      changeListeners.add(fn);
-    }
+    if (typeof fn === 'function') changeListeners.add(fn);
     return function unsubscribe() {
       changeListeners.delete(fn);
     };
@@ -459,15 +350,10 @@
     }
   }
 
-  async function recheckNow() {
-    await refreshLicenseFromStorage(true);
-    return currentStatus;
-  }
-
   window.addEventListener('storage', function (event) {
     if (event.storageArea !== window.localStorage) return;
-    if (event.key === LICENSE_STORAGE_KEY || event.key === null) {
-      refreshLicenseFromStorage(true);
+    if (event.key === ADFREE_STORAGE_KEY || event.key === null) {
+      setStatus(statusFromRecord(readRecord()));
     } else if (event.key === AD_SCHEDULE_KEY) {
       scheduleAdCheck();
     }
@@ -475,38 +361,40 @@
 
   document.addEventListener('visibilitychange', function () {
     if (document.visibilityState === 'visible') {
-      recheckNow();
+      setStatus(statusFromRecord(readRecord()));
+      scheduleAdCheck();
+      reverify(false);
     }
   });
 
-  const readyPromise = refreshLicenseFromStorage(true).then(function (status) {
-    notifyListeners();
-    try {
-      const params = new URLSearchParams(window.location.search);
-      if (params.get('previewAd') === '1' && !status.isAdFree) {
-        window.setTimeout(triggerAdPreview, 150);
-      }
-    } catch (_) {
-      // ignore invalid URL search
+  // Start: apply the stored result right away (works offline), then re-check in the background
+  currentStatus = statusFromRecord(readRecord());
+  scheduleAdCheck();
+  reverify(false);
+
+  try {
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('previewAd') === '1' && !currentStatus.isAdFree) {
+      window.setTimeout(triggerAdPreview, 150);
     }
-    return status;
-  });
+  } catch (_) {
+    // ignore invalid URL search
+  }
 
   window.hisatorLicense = {
     AD_INTERVAL_MS: AD_INTERVAL_MS,
-    ready: readyPromise,
+    UID_PATTERN: UID_PATTERN,
     getStatus: function () {
       return currentStatus;
     },
-    verifyToken: verifyToken,
-    applyToken: applyToken,
-    clearLicense: clearLicense,
+    applyUid: applyUid,
+    clearUid: clearUid,
+    reverify: reverify,
     getNextAdAt: getNextAdAt,
     recordAdShown: recordAdShown,
     recordAdDismissed: recordAdDismissed,
     setAdTriggerHandler: setAdTriggerHandler,
     triggerAdPreview: triggerAdPreview,
     onChange: onChange,
-    recheckNow: recheckNow,
   };
 })();

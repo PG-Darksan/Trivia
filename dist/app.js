@@ -98,19 +98,10 @@
 
   const playersApi = window.quizPlayers || {
     storageKey: 'hirameki-lab.quiz.v1',
-    currentPlayer: { id: 'default', name: 'プレイヤー1', isGuest: true, hasPassword: false },
-    appendControls: function () {},
-    getRegisteredAccounts: function () { return []; },
+    getLegacyProfiles: function () { return []; },
+    getActiveLegacyId: function () { return null; },
+    markLegacyMerged: function () {},
   };
-
-  // The built-in guest profile is stored as "プレイヤー1"; show it in the current language.
-  function displayPlayerName(player) {
-    if (!player) return t('player.defaultName');
-    if (player.id === 'default' && (!player.name || player.name === 'プレイヤー1')) {
-      return t('player.defaultName');
-    }
-    return player.name;
-  }
   const licenseApi = window.hisatorLicense || null;
   const STORAGE_KEY = playersApi.storageKey;
 
@@ -193,7 +184,6 @@
     accountDialogBody: document.getElementById('account-dialog-body'),
     dialogReview: document.getElementById('dialog-review'),
     dialogReferences: document.getElementById('dialog-references'),
-    dialogHelp: document.getElementById('dialog-help'),
     dialogContact: document.getElementById('dialog-contact'),
     dialogAdPopup: document.getElementById('dialog-ad-popup'),
     footerAdLink: document.getElementById('footer-ad-link'),
@@ -227,6 +217,14 @@
     contactSuccessMeta: document.getElementById('contact-success-meta'),
     contactAnotherBtn: document.getElementById('contact-another-btn'),
 
+    refsLead: document.getElementById('refs-lead'),
+    refsSearch: document.getElementById('refs-search'),
+    refsCategory: document.getElementById('refs-category'),
+    refsCount: document.getElementById('refs-count'),
+    refsList: document.getElementById('refs-list'),
+    refsSitesSummary: document.getElementById('refs-sites-summary'),
+    refsSitesList: document.getElementById('refs-sites-list'),
+
     langSelects: document.querySelectorAll('[data-lang-select]'),
     langNotice: document.getElementById('lang-notice'),
   };
@@ -235,7 +233,6 @@
     account: dom.dialogAccount,
     review: dom.dialogReview,
     references: dom.dialogReferences,
-    help: dom.dialogHelp,
     contact: dom.dialogContact,
     ad: dom.dialogAdPopup,
   };
@@ -245,7 +242,7 @@
   let state = null;
   let activeDialogName = null;
   let dialogOpener = null;
-  let accountActiveTab = playersApi.currentPlayer && playersApi.currentPlayer.hasPassword ? 'profile' : 'login';
+  let accountActiveTab = 'license';
   let pendingAdPopup = false;
   let currentAdIsPreview = false;
   let currentMainView = 'quiz';
@@ -770,16 +767,13 @@
   }
 
   function renderAccountNavBadges() {
-    const cp = playersApi.currentPlayer || { id: 'default', name: 'プレイヤー1', isGuest: true, hasPassword: false };
     const lic = getLicenseStatus();
-    const isLoggedIn = Boolean(cp.hasPassword);
-    const label = isLoggedIn ? cp.name : t('nav.login');
     dom.accountLabels.forEach((el) => {
-      el.textContent = label;
+      el.textContent = t('nav.settings');
     });
     [dom.navAccount, dom.navAccountMobile].forEach((btn) => {
       if (!btn) return;
-      btn.classList.toggle('is-logged-in', isLoggedIn || lic.isAdFree);
+      btn.classList.toggle('is-logged-in', lic.isAdFree);
       let pill = btn.querySelector('.account-plan-pill');
       if (lic.isAdFree) {
         if (!pill) {
@@ -1388,147 +1382,102 @@
     dom.reviewWrongList.appendChild(frag);
   }
 
-  // Account & Transfer Dialog Renderer
+  // Progress merging (used by import "merge" and by the former on-device accounts)
+  // Answers: keep a correct answer over a wrong one; history: union, newest first.
+  function mergeProgressInto(incoming) {
+    const isEmpty = Object.keys(state.answers).length === 0 && state.history.length === 0;
+    if (isEmpty) {
+      // Nothing here yet: take the incoming progress as is (incl. a round in progress)
+      state = incoming;
+      practiceOrigin = (state.practice && state.practice.origin) || null;
+      return;
+    }
+    const mergedAnswers = { ...state.answers };
+    for (const qid of Object.keys(incoming.answers)) {
+      const q = QUESTION_MAP.get(qid);
+      const curAns = mergedAnswers[qid];
+      const incAns = incoming.answers[qid];
+      if (curAns === undefined || (q && curAns !== q.answer && incAns === q.answer)) {
+        mergedAnswers[qid] = incAns;
+      }
+    }
+    const seen = new Set();
+    state.history = [...state.history, ...incoming.history]
+      .sort((a, b) => b.date - a.date)
+      .filter((item) => {
+        const key = `${item.date}:${item.score}:${item.total}`;
+        if (seen.has(key)) return false;
+        seen.add(key);
+        return true;
+      })
+      .slice(0, MAX_HISTORY);
+    state.answers = mergedAnswers;
+  }
+
+  function parseLegacyProgress(raw) {
+    try {
+      return parseAndNormalizeObject(JSON.parse(raw));
+    } catch (_) {
+      return null;
+    }
+  }
+
+  // Login was removed: fold the progress of the account that was logged in on this device
+  // into the single on-device progress, once. Returns the merged profile's name (or null).
+  function migrateActiveLegacyProfile() {
+    if (typeof playersApi.getActiveLegacyId !== 'function') return null;
+    const activeId = playersApi.getActiveLegacyId();
+    if (!activeId) return null;
+    const profile = playersApi.getLegacyProfiles().find((p) => p.id === activeId);
+    const incoming = profile ? parseLegacyProgress(profile.raw) : null;
+    if (incoming) {
+      mergeProgressInto(incoming);
+      saveState();
+    }
+    playersApi.markLegacyMerged(activeId);
+    return profile ? profile.name : null;
+  }
+
+  // Settings dialog: ad-free with a HisatorNotebook User ID (UID) + transfer & backup
   function renderAccountDialog() {
     const body = dom.accountDialogBody;
     body.innerHTML = '';
 
-    const cp = playersApi.currentPlayer || { id: 'default', name: 'プレイヤー1', isGuest: true, hasPassword: false };
-    const isLoggedIn = Boolean(cp.hasPassword);
     const answeredCount = Object.keys(state.answers).length;
     const wrongCount = getWrongQuestionIds().length;
 
-    // Status Card
+    // Summary of what is stored on this device
     const statusCard = document.createElement('div');
     statusCard.className = 'account-status-card';
-
-    const statusHead = document.createElement('div');
-    statusHead.className = 'account-status-head';
-
-    // Legacy passwordless "simple player" profile (not the default guest)
-    const isSimplePlayer = !isLoggedIn && !cp.isGuest;
-
-    const badge = document.createElement('span');
-    badge.className = 'account-status-badge' + (isLoggedIn ? '' : ' is-guest');
-    badge.textContent = isLoggedIn
-      ? t('account.statusLoggedIn')
-      : isSimplePlayer
-        ? t('account.statusSimple')
-        : t('account.statusGuest');
-    statusHead.appendChild(badge);
-
-    if (isLoggedIn) {
-      const logoutBtn = document.createElement('button');
-      logoutBtn.type = 'button';
-      logoutBtn.className = 'btn btn-danger btn-sm';
-      logoutBtn.id = 'account-logout-btn';
-      logoutBtn.textContent = t('account.logout');
-      logoutBtn.addEventListener('click', function () {
-        playersApi.logoutToGuest();
-      });
-      statusHead.appendChild(logoutBtn);
-    }
-
-    const nameP = document.createElement('p');
-    nameP.className = 'account-status-name';
-    nameP.textContent = displayPlayerName(cp);
-
     const metaP = document.createElement('p');
-    metaP.className = 'account-status-meta';
-    metaP.textContent = t('account.meta', {
+    metaP.className = 'account-status-name';
+    metaP.textContent = t('settings.meta', {
       answered: answeredCount,
       total: TOTAL_QUESTIONS,
       wrong: wrongCount,
       history: state.history.length,
     });
-
-    statusCard.appendChild(statusHead);
-    statusCard.appendChild(nameP);
+    const noteP = document.createElement('p');
+    noteP.className = 'account-status-meta';
+    noteP.textContent = t('settings.storageNote');
     statusCard.appendChild(metaP);
-
-    // Switcher between the guest and legacy passwordless profiles. It used to live in the
-    // removed Study Notes dialog; without it, those profiles' records were unreachable.
-    const passwordlessPlayers =
-      !isLoggedIn &&
-      typeof playersApi.getPasswordlessPlayers === 'function' &&
-      typeof playersApi.switchToPasswordlessPlayer === 'function'
-        ? playersApi.getPasswordlessPlayers()
-        : [];
-    if (passwordlessPlayers.length > 1) {
-      const switchRow = document.createElement('div');
-      switchRow.className = 'account-player-switch';
-
-      const switchLabel = document.createElement('label');
-      switchLabel.className = 'genre-filter-label';
-      switchLabel.htmlFor = 'account-player-select';
-      switchLabel.textContent = t('account.switchLabel');
-
-      const switchSelect = document.createElement('select');
-      switchSelect.id = 'account-player-select';
-      switchSelect.className = 'genre-filter-select';
-      for (const p of passwordlessPlayers) {
-        const opt = document.createElement('option');
-        opt.value = p.id;
-        opt.textContent = p.isGuest ? t('account.guestSuffix', { name: displayPlayerName(p) }) : p.name;
-        if (p.id === cp.id) opt.selected = true;
-        switchSelect.appendChild(opt);
-      }
-
-      const switchBtn = document.createElement('button');
-      switchBtn.type = 'button';
-      switchBtn.className = 'btn btn-secondary btn-sm';
-      switchBtn.id = 'account-player-switch-btn';
-      switchBtn.textContent = t('account.switch');
-
-      const switchError = document.createElement('p');
-      switchError.className = 'player-error';
-      switchError.setAttribute('role', 'alert');
-      switchError.hidden = true;
-
-      switchBtn.addEventListener('click', function () {
-        if (switchSelect.value === cp.id) return;
-        const res = playersApi.switchToPasswordlessPlayer(switchSelect.value);
-        if (res && !res.ok) {
-          switchError.textContent = res.error;
-          switchError.hidden = false;
-        }
-      });
-
-      switchRow.appendChild(switchLabel);
-      switchRow.appendChild(switchSelect);
-      switchRow.appendChild(switchBtn);
-      switchRow.appendChild(switchError);
-      statusCard.appendChild(switchRow);
-    }
+    statusCard.appendChild(noteP);
 
     const topArea = document.createElement('div');
     topArea.className = 'account-dialog-top';
     topArea.appendChild(statusCard);
 
-    // Tabs
-    const tabList = isLoggedIn
-      ? [
-          { id: 'profile', label: t('account.tabProfile') },
-          { id: 'license', label: t('account.tabLicense') },
-          { id: 'transfer', label: t('account.tabTransfer') },
-          { id: 'login', label: t('account.tabSwitch') },
-          { id: 'register', label: t('account.tabRegister') },
-        ]
-      : [
-          { id: 'login', label: t('account.tabLogin') },
-          { id: 'register', label: t('account.tabRegister') },
-          { id: 'license', label: t('account.tabLicense') },
-          { id: 'transfer', label: t('account.tabTransfer') },
-        ];
-
-    if (!tabList.some((t) => t.id === accountActiveTab)) {
+    const tabList = [
+      { id: 'license', label: t('settings.tabAdFree') },
+      { id: 'transfer', label: t('settings.tabTransfer') },
+    ];
+    if (!tabList.some((tab) => tab.id === accountActiveTab)) {
       accountActiveTab = tabList[0].id;
     }
 
     const tabsEl = document.createElement('div');
     tabsEl.className = 'account-tabs';
     tabsEl.setAttribute('role', 'tablist');
-
     for (const tab of tabList) {
       const btn = document.createElement('button');
       btn.type = 'button';
@@ -1564,298 +1513,29 @@
       feedbackP.hidden = false;
     }
 
-    if (accountActiveTab === 'login') {
-      const form = document.createElement('form');
-      form.className = 'auth-form';
-      form.noValidate = true;
-
-      const accounts = playersApi.getRegisteredAccounts ? playersApi.getRegisteredAccounts() : [];
-      if (accounts.length > 0) {
-        const chipsRow = document.createElement('div');
-        chipsRow.className = 'auth-chips';
-        const hintSpan = document.createElement('span');
-        hintSpan.textContent = t('login.registeredIds');
-        chipsRow.appendChild(hintSpan);
-        for (const acc of accounts) {
-          const chip = document.createElement('button');
-          chip.type = 'button';
-          chip.className = 'auth-chip';
-          chip.textContent = acc.name;
-          chip.addEventListener('click', function () {
-            userInput.value = acc.name;
-            passInput.focus();
-          });
-          chipsRow.appendChild(chip);
-        }
-        form.appendChild(chipsRow);
-      }
-
-      const userField = document.createElement('div');
-      userField.className = 'form-field';
-      const userLabel = document.createElement('label');
-      userLabel.className = 'form-label';
-      userLabel.htmlFor = 'login-username';
-      userLabel.textContent = t('login.username');
-      const userInput = document.createElement('input');
-      userInput.id = 'login-username';
-      userInput.className = 'form-input';
-      userInput.type = 'text';
-      userInput.maxLength = 24;
-      userInput.autocomplete = 'username';
-      userInput.placeholder = t('login.usernamePlaceholder');
-      userField.appendChild(userLabel);
-      userField.appendChild(userInput);
-
-      const passField = document.createElement('div');
-      passField.className = 'form-field';
-      const passLabel = document.createElement('label');
-      passLabel.className = 'form-label';
-      passLabel.htmlFor = 'login-password';
-      passLabel.textContent = t('login.password');
-      const passInput = document.createElement('input');
-      passInput.id = 'login-password';
-      passInput.className = 'form-input';
-      passInput.type = 'password';
-      passInput.autocomplete = 'current-password';
-      passInput.placeholder = t('login.passwordPlaceholder');
-      passField.appendChild(passLabel);
-      passField.appendChild(passInput);
-
-      const remLabel = document.createElement('label');
-      remLabel.className = 'form-check-row';
-      const remCheck = document.createElement('input');
-      remCheck.type = 'checkbox';
-      remCheck.id = 'login-remember';
-      remCheck.checked = true;
-      const remText = document.createElement('span');
-      remText.textContent = t('login.remember');
-      remLabel.appendChild(remCheck);
-      remLabel.appendChild(remText);
-
-      const submitBtn = document.createElement('button');
-      submitBtn.type = 'submit';
-      submitBtn.className = 'btn btn-primary';
-      submitBtn.id = 'login-submit-btn';
-      submitBtn.textContent = t('login.submit');
-
-      form.appendChild(userField);
-      form.appendChild(passField);
-      form.appendChild(remLabel);
-      form.appendChild(feedbackP);
-      form.appendChild(submitBtn);
-
-      form.addEventListener('submit', async function (e) {
-        e.preventDefault();
-        submitBtn.disabled = true;
-        const res = await playersApi.loginAccount({
-          username: userInput.value,
-          password: passInput.value,
-          remember: remCheck.checked,
-        });
-        submitBtn.disabled = false;
-        if (!res.ok) {
-          setMessage('error', res.error);
-          return;
-        }
-        window.location.reload();
-      });
-
-      tabPanel.appendChild(form);
-    } else if (accountActiveTab === 'register') {
-      const form = document.createElement('form');
-      form.className = 'auth-form';
-      form.noValidate = true;
-
-      const userField = document.createElement('div');
-      userField.className = 'form-field';
-      const userLabel = document.createElement('label');
-      userLabel.className = 'form-label';
-      userLabel.htmlFor = 'reg-username';
-      userLabel.textContent = t('register.username', { max: 24 });
-      const userInput = document.createElement('input');
-      userInput.id = 'reg-username';
-      userInput.className = 'form-input';
-      userInput.type = 'text';
-      userInput.maxLength = 24;
-      userInput.autocomplete = 'username';
-      userInput.placeholder = t('register.usernamePlaceholder');
-      userField.appendChild(userLabel);
-      userField.appendChild(userInput);
-
-      const passField = document.createElement('div');
-      passField.className = 'form-field';
-      const passLabel = document.createElement('label');
-      passLabel.className = 'form-label';
-      passLabel.htmlFor = 'reg-password';
-      passLabel.textContent = t('register.password', { min: 4 });
-      const passInput = document.createElement('input');
-      passInput.id = 'reg-password';
-      passInput.className = 'form-input';
-      passInput.type = 'password';
-      passInput.autocomplete = 'new-password';
-      passInput.placeholder = t('register.passwordPlaceholder', { min: 4 });
-      passField.appendChild(passLabel);
-      passField.appendChild(passInput);
-
-      const confirmField = document.createElement('div');
-      confirmField.className = 'form-field';
-      const confirmLabel = document.createElement('label');
-      confirmLabel.className = 'form-label';
-      confirmLabel.htmlFor = 'reg-password-confirm';
-      confirmLabel.textContent = t('register.confirm');
-      const confirmInput = document.createElement('input');
-      confirmInput.id = 'reg-password-confirm';
-      confirmInput.className = 'form-input';
-      confirmInput.type = 'password';
-      confirmInput.autocomplete = 'new-password';
-      confirmInput.placeholder = t('register.confirmPlaceholder');
-      confirmField.appendChild(confirmLabel);
-      confirmField.appendChild(confirmInput);
-
-      let migrateCheck = null;
-      if (!isLoggedIn && (answeredCount > 0 || state.history.length > 0)) {
-        const migLabel = document.createElement('label');
-        migLabel.className = 'form-check-row';
-        migrateCheck = document.createElement('input');
-        migrateCheck.type = 'checkbox';
-        migrateCheck.id = 'reg-migrate-guest';
-        migrateCheck.checked = true;
-        const migText = document.createElement('span');
-        migText.textContent = t(isSimplePlayer ? 'register.migratePlayer' : 'register.migrateGuest', { n: answeredCount });
-        migLabel.appendChild(migrateCheck);
-        migLabel.appendChild(migText);
-        form.appendChild(userField);
-        form.appendChild(passField);
-        form.appendChild(confirmField);
-        form.appendChild(migLabel);
-      } else {
-        form.appendChild(userField);
-        form.appendChild(passField);
-        form.appendChild(confirmField);
-      }
-
-      const submitBtn = document.createElement('button');
-      submitBtn.type = 'submit';
-      submitBtn.className = 'btn btn-primary';
-      submitBtn.id = 'reg-submit-btn';
-      submitBtn.textContent = t('register.submit');
-
-      form.appendChild(feedbackP);
-      form.appendChild(submitBtn);
-
-      form.addEventListener('submit', async function (e) {
-        e.preventDefault();
-        if (passInput.value !== confirmInput.value) {
-          setMessage('error', t('register.mismatch'));
-          return;
-        }
-        submitBtn.disabled = true;
-        const res = await playersApi.registerAccount({
-          username: userInput.value,
-          password: passInput.value,
-          migrateGuest: Boolean(migrateCheck && migrateCheck.checked),
-          remember: true,
-        });
-        submitBtn.disabled = false;
-        if (!res.ok) {
-          setMessage('error', res.error);
-          return;
-        }
-        window.location.reload();
-      });
-
-      tabPanel.appendChild(form);
-    } else if (accountActiveTab === 'profile') {
-      const form = document.createElement('form');
-      form.className = 'auth-form';
-      form.noValidate = true;
-
-      const title = document.createElement('h3');
-      title.className = 'transfer-title';
-      title.textContent = t('profile.title');
-      form.appendChild(title);
-
-      const curField = document.createElement('div');
-      curField.className = 'form-field';
-      const curLabel = document.createElement('label');
-      curLabel.className = 'form-label';
-      curLabel.htmlFor = 'pw-current';
-      curLabel.textContent = t('profile.current');
-      const curInput = document.createElement('input');
-      curInput.id = 'pw-current';
-      curInput.className = 'form-input';
-      curInput.type = 'password';
-      curInput.autocomplete = 'current-password';
-      curField.appendChild(curLabel);
-      curField.appendChild(curInput);
-
-      const newField = document.createElement('div');
-      newField.className = 'form-field';
-      const newLabel = document.createElement('label');
-      newLabel.className = 'form-label';
-      newLabel.htmlFor = 'pw-new';
-      newLabel.textContent = t('profile.new', { min: 4 });
-      const newInput = document.createElement('input');
-      newInput.id = 'pw-new';
-      newInput.className = 'form-input';
-      newInput.type = 'password';
-      newInput.autocomplete = 'new-password';
-      newField.appendChild(newLabel);
-      newField.appendChild(newInput);
-
-      const saveBtn = document.createElement('button');
-      saveBtn.type = 'submit';
-      saveBtn.className = 'btn btn-primary btn-sm';
-      saveBtn.id = 'pw-change-btn';
-      saveBtn.textContent = t('profile.submit');
-
-      form.appendChild(curField);
-      form.appendChild(newField);
-      form.appendChild(feedbackP);
-      form.appendChild(saveBtn);
-
-      form.addEventListener('submit', async function (e) {
-        e.preventDefault();
-        saveBtn.disabled = true;
-        const res = await playersApi.changePassword({
-          currentPassword: curInput.value,
-          newPassword: newInput.value,
-        });
-        saveBtn.disabled = false;
-        if (!res.ok) {
-          setMessage('error', res.error);
-          return;
-        }
-        curInput.value = '';
-        newInput.value = '';
-        setMessage('success', t('profile.updated'));
-      });
-
-      tabPanel.appendChild(form);
-    } else if (accountActiveTab === 'license') {
+    if (accountActiveTab === 'license') {
       const lic = getLicenseStatus();
       const statusBox = document.createElement('div');
       statusBox.className = 'license-status-card' + (lic.isAdFree ? ' is-pro' : '');
 
       const head = document.createElement('div');
       head.className = 'license-status-head';
-
       const planBadge = document.createElement('span');
       planBadge.className = 'license-plan-badge';
       planBadge.id = 'license-plan-badge';
       planBadge.textContent = lic.isAdFree
-        ? t('license.badgeActive', { plan: lic.plan.toUpperCase() })
-        : t('license.badgeFree');
+        ? t('adfree.badgeActive', { plan: lic.plan.toUpperCase() })
+        : t('adfree.badgeFree');
       head.appendChild(planBadge);
 
-      if (lic.isAdFree) {
+      if (lic.uid) {
         const clearBtn = document.createElement('button');
         clearBtn.type = 'button';
         clearBtn.className = 'btn btn-danger btn-sm';
         clearBtn.id = 'license-clear-btn';
-        clearBtn.textContent = t('license.clear');
+        clearBtn.textContent = t('adfree.remove');
         clearBtn.addEventListener('click', function () {
-          if (licenseApi) licenseApi.clearLicense();
+          if (licenseApi) licenseApi.clearUid();
         });
         head.appendChild(clearBtn);
       }
@@ -1863,46 +1543,40 @@
       const desc = document.createElement('p');
       desc.className = 'license-status-desc';
       if (lic.isAdFree) {
-        desc.textContent = t('license.descActive');
-      } else if (lic.reason === 'expired') {
-        desc.textContent = t('license.descExpired');
+        desc.textContent = t('adfree.descActive', { plan: lic.plan.toUpperCase() });
+      } else if (lic.reason === 'lapsed') {
+        desc.textContent = t('adfree.descLapsed');
+      } else if (lic.reason === 'unverified') {
+        desc.textContent = t('adfree.descUnverified');
       } else {
-        desc.textContent = t('license.descFree');
+        desc.textContent = t('adfree.descFree');
       }
-
       statusBox.appendChild(head);
       statusBox.appendChild(desc);
 
       const metaList = document.createElement('ul');
       metaList.className = 'license-meta-list';
-      if (lic.isAdFree) {
-        if (lic.sub) {
-          const liSub = document.createElement('li');
-          liSub.textContent = t('license.holder', { sub: lic.sub });
-          metaList.appendChild(liSub);
-        }
-        const liExp = document.createElement('li');
-        liExp.textContent = lic.exp
-          ? t('license.expires', { date: formatDateTime(lic.exp * 1000) })
-          : t('license.expiresNever');
-        metaList.appendChild(liExp);
-
-        const liSig = document.createElement('li');
-        liSig.textContent = t('license.method');
-        metaList.appendChild(liSig);
-      } else if (licenseApi) {
+      if (lic.uid) {
+        const liUid = document.createElement('li');
+        liUid.textContent = t('adfree.registeredUid', { uid: lic.uid });
+        metaList.appendChild(liUid);
+      }
+      if (lic.isAdFree && lic.verifiedAt) {
+        const liChecked = document.createElement('li');
+        liChecked.textContent = t('adfree.lastChecked', { date: formatDateTime(lic.verifiedAt) });
+        metaList.appendChild(liChecked);
+      }
+      if (!lic.isAdFree && licenseApi) {
         const nextAt = licenseApi.getNextAdAt();
         if (nextAt) {
           const mins = Math.max(0, Math.ceil((nextAt - Date.now()) / 60000));
           const liNext = document.createElement('li');
           liNext.id = 'license-next-ad-info';
-          liNext.textContent = mins === 0 ? t('license.nextAdSoon') : t('license.nextAdIn', { min: mins });
+          liNext.textContent = mins === 0 ? t('adfree.nextAdSoon') : t('adfree.nextAdIn', { min: mins });
           metaList.appendChild(liNext);
         }
       }
-      if (metaList.children.length > 0) {
-        statusBox.appendChild(metaList);
-      }
+      if (metaList.children.length > 0) statusBox.appendChild(metaList);
 
       if (!lic.isAdFree && licenseApi) {
         const previewWrap = document.createElement('div');
@@ -1911,67 +1585,93 @@
         previewBtn.type = 'button';
         previewBtn.className = 'btn btn-secondary btn-sm';
         previewBtn.id = 'ad-preview-btn';
-        previewBtn.textContent = t('license.preview');
+        previewBtn.textContent = t('adfree.preview');
         previewBtn.addEventListener('click', function () {
           licenseApi.triggerAdPreview();
         });
         previewWrap.appendChild(previewBtn);
         statusBox.appendChild(previewWrap);
       }
-
       tabPanel.appendChild(statusBox);
 
-      const form = document.createElement('form');
-      form.className = 'auth-form';
-      form.noValidate = true;
+      if (!lic.isAdFree) {
+        const form = document.createElement('form');
+        form.className = 'auth-form';
+        form.noValidate = true;
 
-      const tokenField = document.createElement('div');
-      tokenField.className = 'form-field';
-      const tokenLabel = document.createElement('label');
-      tokenLabel.className = 'form-label';
-      tokenLabel.htmlFor = 'license-token-input';
-      tokenLabel.textContent = t('license.tokenLabel');
-      const tokenInput = document.createElement('textarea');
-      tokenInput.id = 'license-token-input';
-      tokenInput.className = 'form-textarea';
-      tokenInput.placeholder = 'HNLIC1.eyJ2ZXIiOjEs...';
-      tokenField.appendChild(tokenLabel);
-      tokenField.appendChild(tokenInput);
+        const uidField = document.createElement('div');
+        uidField.className = 'form-field';
+        const uidLabel = document.createElement('label');
+        uidLabel.className = 'form-label';
+        uidLabel.htmlFor = 'adfree-uid-input';
+        uidLabel.textContent = t('adfree.uidLabel');
+        const uidInput = document.createElement('input');
+        uidInput.id = 'adfree-uid-input';
+        uidInput.className = 'form-input';
+        uidInput.type = 'text';
+        uidInput.maxLength = 160;
+        uidInput.autocomplete = 'off';
+        uidInput.spellcheck = false;
+        uidInput.setAttribute('autocapitalize', 'off');
+        uidInput.placeholder = t('adfree.uidPlaceholder');
+        if (lic.uid) uidInput.value = lic.uid;
+        const uidHint = document.createElement('span');
+        uidHint.className = 'field-hint';
+        uidHint.textContent = t('adfree.howTo');
+        uidField.appendChild(uidLabel);
+        uidField.appendChild(uidInput);
+        uidField.appendChild(uidHint);
 
-      const verifyBtn = document.createElement('button');
-      verifyBtn.type = 'submit';
-      verifyBtn.className = 'btn btn-primary';
-      verifyBtn.id = 'license-verify-btn';
-      verifyBtn.textContent = t('license.verify');
+        const verifyBtn = document.createElement('button');
+        verifyBtn.type = 'submit';
+        verifyBtn.className = 'btn btn-primary';
+        verifyBtn.id = 'adfree-verify-btn';
+        verifyBtn.textContent = t('adfree.submit');
 
-      form.appendChild(tokenField);
-      form.appendChild(feedbackP);
-      form.appendChild(verifyBtn);
+        form.appendChild(uidField);
+        form.appendChild(feedbackP);
+        form.appendChild(verifyBtn);
 
-      form.addEventListener('submit', async function (e) {
-        e.preventDefault();
-        if (!licenseApi) {
-          setMessage('error', t('license.moduleMissing'));
-          return;
-        }
-        verifyBtn.disabled = true;
-        const res = await licenseApi.applyToken(tokenInput.value);
-        verifyBtn.disabled = false;
-        if (!res.ok) {
-          setMessage('error', res.error || t('license.failed'));
-          return;
-        }
-        if (activeDialogName === 'account' && accountActiveTab === 'license') {
-          const afterMsg = body.querySelector('.auth-message');
-          if (afterMsg) {
-            afterMsg.className = 'auth-message is-success';
-            afterMsg.textContent = t('license.success', { plan: res.status.plan.toUpperCase() });
-            afterMsg.hidden = false;
+        const errorKeys = {
+          empty: 'adfree.errEmpty',
+          format: 'adfree.errFormat',
+          'not-pro': 'adfree.errNotPro',
+          'rate-limit': 'adfree.errRateLimit',
+          storage: 'adfree.errStorage',
+          network: 'adfree.errNetwork',
+        };
+
+        form.addEventListener('submit', async function (e) {
+          e.preventDefault();
+          if (!licenseApi) {
+            setMessage('error', t('adfree.errNetwork'));
+            return;
           }
-        }
-      });
-
-      tabPanel.appendChild(form);
+          verifyBtn.disabled = true;
+          verifyBtn.textContent = t('adfree.checking');
+          const res = await licenseApi.applyUid(uidInput.value);
+          verifyBtn.disabled = false;
+          verifyBtn.textContent = t('adfree.submit');
+          if (!res.ok) {
+            setMessage('error', t(errorKeys[res.reason] || 'adfree.errNetwork'));
+            return;
+          }
+          if (activeDialogName === 'account' && accountActiveTab === 'license') {
+            const afterMsg = body.querySelector('.auth-message');
+            if (afterMsg) {
+              afterMsg.className = 'auth-message is-success';
+              afterMsg.textContent = t('adfree.success', { plan: res.status.plan.toUpperCase() });
+              afterMsg.hidden = false;
+            } else {
+              tabPanel.appendChild(feedbackP);
+              setMessage('success', t('adfree.success', { plan: res.status.plan.toUpperCase() }));
+            }
+          }
+        });
+        tabPanel.appendChild(form);
+      } else {
+        tabPanel.appendChild(feedbackP);
+      }
     } else if (accountActiveTab === 'transfer') {
       // Export section
       const exportBlock = document.createElement('div');
@@ -2050,17 +1750,15 @@
           version: 1,
           app: 'trivia-lab',
           exportedAt: Date.now(),
-          accountName: cp.name,
           data: state,
         };
         const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
-        const safeName = cp.name.replace(/[^a-zA-Z0-9_-]/g, '_') || 'player';
         const d = new Date();
         const stamp = `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, '0')}${String(d.getDate()).padStart(2, '0')}`;
         a.href = url;
-        a.download = `trivia-lab-${safeName}-${stamp}.json`;
+        a.download = `trivia-lab-progress-${stamp}.json`;
         document.body.appendChild(a);
         a.click();
         a.remove();
@@ -2139,27 +1837,7 @@
           state = incoming;
           practiceOrigin = (state.practice && state.practice.origin) || null;
         } else {
-          const mergedAnswers = { ...state.answers };
-          for (const qid of Object.keys(incoming.answers)) {
-            const q = QUESTION_MAP.get(qid);
-            const curAns = mergedAnswers[qid];
-            const incAns = incoming.answers[qid];
-            if (curAns === undefined || (q && curAns !== q.answer && incAns === q.answer)) {
-              mergedAnswers[qid] = incAns;
-            }
-          }
-          const seenDates = new Set();
-          const mergedHistory = [...state.history, ...incoming.history]
-            .sort((a, b) => b.date - a.date)
-            .filter((item) => {
-              const key = `${item.date}:${item.score}:${item.total}`;
-              if (seenDates.has(key)) return false;
-              seenDates.add(key);
-              return true;
-            })
-            .slice(0, MAX_HISTORY);
-          state.answers = mergedAnswers;
-          state.history = mergedHistory;
+          mergeProgressInto(incoming);
         }
         saveState();
         renderAll();
@@ -2191,6 +1869,56 @@
 
       tabPanel.appendChild(exportBlock);
       tabPanel.appendChild(importBlock);
+
+      // Records left on this device by the former (removed) on-device accounts
+      const legacy = typeof playersApi.getLegacyProfiles === 'function' ? playersApi.getLegacyProfiles() : [];
+      if (legacy.length > 0) {
+        const legacyBlock = document.createElement('div');
+        legacyBlock.className = 'transfer-block';
+        const lgTitle = document.createElement('h3');
+        lgTitle.className = 'transfer-title';
+        lgTitle.textContent = t('transfer.legacyTitle');
+        const lgDesc = document.createElement('p');
+        lgDesc.className = 'transfer-desc';
+        lgDesc.textContent = t('transfer.legacyDesc');
+        legacyBlock.appendChild(lgTitle);
+        legacyBlock.appendChild(lgDesc);
+        for (const profile of legacy) {
+          const incoming = parseLegacyProgress(profile.raw);
+          const row = document.createElement('div');
+          row.className = 'legacy-row';
+          const label = document.createElement('span');
+          label.className = 'legacy-name';
+          label.textContent = t('transfer.legacyItem', {
+            name: profile.name,
+            n: incoming ? Object.keys(incoming.answers).length : 0,
+          });
+          const mergeLegacyBtn = document.createElement('button');
+          mergeLegacyBtn.type = 'button';
+          mergeLegacyBtn.className = 'btn btn-secondary btn-sm';
+          mergeLegacyBtn.textContent = t('transfer.legacyMerge');
+          mergeLegacyBtn.addEventListener('click', function () {
+            if (incoming) mergeProgressInto(incoming);
+            playersApi.markLegacyMerged(profile.id);
+            saveState();
+            renderAll();
+            renderAccountDialog();
+            const afterMsg = body.querySelector('.auth-message');
+            if (afterMsg) {
+              afterMsg.className = 'auth-message is-success';
+              afterMsg.textContent = t('transfer.legacyMerged', {
+                name: profile.name,
+                n: Object.keys(state.answers).length,
+              });
+              afterMsg.hidden = false;
+            }
+          });
+          row.appendChild(label);
+          row.appendChild(mergeLegacyBtn);
+          legacyBlock.appendChild(row);
+        }
+        tabPanel.appendChild(legacyBlock);
+      }
       tabPanel.appendChild(feedbackP);
     }
   }
@@ -2630,7 +2358,193 @@
     }
   }
 
-  // Contact (お問い合わせ → HisatorNotebook 開発者モード受信箱)
+  // References dialog: every source the questions cite (deduplicated by URL) ----------
+  const refsFilter = { query: '', category: 'all' };
+  let refsIndexCache = null;
+  let refsRenderTimer = null;
+
+  function buildReferencesIndex() {
+    const lang = i18n.getLanguage();
+    const key = lang + (i18n.hasQuestionPack(lang) ? ':full' : ':ja');
+    if (refsIndexCache && refsIndexCache.key === key) return refsIndexCache;
+    const byUrl = new Map();
+    const entries = [];
+    QUESTIONS.forEach((q, idx) => {
+      const num = idx + 1;
+      const add = (item, isVideo) => {
+        let entry = byUrl.get(item.url);
+        if (!entry) {
+          let host = '';
+          try {
+            host = new URL(item.url).hostname.replace(/^www\./, '');
+          } catch (_) {
+            host = '';
+          }
+          entry = { url: item.url, title: item.title, isVideo: isVideo, host: host, category: q.category, numbers: [] };
+          byUrl.set(item.url, entry);
+          entries.push(entry);
+        }
+        if (!entry.numbers.includes(num)) entry.numbers.push(num);
+      };
+      getQuestionReferences(q).forEach((ref) => add(ref, false));
+      getQuestionVideos(q).forEach((video) => add(video, true));
+    });
+    const hosts = new Map();
+    for (const entry of entries) {
+      entry.searchText = foldSearchText([entry.title, entry.host, entry.url, catLabel(entry.category)].join(' '));
+      if (entry.host) hosts.set(entry.host, (hosts.get(entry.host) || 0) + 1);
+    }
+    refsIndexCache = {
+      key: key,
+      entries: entries,
+      refCount: entries.filter((e) => !e.isVideo).length,
+      videoCount: entries.filter((e) => e.isVideo).length,
+      hosts: Array.from(hosts.entries()).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])),
+    };
+    return refsIndexCache;
+  }
+
+  function referenceMatches(entry, tokens) {
+    for (const token of tokens) {
+      // A bare number (e.g. "42" or "No.042") matches the question numbers that cite the source
+      const numMatch = token.match(/^(?:no\.?)?0*(\d+)$/);
+      if (numMatch) {
+        if (!entry.numbers.includes(Number(numMatch[1]))) return false;
+      } else if (!entry.searchText.includes(token)) {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function renderReferencesDialog() {
+    if (!dom.refsList) return;
+    const index = buildReferencesIndex();
+
+    if (dom.refsLead) {
+      dom.refsLead.textContent = t('refs.lead', {
+        total: TOTAL_QUESTIONS,
+        refs: index.refCount,
+        videos: index.videoCount,
+        sites: index.hosts.length,
+      });
+    }
+
+    if (refsFilter.category !== 'all' && !CATEGORIES.includes(refsFilter.category)) refsFilter.category = 'all';
+    if (dom.refsCategory) {
+      const perCategory = new Map();
+      for (const entry of index.entries) perCategory.set(entry.category, (perCategory.get(entry.category) || 0) + 1);
+      dom.refsCategory.innerHTML = '';
+      const allOpt = document.createElement('option');
+      allOpt.value = 'all';
+      allOpt.textContent = t('refs.allGenres', { n: index.entries.length });
+      dom.refsCategory.appendChild(allOpt);
+      for (const cat of CATEGORIES) {
+        const opt = document.createElement('option');
+        opt.value = cat;
+        opt.textContent = t('refs.genreOption', { cat: catLabel(cat), n: perCategory.get(cat) || 0 });
+        dom.refsCategory.appendChild(opt);
+      }
+      dom.refsCategory.value = refsFilter.category;
+    }
+    if (dom.refsSearch && dom.refsSearch.value !== refsFilter.query) dom.refsSearch.value = refsFilter.query;
+
+    const tokens = normalizeSearchText(refsFilter.query).split(/[\s\u3000]+/).filter(Boolean);
+    const shown = index.entries.filter(
+      (entry) =>
+        (refsFilter.category === 'all' || entry.category === refsFilter.category) && referenceMatches(entry, tokens)
+    );
+
+    if (dom.refsCount) {
+      dom.refsCount.textContent = t('refs.count', { shown: shown.length, all: index.entries.length });
+    }
+
+    const frag = document.createDocumentFragment();
+    if (shown.length === 0) {
+      const empty = document.createElement('p');
+      empty.className = 'empty-state';
+      empty.textContent = t('refs.empty');
+      frag.appendChild(empty);
+    }
+    for (const cat of CATEGORIES) {
+      const group = shown.filter((entry) => entry.category === cat);
+      if (group.length === 0) continue;
+      const section = document.createElement('section');
+      section.className = 'refs-group';
+      const heading = document.createElement('h3');
+      heading.className = 'refs-group-title';
+      heading.textContent = t('refs.genreOption', { cat: catLabel(cat), n: group.length });
+      section.appendChild(heading);
+      const list = document.createElement('ol');
+      list.className = 'refs-items';
+      for (const entry of group) {
+        const li = document.createElement('li');
+        li.className = 'refs-item';
+        if (entry.isVideo) {
+          const badge = document.createElement('span');
+          badge.className = 'reference-badge is-video';
+          badge.textContent = t('ref.video');
+          li.appendChild(badge);
+        }
+        const link = document.createElement('a');
+        link.className = 'reference-link';
+        link.href = entry.url;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.textContent = entry.title;
+        li.appendChild(link);
+        const meta = document.createElement('span');
+        meta.className = 'refs-item-meta';
+        const nums = entry.numbers.slice(0, 6).map(formatCatalogNumber).join(', ') + (entry.numbers.length > 6 ? ' …' : '');
+        meta.textContent = (entry.host ? entry.host + ' · ' : '') + t('refs.usedIn', { list: nums });
+        li.appendChild(meta);
+        list.appendChild(li);
+      }
+      section.appendChild(list);
+      frag.appendChild(section);
+    }
+    dom.refsList.innerHTML = '';
+    dom.refsList.appendChild(frag);
+
+    if (dom.refsSitesSummary) dom.refsSitesSummary.textContent = t('refs.sitesSummary', { n: index.hosts.length });
+    if (dom.refsSitesList) {
+      const sitesFrag = document.createDocumentFragment();
+      for (const [host, count] of index.hosts) {
+        const li = document.createElement('li');
+        const name = document.createElement('span');
+        name.textContent = host;
+        const cnt = document.createElement('span');
+        cnt.className = 'refs-site-count';
+        cnt.textContent = t('refs.siteCount', { n: count });
+        li.appendChild(name);
+        li.appendChild(cnt);
+        sitesFrag.appendChild(li);
+      }
+      dom.refsSitesList.innerHTML = '';
+      dom.refsSitesList.appendChild(sitesFrag);
+    }
+  }
+
+  function bindReferencesControls() {
+    if (dom.refsSearch) {
+      dom.refsSearch.addEventListener('input', function () {
+        refsFilter.query = dom.refsSearch.value;
+        if (refsRenderTimer !== null) window.clearTimeout(refsRenderTimer);
+        refsRenderTimer = window.setTimeout(function () {
+          refsRenderTimer = null;
+          renderReferencesDialog();
+        }, 120);
+      });
+    }
+    if (dom.refsCategory) {
+      dom.refsCategory.addEventListener('change', function () {
+        refsFilter.category = dom.refsCategory.value || 'all';
+        renderReferencesDialog();
+      });
+    }
+  }
+
+  // Contact form
   function updateContactCharCount() {
     if (!dom.contactMessage || !dom.contactCharCount) return;
     const len = dom.contactMessage.value.length;
@@ -2678,13 +2592,6 @@
     if (dom.contactFormPanel) dom.contactFormPanel.hidden = false;
     if (dom.contactSuccessPanel) dom.contactSuccessPanel.hidden = true;
     setContactFeedback(null, '');
-
-    if (dom.contactName && !dom.contactName.value.trim()) {
-      const cp = playersApi.currentPlayer;
-      if (cp && cp.hasPassword && cp.name) {
-        dom.contactName.value = cp.name;
-      }
-    }
 
     if (dom.contactCategory) {
       const hasDraftMessage = Boolean(dom.contactMessage && dom.contactMessage.value.trim());
@@ -2774,10 +2681,6 @@
     if (lic && lic.plan) {
       metaLines.push(`[ライセンス] ${String(lic.plan).toUpperCase()}`);
     }
-    const cp = playersApi.currentPlayer;
-    if (cp && cp.hasPassword && cp.name) {
-      metaLines.push(`[ユーザーID] ${cp.name}`);
-    }
     if (window.location && window.location.href) {
       metaLines.push(`[ページ] ${window.location.href.slice(0, 200)}`);
     }
@@ -2820,7 +2723,6 @@
       if (response.ok && data && data.ok) {
         if (dom.contactSuccessMeta) {
           const lines = [
-            t('contact.metaDest'),
             t('contact.metaType', { type: t(catMeta.labelKey) }),
             t('contact.metaReply', { email: emailValue }),
           ];
@@ -2906,6 +2808,8 @@
       renderReviewDialog();
     } else if (activeDialogName === 'account') {
       renderAccountDialog();
+    } else if (activeDialogName === 'references') {
+      renderReferencesDialog();
     }
   }
 
@@ -3173,6 +3077,8 @@
       renderReviewDialog();
     } else if (name === 'account') {
       renderAccountDialog();
+    } else if (name === 'references') {
+      renderReferencesDialog();
     }
 
     overlay.hidden = false;
@@ -3477,10 +3383,6 @@
 
     window.addEventListener('storage', function (event) {
       if (event.storageArea !== window.localStorage) return;
-      if (playersApi.currentPlayerKey && event.key === playersApi.currentPlayerKey) {
-        window.location.reload();
-        return;
-      }
       if (event.key !== STORAGE_KEY && event.key !== null) return;
 
       const res = safeGetRaw(STORAGE_KEY);
@@ -3513,7 +3415,9 @@
 
   function setLangNotice(text) {
     if (!dom.langNotice) return;
-    dom.langNotice.textContent = text || '';
+    const textEl = document.getElementById('lang-notice-text');
+    if (textEl) textEl.textContent = text || '';
+    else dom.langNotice.textContent = text || '';
     dom.langNotice.hidden = !text;
   }
 
@@ -3554,6 +3458,12 @@
       });
     });
     i18n.onChange(handleLanguageChanged);
+    const noticeClose = document.getElementById('lang-notice-close');
+    if (noticeClose) {
+      noticeClose.addEventListener('click', function () {
+        setLangNotice('');
+      });
+    }
   }
 
   function revealPage() {
@@ -3575,6 +3485,9 @@
       saveState();
     }
 
+    // Login was removed: keep the logged-in account's progress by merging it in (once)
+    const migratedName = migrateActiveLegacyProfile();
+
     if (licenseApi) {
       licenseApi.setAdTriggerHandler(function (opts) {
         showAdPopupDialog(opts);
@@ -3585,6 +3498,7 @@
     }
 
     bindEvents();
+    bindReferencesControls();
     bindLanguageSelects();
     applyLicenseUi();
     renderAll();
@@ -3594,11 +3508,13 @@
     // don't see the Japanese originals flash first (CSS also reveals it after 3 s as a fallback).
     const lang = i18n.getLanguage();
     if (lang === i18n.SOURCE_LANG || i18n.hasQuestionPack(lang)) {
+      if (migratedName) setLangNotice(t('settings.migratedNotice', { name: migratedName }));
       revealPage();
     } else {
       const revealTimer = window.setTimeout(revealPage, 2500);
       i18n.initialPackReady.then(function (ok) {
         window.clearTimeout(revealTimer);
+        if (migratedName) setLangNotice(t('settings.migratedNotice', { name: migratedName }));
         if (ok) {
           handleLanguageChanged();
         } else {

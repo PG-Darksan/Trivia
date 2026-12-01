@@ -3197,6 +3197,10 @@ kbd {
 }
 
 .lang-notice {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
   margin: 0;
   padding: 8px 16px;
   background-color: #FFF4E5;
@@ -3426,5 +3430,148 @@ kbd {
 
   #dialog-ad-popup .ad-promo-title {
     font-size: 1.08rem;
+  }
+}
+
+.lang-notice-close {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  background: transparent;
+  color: inherit;
+  font-size: 0.9rem;
+  line-height: 1;
+}
+
+/* Settings → Transfer & backup: records from the former on-device accounts */
+.legacy-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 8px 0;
+  border-top: 1px solid var(--border);
+}
+
+.legacy-name {
+  font-size: 0.86rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+#adfree-uid-input {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+/* Sources dialog: every source used by the questions */
+.refs-modal-panel {
+  max-width: 760px;
+}
+
+.refs-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.refs-search {
+  flex: 1 1 240px;
+  min-width: 0;
+}
+
+.refs-category {
+  flex: 0 1 auto;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.refs-count {
+  margin: 0 0 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+
+.refs-group + .refs-group {
+  margin-top: 14px;
+}
+
+.refs-group-title {
+  position: sticky;
+  top: -20px;
+  z-index: 1;
+  margin: 0 0 6px;
+  padding: 6px 0;
+  background-color: var(--surface);
+  font-size: 0.9rem;
+  font-weight: 900;
+  border-bottom: 1.5px solid var(--border);
+}
+
+.refs-items {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.refs-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 8px;
+  font-size: 0.84rem;
+  line-height: 1.5;
+}
+
+.refs-item-meta {
+  flex-basis: 100%;
+  font-size: 0.74rem;
+  color: var(--ink-subtle);
+  overflow-wrap: anywhere;
+}
+
+.refs-sites {
+  margin-top: 16px;
+  font-size: 0.82rem;
+}
+
+.refs-sites summary {
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.refs-sites-list {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  columns: 2 220px;
+  column-gap: 18px;
+}
+
+.refs-sites-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 2px 0;
+  break-inside: avoid;
+  overflow-wrap: anywhere;
+}
+
+.refs-site-count {
+  color: var(--ink-subtle);
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+
+@media (max-width: 460px) {
+  .refs-group-title {
+    top: -14px;
   }
 }
