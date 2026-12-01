@@ -458,6 +458,52 @@
     </footer>
   </div>
 
+  <!-- AI パネル（ポップアップではない）: 広い画面では右側、スマホでは画面の下半分に並べて表示 -->
+  <aside class="ai-panel" id="ai-panel" aria-labelledby="ai-panel-title" hidden>
+    <div class="ai-panel-resizer" id="ai-panel-resizer" role="separator" tabindex="0" aria-controls="ai-panel" aria-orientation="vertical" aria-valuemin="0" aria-valuemax="100" aria-valuenow="35" data-i18n-attr="aria-label:ai.resize" aria-label="パネルの大きさを変える">
+      <span class="ai-panel-grip" aria-hidden="true"></span>
+    </div>
+    <div class="ai-panel-header">
+      <h2 class="ai-panel-title" id="ai-panel-title" tabindex="-1">
+        <svg viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M10 2.5l1.6 4.1 4.1 1.6-4.1 1.6L10 13.9l-1.6-4.1-4.1-1.6 4.1-1.6Z"/>
+          <path d="M15.5 13l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7Z"/>
+        </svg>
+        <span data-i18n="ai.title">AIに詳しく聞く</span>
+      </h2>
+      <button type="button" class="ai-panel-icon-btn ai-panel-size-btn" id="ai-panel-size-btn" aria-pressed="false" aria-label="大きく表示">
+        <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12.5 10 7.5l5 5"/>
+        </svg>
+      </button>
+      <button type="button" class="modal-close ai-panel-close" id="ai-panel-close" data-i18n-attr="aria-label:common.close" aria-label="閉じる">
+        <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M5 5l10 10M15 5 5 15"/>
+        </svg>
+      </button>
+    </div>
+    <div class="ai-panel-body" id="ai-panel-body">
+      <p class="ai-panel-subject" id="ai-panel-subject"></p>
+      <div class="ai-chat" id="ai-chat" hidden></div>
+      <div class="form-field ai-prompt-field">
+        <div class="form-label-row">
+          <label class="form-label" for="ai-prompt" data-i18n="ai.promptLabel">AI に渡す内容（編集できます）</label>
+          <button type="button" class="btn btn-secondary btn-sm" id="ai-copy-btn" data-i18n="ai.copy">コピー</button>
+        </div>
+        <textarea id="ai-prompt" class="form-textarea ai-prompt" rows="9"></textarea>
+      </div>
+      <div class="ai-builtin" id="ai-builtin" hidden>
+        <button type="button" class="btn btn-primary btn-sm ai-send-btn" id="ai-send-btn">送信</button>
+        <p class="ai-builtin-status" id="ai-builtin-status" role="status"></p>
+      </div>
+      <p class="ai-feedback" id="ai-feedback" role="status" hidden></p>
+      <p class="ai-section-label" data-i18n="ai.openWith">AI サービスで開く</p>
+      <div class="ai-services" id="ai-services"></div>
+      <p class="ai-builtin-unavailable" id="ai-builtin-unavailable" data-i18n="ai.builtinUnavailable" hidden></p>
+      <p class="ai-note" data-i18n="ai.note"></p>
+    </div>
+  </aside>
+
   <!-- Dialog: 設定（広告非表示・引き継ぎ・バックアップ） -->
   <div class="modal-overlay" id="dialog-account" role="dialog" aria-modal="true" aria-labelledby="dialog-account-title" hidden>
     <div class="modal-panel">
@@ -496,39 +542,6 @@
           <summary id="refs-sites-summary"></summary>
           <ul class="refs-sites-list" id="refs-sites-list"></ul>
         </details>
-      </div>
-    </div>
-  </div>
-
-  <!-- Dialog: AI に詳しく聞く（採点後の問題・選択肢を AI に渡す） -->
-  <div class="modal-overlay" id="dialog-ai" role="dialog" aria-modal="true" aria-labelledby="dialog-ai-title" hidden>
-    <div class="modal-panel ai-modal-panel">
-      <div class="modal-header">
-        <h2 class="modal-title" id="dialog-ai-title" tabindex="-1" data-i18n="ai.title">AIに詳しく聞く</h2>
-        <button type="button" class="modal-close" data-dialog-close data-i18n-attr="aria-label:common.close" aria-label="閉じる">
-          <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-            <path d="M5 5l10 10M15 5 5 15"/>
-          </svg>
-        </button>
-      </div>
-      <div class="modal-body">
-        <p class="modal-lead" data-i18n="ai.lead"></p>
-        <div class="ai-builtin" id="ai-builtin" hidden>
-          <button type="button" class="btn btn-primary btn-sm" id="ai-builtin-btn" data-i18n="ai.builtin">ブラウザ内蔵AIで解説する</button>
-          <p class="field-hint" id="ai-builtin-status" data-i18n="ai.builtinHint"></p>
-          <div class="ai-builtin-output" id="ai-builtin-output" aria-live="polite" hidden></div>
-        </div>
-        <p class="ai-section-label" data-i18n="ai.openWith">AI サービスで開く</p>
-        <div class="ai-services" id="ai-services"></div>
-        <p class="ai-feedback" id="ai-feedback" role="status" hidden></p>
-        <div class="form-field ai-prompt-field">
-          <div class="form-label-row">
-            <label class="form-label" for="ai-prompt" data-i18n="ai.promptLabel">AI に渡す内容（編集できます）</label>
-            <button type="button" class="btn btn-secondary btn-sm" id="ai-copy-btn" data-i18n="ai.copy">コピー</button>
-          </div>
-          <textarea id="ai-prompt" class="form-textarea ai-prompt" rows="10"></textarea>
-        </div>
-        <p class="ai-note" data-i18n="ai.note"></p>
       </div>
     </div>
   </div>

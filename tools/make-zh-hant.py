@@ -22,6 +22,13 @@ except ImportError:  # pragma: no cover
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CC = OpenCC('s2twp')
 KANA = re.compile(r'[぀-ヿ]')
+# OpenCC sometimes renders 并 ("and") as 併. Taiwan usage writes 並 there; 併 stays only in
+# 合併/吞併/兼併 and 併入/併購/併發. "并合并" ("and merge") comes out swapped as 併合並.
+BING = re.compile(r'(?<![合吞兼])併(?![入購發])')
+
+
+def fix_bing(text):
+    return BING.sub('並', text.replace('併合並', '並合併'))
 
 
 def convert(text):
@@ -29,7 +36,7 @@ def convert(text):
         return text
     # Leave Japanese terms that contain kana untouched (they are quoted on purpose)
     parts = re.split(r'([^\s，。、“”「」（）()]*[぀-ヿ][^\s，。、“”「」（）()]*)', text)
-    converted = ''.join(p if KANA.search(p) else CC.convert(p) for p in parts)
+    converted = ''.join(p if KANA.search(p) else fix_bing(CC.convert(p)) for p in parts)
     # Taiwan convention: corner brackets instead of curly quotes
     return converted.replace('“', '「').replace('”', '」').replace('‘', '『').replace('’', '』')
 
