@@ -314,5 +314,11 @@
   "ai.verdictCorrect": "正確",
   "ai.verdictWrong": "錯誤",
   "ai.promptExplanation": "【應用中的解析】{text}",
-  "ai.promptAsk": "請說明每個選項正確或錯誤的理由，並介紹一些相關的趣味知識。"
+  "ai.promptAsk": "請說明每個選項正確或錯誤的理由，並介紹一些相關的趣味知識。",
+  "reset.title": "重置進度",
+  "reset.desc": "清除所有答題記錄、成績、複習列表和當前輪次，從頭開始。語言和去除廣告的設定會保留。",
+  "reset.button": "重置進度",
+  "reset.confirmText": "確定要重置嗎？本裝置上的記錄將全部刪除且無法恢復。如有需要，請先用轉移碼或 JSON 檔案儲存。",
+  "reset.confirm": "重置",
+  "reset.done": "進度已重置。"
 }

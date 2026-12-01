@@ -314,5 +314,11 @@
   "ai.verdictCorrect": "정답",
   "ai.verdictWrong": "오답",
   "ai.promptExplanation": "[앱의 해설] {text}",
-  "ai.promptAsk": "각 보기가 맞거나 틀린 이유와 관련된 흥미로운 지식을 알려 주세요."
+  "ai.promptAsk": "각 보기가 맞거나 틀린 이유와 관련된 흥미로운 지식을 알려 주세요.",
+  "reset.title": "진행 상황 초기화",
+  "reset.desc": "풀이 기록, 성적, 복습 목록, 진행 중인 라운드를 모두 지우고 처음부터 다시 시작해요. 언어와 광고 제거 설정은 그대로 유지돼요.",
+  "reset.button": "진행 상황 초기화",
+  "reset.confirmText": "정말 초기화할까요? 이 기기의 기록이 모두 삭제되며 되돌릴 수 없어요. 필요하면 먼저 이전 코드나 JSON 파일로 저장해 주세요.",
+  "reset.confirm": "초기화",
+  "reset.done": "진행 상황을 초기화했어요."
 }

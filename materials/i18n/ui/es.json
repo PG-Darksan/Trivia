@@ -323,5 +323,11 @@
   "ai.verdictCorrect": "correcta",
   "ai.verdictWrong": "incorrecta",
   "ai.promptExplanation": "Explicación de la app: {text}",
-  "ai.promptAsk": "Explica por qué cada opción es correcta o incorrecta y comparte algunos datos curiosos relacionados."
+  "ai.promptAsk": "Explica por qué cada opción es correcta o incorrecta y comparte algunos datos curiosos relacionados.",
+  "reset.title": "Restablecer el progreso",
+  "reset.desc": "Borra todas las respuestas, puntuaciones, la lista de repaso y la ronda en curso para empezar de nuevo. El idioma y la configuración sin anuncios se mantienen.",
+  "reset.button": "Restablecer el progreso",
+  "reset.confirmText": "¿Seguro que quieres restablecerlo todo? Se borrarán todos los registros de este dispositivo y no se podrán recuperar. Si los necesitas, guarda antes un código de transferencia o un archivo JSON.",
+  "reset.confirm": "Restablecer",
+  "reset.done": "Se ha restablecido tu progreso."
 }

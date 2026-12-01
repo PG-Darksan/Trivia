@@ -323,5 +323,11 @@
   "ai.verdictCorrect": "correct",
   "ai.verdictWrong": "wrong",
   "ai.promptExplanation": "The app’s explanation: {text}",
-  "ai.promptAsk": "For each choice, explain why it is right or wrong, and share some related interesting facts."
+  "ai.promptAsk": "For each choice, explain why it is right or wrong, and share some related interesting facts.",
+  "reset.title": "Reset progress",
+  "reset.desc": "Clear all answers, scores, the Review list and the current round, and start over. Your language and ad-free settings stay as they are.",
+  "reset.button": "Reset progress",
+  "reset.confirmText": "Reset everything? All records on this device will be deleted and can’t be restored. Save a transfer code or JSON file first if you need them.",
+  "reset.confirm": "Reset",
+  "reset.done": "Your progress has been reset."
 }

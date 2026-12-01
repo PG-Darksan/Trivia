@@ -186,7 +186,7 @@
     dialogReferences: document.getElementById('dialog-references'),
     dialogContact: document.getElementById('dialog-contact'),
     dialogAdPopup: document.getElementById('dialog-ad-popup'),
-    headerAdBtn: document.getElementById('header-ad-btn'),
+    headerAdBtns: document.querySelectorAll('[data-open-ad]'),
     footerLicenseBtn: document.getElementById('footer-license-btn'),
     footerCatalogBtn: document.getElementById('footer-catalog-btn'),
     adPopupLicenseBtn: document.getElementById('ad-popup-license-btn'),
@@ -759,9 +759,9 @@
     const lic = getLicenseStatus();
     const adFree = Boolean(lic.isAdFree);
 
-    if (dom.headerAdBtn) {
-      dom.headerAdBtn.hidden = adFree;
-    }
+    dom.headerAdBtns.forEach((btn) => {
+      btn.hidden = adFree;
+    });
     if (dom.footerLicenseBtn) {
       dom.footerLicenseBtn.textContent = adFree
         ? t('footer.adFreeActive', { plan: lic.plan.toUpperCase() })
@@ -1445,6 +1445,18 @@
     state.answers = mergedAnswers;
   }
 
+  // Start over: answers, scores, review list and the current round are cleared
+  // (language, ad-free registration and ad schedule are kept)
+  function resetAllProgress() {
+    state = parseAndNormalizeObject(null);
+    practiceOrigin = null;
+    catalogReturnContext = null;
+    reviewCategoryFilter = 'all';
+    currentMainView = 'quiz';
+    saveState();
+    renderAll();
+  }
+
   function parseLegacyProgress(raw) {
     try {
       return parseAndNormalizeObject(JSON.parse(raw));
@@ -1901,6 +1913,65 @@
       tabPanel.appendChild(exportBlock);
       tabPanel.appendChild(importBlock);
 
+      // Reset all progress (answers, scores, review list, current round) — with a confirmation step
+      const resetBlock = document.createElement('div');
+      resetBlock.className = 'transfer-block reset-block';
+      const resetTitle = document.createElement('h3');
+      resetTitle.className = 'transfer-title';
+      resetTitle.textContent = t('reset.title');
+      const resetDesc = document.createElement('p');
+      resetDesc.className = 'transfer-desc';
+      resetDesc.textContent = t('reset.desc');
+      const resetBtn = document.createElement('button');
+      resetBtn.type = 'button';
+      resetBtn.className = 'btn btn-danger btn-sm';
+      resetBtn.id = 'reset-progress-btn';
+      resetBtn.textContent = t('reset.button');
+      const resetConfirm = document.createElement('div');
+      resetConfirm.className = 'reset-confirm';
+      resetConfirm.hidden = true;
+      const resetConfirmText = document.createElement('p');
+      resetConfirmText.textContent = t('reset.confirmText');
+      const resetConfirmRow = document.createElement('div');
+      resetConfirmRow.className = 'transfer-btn-row';
+      const resetYes = document.createElement('button');
+      resetYes.type = 'button';
+      resetYes.className = 'btn btn-danger btn-sm';
+      resetYes.id = 'reset-progress-confirm-btn';
+      resetYes.textContent = t('reset.confirm');
+      const resetNo = document.createElement('button');
+      resetNo.type = 'button';
+      resetNo.className = 'btn btn-secondary btn-sm';
+      resetNo.textContent = t('common.cancel');
+      resetConfirmRow.appendChild(resetYes);
+      resetConfirmRow.appendChild(resetNo);
+      resetConfirm.appendChild(resetConfirmText);
+      resetConfirm.appendChild(resetConfirmRow);
+      resetBtn.addEventListener('click', function () {
+        resetConfirm.hidden = false;
+        resetBtn.hidden = true;
+        resetNo.focus();
+      });
+      resetNo.addEventListener('click', function () {
+        resetConfirm.hidden = true;
+        resetBtn.hidden = false;
+        resetBtn.focus();
+      });
+      resetYes.addEventListener('click', function () {
+        resetAllProgress();
+        renderAccountDialog();
+        const afterMsg = body.querySelector('.auth-message');
+        if (afterMsg) {
+          afterMsg.className = 'auth-message is-success';
+          afterMsg.textContent = t('reset.done');
+          afterMsg.hidden = false;
+        }
+      });
+      resetBlock.appendChild(resetTitle);
+      resetBlock.appendChild(resetDesc);
+      resetBlock.appendChild(resetBtn);
+      resetBlock.appendChild(resetConfirm);
+
       // Records left on this device by the former (removed) on-device accounts
       const legacy = typeof playersApi.getLegacyProfiles === 'function' ? playersApi.getLegacyProfiles() : [];
       if (legacy.length > 0) {
@@ -1950,6 +2021,7 @@
         }
         tabPanel.appendChild(legacyBlock);
       }
+      tabPanel.appendChild(resetBlock);
       tabPanel.appendChild(feedbackP);
     }
   }
@@ -3612,11 +3684,11 @@
       });
     });
 
-    if (dom.headerAdBtn) {
-      dom.headerAdBtn.addEventListener('click', function () {
-        showAdPopupDialog({ manual: true, openerEl: dom.headerAdBtn });
+    dom.headerAdBtns.forEach((btn) => {
+      btn.addEventListener('click', function () {
+        showAdPopupDialog({ manual: true, openerEl: btn });
       });
-    }
+    });
 
     if (dom.adPopupLicenseBtn) {
       dom.adPopupLicenseBtn.addEventListener('click', function () {
