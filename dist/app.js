@@ -106,6 +106,7 @@
 
   const dom = {
     siteHeader: document.querySelector('.site-header'),
+    mainContent: document.getElementById('main-content'),
     brandLink: document.getElementById('brand-link'),
     navQuiz: document.getElementById('nav-quiz'),
     navCatalog: document.getElementById('nav-catalog'),
@@ -632,6 +633,23 @@
     return wrong;
   }
 
+  // The manual line breaks in the Japanese prompts are tuned for the wide desktop card.
+  // Render them as <br class="prompt-br"> so phone CSS can drop them: the text then wraps
+  // naturally (no stray short lines, fewer lines) without inserting spaces into Japanese.
+  function setPromptText(el, text) {
+    el.textContent = '';
+    String(text || '')
+      .split('\n')
+      .forEach((part, idx) => {
+        if (idx > 0) {
+          const br = document.createElement('br');
+          br.className = 'prompt-br';
+          el.appendChild(br);
+        }
+        el.appendChild(document.createTextNode(part));
+      });
+  }
+
   // Approximate rendered width: CJK/Hangul/full-width characters count double
   function visualLength(text) {
     let width = 0;
@@ -898,7 +916,7 @@
     dom.questionNumber.textContent = formatQuestionNumber(activeRound.index);
     dom.questionCategoryText.textContent = catLabel(q.category);
     // Japanese prompts carry manual line breaks; translations wrap naturally
-    dom.questionPrompt.textContent = tq.prompt;
+    setPromptText(dom.questionPrompt, tq.prompt);
     dom.questionPrompt.classList.toggle('is-translated', tq.translated);
     // Shrink long prompts (Latin-script translations run longer than the Japanese originals)
     const promptWidth = visualLength(tq.prompt);
@@ -3078,6 +3096,12 @@
     }
     const activeRound = isPractice ? state.practice : state.round;
 
+    // Lets the CSS compact the hero on the quiz screens (phones fit question + choices on one screen)
+    if (dom.mainContent) {
+      dom.mainContent.dataset.screen =
+        currentMainView === 'quiz' ? (isPractice ? 'practice' : 'quiz') : currentMainView;
+    }
+
     renderHeaderAndHero(isPractice, activeRound);
 
     if (dom.viewReview) dom.viewReview.hidden = currentMainView !== 'review';
@@ -3132,6 +3156,26 @@
     if (el && typeof el.focus === 'function') {
       el.focus();
     }
+  }
+
+  // Bring a newly shown question into view from its top, then focus the prompt.
+  // Plain focus() centred the prompt, which on phones left the choices below the fold.
+  // If the question and all four choices fit on one screen, start at the page top;
+  // otherwise tuck the question card just under the sticky header to show as many as possible.
+  function focusQuestion() {
+    const card = dom.questionPrompt ? dom.questionPrompt.closest('.question-card') : null;
+    const choices = dom.choicesList ? dom.choicesList.querySelectorAll('.choice') : [];
+    if (card && choices.length && !dom.viewQuiz.hidden) {
+      const scrollY = window.scrollY;
+      const lastChoiceBottom = choices[choices.length - 1].getBoundingClientRect().bottom + scrollY;
+      let target = 0;
+      if (lastChoiceBottom > window.innerHeight) {
+        const cardTop = card.getBoundingClientRect().top + scrollY;
+        target = Math.max(0, cardTop - getStickyHeaderOffset() - 8);
+      }
+      window.scrollTo(0, target);
+    }
+    if (dom.questionPrompt) dom.questionPrompt.focus({ preventScroll: true });
   }
 
   // Actions
@@ -3226,7 +3270,7 @@
       activeRound.index += 1;
       saveState();
       renderAll();
-      focusElement(dom.questionPrompt);
+      focusQuestion();
       return;
     }
 
@@ -3259,7 +3303,7 @@
     saveState();
     renderAll();
     if (state.round) {
-      focusElement(dom.questionPrompt);
+      focusQuestion();
     } else {
       focusElement(dom.completeHeading);
     }
@@ -3275,7 +3319,7 @@
     saveState();
     renderAll();
     if (state.round) {
-      focusElement(dom.questionPrompt);
+      focusQuestion();
     }
   }
 
@@ -3295,7 +3339,7 @@
     saveState();
     closeDialog({ restoreFocus: false });
     renderAll();
-    focusElement(dom.questionPrompt);
+    focusQuestion();
   }
 
   // Back in the catalog after a pickup challenge: return to the item the user came from.
@@ -3339,7 +3383,7 @@
       } else if (active.finished) {
         focusElement(dom.resultHeading);
       } else {
-        focusElement(dom.questionPrompt);
+        focusQuestion();
       }
       return;
     }
@@ -3361,7 +3405,7 @@
     } else if (state.round.finished) {
       focusElement(dom.resultHeading);
     } else {
-      focusElement(dom.questionPrompt);
+      focusQuestion();
     }
   }
 

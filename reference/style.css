@@ -3903,3 +3903,220 @@ kbd {
   font-weight: 700;
   color: var(--wrong);
 }
+
+/* ------------------------------------------------------------------ */
+/* Phones: fit the question and all four choices on one screen          */
+/* ------------------------------------------------------------------ */
+@media (max-width: 700px) {
+  .main-content {
+    padding-top: 10px;
+  }
+
+  /* Quiz screens: the hero shrinks to one row (title + score); practice adds a back-button row */
+  .main-content[data-screen="quiz"] .hero-row,
+  .main-content[data-screen="practice"] .hero-row {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 10px;
+    margin-bottom: 10px;
+  }
+
+  .main-content[data-screen="quiz"] .eyebrow,
+  .main-content[data-screen="quiz"] .hero-subtitle,
+  .main-content[data-screen="practice"] .eyebrow,
+  .main-content[data-screen="practice"] .hero-subtitle {
+    display: none;
+  }
+
+  .main-content[data-screen="quiz"] .hero-text,
+  .main-content[data-screen="practice"] .hero-text {
+    flex: 1 1 auto;
+  }
+
+  .main-content[data-screen="quiz"] .hero-title,
+  .main-content[data-screen="practice"] .hero-title {
+    font-size: 1.25rem;
+  }
+
+  .main-content[data-screen="quiz"] .hero-right {
+    width: auto;
+    margin-left: auto;
+  }
+
+  .main-content[data-screen="practice"] .hero-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .main-content[data-screen="practice"] .practice-back-btn {
+    padding: 6px 12px;
+    font-size: 0.84rem;
+  }
+
+  .main-content[data-screen="quiz"] .score-card,
+  .main-content[data-screen="practice"] .score-card {
+    gap: 8px;
+    padding: 4px 12px 4px 5px;
+    box-shadow: 2px 2px 0 var(--border-strong);
+  }
+
+  .main-content[data-screen="quiz"] .score-badge,
+  .main-content[data-screen="practice"] .score-badge {
+    width: 28px;
+    height: 28px;
+  }
+
+  .main-content[data-screen="quiz"] .score-badge svg,
+  .main-content[data-screen="practice"] .score-badge svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  .main-content[data-screen="quiz"] .score-meta,
+  .main-content[data-screen="practice"] .score-meta {
+    flex-direction: row;
+    align-items: baseline;
+    gap: 6px;
+  }
+
+  .main-content[data-screen="quiz"] .score-label,
+  .main-content[data-screen="practice"] .score-label {
+    margin-bottom: 0;
+  }
+
+  .main-content[data-screen="quiz"] .score-value,
+  .main-content[data-screen="practice"] .score-value {
+    font-size: 1.15rem;
+  }
+
+  .quiz-grid {
+    gap: 10px;
+  }
+
+  /* Question card */
+  .question-card {
+    min-height: 0;
+    padding: 14px 16px 12px;
+  }
+
+  .question-number {
+    font-size: 1.35rem;
+  }
+
+  .category-badge {
+    padding: 4px 11px;
+    font-size: 0.74rem;
+  }
+
+  .question-body {
+    margin-top: 10px;
+  }
+
+  .question-prompt {
+    font-size: 1.16rem;
+    line-height: 1.45;
+  }
+
+  .question-prompt.is-long {
+    font-size: 1.06rem;
+    line-height: 1.42;
+  }
+
+  .question-prompt.is-xlong {
+    font-size: 0.98rem;
+    line-height: 1.4;
+  }
+
+  /* Drop the desktop-tuned manual line breaks: natural wrapping uses fewer lines */
+  .prompt-br {
+    display: none;
+  }
+
+  .question-decor {
+    left: 16px;
+    bottom: 12px;
+    gap: 10px;
+  }
+
+  .sparkle-group {
+    width: 36px;
+    height: 31px;
+  }
+
+  .hatch-marks {
+    width: 34px;
+    height: 10px;
+  }
+
+  .question-art-wrap {
+    padding-top: 2px;
+  }
+
+  .question-art {
+    width: auto;
+    height: 76px;
+    max-width: 40%;
+    max-height: none;
+  }
+
+  /* Answer card */
+  .answer-card {
+    padding: 12px 12px 10px;
+  }
+
+  .answer-card-header {
+    gap: 8px;
+    margin-bottom: 9px;
+  }
+
+  .answer-icon {
+    width: 24px;
+    height: 24px;
+    border-radius: 7px;
+  }
+
+  .answer-heading {
+    font-size: 0.92rem;
+  }
+
+  .choices-list {
+    gap: 7px;
+  }
+
+  .choice {
+    gap: 9px;
+    padding: 8px 10px;
+    border-radius: 10px;
+  }
+
+  .choice-letter {
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
+    font-size: 0.78rem;
+  }
+
+  .choice-label {
+    font-size: 0.92rem;
+    line-height: 1.35;
+  }
+
+  .choice-mark {
+    width: 20px;
+    height: 20px;
+    font-size: 0.76rem;
+  }
+
+  .hint-area {
+    padding-top: 8px;
+  }
+
+  .hint-toggle {
+    padding: 4px 2px;
+  }
+
+  .progress-card {
+    margin-top: 12px;
+  }
+}
