@@ -10,7 +10,6 @@
   const MAX_HISTORY = 20;
   const CATALOG_PAGE_SIZE = 50;
   const LETTERS = ['A', 'B', 'C', 'D'];
-  const INITIAL_ORDER_IDS = ['octopus', 'moon-cycle', 'equator', 'potato', 'piano-hammer'];
   const HISATOR_CONTACT_ENDPOINT = 'https://api.hisator-notebook.com/contact';
   const CONTACT_TIMEOUT_MS = 20000;
   const CONTACT_MESSAGE_MIN = 5;
@@ -229,23 +228,7 @@
     refsSitesList: document.getElementById('refs-sites-list'),
 
     feedbackChoiceNotes: document.getElementById('feedback-choice-notes'),
-    feedbackAiBtn: document.getElementById('feedback-ai-btn'),
-    aiPanel: document.getElementById('ai-panel'),
-    aiPanelTitle: document.getElementById('ai-panel-title'),
-    aiPanelBody: document.getElementById('ai-panel-body'),
-    aiPanelSubject: document.getElementById('ai-panel-subject'),
-    aiPanelClose: document.getElementById('ai-panel-close'),
-    aiPanelSizeBtn: document.getElementById('ai-panel-size-btn'),
-    aiPanelResizer: document.getElementById('ai-panel-resizer'),
-    aiChat: document.getElementById('ai-chat'),
-    aiPrompt: document.getElementById('ai-prompt'),
-    aiServices: document.getElementById('ai-services'),
-    aiFeedback: document.getElementById('ai-feedback'),
-    aiCopyBtn: document.getElementById('ai-copy-btn'),
-    aiBuiltin: document.getElementById('ai-builtin'),
-    aiSendBtn: document.getElementById('ai-send-btn'),
-    aiBuiltinStatus: document.getElementById('ai-builtin-status'),
-    aiBuiltinUnavailable: document.getElementById('ai-builtin-unavailable'),
+    feedbackSearch: document.getElementById('feedback-search'),
 
     langSelects: document.querySelectorAll('[data-lang-select]'),
     langNotice: document.getElementById('lang-notice'),
@@ -366,21 +349,9 @@
     };
   }
 
+  // The very first round is random too (questions and choice order), like every later one
   function createInitialRound() {
-    const picked = [];
-    for (const id of INITIAL_ORDER_IDS) {
-      if (QUESTION_MAP.has(id)) picked.push(id);
-    }
-    for (const q of QUESTIONS) {
-      if (picked.length >= ROUND_SIZE) break;
-      if (!picked.includes(q.id)) picked.push(q.id);
-    }
-    if (picked.length === 0) return null;
-    return {
-      index: 0,
-      finished: false,
-      items: picked.map((id) => createRoundItem(id, false)),
-    };
+    return buildNormalRound({}, true, [], 'all');
   }
 
   function getPoolByCategory(categoryFilter) {
@@ -435,10 +406,11 @@
       }
     }
     if (validIds.length === 0) return null;
+    // Review rounds come in random order as well
     return {
       index: 0,
       finished: false,
-      items: validIds.map((id) => createRoundItem(id, true)),
+      items: fisherYatesShuffle(validIds).map((id) => createRoundItem(id, true)),
     };
   }
 
@@ -1010,6 +982,11 @@
         }
       }
 
+      if (dom.feedbackSearch) {
+        dom.feedbackSearch.innerHTML = '';
+        dom.feedbackSearch.appendChild(makeChoiceSearchRow(q, item.order));
+      }
+
       dom.feedbackReferenceRow.innerHTML = '';
       if (appendReferenceEntries(dom.feedbackReferenceRow, q)) {
         dom.feedbackReferenceRow.hidden = false;
@@ -1212,7 +1189,7 @@
 
       const refRow = createReferenceRow(q);
       if (refRow) li.appendChild(refRow);
-      li.appendChild(makeAiAskButton({ question: q, order: item.order, selected: item.selected }));
+      li.appendChild(makeChoiceSearchRow(q, item.order));
 
       dom.resultReviewList.appendChild(li);
     });
@@ -1427,8 +1404,8 @@
       reportBtn.addEventListener('click', function () {
         openContactView({ question: q });
       });
-      footer.appendChild(makeAiAskButton({ question: q, selected: prevSelected }));
       footer.appendChild(reportBtn);
+      body.appendChild(makeChoiceSearchRow(q));
       body.appendChild(footer);
 
       details.appendChild(summary);
@@ -2413,12 +2390,10 @@
         reportBtn.addEventListener('click', function () {
           openContactView({ question: q });
         });
-        // Asking an AI is offered once the question has been answered (graded)
-        if (status !== 'unanswered') {
-          footer.appendChild(makeAiAskButton({ question: q, selected: prevSelected }));
-        }
         footer.appendChild(reportBtn);
 
+        // Googling the choices is offered once the question has been answered
+        if (status !== 'unanswered') detailsBody.appendChild(makeChoiceSearchRow(q));
         detailsBody.appendChild(footer);
         details.appendChild(summary);
         details.appendChild(detailsBody);
@@ -2735,765 +2710,86 @@
     return wrap;
   }
 
-  // Ask an AI about a graded question --------------------------------------------
-  // Opens a panel beside the page (not a popup): docked on the right on wide screens, the lower half
-  // on phones. The browser's built-in AI (Prompt API) answers inside the panel where available. AI
-  // services (ChatGPT etc.) refuse to be embedded in other pages, so those open in a new tab.
-  const AI_SERVICES = [
-    { id: 'chatgpt', name: 'ChatGPT', base: 'https://chatgpt.com/', query: (p) => 'https://chatgpt.com/?q=' + p },
-    { id: 'claude', name: 'Claude', base: 'https://claude.ai/new', query: (p) => 'https://claude.ai/new?q=' + p },
-    { id: 'gemini', name: 'Gemini', base: 'https://gemini.google.com/app', query: null },
-    { id: 'perplexity', name: 'Perplexity', base: 'https://www.perplexity.ai/', query: (p) => 'https://www.perplexity.ai/search?q=' + p },
-    { id: 'copilot', name: 'Copilot', base: 'https://copilot.microsoft.com/', query: (p) => 'https://copilot.microsoft.com/?q=' + p },
-  ];
-  const AI_MAX_URL_LENGTH = 7000;
-  const BUILTIN_AI_LANGS = ['en', 'ja', 'es'];
-  const AI_PANEL_STORAGE_KEY = 'trivia-lab.ai-panel.v1';
-  // Docked on the right on wide screens (and landscape tablets/phones); a bottom sheet otherwise
-  const AI_DOCK_QUERY = '(min-width: 900px), (min-width: 600px) and (orientation: landscape)';
-  const AI_PANEL_MIN_W = 300;
-  const AI_PAGE_MIN_W = 320;
-  const AI_SHEET_MIN = 0.3;
-  const AI_SHEET_DEFAULT = 0.5;
-  const AI_SHEET_EXPANDED = 0.88;
-  const AI_SHEET_MAX = 0.92;
-  const AI_VH_UNIT = window.CSS && typeof CSS.supports === 'function' && CSS.supports('height', '1dvh') ? 'dvh' : 'vh';
-  const aiDockMedia = typeof window.matchMedia === 'function' ? window.matchMedia(AI_DOCK_QUERY) : null;
-  let aiContext = null;
-  let aiContextKey = '';
-  let aiGeneratedPrompt = '';
-  let aiPanelOpen = false;
-  let aiPanelOpener = null;
-  let aiPanelSavedWidth = loadAiPanelWidth();
-  let aiSheetRatio = AI_SHEET_DEFAULT;
-  let aiBuiltinState = 'unavailable';
-  let aiBuiltinRunning = false;
-  let aiSession = null;
-  let aiAbort = null;
-  let aiRunSeq = 0;
-  let aiStatus = null;
+  // Google search for the choices (offered once a question has been answered) -------------
+  // Each choice is searched together with the question, so a bare answer such as "3つ"
+  // still finds pages about this question. Opens in a new tab.
+  const GOOGLE_SEARCH_URL = 'https://www.google.com/search?q=';
+  const SVG_NS = 'http://www.w3.org/2000/svg';
 
-  function buildAiPrompt(q, options) {
-    const opts = options || {};
+  function makeSearchIcon(size) {
+    const svg = document.createElementNS(SVG_NS, 'svg');
+    svg.setAttribute('viewBox', '0 0 20 20');
+    svg.setAttribute('width', String(size));
+    svg.setAttribute('height', String(size));
+    svg.setAttribute('fill', 'none');
+    svg.setAttribute('stroke', 'currentColor');
+    svg.setAttribute('stroke-width', '2');
+    svg.setAttribute('stroke-linecap', 'round');
+    svg.setAttribute('aria-hidden', 'true');
+    const lens = document.createElementNS(SVG_NS, 'circle');
+    lens.setAttribute('cx', '8.5');
+    lens.setAttribute('cy', '8.5');
+    lens.setAttribute('r', '5.5');
+    const handle = document.createElementNS(SVG_NS, 'path');
+    handle.setAttribute('d', 'M12.6 12.6 17 17');
+    svg.appendChild(lens);
+    svg.appendChild(handle);
+    return svg;
+  }
+
+  function googleSearchUrl(q, choiceText) {
+    const prompt = qt(q).prompt.replace(/\s*\n+\s*/g, '');
+    return GOOGLE_SEARCH_URL + encodeURIComponent(prompt + ' ' + choiceText);
+  }
+
+  // order: the display order of the choices on that screen (defaults to A–D as stored)
+  function makeChoiceSearchRow(q, order) {
     const tq = qt(q);
-    const order = Array.isArray(opts.order) ? opts.order : [0, 1, 2, 3];
-    const letterOf = (origIdx) => LETTERS[order.indexOf(origIdx)] || '';
-    const lines = [t('ai.promptIntro'), '', t('ai.promptQuestion', { text: tq.prompt.replace(/\n+/g, '') }), t('ai.promptChoices')];
-    order.forEach((origIdx, displayIdx) => {
-      lines.push(`${LETTERS[displayIdx]}. ${tq.choices[origIdx]}`);
-    });
-    lines.push(t('ai.promptCorrect', { text: `${letterOf(q.answer)}. ${tq.choices[q.answer]}` }));
-    if (isValidChoiceIndex(opts.selected)) {
-      const verdict = opts.selected === q.answer ? t('ai.verdictCorrect') : t('ai.verdictWrong');
-      lines.push(t('ai.promptMine', { text: `${letterOf(opts.selected)}. ${tq.choices[opts.selected]}`, verdict: verdict }));
-    }
-    lines.push(t('ai.promptExplanation', { text: tq.explanation }));
-    lines.push('', t('ai.promptAsk'));
-    return lines.join('\n');
-  }
+    const count = tq.choices.length;
+    const displayOrder =
+      Array.isArray(order) && order.length === count ? order : tq.choices.map(function (_, i) { return i; });
 
-  function setAiFeedback(text) {
-    if (!dom.aiFeedback) return;
-    dom.aiFeedback.textContent = text || '';
-    dom.aiFeedback.hidden = !text;
-  }
+    const wrap = document.createElement('div');
+    wrap.className = 'search-row';
 
-  // Status line under the send button; kept as a key so it follows language changes
-  function setAiStatus(key, params) {
-    aiStatus = key ? { key: key, params: params || null } : null;
-    renderAiStatus();
-  }
+    const head = document.createElement('p');
+    head.className = 'search-row-head';
+    const title = document.createElement('span');
+    title.className = 'search-row-title';
+    title.appendChild(makeSearchIcon(15));
+    title.appendChild(document.createTextNode(t('search.title')));
+    const hint = document.createElement('span');
+    hint.className = 'search-row-hint';
+    hint.textContent = t('search.hint');
+    head.appendChild(title);
+    head.appendChild(hint);
 
-  function renderAiStatus() {
-    if (!dom.aiBuiltinStatus) return;
-    dom.aiBuiltinStatus.textContent = aiStatus ? t(aiStatus.key, aiStatus.params || undefined) : '';
-  }
-
-  function copyText(text) {
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      return navigator.clipboard.writeText(text);
-    }
-    return new Promise(function (resolve, reject) {
-      try {
-        const ta = document.createElement('textarea');
-        ta.value = text;
-        ta.setAttribute('readonly', '');
-        ta.style.position = 'fixed';
-        ta.style.opacity = '0';
-        document.body.appendChild(ta);
-        ta.select();
-        const ok = document.execCommand('copy');
-        ta.remove();
-        if (ok) resolve();
-        else reject(new Error('copy failed'));
-      } catch (err) {
-        reject(err);
-      }
-    });
-  }
-
-  // What the copy button and the AI-service links pass on: the box's text, or (once the box has
-  // been emptied by sending to the built-in AI) the original question prompt
-  function currentAiPromptText() {
-    const typed = dom.aiPrompt ? dom.aiPrompt.value : '';
-    return typed.trim() ? typed : aiGeneratedPrompt;
-  }
-
-  // Service links: prefilled where the service supports it; otherwise (or when too long) copy + open
-  function renderAiServices() {
-    if (!dom.aiServices) return;
-    const promptText = currentAiPromptText();
-    const encoded = encodeURIComponent(promptText);
-    dom.aiServices.innerHTML = '';
-    for (const svc of AI_SERVICES) {
+    const links = document.createElement('div');
+    links.className = 'search-row-links';
+    displayOrder.forEach(function (origIdx, displayIdx) {
+      const choice = tq.choices[origIdx];
+      if (!choice) return;
       const link = document.createElement('a');
-      link.className = 'ai-service-btn';
+      link.className = 'search-chip' + (origIdx === q.answer ? ' is-correct' : '');
+      link.href = googleSearchUrl(q, choice);
       link.target = '_blank';
       link.rel = 'noopener noreferrer';
-      link.dataset.service = svc.id;
-      const prefilled = svc.query ? svc.query(encoded) : null;
-      const usePrefill = prefilled && prefilled.length <= AI_MAX_URL_LENGTH;
-      link.href = usePrefill ? prefilled : svc.base;
-      const name = document.createElement('span');
-      name.className = 'ai-service-name';
-      name.textContent = svc.name;
-      const hint = document.createElement('span');
-      hint.className = 'ai-service-hint';
-      hint.textContent = usePrefill ? t('ai.opensWithText') : t('ai.copyAndOpen');
-      link.appendChild(name);
-      link.appendChild(hint);
-      if (!usePrefill) {
-        link.addEventListener('click', function () {
-          copyText(currentAiPromptText()).then(
-            function () {
-              setAiFeedback(t('ai.pasteHint', { name: svc.name }));
-            },
-            function () {
-              setAiFeedback(t('ai.copyFailed'));
-            }
-          );
-        });
-      }
-      dom.aiServices.appendChild(link);
-    }
-  }
-
-  function getBuiltinAi() {
-    return typeof window.LanguageModel !== 'undefined' ? window.LanguageModel : null;
-  }
-
-  function builtinAiOptions() {
-    const lang = i18n.getLanguage();
-    const out = BUILTIN_AI_LANGS.includes(lang) ? lang : null;
-    if (!out) return null;
-    return {
-      expectedInputs: [{ type: 'text', languages: [out] }],
-      expectedOutputs: [{ type: 'text', languages: [out] }],
-    };
-  }
-
-  function hasAiMessages() {
-    return Boolean(dom.aiChat && dom.aiChat.childElementCount > 0);
-  }
-
-  async function refreshBuiltinAi() {
-    const LM = getBuiltinAi();
-    const opts = builtinAiOptions();
-    let availability = 'unavailable';
-    if (LM && opts && typeof LM.availability === 'function') {
-      try {
-        availability = await LM.availability(opts);
-      } catch (_) {
-        availability = 'unavailable';
-      }
-    }
-    aiBuiltinState = availability || 'unavailable';
-    const usable = aiBuiltinState !== 'unavailable';
-    if (dom.aiBuiltin) dom.aiBuiltin.hidden = !usable;
-    if (dom.aiBuiltinUnavailable) dom.aiBuiltinUnavailable.hidden = usable;
-    if (dom.aiPanel) dom.aiPanel.classList.toggle('has-builtin-ai', usable);
-    if (usable && !aiBuiltinRunning && !hasAiMessages()) {
-      setAiStatus(aiBuiltinState === 'available' ? 'ai.builtinHint' : 'ai.builtinNeedsDownload');
-    }
-  }
-
-  function updateAiSendButton() {
-    if (!dom.aiSendBtn) return;
-    dom.aiSendBtn.textContent = aiBuiltinRunning ? t('ai.stop') : t('ai.send');
-    dom.aiSendBtn.classList.toggle('btn-primary', !aiBuiltinRunning);
-    dom.aiSendBtn.classList.toggle('btn-secondary', aiBuiltinRunning);
-  }
-
-  function destroyAiSession() {
-    if (aiSession && typeof aiSession.destroy === 'function') {
-      try {
-        aiSession.destroy();
-      } catch (_) {
-        // already gone
-      }
-    }
-    aiSession = null;
-  }
-
-  function stopBuiltinAi() {
-    if (aiAbort) {
-      try {
-        aiAbort.abort();
-      } catch (_) {
-        // ignore
-      }
-    }
-  }
-
-  // Minimal, safe rendering of the AI's Markdown-ish reply (built from DOM nodes, never innerHTML)
-  function appendAiInline(parent, text) {
-    const parts = String(text).split(/(\*\*[^*\n]+\*\*|__[^_\n]+__)/g);
-    for (const part of parts) {
-      if (!part) continue;
-      const strong = part.match(/^(\*\*|__)([\s\S]+)\1$/);
-      if (strong) {
-        const el = document.createElement('strong');
-        el.textContent = strong[2];
-        parent.appendChild(el);
-      } else {
-        parent.appendChild(document.createTextNode(part.replace(/`([^`\n]+)`/g, '$1')));
-      }
-    }
-  }
-
-  function renderAiRichText(container, text) {
-    container.textContent = '';
-    let list = null;
-    let para = null;
-    String(text)
-      .replace(/\r\n?/g, '\n')
-      .split('\n')
-      .forEach(function (raw) {
-        const line = raw.replace(/\s+$/, '');
-        if (!line.trim()) {
-          list = null;
-          para = null;
-          return;
-        }
-        const heading = line.match(/^\s*#{1,6}\s+(.*)$/);
-        if (heading) {
-          list = null;
-          para = null;
-          const h = document.createElement('p');
-          h.className = 'ai-md-heading';
-          appendAiInline(h, heading[1].replace(/\*\*/g, ''));
-          container.appendChild(h);
-          return;
-        }
-        const item = line.match(/^\s*(?:([-*•・])|(\d{1,3})[.)])\s+(.*)$/);
-        if (item) {
-          const ordered = Boolean(item[2]);
-          const tag = ordered ? 'OL' : 'UL';
-          if (!list || list.tagName !== tag) {
-            list = document.createElement(tag.toLowerCase());
-            if (ordered && item[2] !== '1') list.start = Number(item[2]);
-            container.appendChild(list);
-          }
-          para = null;
-          const li = document.createElement('li');
-          appendAiInline(li, item[3]);
-          list.appendChild(li);
-          return;
-        }
-        list = null;
-        if (!para) {
-          para = document.createElement('p');
-          container.appendChild(para);
-        } else {
-          para.appendChild(document.createElement('br'));
-        }
-        appendAiInline(para, line.trim());
-      });
-  }
-
-  function aiWhoLabel(role) {
-    return role === 'user' ? t('ai.you') : t('ai.builtinName');
-  }
-
-  function appendAiMessage(role, text) {
-    const item = document.createElement('div');
-    item.className = 'ai-msg ai-msg-' + role;
-    const who = document.createElement('p');
-    who.className = 'ai-msg-who';
-    who.dataset.aiWho = role;
-    who.textContent = aiWhoLabel(role);
-    const body = document.createElement('div');
-    body.className = 'ai-msg-body';
-    if (role === 'user') {
-      const lines = text.split('\n');
-      if (lines.length > 2 || text.length > 140) {
-        // The first message carries the whole question: show its first line, the rest on demand
-        const details = document.createElement('details');
-        const summary = document.createElement('summary');
-        summary.textContent = lines[0];
-        const rest = document.createElement('div');
-        rest.className = 'ai-msg-rest';
-        rest.textContent = lines.slice(1).join('\n').replace(/^\n+/, '');
-        details.appendChild(summary);
-        details.appendChild(rest);
-        body.appendChild(details);
-      } else {
-        body.textContent = text;
-      }
-    } else {
-      renderAiRichText(body, text);
-    }
-    item.appendChild(who);
-    item.appendChild(body);
-    if (dom.aiChat) {
-      dom.aiChat.appendChild(item);
-      dom.aiChat.hidden = false;
-    }
-    return { item: item, body: body };
-  }
-
-  function removeAiMessage(msg) {
-    if (msg && msg.item) msg.item.remove();
-    if (dom.aiChat && !hasAiMessages()) dom.aiChat.hidden = true;
-  }
-
-  function scrollAiPanelTo(el) {
-    const body = dom.aiPanelBody;
-    if (!body || !el) return;
-    const top = el.getBoundingClientRect().top - body.getBoundingClientRect().top + body.scrollTop - 10;
-    body.scrollTop = Math.max(0, top);
-  }
-
-  // The box is shorter for follow-ups, and on phones so the AI-service buttons stay in view
-  function setAiPromptMode(followUp) {
-    if (!dom.aiPrompt) return;
-    dom.aiPrompt.rows = followUp ? 3 : isAiDocked() && window.innerHeight >= 640 ? 9 : 5;
-    dom.aiPrompt.placeholder = followUp ? t('ai.followupPlaceholder') : '';
-  }
-
-  // Ask the built-in AI. The session is kept, so follow-up questions continue the conversation.
-  async function sendToBuiltinAi() {
-    if (aiBuiltinRunning) {
-      stopBuiltinAi();
-      return;
-    }
-    const LM = getBuiltinAi();
-    const opts = builtinAiOptions();
-    if (!LM || !opts || !dom.aiPrompt) return;
-    const text = dom.aiPrompt.value.trim();
-    if (!text) {
-      dom.aiPrompt.focus();
-      return;
-    }
-
-    const runId = ++aiRunSeq;
-    const isCurrent = function () {
-      return runId === aiRunSeq;
-    };
-    const controller = typeof AbortController === 'function' ? new AbortController() : null;
-    const signal = controller ? controller.signal : undefined;
-    aiAbort = controller;
-    aiBuiltinRunning = true;
-    updateAiSendButton();
-    setAiFeedback('');
-
-    const asked = appendAiMessage('user', text);
-    const reply = appendAiMessage('assistant', '');
-    reply.item.classList.add('is-pending');
-    dom.aiPrompt.value = '';
-    setAiPromptMode(true);
-    renderAiServices();
-    scrollAiPanelTo(asked.item);
-    setAiStatus('ai.builtinThinking');
-
-    let out = '';
-    try {
-      if (!aiSession) {
-        const session = await LM.create(
-          Object.assign({}, opts, {
-            signal: signal,
-            monitor: function (m) {
-              m.addEventListener('downloadprogress', function (e) {
-                if (isCurrent()) setAiStatus('ai.builtinDownloading', { pct: Math.round((e.loaded || 0) * 100) });
-              });
-            },
-          })
-        );
-        if (!isCurrent()) {
-          if (session && typeof session.destroy === 'function') session.destroy();
-          return;
-        }
-        aiSession = session;
-        setAiStatus('ai.builtinThinking');
-      }
-      const stream = aiSession.promptStreaming(text, signal ? { signal: signal } : undefined);
-      for await (const chunk of stream) {
-        if (!isCurrent()) return;
-        // Older builds stream the whole text so far, newer ones only the new part
-        out = typeof chunk === 'string' && chunk.startsWith(out) ? chunk : out + chunk;
-        renderAiRichText(reply.body, out);
-      }
-      if (!isCurrent()) return;
-      setAiStatus(out.trim() ? 'ai.builtinDone' : 'ai.builtinFailed');
-    } catch (_) {
-      if (!isCurrent()) return;
-      setAiStatus(signal && signal.aborted ? 'ai.builtinStopped' : 'ai.builtinFailed');
-    } finally {
-      if (isCurrent()) {
-        aiBuiltinRunning = false;
-        aiAbort = null;
-        reply.item.classList.remove('is-pending');
-        if (!out.trim()) {
-          // Nothing came back: put the question back in the box so it can be sent again
-          removeAiMessage(reply);
-          removeAiMessage(asked);
-          if (!dom.aiPrompt.value.trim()) dom.aiPrompt.value = text;
-          setAiPromptMode(hasAiMessages());
-          renderAiServices();
-        }
-        updateAiSendButton();
-        if (!isAiPanelBusy()) showPendingAdIfAny();
-      }
-    }
-  }
-
-  // Panel size ------------------------------------------------------------------
-  function loadAiPanelWidth() {
-    try {
-      const raw = window.localStorage.getItem(AI_PANEL_STORAGE_KEY);
-      const saved = raw ? JSON.parse(raw) : null;
-      return saved && Number.isFinite(saved.w) ? saved.w : null;
-    } catch (_) {
-      return null;
-    }
-  }
-
-  function saveAiPanelWidth() {
-    if (aiPanelSavedWidth === null) return;
-    try {
-      window.localStorage.setItem(AI_PANEL_STORAGE_KEY, JSON.stringify({ w: Math.round(aiPanelSavedWidth) }));
-    } catch (_) {
-      // storage unavailable: the size just isn't remembered
-    }
-  }
-
-  function isAiDocked() {
-    return aiDockMedia ? aiDockMedia.matches : window.innerWidth >= 900;
-  }
-
-  function aiPanelMaxWidth() {
-    const vw = window.innerWidth;
-    return Math.max(AI_PANEL_MIN_W, Math.round(Math.min(vw * 0.6, vw - AI_PAGE_MIN_W)));
-  }
-
-  function currentAiPanelWidth() {
-    const preferred = aiPanelSavedWidth !== null ? aiPanelSavedWidth : Math.min(440, Math.max(340, window.innerWidth * 0.34));
-    return Math.round(Math.max(AI_PANEL_MIN_W, Math.min(aiPanelMaxWidth(), preferred)));
-  }
-
-  function updateAiSizeButton() {
-    if (!dom.aiPanelSizeBtn) return;
-    const expanded = aiSheetRatio > (AI_SHEET_DEFAULT + AI_SHEET_EXPANDED) / 2;
-    const label = expanded ? t('ai.shrink') : t('ai.expand');
-    dom.aiPanelSizeBtn.setAttribute('aria-pressed', expanded ? 'true' : 'false');
-    dom.aiPanelSizeBtn.setAttribute('aria-label', label);
-    dom.aiPanelSizeBtn.title = label;
-  }
-
-  function applyAiPanelSize() {
-    const root = document.documentElement;
-    const docked = isAiDocked();
-    const width = currentAiPanelWidth();
-    root.style.setProperty('--ai-panel-w', width + 'px');
-    root.style.setProperty('--ai-sheet-h', (aiSheetRatio * 100).toFixed(1) + AI_VH_UNIT);
-    if (dom.aiPanelResizer) {
-      const pct = docked ? (width / Math.max(1, window.innerWidth)) * 100 : aiSheetRatio * 100;
-      dom.aiPanelResizer.setAttribute('aria-orientation', docked ? 'vertical' : 'horizontal');
-      dom.aiPanelResizer.setAttribute('aria-valuenow', String(Math.round(pct)));
-    }
-    updateAiSizeButton();
-  }
-
-  function setAiPanelWidth(width) {
-    aiPanelSavedWidth = Math.max(AI_PANEL_MIN_W, Math.min(aiPanelMaxWidth(), width));
-    applyAiPanelSize();
-  }
-
-  function setAiSheetRatio(ratio) {
-    aiSheetRatio = Math.max(AI_SHEET_MIN, Math.min(AI_SHEET_MAX, ratio));
-    applyAiPanelSize();
-  }
-
-  function toggleAiSheetExpanded() {
-    const expanded = aiSheetRatio > (AI_SHEET_DEFAULT + AI_SHEET_EXPANDED) / 2;
-    setAiSheetRatio(expanded ? AI_SHEET_DEFAULT : AI_SHEET_EXPANDED);
-  }
-
-  function bindAiPanelResizer() {
-    const handle = dom.aiPanelResizer;
-    if (!handle || !dom.aiPanel) return;
-    handle.addEventListener('pointerdown', function (e) {
-      if (typeof e.button === 'number' && e.button !== 0) return;
-      e.preventDefault();
-      const docked = isAiDocked();
-      const startX = e.clientX;
-      const startY = e.clientY;
-      const startW = dom.aiPanel.offsetWidth;
-      const startH = dom.aiPanel.offsetHeight;
-      let moved = false;
-      try {
-        handle.setPointerCapture(e.pointerId);
-      } catch (_) {
-        // pointer capture is best effort
-      }
-      document.documentElement.classList.add('ai-panel-resizing');
-      function onMove(ev) {
-        const dx = ev.clientX - startX;
-        const dy = ev.clientY - startY;
-        if (!moved && Math.abs(docked ? dx : dy) < 5) return;
-        moved = true;
-        if (docked) setAiPanelWidth(startW - dx);
-        else setAiSheetRatio((startH - dy) / Math.max(1, window.innerHeight));
-      }
-      function onEnd() {
-        handle.removeEventListener('pointermove', onMove);
-        handle.removeEventListener('pointerup', onEnd);
-        handle.removeEventListener('pointercancel', onEnd);
-        document.documentElement.classList.remove('ai-panel-resizing');
-        if (moved) {
-          if (docked) saveAiPanelWidth();
-        } else if (!docked) {
-          // A tap on the grip switches between half and nearly full height
-          toggleAiSheetExpanded();
-        }
-      }
-      handle.addEventListener('pointermove', onMove);
-      handle.addEventListener('pointerup', onEnd);
-      handle.addEventListener('pointercancel', onEnd);
+      link.setAttribute('aria-label', t('search.choiceAria', { choice: choice }));
+      const letter = document.createElement('span');
+      letter.className = 'search-chip-letter';
+      letter.setAttribute('aria-hidden', 'true');
+      letter.textContent = LETTERS[displayIdx] || String(displayIdx + 1);
+      const text = document.createElement('span');
+      text.className = 'search-chip-text';
+      text.textContent = choice;
+      link.appendChild(letter);
+      link.appendChild(text);
+      links.appendChild(link);
     });
-    handle.addEventListener('keydown', function (e) {
-      let handled = true;
-      if (isAiDocked()) {
-        const width = currentAiPanelWidth();
-        if (e.key === 'ArrowLeft') setAiPanelWidth(width + 32);
-        else if (e.key === 'ArrowRight') setAiPanelWidth(width - 32);
-        else if (e.key === 'Home') setAiPanelWidth(AI_PANEL_MIN_W);
-        else if (e.key === 'End') setAiPanelWidth(aiPanelMaxWidth());
-        else handled = false;
-        if (handled) saveAiPanelWidth();
-      } else {
-        if (e.key === 'ArrowUp') setAiSheetRatio(aiSheetRatio + 0.06);
-        else if (e.key === 'ArrowDown') setAiSheetRatio(aiSheetRatio - 0.06);
-        else if (e.key === 'Home') setAiSheetRatio(AI_SHEET_MIN);
-        else if (e.key === 'End') setAiSheetRatio(AI_SHEET_MAX);
-        else if (e.key === 'Enter' || e.key === ' ') toggleAiSheetExpanded();
-        else handled = false;
-      }
-      if (handled) e.preventDefault();
-    });
-  }
 
-  // Open / close ------------------------------------------------------------------
-  function aiContextKeyOf(context) {
-    return [
-      context.question.id,
-      isValidChoiceIndex(context.selected) ? context.selected : '',
-      Array.isArray(context.order) ? context.order.join('') : '',
-    ].join('|');
-  }
-
-  function renderAiSubject() {
-    if (!dom.aiPanelSubject) return;
-    const q = aiContext && aiContext.question;
-    dom.aiPanelSubject.textContent = q ? 'Q. ' + qt(q).prompt.replace(/\s*\n+\s*/g, '') : '';
-  }
-
-  function startAiConversation(context, key) {
-    stopBuiltinAi();
-    aiRunSeq++;
-    aiBuiltinRunning = false;
-    aiAbort = null;
-    destroyAiSession();
-    aiContext = context;
-    aiContextKey = key;
-    if (dom.aiChat) {
-      dom.aiChat.textContent = '';
-      dom.aiChat.hidden = true;
-    }
-    aiGeneratedPrompt = buildAiPrompt(context.question, context);
-    if (dom.aiPrompt) dom.aiPrompt.value = aiGeneratedPrompt;
-    setAiPromptMode(false);
-    renderAiSubject();
-    setAiFeedback('');
-    setAiStatus(null);
-    updateAiSendButton();
-    if (dom.aiPanelBody) dom.aiPanelBody.scrollTop = 0;
-  }
-
-  // On phones, keep the question visible in the upper half (between the header and the panel)
-  function revealQuestionAbovePanel(openerEl) {
-    if (!openerEl || !document.contains(openerEl) || !dom.aiPanel) return;
-    // Quiz: the question itself (the button sits in the answer card below it); lists: the item
-    const target =
-      (openerEl.closest('#view-quiz') && document.getElementById('question-card')) ||
-      openerEl.closest('li, details') ||
-      openerEl;
-    window.requestAnimationFrame(function () {
-      const header = document.querySelector('.site-header');
-      const headerBottom = header ? Math.max(0, header.getBoundingClientRect().bottom) : 0;
-      const panelTop = window.innerHeight - dom.aiPanel.offsetHeight;
-      const rect = target.getBoundingClientRect();
-      const openerRect = openerEl.getBoundingClientRect();
-      if (rect.top >= headerBottom && openerRect.bottom <= panelTop) return;
-      const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      window.scrollTo({
-        top: Math.max(0, window.scrollY + rect.top - headerBottom - 8),
-        behavior: reduceMotion ? 'auto' : 'smooth',
-      });
-    });
-  }
-
-  // context: { question, order, selected }
-  function openAiPanel(context, openerEl) {
-    if (!context || !context.question || !dom.aiPanel) return;
-    const key = aiContextKeyOf(context);
-    // Asking about the same question again keeps the conversation; another question starts afresh
-    if (key !== aiContextKey) startAiConversation(context, key);
-    aiPanelOpener = openerEl || null;
-    if (!aiPanelOpen) {
-      aiPanelOpen = true;
-      aiSheetRatio = AI_SHEET_DEFAULT;
-      dom.aiPanel.hidden = false;
-      document.documentElement.classList.add('ai-panel-open');
-    }
-    applyAiPanelSize();
-    setAiPromptMode(hasAiMessages());
-    renderAiServices();
-    updateAiSendButton();
-    refreshBuiltinAi();
-    if (!isAiDocked()) revealQuestionAbovePanel(openerEl);
-    focusElement(dom.aiPanelTitle);
-  }
-
-  function closeAiPanel(options) {
-    if (!aiPanelOpen || !dom.aiPanel) return;
-    const opts = options || {};
-    stopBuiltinAi();
-    aiPanelOpen = false;
-    dom.aiPanel.hidden = true;
-    document.documentElement.classList.remove('ai-panel-open');
-    const opener = aiPanelOpener;
-    aiPanelOpener = null;
-    if (opts.restoreFocus && opener && document.contains(opener) && opener.offsetParent !== null) {
-      focusElement(opener);
-    }
-    showPendingAdIfAny();
-  }
-
-  // While the AI is answering or the panel is in use, a due ad waits (shown once that ends)
-  function isAiPanelBusy() {
-    if (!aiPanelOpen || !dom.aiPanel) return false;
-    return aiBuiltinRunning || dom.aiPanel.contains(document.activeElement);
-  }
-
-  function refreshAiPanelLanguage() {
-    if (!aiContext) return;
-    const untouched = dom.aiPrompt && !hasAiMessages() && dom.aiPrompt.value === aiGeneratedPrompt;
-    aiGeneratedPrompt = buildAiPrompt(aiContext.question, aiContext);
-    if (untouched) dom.aiPrompt.value = aiGeneratedPrompt;
-    setAiPromptMode(hasAiMessages());
-    renderAiSubject();
-    if (dom.aiChat) {
-      dom.aiChat.querySelectorAll('[data-ai-who]').forEach(function (el) {
-        el.textContent = aiWhoLabel(el.dataset.aiWho);
-      });
-    }
-    // The built-in AI session was created for the previous language
-    if (!aiBuiltinRunning) destroyAiSession();
-    updateAiSendButton();
-    updateAiSizeButton();
-    renderAiStatus();
-    renderAiServices();
-    refreshBuiltinAi();
-  }
-
-  function makeAiAskButton(context) {
-    const btn = document.createElement('button');
-    btn.type = 'button';
-    btn.className = 'ai-ask-btn ai-ask-btn-sm';
-    btn.textContent = t('ai.ask');
-    btn.addEventListener('click', function () {
-      openAiPanel(context, btn);
-    });
-    return btn;
-  }
-
-  function bindAiControls() {
-    if (dom.feedbackAiBtn) {
-      dom.feedbackAiBtn.addEventListener('click', function () {
-        const activeRound = state.practice || state.round;
-        const item = activeRound && activeRound.items[activeRound.index];
-        const q = item ? QUESTION_MAP.get(item.id) : null;
-        if (q && item.selected !== null) {
-          openAiPanel({ question: q, order: item.order, selected: item.selected }, dom.feedbackAiBtn);
-        }
-      });
-    }
-    if (dom.aiPrompt) {
-      dom.aiPrompt.addEventListener('input', function () {
-        renderAiServices();
-      });
-      dom.aiPrompt.addEventListener('keydown', function (e) {
-        // Ctrl/⌘ + Enter sends to the built-in AI (Enter alone adds a line)
-        if (e.key === 'Enter' && (e.ctrlKey || e.metaKey) && !e.isComposing && aiBuiltinState !== 'unavailable') {
-          e.preventDefault();
-          sendToBuiltinAi();
-        }
-      });
-    }
-    if (dom.aiCopyBtn) {
-      dom.aiCopyBtn.addEventListener('click', function () {
-        copyText(currentAiPromptText()).then(
-          function () {
-            setAiFeedback(t('ai.copied'));
-          },
-          function () {
-            if (dom.aiPrompt) dom.aiPrompt.select();
-            setAiFeedback(t('ai.copyFailed'));
-          }
-        );
-      });
-    }
-    if (dom.aiSendBtn) {
-      dom.aiSendBtn.addEventListener('click', sendToBuiltinAi);
-    }
-    if (dom.aiPanelClose) {
-      dom.aiPanelClose.addEventListener('click', function () {
-        closeAiPanel({ restoreFocus: true });
-      });
-    }
-    if (dom.aiPanelSizeBtn) {
-      dom.aiPanelSizeBtn.addEventListener('click', toggleAiSheetExpanded);
-    }
-    bindAiPanelResizer();
-    if (dom.aiPanel) {
-      dom.aiPanel.addEventListener('focusout', function (e) {
-        if (e.relatedTarget && dom.aiPanel.contains(e.relatedTarget)) return;
-        window.setTimeout(function () {
-          if (!isAiPanelBusy()) showPendingAdIfAny();
-        }, 0);
-      });
-    }
-    const onLayoutChange = function () {
-      if (!aiPanelOpen) return;
-      applyAiPanelSize();
-      setAiPromptMode(hasAiMessages());
-    };
-    if (aiDockMedia) {
-      if (typeof aiDockMedia.addEventListener === 'function') aiDockMedia.addEventListener('change', onLayoutChange);
-      else if (typeof aiDockMedia.addListener === 'function') aiDockMedia.addListener(onLayoutChange);
-    }
-    window.addEventListener('resize', onLayoutChange);
+    wrap.appendChild(head);
+    wrap.appendChild(links);
+    return wrap;
   }
 
   // Contact form
@@ -4147,8 +3443,8 @@
     const manual = Boolean(options && options.manual);
     if (!preview && !manual && getLicenseStatus().isAdFree) return;
 
-    // Don't interrupt writing a message or a conversation with the AI: show it right after
-    if (!preview && !manual && (currentMainView === 'contact' || isAiPanelBusy())) {
+    // Don't interrupt writing a message: show it right after leaving the contact screen
+    if (!preview && !manual && currentMainView === 'contact') {
       pendingAdPopup = true;
       return;
     }
@@ -4400,7 +3696,7 @@
     }
     if (dom.reviewStart5Btn) {
       dom.reviewStart5Btn.addEventListener('click', function () {
-        const ids = getFilteredReviewWrongIds().slice(0, ROUND_SIZE);
+        const ids = fisherYatesShuffle(getFilteredReviewWrongIds()).slice(0, ROUND_SIZE);
         if (ids.length > 0) handleStartPractice(ids, { origin: 'review' });
       });
     }
@@ -4418,19 +3714,7 @@
         return;
       }
 
-      // Esc closes the AI panel (unless typing in another field on the page)
-      if (event.key === 'Escape' && aiPanelOpen && !event.isComposing) {
-        const inPanel = dom.aiPanel.contains(event.target);
-        if (inPanel || !isEditableElement(event.target)) {
-          event.preventDefault();
-          closeAiPanel({ restoreFocus: inPanel });
-          return;
-        }
-      }
-
       if (activeDialogName) return;
-      // Answer shortcuts (1–4 / A–D) don't apply while working in the AI panel
-      if (dom.aiPanel && dom.aiPanel.contains(event.target)) return;
       if (currentMainView !== 'quiz') return;
       if (event.repeat) return;
       if (event.altKey || event.ctrlKey || event.metaKey) return;
@@ -4510,7 +3794,6 @@
       renderContactQuestionBanner();
     }
     updateContactCharCount();
-    refreshAiPanelLanguage();
     if (dom.adPopupDismissBtn) {
       dom.adPopupDismissBtn.textContent = currentAdIsPreview ? t('ad.dismissPreview') : t('ad.dismiss');
     }
@@ -4574,7 +3857,6 @@
 
     bindEvents();
     bindReferencesControls();
-    bindAiControls();
     bindLanguageSelects();
     applyLicenseUi();
     renderAll();
