@@ -34072,6 +34072,7222 @@ window.QUIZ_QUESTIONS = [
       null,
       null
     ]
+  },
+  {
+    "id": "ani-elephant-tusk-incisor",
+    "category": "生きもの",
+    "prompt": "ゾウの長い牙は、どの種類の歯が伸びたもの？",
+    "choices": [
+      "犬歯",
+      "臼歯（奥歯）",
+      "切歯（前歯）",
+      "乳歯"
+    ],
+    "answer": 2,
+    "explanation": "象牙として知られるゾウの牙は、上顎にある一対の切歯（前歯）が長く伸びたもので、一生伸び続けます。地面を掘ったり、木の皮を剥いだりするのに使われます。",
+    "hint": "人間でいえば、口を開けた時に正面に見える歯に当たります。",
+    "art": "octopus",
+    "reference": {
+      "title": "環境省「野生動植物の保全と持続可能な利用（象牙について）」",
+      "url": "https://www.env.go.jp/nature/kisho/kisei/conservation/ivory/about/"
+    },
+    "choiceNotes": [
+      "ライオンやトラなど肉食獣の鋭い牙は、前歯の横にある犬歯が発達したものです。",
+      "ゾウの臼歯は口の奥にある大きな歯で、草や木の枝をすりつぶすのに使われます。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ani-armadillo-identical-quadruplets",
+    "category": "生きもの",
+    "prompt": "ココノオビアルマジロのメスは、通常一度に一卵性の子を何匹産む？",
+    "choices": [
+      "2匹",
+      "3匹",
+      "4匹",
+      "6匹"
+    ],
+    "answer": 2,
+    "explanation": "ココノオビアルマジロでは、1つの受精卵が4つの胚に分かれて育つため、毎回遺伝的に同一の四つ子が生まれます。このような繁殖を毎回行う哺乳類は、アルマジロの仲間の一部しか知られていません。",
+    "hint": "1つの受精卵から生まれるので、きょうだいは全て同じ性別になります。",
+    "art": "octopus",
+    "reference": {
+      "title": "カーネギー自然史博物館「アルマジロ：毎回一卵性の四つ子」",
+      "url": "https://carnegiemnh.org/armadillo-identical-quadruplets-every-time/"
+    },
+    "references": [
+      {
+        "title": "アメリカン・サイエンティスト「アルマジロの多胚形成」",
+        "url": "https://www.americanscientist.org/article/humbled-by-evolution"
+      }
+    ],
+    "choiceNotes": [
+      "ヒトの一卵性双生児は、1つの受精卵が偶然2つに分かれた時に生まれます。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ani-reindeer-female-antlers",
+    "category": "生きもの",
+    "prompt": "シカの仲間のうち、オスだけでなくメスにも角が生える種類は？",
+    "choices": [
+      "トナカイ",
+      "ヘラジカ",
+      "ニホンジカ",
+      "アカシカ"
+    ],
+    "answer": 0,
+    "explanation": "シカの仲間の多くはオスだけが角を持ちますが、トナカイはメスにも角が生える唯一のシカとされます。メスの角はオスより小さく、冬に雪を掘って餌を探したり、餌を守ったりするのに役立ちます。",
+    "hint": "寒い地域で大きな群れを作り、家畜としても飼われてきました。",
+    "art": "octopus",
+    "reference": {
+      "title": "ブリタニカ百科事典「トナカイ」",
+      "url": "https://www.britannica.com/animal/reindeer"
+    },
+    "choiceNotes": [
+      null,
+      "ヘラジカは現生で最大のシカで、手のひらのように平たく広がる角を持つのはオスだけです。",
+      "ニホンジカの角もオスだけに生え、毎年春頃に根元から落ちて生え替わります。",
+      null
+    ]
+  },
+  {
+    "id": "ani-rabbit-cecotrophs",
+    "category": "生きもの",
+    "prompt": "ウサギが自分の柔らかいフン（盲腸便）を食べる主な目的は？",
+    "choices": [
+      "歯を削って短く保つ",
+      "体の水分を補う",
+      "巣のにおいを消す",
+      "ビタミンなどの栄養を取る"
+    ],
+    "answer": 3,
+    "explanation": "ウサギは盲腸で微生物に植物の繊維を発酵させ、たんぱく質やビタミンを豊富に含む柔らかいフンを作ります。これを肛門から直接食べ、一度の消化では取り込めなかった栄養を吸収します。",
+    "hint": "盲腸の中では、微生物が植物の繊維を分解して様々な物質を作っています。",
+    "art": "octopus",
+    "reference": {
+      "title": "Cooperative Extension（extension.org）「ウサギはなぜ自分のフンを食べるのか」",
+      "url": "https://companion-animals.extension.org/why-do-rabbits-eat-their-feces/"
+    },
+    "choiceNotes": [
+      "ウサギの歯は一生伸び続けるため、牧草など硬い繊維質の餌をよくかむことで削られて長さが保たれます。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ani-orca-dolphin-family",
+    "category": "生きもの",
+    "prompt": "英語で「キラーホエール」とも呼ばれるシャチは、分類上どの仲間？",
+    "choices": [
+      "ヒゲクジラの仲間",
+      "マッコウクジラの仲間",
+      "アザラシの仲間",
+      "イルカ（マイルカ科）"
+    ],
+    "answer": 3,
+    "explanation": "シャチは歯を持つハクジラの一つで、バンドウイルカなどと同じマイルカ科に属し、その中で最大の種です。名前に「ホエール（クジラ）」と付きますが、分類上はイルカの仲間です。",
+    "hint": "水族館のショーでおなじみの、歯を持つ小型の仲間と同じ科です。",
+    "art": "octopus",
+    "reference": {
+      "title": "ブリタニカ百科事典「シャチ」",
+      "url": "https://www.britannica.com/animal/killer-whale"
+    },
+    "choiceNotes": [
+      "ヒゲクジラの仲間は歯の代わりに口の中のひげ板で小さな餌をこし取って食べ、シロナガスクジラなどが含まれます。",
+      "マッコウクジラは歯を持つクジラの中で最大で、深海に潜ってイカなどを食べます。",
+      "アザラシは陸上の肉食獣に近い鰭脚類（ききゃくるい）の仲間で、クジラやイルカとは別のグループです。",
+      null
+    ]
+  },
+  {
+    "id": "ani-humpback-male-song",
+    "category": "生きもの",
+    "prompt": "ザトウクジラの複雑な「歌（ソング）」を歌うのは、主にどの個体？",
+    "choices": [
+      "成熟したオス",
+      "子連れのメス",
+      "生まれたばかりの子",
+      "群れの年長のメス"
+    ],
+    "answer": 0,
+    "explanation": "ザトウクジラの「歌」は、成熟したオスが主に繁殖期に歌う長く複雑な鳴き声です。役割にはまだ議論がありますが、繁殖に関わるディスプレイと考えられ、同じ海域のオスはほぼ同じ歌を歌います。",
+    "hint": "多くの鳥のさえずりと同じく、繁殖の季節と深く関係しています。",
+    "art": "octopus",
+    "reference": {
+      "title": "米国海洋大気庁（NOAA）ハワイ諸島ザトウクジラ国立海洋保護区「クジラの行動」",
+      "url": "https://hawaiihumpbackwhale.noaa.gov/science/research/whale-behavior.html"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ani-emperor-penguin-male-incubation",
+    "category": "生きもの",
+    "prompt": "コウテイペンギンで、真冬に卵を足の上に載せて温め続けるのは？",
+    "choices": [
+      "メス",
+      "オス",
+      "オスとメスが交代",
+      "群れの若い個体"
+    ],
+    "answer": 1,
+    "explanation": "コウテイペンギンは南極の冬に繁殖します。オスはメスが産んだ卵を受け取って足の上に載せ、腹部の皮膚のひだで包んで温めます。その間オスは何も食べず、メスが海から戻るまで卵を守り続けます。",
+    "hint": "卵を産んだ親は、すぐに海へ餌を取りに出かけます。",
+    "art": "octopus",
+    "reference": {
+      "title": "ウッズホール海洋研究所（WHOI）「コウテイペンギン」",
+      "url": "https://www.whoi.edu/?p=530386"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      "アデリーペンギンなど多くのペンギンは、巣でオスとメスが交代しながら卵を温めます。",
+      null
+    ]
+  },
+  {
+    "id": "ani-woodpecker-tongue-skull",
+    "category": "生きもの",
+    "prompt": "キツツキの長い舌は、使わない時どのように収まっている？",
+    "choices": [
+      "首の中にまっすぐ伸びる",
+      "頭骨の周りを巻いている",
+      "喉の袋に折り畳まれる",
+      "くちばしの中で丸まる"
+    ],
+    "answer": 1,
+    "explanation": "キツツキは、舌を支える舌骨と筋肉が頭骨の後ろをぐるりと回り込む構造になっており、舌をくちばしの先よりずっと長く伸ばせます。この構造は、木をつつく時の衝撃から脳を守るのにも役立つと考えられています。",
+    "hint": "舌の付け根をたどると、思いがけないほど遠くまで続いています。",
+    "art": "octopus",
+    "reference": {
+      "title": "アメリカ鳥類保護協会（ABC）「キツツキの舌の驚くべき秘密」",
+      "url": "https://abcbirds.org/blog21/woodpecker-tongues/"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ani-owl-head-270",
+    "category": "生きもの",
+    "prompt": "フクロウが首を回せる角度は、最大でおよそ何度とされる？",
+    "choices": [
+      "120度",
+      "180度",
+      "270度",
+      "360度"
+    ],
+    "answer": 2,
+    "explanation": "フクロウは首を最大で約270度回せます。ジョンズ・ホプキンス大学の研究で、首の骨にある動脈の通り穴が動脈の約10倍も太いことなどにより、大きくひねっても脳への血流が保たれる仕組みが分かりました。",
+    "hint": "真後ろを向いても、まだ余裕があるほど回ります。",
+    "art": "octopus",
+    "reference": {
+      "title": "ジョンズ・ホプキンス大学「フクロウがけがをせずに首を回せる仕組み」",
+      "url": "https://hub.jhu.edu/2013/01/31/owls-rotate-heads-without-injury"
+    },
+    "references": [
+      {
+        "title": "ナショナル ジオグラフィック「フクロウはどうやって首をほぼ360度ひねるのか」",
+        "url": "https://www.nationalgeographic.com/animals/article/how-owls-twist-heads-almost-360-degrees"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ani-common-swift-10-months",
+    "category": "生きもの",
+    "prompt": "ヨーロッパアマツバメが、繁殖期以外に着地せず飛び続ける期間は、最長でおよそどれくらい？",
+    "choices": [
+      "約2週間",
+      "約1か月",
+      "約4か月",
+      "約10か月"
+    ],
+    "answer": 3,
+    "explanation": "スウェーデンのルンド大学の調査で、ヨーロッパアマツバメは繁殖期以外の約10か月間のうち99%以上を飛んで過ごし、一度も着地しない個体もいました。空中で虫を食べ、飛びながら眠っている可能性もあります。",
+    "hint": "地上に降りるのは、巣で卵やひなを育てる短い期間だけです。",
+    "art": "octopus",
+    "reference": {
+      "title": "ルンド大学「着地せずに10か月間空にとどまれる鳥」",
+      "url": "https://www.lunduniversity.lu.se/article/watch-bird-can-stay-ten-months-air-without-landing"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ani-kakapo-heaviest-parrot",
+    "category": "生きもの",
+    "prompt": "ニュージーランドに生息する、世界で最も重いオウムで、飛ぶことができない鳥は？",
+    "choices": [
+      "カカポ",
+      "ケア",
+      "ヨウム",
+      "スミレコンゴウインコ"
+    ],
+    "answer": 0,
+    "explanation": "カカポはニュージーランド固有の大型のオウムで、翼はあっても飛ぶことはできず、主に夜に地上を歩いて行動します。フクロウに似た顔つきから、初期のヨーロッパ人入植者には「フクロウオウム」と呼ばれました。",
+    "hint": "顔の周りの羽が、夜行性の猛禽類のように円盤状に並んでいます。",
+    "art": "octopus",
+    "reference": {
+      "title": "ブリタニカ百科事典「カカポ」",
+      "url": "https://www.britannica.com/animal/kakapo"
+    },
+    "choiceNotes": [
+      null,
+      "ケアはニュージーランドの山岳地帯に生息するオウムで、飛ぶことができ、好奇心の強さで知られます。",
+      "ヨウムはアフリカに生息する灰色のオウムで、人の言葉を上手にまねることで知られます。",
+      "スミレコンゴウインコは南米の青いインコで、体長が最も長いオウムの仲間として知られます。"
+    ]
+  },
+  {
+    "id": "ani-ocean-sunfish-eggs",
+    "category": "生きもの",
+    "prompt": "マンボウのメス1匹が持つ卵の数は、最大でおよそいくつとされる？",
+    "choices": [
+      "約3000個",
+      "約30万個",
+      "約3億個",
+      "約300億個"
+    ],
+    "answer": 2,
+    "explanation": "マンボウは脊椎動物の中でも特に多くの卵を持つ魚で、メス1匹が最大で約3億個もの卵を持ち、産卵期に海中へ放出するとされます。生まれた子のほとんどは、成魚になる前に命を落とすと考えられています。",
+    "hint": "「万」の単位では表しきれないほどの数です。",
+    "art": "octopus",
+    "reference": {
+      "title": "ナショナル ジオグラフィック「一度に最も多くの子を残す動物たち」",
+      "url": "https://www.nationalgeographic.com/news/2017/04/animals-with-most-offspring-fish-eggs-reproduction/"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ani-japanese-eel-spawning-area",
+    "category": "生きもの",
+    "prompt": "日本の川などで育つニホンウナギが、卵を産むために向かう海域は？",
+    "choices": [
+      "マリアナ諸島の西の海",
+      "東シナ海の大陸棚",
+      "日本海の深海",
+      "オホーツク海"
+    ],
+    "answer": 0,
+    "explanation": "ニホンウナギは成長すると川を下って海へ出て、日本からはるか南のマリアナ諸島西方の海山付近で産卵します。東京大学などの調査船による調査で、この海域から天然の卵やふ化したばかりの幼生が見つかっています。",
+    "hint": "日本から見て、はるか南の太平洋です。",
+    "art": "octopus",
+    "reference": {
+      "title": "東京大学大気海洋研究所「ニホンウナギの天然卵採集に関するプレスリリース（2011年2月）」",
+      "url": "https://www.aori.u-tokyo.ac.jp/research/news/2011/files/unagi20110202.pdf"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ani-japanese-eel-new-moon",
+    "category": "生きもの",
+    "prompt": "ニホンウナギが海で産卵するのは、月がどんな時期の頃と考えられている？",
+    "choices": [
+      "上弦の月の頃",
+      "満月の頃",
+      "下弦の月の頃",
+      "新月の頃"
+    ],
+    "answer": 3,
+    "explanation": "研究チームは、新月の頃に産卵するという仮説などをもとに調査の日と場所を絞り込み、2009年5月、新月の2日前の未明に世界で初めて天然のニホンウナギの卵を採集しました。",
+    "hint": "研究者は、月の満ち欠けのカレンダーを見ながら調査の日を決めました。",
+    "art": "octopus",
+    "reference": {
+      "title": "東京大学大気海洋研究所「ニホンウナギの天然卵採集に関するプレスリリース（2011年2月）」",
+      "url": "https://www.aori.u-tokyo.ac.jp/research/news/2011/files/unagi20110202.pdf"
+    },
+    "choiceNotes": [
+      null,
+      "サンゴの多くは、初夏の満月前後の夜に一斉に産卵することで知られます。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ani-cleaner-wrasse-mirror",
+    "category": "生きもの",
+    "prompt": "2019年、鏡に映った姿を自分だと認識できると発表された魚は？",
+    "choices": [
+      "キンギョ",
+      "ホンソメワケベラ",
+      "メダカ",
+      "テッポウウオ"
+    ],
+    "answer": 1,
+    "explanation": "大阪市立大学（現・大阪公立大学）などの研究で、ホンソメワケベラは鏡を見て、喉に付けられた寄生虫のような印を水槽の底でこすり落とそうとしました。追加の実験でも、大半の個体が同じ行動を示しています。",
+    "hint": "他の魚の体に付いた寄生虫を食べる「掃除屋」として知られる魚です。",
+    "art": "octopus",
+    "reference": {
+      "title": "JSTサイエンスポータル「ホンソメワケベラの鏡像自己認知に関するニュース（2019年2月12日）」",
+      "url": "https://scienceportal.jst.go.jp/newsflash/20190212_01/"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      "テッポウウオは口から水を吹き付けて、水面の上にいる虫を撃ち落とす魚です。"
+    ]
+  },
+  {
+    "id": "ani-greenland-shark-eye-lens",
+    "category": "生きもの",
+    "prompt": "数百年生きるとされるニシオンデンザメの年齢推定に、2016年の研究で使われた体の部分は？",
+    "choices": [
+      "背骨",
+      "目の水晶体",
+      "歯",
+      "耳石"
+    ],
+    "answer": 1,
+    "explanation": "ニシオンデンザメは骨が柔らかく年輪が数えられないため、胎児期に作られて一生変わらない目の水晶体の中心部を放射性炭素で調べました。その結果、少なくとも272年生きると分かり、最も長生きの脊椎動物とされました。",
+    "hint": "生まれる前に作られ、その後も入れ替わらない組織を調べました。",
+    "art": "octopus",
+    "reference": {
+      "title": "PBS NOVA「ニシオンデンザメ、公式に地球で最も長生きの脊椎動物に」",
+      "url": "https://www.pbs.org/wgbh/nova/article/greenland-shark-is-officially-the-longest-living-vertebrate-on-earth"
+    },
+    "references": [
+      {
+        "title": "PubMed「Eye lens radiocarbon reveals centuries of longevity in the Greenland shark (Somniosus microcephalus)」",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27516602/"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      "サメの歯は一生の間に何度も抜けては新しく生え替わります。",
+      "耳石は多くの硬骨魚の頭の中にある小さな石で、木の年輪のような層から年齢が調べられます。"
+    ]
+  },
+  {
+    "id": "ani-greenland-shark-maturity",
+    "category": "生きもの",
+    "prompt": "ニシオンデンザメのメスが成熟して子を産めるようになるのは、およそ何歳頃と推定されている？",
+    "choices": [
+      "約15歳",
+      "約50歳",
+      "約150歳",
+      "約250歳"
+    ],
+    "answer": 2,
+    "explanation": "2016年の研究で、ニシオンデンザメのメスが成熟するのは約150歳と推定されました。成長がとても遅く、子を産むまでに長い年月がかかるため、漁業での混獲が保護の上で心配されています。",
+    "hint": "人間の一生よりも、ずっと長い年月です。",
+    "art": "octopus",
+    "reference": {
+      "title": "PBS NOVA「ニシオンデンザメ、公式に地球で最も長生きの脊椎動物に」",
+      "url": "https://www.pbs.org/wgbh/nova/article/greenland-shark-is-officially-the-longest-living-vertebrate-on-earth"
+    },
+    "references": [
+      {
+        "title": "PubMed「Eye lens radiocarbon reveals centuries of longevity in the Greenland shark (Somniosus microcephalus)」",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27516602/"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      "調べた中で最大の個体（全長約5メートル）は、272〜512歳と推定されています。"
+    ]
+  },
+  {
+    "id": "ani-barreleye-tubular-eyes",
+    "category": "生きもの",
+    "prompt": "深海魚デメニギスの透明な頭の中にある、緑色の筒のような器官の正体は？",
+    "choices": [
+      "発光器",
+      "脳",
+      "浮き袋",
+      "目"
+    ],
+    "answer": 3,
+    "explanation": "デメニギスの頭の上部は透明なドーム状で、中にある緑色の筒形の器官が本当の目です。普段は真上を向いて獲物の影を探し、獲物を見つけると前方に向きを変えられることが分かっています。",
+    "hint": "深海に届くかすかな光を集めるのに適した形をしています。",
+    "art": "octopus",
+    "reference": {
+      "title": "ギズモード・ジャパン「頭まるごと透明な魚『デメニギス』。初の4K動画が撮影される」",
+      "url": "https://www.gizmodo.jp/article/2610-barreleye-fish-4k-footage/"
+    },
+    "choiceNotes": [
+      "発光器は多くの深海魚が持つ光を出す器官で、腹側に並んで、下から見た時の自分の影を消すのに使われることがあります。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ani-giant-isopod-fasting",
+    "category": "生きもの",
+    "prompt": "鳥羽水族館のダイオウグソクムシ「No.1」が、餌を食べずに過ごした期間はおよそ何年？",
+    "choices": [
+      "約1年",
+      "約3年",
+      "約5年",
+      "約10年"
+    ],
+    "answer": 2,
+    "explanation": "深海に生息するダイオウグソクムシの「No.1」は、2009年1月にアジを食べたのを最後に餌を口にせず、2014年2月に死ぬまで絶食は5年43日に及びました。死んだ時の体重は、水族館に来た時より少し増えていました。",
+    "hint": "オリンピックが開かれる間隔の4年よりも長い期間です。",
+    "art": "octopus",
+    "reference": {
+      "title": "ライブドアニュース「ダイオウグソクムシ死亡に戸惑い」",
+      "url": "https://news.livedoor.com/article/detail/8479581/"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ani-frog-eyes-swallowing",
+    "category": "生きもの",
+    "prompt": "カエルが獲物を飲み込む時、口の中の食べ物を奥へ押し込むのに使う体の部分は？",
+    "choices": [
+      "目玉",
+      "前足",
+      "鼻の穴",
+      "鳴のう（鳴き袋）"
+    ],
+    "answer": 0,
+    "explanation": "カエルは飲み込む時に目玉を頭の中へ引っ込め、口の中の食べ物を喉の方へ押し込みます。ヒョウガエルの仲間を使った実験では、目を引っ込められないと、コオロギ1匹を飲み込むのに必要な回数が7割ほど増えました。",
+    "hint": "カエルが飲み込む瞬間をよく見ると、顔の一部がへこみます。",
+    "art": "octopus",
+    "reference": {
+      "title": "ボストン科学博物館「カエルは目玉を使って飲み込める？」",
+      "url": "https://www.mos.org/video/can-frogs-swallow-using-their-eyeballs"
+    },
+    "references": [
+      {
+        "title": "統合比較生物学会（SICB）「Contribution of eye retraction to swallowing performance in the northern leopard frog, Rana pipiens」",
+        "url": "https://sicb.org/?p=34751"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      "鳴のうはオスが鳴く時に膨らませる袋で、声を大きく響かせる役割があります。"
+    ]
+  },
+  {
+    "id": "ani-wood-frog-freezing",
+    "category": "生きもの",
+    "prompt": "北アメリカのアメリカアカガエル（ウッドフロッグ）は、どのようにして冬を越す？",
+    "choices": [
+      "凍らない深い池の底で過ごす",
+      "体の多くを凍らせて過ごす",
+      "暖かい南の地域へ移動する",
+      "地中深くに潜り凍らずに過ごす"
+    ],
+    "answer": 1,
+    "explanation": "アメリカアカガエルは冬になると体の水分の多くが凍り、呼吸も心臓の拍動も止まった状態になります。肝臓で作られるブドウ糖が細胞を守る不凍液のように働き、春に解けると再び動き出します。",
+    "hint": "春になって暖かくなると、まず心臓が再び動き始めます。",
+    "art": "octopus",
+    "reference": {
+      "title": "米国国立公園局（NPS）ゲーツ・オブ・ジ・アークティック国立公園「生物学の奇跡」",
+      "url": "https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      "日本のカエルの多くは、土の中や落ち葉の下など凍りにくい場所に潜って冬眠します。"
+    ]
+  },
+  {
+    "id": "ani-basilisk-water-running",
+    "category": "生きもの",
+    "prompt": "驚くと後ろ足で水面を走って逃げることで知られる、中南米のトカゲは？",
+    "choices": [
+      "エリマキトカゲ",
+      "グリーンイグアナ",
+      "バシリスク",
+      "モロクトカゲ"
+    ],
+    "answer": 2,
+    "explanation": "バシリスクは大きな後ろ足の指の縁にあるひだを広げて水面を素早くたたき、足の周りにできる空気のくぼみも利用して沈まずに走ります。その姿から、英語で「ジーザス・リザード」とも呼ばれます。",
+    "hint": "伝説で、にらむだけで相手を倒すとされる怪物と同じ名前を持っています。",
+    "art": "octopus",
+    "reference": {
+      "title": "ナショナル ジオグラフィック「バシリスクが水の上を走る仕組み」",
+      "url": "https://www.nationalgeographic.com/animals/article/news-jesus-lizards-basilisks-walk-water"
+    },
+    "choiceNotes": [
+      "エリマキトカゲはオーストラリアなどに生息し、首の周りの襟のような膜を広げて敵を威嚇します。陸上を後ろ足だけで走ることもあります。",
+      "グリーンイグアナは中南米の森林に生息する大型のトカゲで、泳ぎが得意で、危険を感じると水に飛び込んで逃げます。",
+      null,
+      "モロクトカゲはオーストラリアの砂漠に生息し、全身のとげと皮膚の細い溝を使って水を口元へ集めます。"
+    ]
+  },
+  {
+    "id": "ani-leatherback-jellyfish",
+    "category": "生きもの",
+    "prompt": "現生で世界最大のカメ、オサガメが主に食べているものは？",
+    "choices": [
+      "海藻",
+      "貝",
+      "小魚",
+      "クラゲ"
+    ],
+    "answer": 3,
+    "explanation": "オサガメは主にクラゲを食べます。顎の鋭い縁や、口から喉にかけて並ぶ後ろ向きのとげで、滑りやすい獲物を逃がさずに飲み込みます。クラゲと間違えてビニール袋などを食べてしまうことも問題になっています。",
+    "hint": "体のほとんどが水でできた、ふわふわと漂う生き物です。",
+    "art": "octopus",
+    "reference": {
+      "title": "米国海洋大気庁（NOAA）漁業局「オサガメ」",
+      "url": "https://www.fisheries.noaa.gov/species/leatherback-turtle"
+    },
+    "choiceNotes": [
+      "海藻は、成長したアオウミガメが主に食べるものとして知られます。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ani-leafcutter-ant-fungus",
+    "category": "生きもの",
+    "prompt": "ハキリアリが葉を切り取って巣に運ぶ主な目的は？",
+    "choices": [
+      "幼虫に直接食べさせる",
+      "巣の壁の材料にする",
+      "菌を育てる肥料にする",
+      "雨水をためる皿にする"
+    ],
+    "answer": 2,
+    "explanation": "ハキリアリは切った葉を細かくかみ砕き、巣の中の「菌園」で育てる菌の肥料にします。アリはこの菌を食べて暮らし、育てられている菌の方も、野生では見つからないほどアリに頼り切っています。",
+    "hint": "アリたちは、地下で一種の「農業」を営んでいます。",
+    "art": "octopus",
+    "reference": {
+      "title": "スミソニアン・マガジン「アリはいかにして世界最高の菌類農家になったのか」",
+      "url": "https://www.smithsonianmag.com/science-nature/how-ants-became-worlds-best-fungus-farmers-180962871/"
+    },
+    "references": [
+      {
+        "title": "マギル大学 科学と社会室「ハキリアリは菌を育てる農家だと知っていましたか？」",
+        "url": "https://www.mcgill.ca/oss/article/did-you-know/did-you-know-leafcutter-ants-are-farmers-who-grow-fungi"
+      }
+    ],
+    "choiceNotes": [
+      "ハキリアリの幼虫も、葉ではなく巣の中で育てた菌を食べて育ちます。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ani-periodical-cicada-17-years",
+    "category": "生きもの",
+    "prompt": "北アメリカ東部の周期ゼミが一斉に現れる周期は、13年ともう一つは何年？",
+    "choices": [
+      "7年",
+      "11年",
+      "15年",
+      "17年"
+    ],
+    "answer": 3,
+    "explanation": "北アメリカ東部の周期ゼミは、幼虫として13年又は17年を土の中で過ごし、同じ年に一斉に成虫になって大発生します。周期がどちらも素数であることから「素数ゼミ」とも呼ばれます。",
+    "hint": "どちらの周期も、1とその数自身でしか割り切れない数です。",
+    "art": "octopus",
+    "reference": {
+      "title": "ペンシルベニア州立大学エクステンション「周期ゼミ」",
+      "url": "https://extension.psu.edu/periodical-cicada"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ani-cricket-ears-forelegs",
+    "category": "生きもの",
+    "prompt": "コオロギの耳（音を受け取る鼓膜）は、体のどこにある？",
+    "choices": [
+      "前脚",
+      "頭の横",
+      "触角の付け根",
+      "腹部の付け根"
+    ],
+    "answer": 0,
+    "explanation": "コオロギの耳は前脚のすねの付け根近くにあり、前後2枚の鼓膜を持ちます。北海道大学などの研究では、音を受けて振動するのは主に後ろ側の大きく薄い鼓膜であることが示されました。",
+    "hint": "歩いたり跳ねたりする時にも使う部分です。",
+    "art": "octopus",
+    "reference": {
+      "title": "北海道大学「コオロギの聴覚器官に関するプレスリリース（2019年3月5日）」",
+      "url": "https://www.hokudai.ac.jp/news/190305_pr.pdf"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      "バッタの仲間は、腹部の付け根の両側に耳（鼓膜）があります。"
+    ]
+  },
+  {
+    "id": "ani-ladybug-name-sun",
+    "category": "生きもの",
+    "prompt": "テントウムシの漢字「天道虫」の「天道」は、何を指す言葉？",
+    "choices": [
+      "虹",
+      "月",
+      "雷",
+      "太陽"
+    ],
+    "answer": 3,
+    "explanation": "「天道」はお天道様、つまり太陽のことです。テントウムシは指先など高い所へ登ってから飛び立つ習性があり、その姿が太陽に向かって飛んでいくように見えることから名付けられたと言われます。",
+    "hint": "高い所へ登ってから飛び立つ習性が、名前の由来に関係しています。",
+    "art": "octopus",
+    "reference": {
+      "title": "るるぶKids「てんとう虫を観察しよう！幼虫時代や種類・名前の由来・食べ物などを徹底解説」",
+      "url": "https://kids.rurubu.jp/article/181807/"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ani-tyrannosaurus-two-fingers",
+    "category": "生きもの",
+    "prompt": "ティラノサウルスの短い前脚の先には、指が何本ある？",
+    "choices": [
+      "1本",
+      "2本",
+      "3本",
+      "4本"
+    ],
+    "answer": 1,
+    "explanation": "ティラノサウルスの前脚には、爪のある指が2本しかありません。昔は3本指の姿で復元されることもありましたが、アメリカ自然史博物館は近縁種の化石などをもとに、1920年代までに展示を2本指の姿へ改めました。",
+    "hint": "多くの肉食恐竜が持つ3本の指より、更に少ない数です。",
+    "art": "octopus",
+    "reference": {
+      "title": "アメリカ自然史博物館「ティラノサウルスはどのようにして3本目の爪を『失った』のか」",
+      "url": "https://www.amnh.org/explore/news-blogs/t-rex-third-claw"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      "アロサウルスなど多くの獣脚類は、前脚に3本の指を持っていました。",
+      null
+    ]
+  },
+  {
+    "id": "ani-iguanodon-first-dinosauria",
+    "category": "生きもの",
+    "prompt": "1842年に「恐竜（Dinosauria）」というグループ名が作られた時、そこに含められた恐竜は？",
+    "choices": [
+      "ティラノサウルス",
+      "イグアノドン",
+      "トリケラトプス",
+      "ブラキオサウルス"
+    ],
+    "answer": 1,
+    "explanation": "イギリスの解剖学者リチャード・オーウェンは、メガロサウルス、イグアノドン、ヒラエオサウルスの3つの属をまとめて「恐竜」と名付けました。他の3つの恐竜は、いずれもこの後に発見され、名付けられました。",
+    "hint": "植物食で、親指にとがったスパイクを持つ恐竜です。",
+    "art": "octopus",
+    "reference": {
+      "title": "リンダ・ホール図書館「『恐竜』という言葉が作られる（1842年）」",
+      "url": "https://www.lindahall.org/experience/digital-exhibitions/paper-dinosaurs/03-early-restorations/04-the-word-dinosaur-is-coined-1842/"
+    },
+    "choiceNotes": [
+      "ティラノサウルスは1905年に名付けられた、白亜紀末の北アメリカにいた大型の肉食恐竜です。",
+      null,
+      "トリケラトプスは1889年に名付けられた、頭に大きなフリルと角を持つ植物食恐竜です。",
+      "ブラキオサウルスは1903年に名付けられた、前脚が長く首を高く上げていた大型の植物食恐竜です。"
+    ]
+  },
+  {
+    "id": "ani-dinosaur-name-terrible-lizard",
+    "category": "生きもの",
+    "prompt": "「恐竜」を表す英語 dinosaur の元になったギリシャ語は、どんな意味？",
+    "choices": [
+      "恐ろしいトカゲ",
+      "恐ろしい竜",
+      "恐ろしいワニ",
+      "恐ろしいヘビ"
+    ],
+    "answer": 0,
+    "explanation": "dinosaur は、ギリシャ語の「デイノス（恐ろしい）」と「サウロス（トカゲ）」を組み合わせて、1842年にリチャード・オーウェンが作った言葉です。日本語の「恐竜」では、トカゲの部分が「竜」と訳されています。",
+    "hint": "日本語訳の「恐竜」とは、後半の生き物が違います。",
+    "art": "octopus",
+    "reference": {
+      "title": "ブリタニカ百科事典「恐竜」",
+      "url": "https://www.britannica.com/animal/dinosaur"
+    },
+    "references": [
+      {
+        "title": "リンダ・ホール図書館「『恐竜』という言葉が作られる（1842年）」",
+        "url": "https://www.lindahall.org/experience/digital-exhibitions/paper-dinosaurs/03-early-restorations/04-the-word-dinosaur-is-coined-1842/"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ast-mercury-spin-orbit-resonance",
+    "category": "天文",
+    "prompt": "水星は太陽の周りを2周する間に、何回自転する？",
+    "choices": [
+      "1回",
+      "2回",
+      "3回",
+      "4回"
+    ],
+    "answer": 2,
+    "explanation": "水星の自転と公転は「3:2の共鳴」と呼ばれる関係にあり、2回公転する間にちょうど3回自転します。そのため、日の出から次の日の出までの1日（太陽日）は約176日と、水星の1年（約88日）の2倍もあります。",
+    "hint": "水星の自転周期は約59日、公転周期は約88日です。",
+    "art": "moon",
+    "reference": {
+      "title": "Wikipedia「水星」",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%98%9F"
+    },
+    "choiceNotes": [
+      null,
+      "公転2周の間に2回自転すると、月と同じように常に同じ面が太陽を向きます。1965年のレーダー観測までは、水星はこの状態だと考えられていました。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ast-mars-approach-interval",
+    "category": "天文",
+    "prompt": "地球と火星が接近する機会は、およそどのくらいの間隔で巡ってくる？",
+    "choices": [
+      "約1年",
+      "約2年2か月",
+      "約5年",
+      "約15年"
+    ],
+    "answer": 1,
+    "explanation": "内側を速く公転する地球が、外側の火星に約780日（約2年2か月）ごとに追いつき、追い越すためです。火星の軌道は楕円形なので、接近のたびに地球との距離は大きく変わります。",
+    "hint": "陸上競技のトラックで、内側のレーンを走る速い走者が外側の遅い走者を追い越す場面を想像してみましょう。",
+    "art": "moon",
+    "reference": {
+      "title": "国立天文台「火星が地球に最接近（2025年1月）」",
+      "url": "https://www.nao.ac.jp/astro/sky/2025/01-topics05.html"
+    },
+    "references": [
+      {
+        "title": "国立天文台「火星大接近2018」",
+        "url": "https://www.nao.ac.jp/astro/feature/mars2018/"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      "約15年は、2003年と2018年のように特に近づく「大接近」が起きた間隔の一例です。"
+    ]
+  },
+  {
+    "id": "ast-eris-planet-definition",
+    "category": "天文",
+    "prompt": "冥王星より質量が大きいと分かり、2006年に惑星の定義が作られるきっかけとなった天体は？",
+    "choices": [
+      "エリス",
+      "セドナ",
+      "マケマケ",
+      "ハウメア"
+    ],
+    "answer": 0,
+    "explanation": "2005年に発見が発表されたエリスは冥王星より約27％重く、惑星に加えるべきかどうかが議論になりました。これを受けて国際天文学連合は2006年に惑星を定義し、エリスも冥王星も準惑星に分類されました。",
+    "hint": "名前は、ギリシャ神話で争いや不和をもたらした女神に由来します。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「準惑星エリス」",
+      "url": "https://science.nasa.gov/dwarf-planets/eris/"
+    },
+    "choiceNotes": [
+      null,
+      "セドナは2003年に見つかった太陽系外縁天体で、太陽から非常に遠くまで離れる細長い軌道で知られます。",
+      "マケマケは2008年に準惑星に加えられた天体で、名前はイースター島の神話の創造神に由来します。",
+      "ハウメアは細長い形と速い自転で知られる準惑星で、名前はハワイの女神に由来します。"
+    ]
+  },
+  {
+    "id": "ast-moon-receding-rate",
+    "category": "天文",
+    "prompt": "月は地球から、1年におよそどれくらいずつ遠ざかっている？",
+    "choices": [
+      "約3.8mm",
+      "約3.8cm",
+      "約38cm",
+      "約3.8m"
+    ],
+    "answer": 1,
+    "explanation": "アポロ計画で月面に置かれた反射鏡にレーザー光を当て、往復にかかる時間を測ることで分かりました。地球の海の潮汐が月の公転に影響を与え、月は1年に約3.8cmずつ遠ざかっています。",
+    "hint": "人の爪が伸びる速さと同じくらいだといわれます。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「月までの距離の測定」",
+      "url": "https://eclipse.gsfc.nasa.gov/SEhelp/ApolloLaser.html"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ast-change4-far-side-landing",
+    "category": "天文",
+    "prompt": "2019年、史上初めて月の裏側への軟着陸に成功した探査機は？",
+    "choices": [
+      "ルナ9号",
+      "サーベイヤー1号",
+      "チャンドラヤーン3号",
+      "嫦娥4号"
+    ],
+    "answer": 3,
+    "explanation": "中国の嫦娥4号は2019年1月3日、月の裏側にあるフォン・カルマン・クレーターに着陸しました。裏側からは地球と直接交信できないため、前年に打ち上げた中継衛星「鵲橋」を経由して通信しました。",
+    "hint": "名前は、月にすむとされる伝説の女神に由来します。",
+    "art": "moon",
+    "reference": {
+      "title": "アストロアーツ「中国の『嫦娥4号』、史上初めて月の裏側に着陸」",
+      "url": "https://www.astroarts.co.jp/article/hl/a/10409_change4"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「嫦娥4号」",
+        "url": "https://ja.wikipedia.org/wiki/%E5%AB%A6%E5%A8%A54%E5%8F%B7"
+      }
+    ],
+    "choiceNotes": [
+      "ルナ9号は1966年に旧ソ連が送った探査機で、月の表側で史上初めて軟着陸に成功しました。",
+      "サーベイヤー1号は、1966年にアメリカとして初めて月面軟着陸に成功した探査機です。",
+      "チャンドラヤーン3号は、2023年にインドが月の南極付近に着陸させた探査機です。",
+      null
+    ]
+  },
+  {
+    "id": "ast-slim-fifth-country",
+    "category": "天文",
+    "prompt": "2024年1月、探査機SLIMの着陸成功で、日本は月面着陸に成功した何番目の国になった？",
+    "choices": [
+      "3番目",
+      "4番目",
+      "5番目",
+      "6番目"
+    ],
+    "answer": 2,
+    "explanation": "SLIMは日本時間2024年1月20日に月面に着陸し、日本は旧ソ連、アメリカ、中国、インドに続く5番目の国になりました。SLIMは、狙った地点に正確に降りる「ピンポイント着陸」の技術を実証するための探査機です。",
+    "hint": "冷戦期に競い合った2か国の後、21世紀に入ってアジアの国々が続きました。",
+    "art": "moon",
+    "reference": {
+      "title": "AIAA「日本が月面に探査機を着陸させた5番目の国に」",
+      "url": "https://aiaa.org/2024/01/22/japan-becomes-fifth-country-to-land-a-spacecraft-on-the-moon/"
+    },
+    "choiceNotes": [
+      "3番目は、2013年に嫦娥3号を着陸させた中国です。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ast-sunspot-cycle",
+    "category": "天文",
+    "prompt": "太陽の黒点の数は、およそ何年の周期で増えたり減ったりしている？",
+    "choices": [
+      "約5年",
+      "約8年",
+      "約11年",
+      "約22年"
+    ],
+    "answer": 2,
+    "explanation": "黒点やフレアなどの活動は約11年の周期で増減し、黒点が多い時期を極大期、少ない時期を極小期と呼びます。この周期は、1843年にドイツのシュワーベが黒点数の変化から発見しました。",
+    "hint": "20年あまりの間に、黒点の多い時期がおよそ2回巡ってきます。",
+    "art": "moon",
+    "reference": {
+      "title": "天文学辞典「太陽周期活動」",
+      "url": "https://astro-dic.jp/solar-cyclic-activity/"
+    },
+    "references": [
+      {
+        "title": "天文学辞典「黒点相対数」",
+        "url": "https://astro-dic.jp/relative-sunspot-number/"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      "約22年は、黒点の磁場の向き（極性）まで含めて元の状態に戻るまでの周期です。"
+    ]
+  },
+  {
+    "id": "ast-geminids-phaethon",
+    "category": "天文",
+    "prompt": "流星群の母天体の多くは彗星だが、小惑星フェートンを母天体とする流星群はどれ？",
+    "choices": [
+      "ペルセウス座流星群",
+      "しし座流星群",
+      "オリオン座流星群",
+      "ふたご座流星群"
+    ],
+    "answer": 3,
+    "explanation": "12月中旬に極大を迎えるふたご座流星群は、小惑星フェートン（ファエトン）を母天体とする珍しい流星群です。JAXAの探査機DESTINY+は、このフェートンのそばを通過しながら観測するフライバイ探査を目指しています。",
+    "hint": "三大流星群の一つで、冬の寒い時期に見ごろを迎えます。",
+    "art": "moon",
+    "reference": {
+      "title": "国立天文台「ふたご座流星群」",
+      "url": "https://www.nao.ac.jp/astro/basic/geminid.html"
+    },
+    "references": [
+      {
+        "title": "国立天文台「ペルセウス座流星群」",
+        "url": "https://www.nao.ac.jp/astro/basic/perseid.html"
+      },
+      {
+        "title": "国立天文台「2009年11月 しし座流星群の情報」",
+        "url": "https://naojcamp.nao.ac.jp/phenomena/20091118/"
+      },
+      {
+        "title": "JAXA宇宙科学研究所「深宇宙探査技術実証機 DESTINY⁺」",
+        "url": "https://www.isas.jaxa.jp/missions/spacecraft/developing/destiny_plus.html"
+      }
+    ],
+    "choiceNotes": [
+      "ペルセウス座流星群の母天体は、約130年周期で太陽を回るスイフト・タットル彗星です。",
+      "しし座流星群の母天体はテンペル・タットル彗星で、その公転周期である約33年ごとに大出現が期待されてきました。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ast-halley-two-meteor-showers",
+    "category": "天文",
+    "prompt": "ハレー彗星が軌道上に残したちりによって起こる流星群は、1年にいくつ見られる？",
+    "choices": [
+      "1つ",
+      "2つ",
+      "3つ",
+      "4つ"
+    ],
+    "answer": 1,
+    "explanation": "地球は1年に2回、ハレー彗星の軌道に近い所を通るため、5月上旬のみずがめ座η（エータ）流星群と10月下旬のオリオン座流星群の2つが見られます。どちらもハレー彗星を母天体とする流星群です。",
+    "hint": "地球の公転軌道と彗星の軌道が、何か所で近づくかを考えてみましょう。",
+    "art": "moon",
+    "reference": {
+      "title": "国立天文台「みずがめ座η（エータ）流星群が極大（2025年5月）」",
+      "url": "https://www.nao.ac.jp/astro/sky/2025/05-topics01.html"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ast-shoemaker-levy-9-jupiter",
+    "category": "天文",
+    "prompt": "1994年7月、分裂した20個以上の破片が次々と木星に衝突した彗星は？",
+    "choices": [
+      "シューメーカー・レヴィ第9彗星",
+      "ヘール・ボップ彗星",
+      "百武彗星",
+      "テンペル第1彗星"
+    ],
+    "answer": 0,
+    "explanation": "シューメーカー・レヴィ第9彗星は木星の重力にとらえられ、1992年の接近時に潮汐力で少なくとも21個に分裂しました。1994年7月16〜22日の衝突は、人類が初めて観測した彗星と惑星の衝突として知られます。",
+    "hint": "発見者である夫妻ともう一人の名前に、番号が添えられています。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「木星への歴史的な彗星衝突が惑星防衛につながった経緯」",
+      "url": "https://science.nasa.gov/missions/hubble/how-historic-jupiter-comet-impact-led-to-planetary-defense"
+    },
+    "references": [
+      {
+        "title": "EBSCO「Comet Shoemaker-Levy 9 Collides with Jupiter（シューメーカー・レヴィ第9彗星の木星衝突）」",
+        "url": "https://ebsco.com/research-starters/earth-and-atmospheric-sciences/comet-shoemaker-levy-9-collides-jupiter"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      "ヘール・ボップ彗星は、1997年頃に長い期間肉眼で見えた大彗星です。",
+      "百武彗星は日本のアマチュア天文家・百武裕司が発見した彗星で、1996年に地球へ接近して長い尾を見せました。",
+      "テンペル第1彗星は、2005年にNASAの探査機ディープ・インパクトが衝突体をぶつけた彗星です。"
+    ]
+  },
+  {
+    "id": "ast-dart-dimorphos-period",
+    "category": "天文",
+    "prompt": "小惑星ディディモスの衛星ディモルフォスは、2022年に探査機DARTの衝突で公転周期が約何分短くなった？",
+    "choices": [
+      "約1分",
+      "約7分",
+      "約33分",
+      "約120分"
+    ],
+    "answer": 2,
+    "explanation": "NASAのDARTは、小惑星の軌道を変えて地球への衝突を防ぐ「惑星防衛」の技術を試す実験でした。衝突前に約11時間55分だった公転周期は約33分も短くなり、飛び散った岩石の反動も加わって予想を大きく上回る効果が出ました。",
+    "hint": "探査機がぶつかった勢いだけから見積もった予想の、数倍の効果がありました。",
+    "art": "moon",
+    "reference": {
+      "title": "PubMed「DARTの衝突によるディモルフォスの公転周期の変化」",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36858072/"
+    },
+    "choiceNotes": [
+      null,
+      "約7分は、探査機自体の運動量だけが小惑星に伝わった場合に予想されていた変化量です。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ast-uranus-moons-shakespeare",
+    "category": "天文",
+    "prompt": "天王星の衛星の多くは、主に誰の作品の登場人物にちなんで名付けられている？",
+    "choices": [
+      "ホメロス",
+      "ダンテ",
+      "ゲーテ",
+      "シェイクスピア"
+    ],
+    "answer": 3,
+    "explanation": "他の惑星の衛星の多くはギリシャ・ローマ神話にちなみますが、天王星の衛星はシェイクスピアとアレキサンダー・ポープの作品の登場人物から名付けられています。『夏の夜の夢』の妖精の王と女王の名を持つオベロンとティタニアが代表例です。",
+    "hint": "衛星には、ミランダ、アリエル、オベロンといった名前が付いています。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「天王星の基礎データ」",
+      "url": "https://science.nasa.gov/uranus/facts/"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ast-herschel-georgium-sidus",
+    "category": "天文",
+    "prompt": "天王星を発見したハーシェルが、当初その星に付けようとした名前は誰にちなむもの？",
+    "choices": [
+      "ジョージ3世",
+      "ルイ16世",
+      "エカチェリーナ2世",
+      "フリードリヒ2世"
+    ],
+    "answer": 0,
+    "explanation": "ハーシェルは英国王ジョージ3世にちなみ「ジョージの星（ゲオルギウム・シドゥス）」と名付けようとしましたが、定着しませんでした。他の惑星のように神話の神の名にすべきだとして、ボーデが提案した「ウラヌス」が使われるようになりました。",
+    "hint": "ハーシェルが暮らし、活躍していた国の当時の君主です。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「天王星の基礎データ」",
+      "url": "https://science.nasa.gov/uranus/facts/"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「Uranus」（英語版）",
+        "url": "https://en.wikipedia.org/wiki/Uranus"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ast-laika-first-orbit",
+    "category": "天文",
+    "prompt": "1957年にスプートニク2号に乗り、地球を周回した最初の動物となったソ連の犬の名前は？",
+    "choices": [
+      "ベルカ",
+      "ストレルカ",
+      "ツィガン",
+      "ライカ"
+    ],
+    "answer": 3,
+    "explanation": "ライカはモスクワの野良犬の中から選ばれ、1957年11月3日に打ち上げられたスプートニク2号で地球を周回した最初の動物になりました。地球へ戻る手段はなく、片道だけの飛行でした。",
+    "hint": "その名前は、ロシアの狩猟犬の犬種の呼び名と同じです。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「60年前：地球を周回した最初の動物」",
+      "url": "https://www.nasa.gov/history/60-years-ago-the-first-animal-in-orbit/"
+    },
+    "choiceNotes": [
+      "ベルカは、1960年にストレルカとともに地球を周回し、生きて帰還したソ連の犬です。",
+      null,
+      "ツィガンは、1951年にデジクとともにロケットの弾道飛行で宇宙に達したソ連の犬で、地球を周回してはいません。",
+      null
+    ]
+  },
+  {
+    "id": "ast-mir-space-station",
+    "category": "天文",
+    "prompt": "1986年に中核部分が打ち上げられ、2001年に大気圏へ再突入したソ連・ロシアの宇宙ステーションは？",
+    "choices": [
+      "スカイラブ",
+      "ミール",
+      "サリュート1号",
+      "天宮1号"
+    ],
+    "answer": 1,
+    "explanation": "ミールは1986年に中核モジュールが打ち上げられ、モジュールを追加しながら運用されました。計画寿命の3倍以上となる15年間使われた後、2001年3月に南太平洋へ制御された形で落とされました。",
+    "hint": "名前はロシア語で「平和」や「世界」を意味します。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「20年前：宇宙ステーション・ミールが大気圏に再突入」",
+      "url": "https://www.nasa.gov/history/20-years-ago-space-station-mir-reenters-earths-atmosphere/"
+    },
+    "references": [
+      {
+        "title": "ESA「Mir FAQs - About the re-entry（ミールの再突入に関するよくある質問）」",
+        "url": "https://www.esa.int/About_Us/Corporate_news/Mir_FAQs_-_About_the_re-entry"
+      }
+    ],
+    "choiceNotes": [
+      "スカイラブは、1973年に打ち上げられたアメリカ初の宇宙ステーションです。",
+      null,
+      "サリュート1号は、1971年に旧ソ連が打ち上げた世界初の宇宙ステーションです。",
+      "天宮1号は、2011年に打ち上げられた中国初の宇宙実験室です。"
+    ]
+  },
+  {
+    "id": "ast-ingenuity-wright-fabric",
+    "category": "天文",
+    "prompt": "2021年に火星で飛行したヘリコプター「インジェニュイティ」に、記念として積まれていたものは？",
+    "choices": [
+      "ライト兄弟の機体の布",
+      "リンドバーグ機の部品",
+      "ガガーリンの宇宙服の布",
+      "アポロ11号の月の石"
+    ],
+    "answer": 0,
+    "explanation": "インジェニュイティは2021年4月19日、地球以外の惑星で初めて動力を使った制御飛行に成功しました。機体には、1903年に人類初の有人動力飛行をしたライト兄弟の「フライヤー号」の翼の布が、切手ほどの大きさで取り付けられていました。",
+    "hint": "地球の空で「初めて」を成し遂げた機体に、敬意を表したものです。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA「ライト兄弟」",
+      "url": "https://science.nasa.gov/photojournal/the-wright-brothers/"
+    },
+    "references": [
+      {
+        "title": "NASA JSC Roundup「NASAの火星ヘリコプター『インジェニュイティ』が歴史的な初飛行に成功」",
+        "url": "https://roundupreads.jsc.nasa.gov/roundup/1671"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ast-golden-record-shakuhachi",
+    "category": "天文",
+    "prompt": "ボイジャー探査機に積まれた「ゴールデンレコード」に、日本の音楽として収められたのは何の演奏？",
+    "choices": [
+      "箏",
+      "三味線",
+      "尺八",
+      "和太鼓"
+    ],
+    "answer": 2,
+    "explanation": "1977年に打ち上げられたボイジャー1号・2号には、地球の音や世界各地の音楽を収めた金色のレコードが積まれています。日本からは、山口五郎が演奏する尺八の古典曲『鶴の巣籠』が選ばれました。",
+    "hint": "収録された曲は『鶴の巣籠（つるのすごもり）』という古典曲です。",
+    "art": "moon",
+    "reference": {
+      "title": "NASA JPL「ゴールデンレコードの音楽」",
+      "url": "https://voyager.jpl.nasa.gov/golden-record/whats-on-the-record/music/"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ast-tycho-supernova-1572",
+    "category": "天文",
+    "prompt": "1572年にカシオペヤ座に現れた超新星を精密に観測し、「天は不変」という考えを覆した天文学者は？",
+    "choices": [
+      "ニコラウス・コペルニクス",
+      "ガリレオ・ガリレイ",
+      "ヨハネス・ケプラー",
+      "ティコ・ブラーエ"
+    ],
+    "answer": 3,
+    "explanation": "デンマークのティコ・ブラーエは、1572年11月に現れた「新しい星」を精密に観測し、それが彗星のような近い天体ではなく、はるか遠くの恒星の世界にあることを示しました。この星は金星ほどの明るさになり、昼間でも見えました。",
+    "hint": "肉眼による精密な観測で知られ、その膨大なデータは後に助手のケプラーへ受け継がれました。",
+    "art": "moon",
+    "reference": {
+      "title": "ブリタニカ百科事典「ティコの新星」",
+      "url": "https://www.britannica.com/place/Tychos-Nova"
+    },
+    "choiceNotes": [
+      "コペルニクスは1543年に亡くなっており、この超新星が現れた時には既にこの世にいませんでした。",
+      null,
+      "ケプラーは1604年に現れた別の超新星を観測し、そちらは「ケプラーの超新星」と呼ばれます。",
+      null
+    ]
+  },
+  {
+    "id": "ast-leavitt-period-luminosity",
+    "category": "天文",
+    "prompt": "セファイド型変光星の変光周期と明るさの関係を見つけ、宇宙の距離測定に道を開いた女性天文学者は？",
+    "choices": [
+      "ヘンリエッタ・リービット",
+      "セシリア・ペイン",
+      "ジョスリン・ベル",
+      "ヴェラ・ルービン"
+    ],
+    "answer": 0,
+    "explanation": "ハーバード大学天文台で働いていたリービットは、小マゼラン雲のセファイド型変光星を調べ、変光周期が長い星ほど明るいことを1912年に発表しました。周期から本当の明るさが分かるため、遠い銀河までの距離を測る「ものさし」になりました。",
+    "hint": "20世紀初めに、ハーバード大学天文台で星の写真乾板を調べる仕事をしていた人物です。",
+    "art": "moon",
+    "reference": {
+      "title": "ブリタニカ百科事典「ヘンリエッタ・スワン・リービット」",
+      "url": "https://www.britannica.com/biography/Henrietta-Swan-Leavitt"
+    },
+    "references": [
+      {
+        "title": "EBSCO「Leavitt Discovers How to Measure Galactic Distances（リービットが銀河の距離の測り方を発見）」",
+        "url": "https://www.ebsco.com/research-starters/history/leavitt-discovers-how-measure-galactic-distances"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      "セシリア・ペインは、1925年の博士論文で、恒星の大部分が水素とヘリウムでできていることを示しました。",
+      "ジョスリン・ベルは、大学院生だった1967年にパルサーを発見しました。",
+      "ヴェラ・ルービンは、銀河の回転速度の観測から、暗黒物質が存在する有力な証拠を示しました。"
+    ]
+  },
+  {
+    "id": "ast-51-pegasi-b-hot-jupiter",
+    "category": "天文",
+    "prompt": "1995年に見つかった、太陽に似た恒星を回る初の系外惑星「ペガスス座51番星b」はどんな惑星？",
+    "choices": [
+      "地球ほどの岩石惑星",
+      "約4日で公転する巨大ガス惑星",
+      "主星から遠い氷の惑星",
+      "主星を持たない浮遊惑星"
+    ],
+    "answer": 1,
+    "explanation": "マイヨールとケローが発見したこの惑星は、木星の約半分の質量を持つガス惑星なのに、主星のすぐ近くを約4日で公転していました。このような「ホット・ジュピター」の存在は当時の常識を覆し、2人は2019年にノーベル物理学賞を受賞しました。",
+    "hint": "見つかった惑星は、主星のすぐそばで灼熱にさらされています。",
+    "art": "moon",
+    "reference": {
+      "title": "ESA「系外惑星ペガスス座51番星bの想像図」",
+      "url": "https://www.esa.int/ESA_Multimedia/Images/2023/03/Artist_s_impression_of_exoplanet_51_Pegasi_b"
+    },
+    "references": [
+      {
+        "title": "ジュネーブ大学「2019年ノーベル物理学賞」",
+        "url": "https://unige.ch/sciences/astro/nobel2019/en"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ast-sidereal-day-length",
+    "category": "天文",
+    "prompt": "地球が恒星を基準にして1回自転する時間（1恒星日）は、およそどれくらい？",
+    "choices": [
+      "23時間4分",
+      "23時間56分",
+      "24時間",
+      "24時間4分"
+    ],
+    "answer": 1,
+    "explanation": "地球は自転しながら太陽の周りを公転しているので、太陽が再び南中するまでには、恒星を基準にした1回転より約4分余計に回る必要があります。そのため1恒星日は約23時間56分と、太陽を基準にした1日より短くなります。",
+    "hint": "星は毎日、前の日より少しだけ早い時刻に同じ位置へやって来ます。",
+    "art": "moon",
+    "reference": {
+      "title": "国立天文台 暦計算室「暦Wiki：1日とは？／1日の長さ」",
+      "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/CDD7C1C72F1C6FCA4C8A4CFA1A92F1C6FCA4CEC4B9A4B5.html"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      "24時間は、太陽が南中してから次に南中するまでの平均の長さ（平均太陽日）です。",
+      null
+    ]
+  },
+  {
+    "id": "ast-lunar-eclipse-red-color",
+    "category": "天文",
+    "prompt": "皆既月食の時、月が真っ暗にならずに赤黒く見える主な理由は？",
+    "choices": [
+      "月面の鉄さびが見える",
+      "月が自らの熱で光る",
+      "太陽のコロナが照らす",
+      "地球の大気で曲がった光が届く"
+    ],
+    "answer": 3,
+    "explanation": "太陽の光は地球の大気を通る時に曲げられ、地球の縁を回り込むようにして影の中の月に届きます。夕焼けと同じように、大気を通る間に青い光が散らされて赤い光が多く残るため、月は赤銅色に見えます。",
+    "hint": "月から地球を見たら、どんな景色が見えるかを想像してみましょう。",
+    "art": "moon",
+    "reference": {
+      "title": "国立天文台 暦計算室「暦Wiki：月食／種類」",
+      "url": "https://eco.mtk.nao.ac.jp/koyomi/wiki/B7EEBFA92FBCEFCEE0.html"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ast-geostationary-orbit-altitude",
+    "category": "天文",
+    "prompt": "気象衛星ひまわりなどが回る、赤道上空の「静止軌道」の高度はおよそどれくらい？",
+    "choices": [
+      "約400km",
+      "約2万km",
+      "約3万6000km",
+      "約38万km"
+    ],
+    "answer": 2,
+    "explanation": "静止軌道の衛星は、地球の自転と同じ周期で赤道上空を回るため、地上からは空の1点に止まって見えます。ひまわりは東経約140.7度の赤道上空、高度約35,800kmにあり、同じ範囲を常に観測できます。",
+    "hint": "地球の直径（約1万3000km）のおよそ3倍の高さです。",
+    "art": "moon",
+    "reference": {
+      "title": "気象庁「気象衛星観測について」",
+      "url": "https://www.data.jma.go.jp/sat_info/himawari/satellite.html"
+    },
+    "choiceNotes": [
+      "約400kmは、国際宇宙ステーションが周回している高さです。",
+      null,
+      null,
+      "約38万kmは、地球から月までの平均距離に近い値です。"
+    ]
+  },
+  {
+    "id": "ast-ophiuchus-ecliptic",
+    "category": "天文",
+    "prompt": "黄道（太陽の通り道）上にあるのに、黄道十二星座には数えられていない星座は？",
+    "choices": [
+      "へびつかい座",
+      "くじら座",
+      "オリオン座",
+      "ペガスス座"
+    ],
+    "answer": 0,
+    "explanation": "黄道十二星座とは、黄道を含む星座のうち、へびつかい座を除く12の星座を指します。現在の星座の境界では、太陽はさそり座といて座の間で、へびつかい座の中を通過します。",
+    "hint": "その星座は、ギリシャ神話の医術の神アスクレピオスの姿とされています。",
+    "art": "moon",
+    "reference": {
+      "title": "天文学辞典「黄道十二星座」",
+      "url": "https://astro-dic.jp/ecliptical-constellations/"
+    },
+    "choiceNotes": [
+      null,
+      "くじら座には、明るさが大きく変わる変光星ミラがあります。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "ast-sun-galactic-orbit",
+    "category": "天文",
+    "prompt": "太陽系が天の川銀河の中心の周りを1周するのにかかる時間は、およそどれくらい？",
+    "choices": [
+      "約2万年",
+      "約200万年",
+      "約2億年",
+      "約200億年"
+    ],
+    "answer": 2,
+    "explanation": "国立天文台のVERAによる精密測量では、太陽系は銀河中心から約2万6100光年の位置を秒速約240kmで回っており、約2億年で1周すると見積もられました。回転速度の見積もりによっては、約2.4億年とされることもあります。",
+    "hint": "約46億年前に生まれた太陽系は、これまでに銀河を20周前後しています。",
+    "art": "moon",
+    "reference": {
+      "title": "国立天文台 VERA「天の川銀河の基本尺度を正確に決定」",
+      "url": "https://www.miz.nao.ac.jp/vera/content/pr/pr20120925/c04.html"
+    },
+    "references": [
+      {
+        "title": "天文学辞典「銀河回転」",
+        "url": "https://astro-dic.jp/galactic-rotation/"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      "約200億年は、宇宙の年齢（約138億年）よりも長い時間です。"
+    ]
+  },
+  {
+    "id": "geo-chikuma-river-nagano",
+    "category": "地理",
+    "prompt": "新潟県を流れる信濃川は、上流の長野県内では何という名前で呼ばれている？",
+    "choices": [
+      "犀川",
+      "千曲川",
+      "天竜川",
+      "梓川"
+    ],
+    "answer": 1,
+    "explanation": "信濃川は長野県内では千曲川と呼ばれ、新潟県に入ると「信濃の国（今の長野県）から流れて来る川」という意味で信濃川と呼ばれます。全長約367kmのうち、約214kmが千曲川の区間です。",
+    "hint": "島崎藤村が「小諸なる古城のほとり」で始まる詩に詠んだ川です。",
+    "art": "compass",
+    "reference": {
+      "title": "国土交通省「日本の川 千曲川（信濃川）」",
+      "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0406_chikuma/0406_chikuma_00.html"
+    },
+    "choiceNotes": [
+      "松本盆地から流れてきて、長野市で千曲川に合流する支流です。",
+      null,
+      "長野県の諏訪湖から南へ流れ出し、静岡県で太平洋に注ぐ別の川です。",
+      "上高地を流れる川で、下流で犀川と名を変えます。"
+    ]
+  },
+  {
+    "id": "geo-kobushigatake-shinano-source",
+    "category": "地理",
+    "prompt": "長野・埼玉・山梨の3県の境にそびえ、信濃川の源流がある山は？",
+    "choices": [
+      "金峰山",
+      "雲取山",
+      "八ヶ岳",
+      "甲武信ヶ岳"
+    ],
+    "answer": 3,
+    "explanation": "甲武信ヶ岳は奥秩父の山で、ここに源を発した流れは長野県と新潟県を通り、日本海に注ぎます。山名は甲斐（山梨）・武蔵（埼玉）・信濃（長野）の旧国名の頭文字を並べたものとする説が有名です。",
+    "hint": "山の名前の漢字に、周りの3県の昔の国名が隠れていると言われます。",
+    "art": "compass",
+    "reference": {
+      "title": "国土交通省「日本の川 千曲川（信濃川）」",
+      "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0406_chikuma/0406_chikuma_00.html"
+    },
+    "choiceNotes": [
+      "山梨県と長野県の境にある山で、山頂の巨岩「五丈岩」で知られます。",
+      "東京都の最高峰で、東京・埼玉・山梨の3都県の境にあります。",
+      "長野県と山梨県にまたがる、いくつもの峰が連なる火山群です。",
+      null
+    ]
+  },
+  {
+    "id": "geo-seta-river-lake-biwa",
+    "category": "地理",
+    "prompt": "琵琶湖から流れ出し、京都府で宇治川、大阪府で淀川と名を変える川は、滋賀県で何と呼ばれる？",
+    "choices": [
+      "瀬田川",
+      "野洲川",
+      "姉川",
+      "安曇川"
+    ],
+    "answer": 0,
+    "explanation": "琵琶湖には周りから多くの川が流れ込みますが、湖から流れ出る自然の川は瀬田川だけです。同じ一本の川が、流れる地域によって瀬田川・宇治川・淀川と名前を変え、大阪湾に注ぎます。",
+    "hint": "大津市を流れ、「唐橋」と呼ばれる古い橋が架かる川です。",
+    "art": "compass",
+    "reference": {
+      "title": "ニッポン旅マガジン「瀬田川、宇治川、淀川、川の名前はなぜ変わる!? 利根川はなぜ変わらない!?」",
+      "url": "https://tabi-mag.jp/river-name/"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      "1570年に織田・徳川軍と浅井・朝倉軍が戦った「姉川の戦い」の舞台になった川です。",
+      null
+    ]
+  },
+  {
+    "id": "geo-japan-alps-gowland",
+    "category": "地理",
+    "prompt": "飛騨山脈などの山々をヨーロッパのアルプスになぞらえ、「日本アルプス」と名付けた英国人は？",
+    "choices": [
+      "ウォルター・ウェストン",
+      "ウィリアム・ゴーランド",
+      "ジョサイア・コンドル",
+      "ジョン・ミルン"
+    ],
+    "answer": 1,
+    "explanation": "お雇い外国人として来日した英国人技師ゴーランドが、飛騨山脈を調査した際、ヨーロッパのアルプスにちなんで名付けたとされます。命名者はウェストンだと誤解されることもあります。",
+    "hint": "この名前を世界に広めた人物ではなく、最初に使った人物が答えです。",
+    "art": "compass",
+    "reference": {
+      "title": "ニッポン旅マガジン「誰が名付けた「日本アルプス」!?」",
+      "url": "https://tabi-mag.jp/japanese-alps/"
+    },
+    "references": [
+      {
+        "title": "Wikipedia（英語版）「Japanese Alps」",
+        "url": "https://en.wikipedia.org/wiki/Japanese_Alps"
+      }
+    ],
+    "choiceNotes": [
+      "1896年にロンドンで『日本アルプスの登山と探検』を出版し、この名を世界に広めた宣教師です。",
+      null,
+      "鹿鳴館などを設計し、日本の近代建築の基礎を築いた建築家です。",
+      "日本で地震学の基礎を築いた学者です。"
+    ]
+  },
+  {
+    "id": "geo-ainu-betsu-river",
+    "category": "地理",
+    "prompt": "登別や紋別など、北海道の地名に多い「べつ（別）」は、アイヌ語で何を意味する言葉に由来する？",
+    "choices": [
+      "山",
+      "海",
+      "川",
+      "岬"
+    ],
+    "answer": 2,
+    "explanation": "「べつ」はアイヌ語で川を意味する「ペッ」に由来し、「別」の字が当てられました。稚内などの「ない（内）」も沢を意味する「ナイ」から来ており、どちらも川に関係する地名です。",
+    "hint": "海から離れた内陸の地名にもたくさん見られる言葉です。",
+    "art": "compass",
+    "reference": {
+      "title": "北海道観光機構「アイヌ文化ガイド」（PDF）",
+      "url": "https://visit-hokkaido.jp/ainu-guide/pdf//ainu_guide_p06.pdf"
+    },
+    "choiceNotes": [
+      "アイヌ語で山は「ヌプリ」といい、ニセコアンヌプリなどの山名に残っています。",
+      "アイヌ語で海は「アトゥイ」といいます。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "geo-izu-peninsula-collision",
+    "category": "地理",
+    "prompt": "南の海にあった火山島や海底火山がプレートに乗って北上し、本州に衝突してできた半島は？",
+    "choices": [
+      "房総半島",
+      "紀伊半島",
+      "伊豆半島",
+      "三浦半島"
+    ],
+    "answer": 2,
+    "explanation": "伊豆半島は、元は遥か南の海にあった海底火山や火山島の集まりです。フィリピン海プレートの北上とともに移動して本州に衝突し、半島になりました。今もプレートが伊豆の大地を本州へ押し続けています。",
+    "hint": "天城山や、熱海・修善寺などの温泉地がある半島です。",
+    "art": "compass",
+    "reference": {
+      "title": "現代ビジネス「フィリピン海プレートによって、はるばる南から運ばれてきた伊豆半島…」",
+      "url": "https://gendai.media/articles/-/120057"
+    },
+    "references": [
+      {
+        "title": "下田市「広報しもだ 平成30年7月号」（PDF）",
+        "url": "https://city.shimoda.shizuoka.jp/file/広報しもだ平成30年7月号6-7頁.pdf"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "geo-sakurajima-taisho-lava",
+    "category": "地理",
+    "prompt": "1914年の大噴火で流れ出た溶岩が海峡を埋め、大隅半島と陸続きになった火山は？",
+    "choices": [
+      "開聞岳",
+      "霧島山",
+      "雲仙岳",
+      "桜島"
+    ],
+    "answer": 3,
+    "explanation": "桜島の「大正噴火」では、流れ出た溶岩が幅300〜400mほどの瀬戸海峡を埋め、それまで島だった桜島が大隅半島とつながりました。溶岩や軽石・火山灰などの噴出物は約2立方kmに達したとされます。",
+    "hint": "鹿児島市の市街地から、錦江湾を挟んで目の前に見える火山です。",
+    "art": "compass",
+    "reference": {
+      "title": "内閣府 防災情報「災害教訓の継承に関する専門調査会報告書 1914 桜島噴火 第2章」（PDF）",
+      "url": "https://www.bousai.go.jp/kyoiku/kyokun/kyoukunnokeishou/rep/1914_sakurajima_funka/pdf/05_chap02.pdf"
+    },
+    "references": [
+      {
+        "title": "鹿児島県「桜島大正噴火100周年 資料」（PDF）",
+        "url": "https://www.pref.kagoshima.jp/aj01/bosai/sonae/sakura100/documents/38032_20140320114753-1.pdf"
+      }
+    ],
+    "choiceNotes": [
+      "円すい形の美しい姿から「薩摩富士」と呼ばれる、薩摩半島南端の火山です。",
+      null,
+      "1990年に始まった噴火で火砕流が発生した、長崎県の島原半島の火山です。",
+      null
+    ]
+  },
+  {
+    "id": "geo-showa-shinzan-field-uplift",
+    "category": "地理",
+    "prompt": "1943年から約2年の間に、有珠山の麓の畑が盛り上がって生まれた北海道の火山は？",
+    "choices": [
+      "昭和新山",
+      "羊蹄山",
+      "樽前山",
+      "十勝岳"
+    ],
+    "answer": 0,
+    "explanation": "1943年末から地震と地面の隆起が始まり、1945年9月に成長が止まるまでに、畑だった土地が標高約400mの溶岩ドームになりました。地元の郵便局長・三松正夫が成長の様子を記録した図は「ミマツダイヤグラム」と呼ばれます。",
+    "hint": "洞爺湖の近くにあり、国の特別天然記念物に指定されている山です。",
+    "art": "compass",
+    "reference": {
+      "title": "観光庁 多言語解説文データベース「昭和新山とミマツダイヤグラム」",
+      "url": "https://www.mlit.go.jp/tagengo-db/H30-00070.html"
+    },
+    "references": [
+      {
+        "title": "内閣府 防災情報「有珠山 火山防災データベース」",
+        "url": "https://www.bousai.go.jp/kyoiku/kyokun/usuzan/database/01/01/02/uzn010102_07.htm"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      "整った円すい形から「蝦夷富士」と呼ばれる火山です。",
+      "支笏湖の南にあり、山頂に溶岩ドームを持つ火山です。",
+      null
+    ]
+  },
+  {
+    "id": "geo-ogata-40n-140e",
+    "category": "地理",
+    "prompt": "秋田県大潟村にある「経緯度交会点」は、北緯何度と東経何度の線が交わる地点？",
+    "choices": [
+      "北緯35度・東経135度",
+      "北緯40度・東経135度",
+      "北緯35度・東経140度",
+      "北緯40度・東経140度"
+    ],
+    "answer": 3,
+    "explanation": "大潟村は湖だった八郎潟を干拓して生まれた村で、北緯40度と東経140度の線が交わる地点に表示塔が立っています。緯度と経度が10度単位でそろって交わる地点は、日本の陸地ではここだけとされます。",
+    "hint": "日本標準時の子午線（東経135度）が通る兵庫県明石市より、ずっと東にある村です。",
+    "art": "compass",
+    "reference": {
+      "title": "るるぶ&more.「経緯度交会点表示塔」",
+      "url": "https://rurubu.jp/andmore/spot/80004273"
+    },
+    "references": [
+      {
+        "title": "マイナビ農業「大潟村ってこんなところ」",
+        "url": "https://agri.mynavi.jp/ogatamura/about"
+      }
+    ],
+    "choiceNotes": [
+      "兵庫県西脇市付近で交わり、「日本のへそ」として知られる組み合わせです。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "geo-yamase-wind",
+    "category": "地理",
+    "prompt": "夏にオホーツク海高気圧から東北地方の太平洋側へ吹き、冷害をもたらすこともある冷たく湿った風は？",
+    "choices": [
+      "からっ風",
+      "やませ",
+      "六甲おろし",
+      "清川だし"
+    ],
+    "answer": 1,
+    "explanation": "やませはオホーツク海高気圧から吹き出す冷たく湿った東寄りの風で、太平洋側の沿岸では曇りや雨の低温の日が続き、稲の不作などの冷害を引き起こしてきました。日本海側は奥羽山脈に遮られ、ほとんど影響を受けません。",
+    "hint": "海の上を渡ってくるため、低い雲や霧を伴うことが多い風です。",
+    "art": "compass",
+    "reference": {
+      "title": "気象庁「東北地方の気候 ～四季の天気～」",
+      "url": "https://www.data.jma.go.jp/cpd/j_climate/tohoku/summer.html"
+    },
+    "choiceNotes": [
+      "冬に関東平野へ吹き下ろす乾いた北西の季節風で、群馬県の名物とも言われます。",
+      null,
+      "六甲山から大阪湾側へ吹き下ろす冬の風で、阪神タイガースの球団歌の通称にもなっています。",
+      "山形県の庄内平野に、最上川の谷から吹き出す強い東寄りの風です。"
+    ]
+  },
+  {
+    "id": "geo-three-rapid-rivers-kuma",
+    "category": "地理",
+    "prompt": "日本三大急流に数えられるのは、最上川・富士川と、どの川？",
+    "choices": [
+      "天竜川",
+      "吉野川",
+      "球磨川",
+      "木曽川"
+    ],
+    "answer": 2,
+    "explanation": "球磨川は熊本県南部の人吉・球磨盆地を流れ、八代海（不知火海）に注ぎます。三大急流の呼び名は流れの速さだけでなく、昔から舟運が盛んで、急流が人々に強い印象を与えた川であることによると考えられています。",
+    "hint": "九州を流れ、川下りやラフティングが盛んな川です。",
+    "art": "compass",
+    "reference": {
+      "title": "ニッポン旅マガジン「日本三大急流とは!?」",
+      "url": "https://tabi-mag.jp/torrent-big3/"
+    },
+    "references": [
+      {
+        "title": "国土交通省「日本の川 球磨川」",
+        "url": "https://www.mlit.go.jp/river/toukei_chousa/kasen/jiten/nihon_kawa/0911_kumagawa/0911_kumagawa_00.html"
+      }
+    ],
+    "choiceNotes": [
+      "諏訪湖を水源とし、「天竜舟下り」などの観光の舟下りで知られる川です。",
+      "「四国三郎」の異名を持ち、徳島県を通って紀伊水道に注ぐ四国の大河です。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "geo-kussharo-caldera-lake",
+    "category": "地理",
+    "prompt": "火山の噴火でできたくぼ地に水がたまった「カルデラ湖」で、日本最大の面積を持つ湖は？",
+    "choices": [
+      "屈斜路湖",
+      "支笏湖",
+      "洞爺湖",
+      "摩周湖"
+    ],
+    "answer": 0,
+    "explanation": "屈斜路湖は北海道東部にあり、面積は約79平方kmと、カルデラ湖として日本最大です。冬に湖面がすっかり凍る淡水湖としても、国内最大級の規模を誇ります。",
+    "hint": "湖岸の砂浜を掘ると温泉が湧き出す「砂湯」で知られる湖です。",
+    "art": "compass",
+    "reference": {
+      "title": "ANA「屈斜路湖（北海道）」",
+      "url": "https://www.ana.co.jp/vacation/fishing/hokkaido/kussharoko/"
+    },
+    "references": [
+      {
+        "title": "北海道観光機構「屈斜路湖」",
+        "url": "https://www.visit-hokkaido.jp/spot/detail_10182.html"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      "日本で2番目に深い湖で、冬でも湖面が凍りにくい日本最北の不凍湖として知られます。",
+      null,
+      "霧が多く、透明度が非常に高いことで知られる湖です。"
+    ]
+  },
+  {
+    "id": "geo-ogasawara-oceanic-islands",
+    "category": "地理",
+    "prompt": "一度も大陸と陸続きになったことがない「海洋島」で、世界自然遺産に登録されているのはどこ？",
+    "choices": [
+      "奄美大島",
+      "西表島",
+      "小笠原諸島",
+      "徳之島"
+    ],
+    "answer": 2,
+    "explanation": "小笠原諸島の生き物は、鳥や風、海流などに運ばれて偶然たどり着いた祖先の子孫で、島で独自に進化しました。陸の貝（カタツムリ）の仲間は9割以上、維管束植物は約4割が固有種です。",
+    "hint": "東京都に属し、「東洋のガラパゴス」とも呼ばれます。",
+    "art": "compass",
+    "reference": {
+      "title": "林野庁「世界自然遺産「小笠原諸島」の概要」",
+      "url": "https://www.rinya.maff.go.jp/j/sin_riyou/sekaiisan/ogasawara_gaiyou.html"
+    },
+    "references": [
+      {
+        "title": "環境省「小笠原諸島の顕著な普遍的価値」",
+        "url": "https://www.env.go.jp/nature/isan/worldheritage/ogasawara/uiversal/index.html"
+      }
+    ],
+    "choiceNotes": [
+      "2021年に徳之島などとともに世界自然遺産になった島で、かつて大陸と陸続きだった時代があります。",
+      "イリオモテヤマネコが生息する沖縄県の島で、2021年に世界自然遺産に登録されました。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "geo-k2-karakoram-survey",
+    "category": "地理",
+    "prompt": "世界で2番目に高い山「K2」の「K」は、何の頭文字？",
+    "choices": [
+      "カシミール",
+      "カラコルム",
+      "クンルン（崑崙）",
+      "カトマンズ"
+    ],
+    "answer": 1,
+    "explanation": "19世紀にイギリスがインドで行った測量で、カラコルム山脈の峰にK1、K2…と番号が付けられました。K2には広く使われる現地名が見当たらなかったため、測量番号がそのまま山の名前として定着しました。",
+    "hint": "パキスタンと中国の国境にそびえる山脈の名前です。",
+    "art": "compass",
+    "reference": {
+      "title": "ExplorersWeb「Where Did the Name K2 Come From?」",
+      "url": "https://explorersweb.com/2020/05/01/where-did-the-name-k2-come-from/"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      "チベット高原の北の縁を東西に走る山脈です。",
+      null
+    ]
+  },
+  {
+    "id": "geo-cape-agulhas-southernmost",
+    "category": "地理",
+    "prompt": "アフリカ大陸の最南端にあたり、大西洋とインド洋の境目の起点とされる岬は？",
+    "choices": [
+      "喜望峰",
+      "ベルデ岬",
+      "グアルダフィ岬",
+      "アガラス岬"
+    ],
+    "answer": 3,
+    "explanation": "南アフリカ共和国のアガラス岬は、喜望峰より約50km南にあります。喜望峰はアフリカの南西端の岬で、最南端と誤解されがちです。周りの海は荒波で知られ、昔から船の難所とされてきました。",
+    "hint": "ポルトガル語で「針」を意味する名前を持つ岬です。",
+    "art": "compass",
+    "reference": {
+      "title": "Britannica（学生版）「Cape Agulhas」",
+      "url": "https://kids.britannica.com/students/article/Cape-Agulhas/318669"
+    },
+    "references": [
+      {
+        "title": "BE-PAL「アフリカ大陸最南端の地「アガラス岬」。“嵐の岬”でフィンボスウォーキングを満喫!」",
+        "url": "https://www.bepal.net/archives/436452"
+      }
+    ],
+    "choiceNotes": [
+      "ケープ半島の先端にある岬で、1488年にポルトガルのディアスが到達しました。",
+      "アフリカ大陸の最西端にあたる岬で、セネガルの首都ダカールがあります。",
+      "ソマリアにある、「アフリカの角」の先端の岬です。",
+      null
+    ]
+  },
+  {
+    "id": "geo-chimborazo-farthest-from-center",
+    "category": "地理",
+    "prompt": "標高ではエベレストに及ばないが、山頂が地球の中心から最も遠い山は？",
+    "choices": [
+      "チンボラソ",
+      "ワスカラン",
+      "キリマンジャロ",
+      "アコンカグア"
+    ],
+    "answer": 0,
+    "explanation": "地球は赤道方向にやや膨らんだ形をしています。赤道のすぐ南にあるエクアドルのチンボラソ（標高約6268m）は、山頂がエベレストの山頂より2000m以上も地球の中心から遠い位置にあります。",
+    "hint": "赤道に近い国にある、アンデス山脈の火山です。",
+    "art": "compass",
+    "reference": {
+      "title": "NOAA National Ocean Service「What is the highest point on Earth as measured from Earth's center?」",
+      "url": "https://oceanservice.noaa.gov/facts/highestpoint.html"
+    },
+    "references": [
+      {
+        "title": "Wikipedia（英語版）「Summits farthest from the Earth's center」",
+        "url": "https://en.wikipedia.org/wiki/Summits_farthest_from_the_Earth%27s_center"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      "ペルーの最高峰で、地球の中心からの距離はチンボラソより約10m近いだけの2位です。",
+      null,
+      "アルゼンチンにある、南アメリカ大陸の最高峰です。"
+    ]
+  },
+  {
+    "id": "geo-south-africa-three-capitals",
+    "category": "地理",
+    "prompt": "行政・立法・司法の首都機能が、3つの都市に分かれている国は？",
+    "choices": [
+      "オランダ",
+      "ボリビア",
+      "南アフリカ共和国",
+      "マレーシア"
+    ],
+    "answer": 2,
+    "explanation": "南アフリカ共和国では、政府や省庁が置かれる行政首都がプレトリア、議会がある立法首都がケープタウン、最高裁判所がある司法首都がブルームフォンテーンです。",
+    "hint": "アフリカ大陸の南端に位置する国です。",
+    "art": "compass",
+    "reference": {
+      "title": "南アフリカ共和国 国際関係協力省「South Africa in brief」",
+      "url": "https://dirco.gov.za/paris/south-africa-in-brief/"
+    },
+    "choiceNotes": [
+      "憲法上の首都はアムステルダムですが、国会や政府はハーグに置かれています。",
+      "憲法上の首都スクレと、政府が置かれるラパスの2都市に首都機能が分かれています。",
+      null,
+      "首都クアラルンプールの南に、行政機能を移したプトラジャヤがあります。"
+    ]
+  },
+  {
+    "id": "geo-argentina-name-silver",
+    "category": "地理",
+    "prompt": "国名が、ラテン語で「銀」を意味する言葉に由来する南米の国は？",
+    "choices": [
+      "ボリビア",
+      "ウルグアイ",
+      "パラグアイ",
+      "アルゼンチン"
+    ],
+    "answer": 3,
+    "explanation": "スペイン人などの征服者が、ラプラタ川（「銀の川」の意味）の流域に銀が豊かにあると期待したことから、「銀の土地」を表す呼び名が生まれました。国名はラテン語の「argentum（銀）」にさかのぼります。",
+    "hint": "南米大陸の南部を占め、パンパと呼ばれる大草原が広がる国です。",
+    "art": "compass",
+    "reference": {
+      "title": "Culture Trip「The Real Story Behind How Argentina Got Its Name」",
+      "url": "https://theculturetrip.com/south-america/argentina/articles/real-story-behind-argentina-got-name"
+    },
+    "references": [
+      {
+        "title": "アルゼンチン政府（argentina.gob.ar）「国名の由来」",
+        "url": "https://www.argentina.gob.ar/node/214576"
+      }
+    ],
+    "choiceNotes": [
+      "独立運動の指導者シモン・ボリバルの名にちなむ国名です。",
+      "正式な国名を「ウルグアイ東方共和国」といいます。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "geo-rio-river-of-january",
+    "category": "地理",
+    "prompt": "ポルトガル語で「1月の川」という意味の名前を持つ、ブラジルの都市は？",
+    "choices": [
+      "リオデジャネイロ",
+      "サンパウロ",
+      "サルバドール",
+      "ベロオリゾンテ"
+    ],
+    "answer": 0,
+    "explanation": "1502年1月にポルトガル人の探検隊がグアナバラ湾に着き、湾の入口を川の河口と考えて名付けたと言われます（異説もあります）。その後、湾の呼び名が町の名前になりました。",
+    "hint": "コパカバーナ海岸や、丘の上の巨大なキリスト像で知られる都市です。",
+    "art": "compass",
+    "reference": {
+      "title": "Britannica「Rio de Janeiro」",
+      "url": "https://www.britannica.com/place/Rio-de-Janeiro-Brazil"
+    },
+    "choiceNotes": [
+      null,
+      "ポルトガル語で「聖パウロ」を意味する名前の都市です。",
+      "ポルトガル語で「救世主」を意味する名前を持ち、ブラジルの最初の首都でした。",
+      "ポルトガル語で「美しい地平線」を意味する名前の都市です。"
+    ]
+  },
+  {
+    "id": "geo-ha-long-bay-dragon",
+    "category": "地理",
+    "prompt": "石灰岩の島々が浮かぶベトナム北部の湾で、名前が「降りる龍」を意味するのは？",
+    "choices": [
+      "カムラン湾",
+      "ハロン湾",
+      "トンキン湾",
+      "シャム湾"
+    ],
+    "answer": 1,
+    "explanation": "「ハロン」は漢字で「下龍」と書き、龍の親子が天から降りてきて外敵から人々を守ったという伝説に由来すると言われます。1994年にユネスコの世界遺産に登録されました。",
+    "hint": "首都ハノイから東へ、車で数時間ほどの海にある湾です。",
+    "art": "compass",
+    "reference": {
+      "title": "Wikipedia（英語版）「Hạ Long Bay」",
+      "url": "https://en.wikipedia.org/wiki/H%E1%BA%A1_Long_Bay"
+    },
+    "references": [
+      {
+        "title": "Britannica「Ha Long Bay」",
+        "url": "https://www.britannica.com/place/Ha-Long-Bay"
+      }
+    ],
+    "choiceNotes": [
+      "ベトナム南部にある、天然の良港として知られる湾です。",
+      null,
+      "トンキンは「東の都」を意味し、ハノイの古い呼び名に由来します。",
+      "タイ湾の別名で、シャムはタイの古い呼び名です。"
+    ]
+  },
+  {
+    "id": "geo-karst-kras-slovenia",
+    "category": "地理",
+    "prompt": "石灰岩が雨水などに溶かされてできる「カルスト地形」の名前の由来となった地方は、主にどの国にある？",
+    "choices": [
+      "クロアチア",
+      "オーストリア",
+      "スロベニア",
+      "ハンガリー"
+    ],
+    "answer": 2,
+    "explanation": "カルストは、スロベニア南西部からイタリア北東部にかけて広がる石灰岩の台地「クラス（ドイツ語でカルスト）」の名前から来ています。洞窟や地下を流れる川が多いこの台地が、地形の呼び名の基準になりました。",
+    "hint": "アルプス山脈の南東の端にあり、アドリア海にも面した国です。",
+    "art": "compass",
+    "reference": {
+      "title": "Wikipedia（英語版）「Karst Plateau」",
+      "url": "https://en.wikipedia.org/wiki/Karst_Plateau"
+    },
+    "references": [
+      {
+        "title": "slovenia.si「Karstology – native Slovenian science」",
+        "url": "https://slovenia.si/this-is-slovenia/karstology-native-slovenian-science"
+      }
+    ],
+    "choiceNotes": [
+      "石灰岩の地形が作った湖と滝が連なる「プリトヴィツェ湖群国立公園」で知られます。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "geo-us-canada-49th-parallel",
+    "category": "地理",
+    "prompt": "アメリカとカナダの国境のうち、西部をほぼ一直線に東西へ走る長い区間は、北緯何度の線に沿う？",
+    "choices": [
+      "北緯45度",
+      "北緯49度",
+      "北緯52度",
+      "北緯54度40分"
+    ],
+    "answer": 1,
+    "explanation": "1818年の条約でウッズ湖付近からロッキー山脈まで、1846年のオレゴン条約でロッキー山脈から太平洋側のジョージア海峡までが、北緯49度線を国境とすると決められました。",
+    "hint": "カナダ西部の都市バンクーバーは、この国境線のすぐ北にあります。",
+    "art": "compass",
+    "reference": {
+      "title": "The Canadian Encyclopedia「Forty-Ninth Parallel」",
+      "url": "https://thecanadianencyclopedia.ca/en/article/forty-ninth-parallel"
+    },
+    "references": [
+      {
+        "title": "The Canadian Encyclopedia「Convention of 1818」",
+        "url": "https://thecanadianencyclopedia.ca/en/article/convention-of-1818"
+      }
+    ],
+    "choiceNotes": [
+      "アメリカのニューヨーク州・バーモント州とカナダのケベック州の境の一部は、この緯線に沿っています。",
+      null,
+      null,
+      "19世紀のオレゴン境界紛争で、アメリカ側の強硬派が国境として主張した線です。"
+    ]
+  },
+  {
+    "id": "geo-mercator-projection",
+    "category": "地理",
+    "prompt": "経線と緯線が直角に交わり、2点を結ぶ線と経線の角度が正しく表されるため、航海図に使われてきた図法は？",
+    "choices": [
+      "メルカトル図法",
+      "モルワイデ図法",
+      "正距方位図法",
+      "グード図法"
+    ],
+    "answer": 0,
+    "explanation": "メルカトル図法では、地図上で引いた直線の角度のまま船を進めれば目的地に着けるため、航海に重宝されました。一方、高緯度ほど面積が大きく描かれ、北極や南極は描くことができません。",
+    "hint": "16世紀のフランドル（今のベルギー周辺）の地理学者の名前が付いた図法です。",
+    "art": "compass",
+    "reference": {
+      "title": "ArcGIS Desktop「メルカトル」",
+      "url": "https://desktop.arcgis.com/ja/arcmap/10.6/map/projections/mercator.htm"
+    },
+    "references": [
+      {
+        "title": "エデュケーショナル・コンパス「メルカトル図法とは? 国を動かして本当の大きさを比べよう」",
+        "url": "https://eleschool-compass.com/school-matching/shinbun/topics/mercator.php"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      "面積が正しく表される、楕円形の世界地図の図法です。",
+      "中心からの距離と方位が正しく、国際連合の旗の地図にも使われています。",
+      "海の部分に切れ目を入れて、陸地の形と面積の歪みを小さくした図法です。"
+    ]
+  },
+  {
+    "id": "geo-kiribati-four-hemispheres",
+    "category": "地理",
+    "prompt": "赤道と経度180度線の両方にまたがり、北・南・東・西の4つの半球全てに国土がある太平洋の島国は？",
+    "choices": [
+      "フィジー",
+      "ツバル",
+      "キリバス",
+      "ナウル"
+    ],
+    "answer": 2,
+    "explanation": "キリバスの島々は、赤道と経度180度線が交わるあたりの広い海に散らばっています。1995年には日付変更線を国の東側へ動かし、国内の日付をそろえました。",
+    "hint": "首都タラワがあり、ギルバート諸島などからなる国です。",
+    "art": "compass",
+    "reference": {
+      "title": "WorldAtlas「The Only Country In The World That Spreads Across All Four Hemispheres」",
+      "url": "https://www.worldatlas.com/articles/which-is-the-only-country-in-the-world-that-spreads-across-all-four-hemispheres.html"
+    },
+    "references": [
+      {
+        "title": "Snopes「Kiribati Is the Only Nation to Touch All 4 Hemispheres」",
+        "url": "https://www.snopes.com/fact-check/kiribati-touch-all-4-hemispheres/"
+      }
+    ],
+    "choiceNotes": [
+      "経度180度線が通り、東半球と西半球にまたがりますが、国土は全て南半球にあります。",
+      null,
+      null,
+      "バチカン、モナコに次いで、世界で3番目に面積が小さい国です。"
+    ]
+  },
+  {
+    "id": "geo-iceland-thingvellir-plates",
+    "category": "地理",
+    "prompt": "アイスランドのシンクヴェトリルに見られる大地の裂け目は、どの2つのプレートの境目？",
+    "choices": [
+      "アフリカとユーラシア",
+      "南アメリカとアフリカ",
+      "太平洋と北アメリカ",
+      "北アメリカとユーラシア"
+    ],
+    "answer": 3,
+    "explanation": "シンクヴェトリルの割れ目帯は、海底に連なる大西洋中央海嶺が陸上に現れた場所です。北アメリカプレートとユーラシアプレートが互いに離れていく境目で、裂け目の間を歩くこともできます。",
+    "hint": "大西洋を挟んで東西に向かい合う、2つの大陸の名前が付いたプレートです。",
+    "art": "compass",
+    "reference": {
+      "title": "アメリカ地質調査所（USGS）「This Dynamic Earth: Thingvellir」",
+      "url": "https://pubs.usgs.gov/gip/dynamic/Thingvellir.html"
+    },
+    "references": [
+      {
+        "title": "Perlan「Thingvellir National Park」",
+        "url": "https://perlan.is/articles/thingvellir-national-park-iceland"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      "大西洋中央海嶺の南部では、この2つのプレートが互いに離れています。",
+      "アメリカのカリフォルニア州では、この2つのプレートの境目にサンアンドレアス断層が走っています。",
+      null
+    ]
+  },
+  {
+    "id": "plt-sunflower-fibonacci-spirals",
+    "category": "植物",
+    "prompt": "ヒマワリの種が描くらせんの本数を数えると、多くの場合どんな数が現れる？",
+    "choices": [
+      "素数",
+      "フィボナッチ数",
+      "平方数",
+      "三角数"
+    ],
+    "answer": 1,
+    "explanation": "ヒマワリの種は右回りと左回りのらせんに並び、その本数は21と34、34と55のように隣り合うフィボナッチ数になることが多いです。ただし大きな花では、らせんが途中で枝分かれして当てはまらないこともあります。",
+    "hint": "前の2つの数を足すと次の数になる、という規則で並ぶ数です。",
+    "art": "leaf",
+    "reference": {
+      "title": "Wikipedia「フィボナッチ数」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%82%A3%E3%83%9C%E3%83%8A%E3%83%83%E3%83%81%E6%95%B0"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「ヒマワリ」",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%83%9E%E3%83%AF%E3%83%AA"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      "三角数は1、3、6、10…と、点を正三角形に並べた時の個数を表す数です。"
+    ]
+  },
+  {
+    "id": "plt-cam-night-stomata",
+    "category": "植物",
+    "prompt": "サボテンなどのCAM植物が、気孔を開いて二酸化炭素を取り込むのは主にいつ？",
+    "choices": [
+      "夜",
+      "正午頃",
+      "雨の日だけ",
+      "花が咲く時期だけ"
+    ],
+    "answer": 0,
+    "explanation": "乾燥地で昼に気孔を開くと水分が逃げてしまうため、涼しく湿度の高い夜に二酸化炭素を取り込み、リンゴ酸として蓄えます。昼は気孔を閉じたまま、これを使って光合成をします。パイナップルも同じ仕組みです。",
+    "hint": "水を失わないことを最優先にした仕組みです。",
+    "art": "leaf",
+    "reference": {
+      "title": "Wikipedia「サボテン」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%9C%E3%83%86%E3%83%B3"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「パイナップル」",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%91%E3%82%A4%E3%83%8A%E3%83%83%E3%83%97%E3%83%AB"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      "イネやコムギなど多くの植物は、日中に気孔を開いて二酸化炭素を取り込みます。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "plt-short-day-plants",
+    "category": "植物",
+    "prompt": "キクやアサガオのように、夜が長くなると花芽を作る植物を何という？",
+    "choices": [
+      "長日植物",
+      "中性植物",
+      "短日植物",
+      "多年生植物"
+    ],
+    "answer": 2,
+    "explanation": "短日植物は、昼の長さではなく連続した暗い時間の長さを感じ取って花芽を作ります。夜に照明を当てて開花を数か月遅らせる「電照菊」の栽培は、この性質を利用したものです。",
+    "hint": "秋に花を咲かせる植物に多い性質です。",
+    "art": "leaf",
+    "reference": {
+      "title": "Wikipedia「光周性」",
+      "url": "https://ja.wikipedia.org/wiki/%E5%85%89%E5%91%A8%E6%80%A7"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「電照菊」",
+        "url": "https://ja.wikipedia.org/wiki/%E9%9B%BB%E7%85%A7%E8%8F%8A"
+      }
+    ],
+    "choiceNotes": [
+      "長日植物は、夜が一定より短くなると花芽を作る植物です。",
+      "中性植物は、日の長さに関係なく、ある程度育つと花芽を作る植物です。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "plt-abscission-layer",
+    "category": "植物",
+    "prompt": "秋に落葉樹の葉が落ちる前、葉柄の付け根にできる特別な組織を何という？",
+    "choices": [
+      "形成層",
+      "柵状組織",
+      "葉枕",
+      "離層"
+    ],
+    "answer": 3,
+    "explanation": "日照時間が減って光合成が衰えると、葉柄の付け根に離層ができ、水や養分の通り道が塞がれます。寒さが厳しくなるにつれて離層が発達し、やがて葉は枝から切り離されて落ちます。",
+    "hint": "葉と枝の間で、水や養分の通り道を塞ぐ組織です。",
+    "art": "leaf",
+    "reference": {
+      "title": "ウェザーニュース「植物の冬支度? 落ち葉はどこへ行く? 冬になると落葉する理由」",
+      "url": "https://weathernews.jp/news/202411/290145/"
+    },
+    "choiceNotes": [
+      "形成層は茎や根の内部で細胞分裂を続け、幹を太らせる組織です。",
+      "柵状組織は葉の表側に細長い細胞が並んだ部分で、盛んに光合成を行います。",
+      "葉枕は葉の付け根の膨らみで、ネムノキなどが葉を動かす時に働きます。",
+      null
+    ]
+  },
+  {
+    "id": "plt-lettuce-light-germination",
+    "category": "植物",
+    "prompt": "レタスの種のように、発芽するために光が必要な種子を何という？",
+    "choices": [
+      "光発芽種子",
+      "暗発芽種子",
+      "硬実種子",
+      "無胚乳種子"
+    ],
+    "answer": 0,
+    "explanation": "レタスの種は光が当たると発芽しやすく、光発芽の実験によく使われてきました。そのため種まきでは土をかけないか、ごく薄くかけるのが基本です。シロイヌナズナやマツヨイグサにも同じ性質があります。",
+    "hint": "種をまいた後に土を厚くかぶせると、芽が出にくくなります。",
+    "art": "leaf",
+    "reference": {
+      "title": "Wikipedia「光発芽種子」",
+      "url": "https://ja.wikipedia.org/wiki/%E5%85%89%E7%99%BA%E8%8A%BD%E7%A8%AE%E5%AD%90"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「播種」",
+        "url": "https://ja.wikipedia.org/wiki/%E6%92%AD%E7%A8%AE"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      "暗発芽種子は逆に光で発芽が妨げられる種子で、ダイコンやトマトなどが当てはまります。",
+      "硬実種子は種皮が硬く水を通しにくいため、傷を付けないと発芽しにくい種子です。",
+      "無胚乳種子は胚乳を持たず、子葉に養分を蓄える種子で、マメ類などが当てはまります。"
+    ]
+  },
+  {
+    "id": "plt-hirase-ginkgo-sperm",
+    "category": "植物",
+    "prompt": "イチョウが泳ぐ精子を作ることを発見し、世界を驚かせた明治時代の日本人は？",
+    "choices": [
+      "牧野富太郎",
+      "池野成一郎",
+      "平瀬作五郎",
+      "南方熊楠"
+    ],
+    "answer": 2,
+    "explanation": "帝国大学の植物学教室で画工として働いていた平瀬作五郎は、種子植物で初めて、鞭毛で泳ぐ精子をイチョウで見つけました。1912年には、ソテツの精子を発見した池野成一郎とともに学士院恩賜賞を受けました。",
+    "hint": "大学で植物の絵を描く仕事をしていた人物です。",
+    "art": "leaf",
+    "reference": {
+      "title": "Wikipedia「平瀬作五郎」",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E7%80%AC%E4%BD%9C%E4%BA%94%E9%83%8E"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「池野成一郎」",
+        "url": "https://ja.wikipedia.org/wiki/%E6%B1%A0%E9%87%8E%E6%88%90%E4%B8%80%E9%83%8E"
+      }
+    ],
+    "choiceNotes": [
+      "牧野富太郎は多くの植物に名前を付け、「日本の植物分類学の父」と呼ばれる植物学者です。",
+      "池野成一郎は、平瀬が当初は寄生虫だと考えたものを、精子だと見抜いたと伝えられる植物学者です。",
+      null,
+      "南方熊楠は、粘菌（変形菌）の研究などで知られる博物学者です。"
+    ]
+  },
+  {
+    "id": "plt-hikarigoke-reflection",
+    "category": "植物",
+    "prompt": "洞窟などで金緑色に光って見えるヒカリゴケ。その光の正体は？",
+    "choices": [
+      "自ら出す光",
+      "周りの光の反射",
+      "共生する菌の発光",
+      "胞子の蛍光"
+    ],
+    "answer": 1,
+    "explanation": "ヒカリゴケは自分で発光しているわけではありません。原糸体にあるレンズのような丸い細胞が、暗い場所に差し込むわずかな光を反射し、細胞内に多い葉緑体のため金緑色に見えます。",
+    "hint": "完全な暗闇の中では、ヒカリゴケは光って見えません。",
+    "art": "leaf",
+    "reference": {
+      "title": "Wikipedia「ヒカリゴケ」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%92%E3%82%AB%E3%83%AA%E3%82%B4%E3%82%B1"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「原糸体」",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E7%B3%B8%E4%BD%93"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "plt-tsukushi-horsetail",
+    "category": "植物",
+    "prompt": "春に土から顔を出すツクシは、どの植物の胞子を作る茎？",
+    "choices": [
+      "ワラビ",
+      "ゼンマイ",
+      "スギナ",
+      "ヨモギ"
+    ],
+    "answer": 2,
+    "explanation": "スギナは胞子で増えるシダ植物の仲間で、春に胞子を作る茎（ツクシ）を出し、その後に光合成をする緑の茎を伸ばします。どちらも同じ地下茎から出る、1つの植物の2つの姿です。",
+    "hint": "緑色の茎の節から、細い枝が輪のように生える植物です。",
+    "art": "leaf",
+    "reference": {
+      "title": "Wikipedia「スギナ」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%AE%E3%83%8A"
+    },
+    "choiceNotes": [
+      "ワラビは渦巻き状の若芽を山菜として食べる、シダ植物の一種です。",
+      "ゼンマイもシダ植物で、胞子を付ける葉と光合成をする葉を別々に出します。",
+      null,
+      "ヨモギはキク科の草で、草もちの材料に使われます。"
+    ]
+  },
+  {
+    "id": "plt-marimo-green-alga",
+    "category": "植物",
+    "prompt": "北海道の阿寒湖で丸い集合体を作るマリモは、生物のどの仲間？",
+    "choices": [
+      "コケ植物",
+      "シダ植物",
+      "地衣類",
+      "緑藻"
+    ],
+    "answer": 3,
+    "explanation": "マリモは緑藻の一種で、糸のような細い体が集まって球形になります。阿寒湖のマリモは美しく大きな集合体を作ることから1952年に特別天然記念物に指定され、藻類では唯一の例です。",
+    "hint": "根・茎・葉の区別がない体で、水中で光合成をします。",
+    "art": "leaf",
+    "reference": {
+      "title": "Wikipedia「マリモ」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%AA%E3%83%A2"
+    },
+    "choiceNotes": [
+      "コケ植物は湿った地面や岩に生える陸上植物で、スギゴケやゼニゴケなどが含まれます。",
+      null,
+      "地衣類は菌類と藻類が共生した生き物で、岩や樹皮に張り付いて育ちます。",
+      null
+    ]
+  },
+  {
+    "id": "plt-nori-drew-baker",
+    "category": "植物",
+    "prompt": "海苔の生活史を解明し、日本の海苔養殖業者から「海苔の母」と慕われる英国の学者は？",
+    "choices": [
+      "ロザリンド・フランクリン",
+      "メアリー・アニング",
+      "ドロシー・ホジキン",
+      "キャスリーン・ドリュー＝ベーカー"
+    ],
+    "answer": 3,
+    "explanation": "彼女は、海苔が夏の間は貝殻に潜り込んだ糸状体として過ごすことを突き止めました。この成果を基に日本で人工養殖の技術が確立し、熊本県宇土市では毎年4月14日に「ドゥルー祭」が開かれています。",
+    "hint": "藻類を専門に研究した女性科学者です。",
+    "art": "leaf",
+    "reference": {
+      "title": "Wikipedia「キャスリーン・メアリー・ドリュー＝ベーカー」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%A3%E3%82%B9%E3%83%AA%E3%83%BC%E3%83%B3%E3%83%BB%E3%83%A1%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%89%E3%83%AA%E3%83%A5%E3%83%BC%EF%BC%9D%E3%83%99%E3%83%BC%E3%82%AB%E3%83%BC"
+    },
+    "choiceNotes": [
+      "ロザリンド・フランクリンは、X線回折写真でDNAの二重らせん構造の解明に貢献した科学者です。",
+      "メアリー・アニングは、イギリス南部の海岸で魚竜などの化石を発掘した化石収集家です。",
+      "ドロシー・ホジキンは、X線結晶解析でペニシリンなどの構造を解き、ノーベル化学賞を受けた化学者です。",
+      null
+    ]
+  },
+  {
+    "id": "plt-coco-de-mer-seed",
+    "category": "植物",
+    "prompt": "種子の重さが30kg近くになることもあり、植物界で最大の種子を付けるヤシは？",
+    "choices": [
+      "ココヤシ",
+      "ナツメヤシ",
+      "アブラヤシ",
+      "フタゴヤシ"
+    ],
+    "answer": 3,
+    "explanation": "フタゴヤシ（オオミヤシ）はインド洋のセーシェルに自生し、種子が熟すまで8〜10年かかります。群生地であるプララン島のヴァレ・ド・メ自然保護区は、1983年に世界遺産に登録されました。",
+    "hint": "インド洋の島国にだけ自生する、珍しいヤシです。",
+    "art": "leaf",
+    "reference": {
+      "title": "Wikipedia「ヤシ」",
+      "url": "https://ja.wikipedia.org/wiki/%E6%A4%B0%E5%AD%90"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「ヴァレ・ド・メ自然保護区」",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A1%E3%83%AC%E3%83%BB%E3%83%89%E3%83%BB%E3%83%A1%E8%87%AA%E7%84%B6%E4%BF%9D%E8%AD%B7%E5%8C%BA"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      "ナツメヤシは中東や北アフリカで古くから栽培され、甘い実はデーツと呼ばれます。",
+      "アブラヤシの果実からは、食品や洗剤に広く使われるパーム油が採れます。",
+      null
+    ]
+  },
+  {
+    "id": "plt-wolffia-smallest",
+    "category": "植物",
+    "prompt": "体の大きさが1mmにも満たず、世界最小の種子植物とされる水草は？",
+    "choices": [
+      "ミジンコウキクサ",
+      "ホテイアオイ",
+      "ジュンサイ",
+      "マツモ"
+    ],
+    "answer": 0,
+    "explanation": "ミジンコウキクサは根を持たず、0.3〜0.8mmほどの小さな体で水面に浮かびます。花の大きさはわずか0.1〜0.2mmで、日本では咲くことが極めてまれです。",
+    "hint": "田んぼや池の水面に浮かぶ、緑の小さな粒のような植物の仲間です。",
+    "art": "leaf",
+    "reference": {
+      "title": "Wikipedia「ミジンコウキクサ」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9F%E3%82%B8%E3%83%B3%E3%82%B3%E3%82%A6%E3%82%AD%E3%82%AF%E3%82%B5"
+    },
+    "choiceNotes": [
+      null,
+      "ホテイアオイは葉柄が浮き袋のように膨らむ水草で、薄紫色の花を咲かせます。",
+      "ジュンサイは、ぬめりのある若芽を食用にする水草です。",
+      null
+    ]
+  },
+  {
+    "id": "plt-svalbard-seed-vault",
+    "category": "植物",
+    "prompt": "北極圏の山の永久凍土に作られ、世界中の作物の種子を保管する「世界種子貯蔵庫」がある国は？",
+    "choices": [
+      "カナダ",
+      "アイスランド",
+      "ノルウェー",
+      "ロシア"
+    ],
+    "answer": 2,
+    "explanation": "スヴァールバル世界種子貯蔵庫は、ノルウェー領スヴァールバル諸島の岩盤を掘り抜いて造られ、2008年に稼働しました。種子は−18℃で保管され、冷却装置が止まっても永久凍土が低温を保つよう考えられています。",
+    "hint": "国旗に十字が描かれている国です。",
+    "art": "leaf",
+    "reference": {
+      "title": "Wikipedia「スヴァールバル世界種子貯蔵庫」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%83%B4%E3%82%A1%E3%83%BC%E3%83%AB%E3%83%90%E3%83%AB%E4%B8%96%E7%95%8C%E7%A8%AE%E5%AD%90%E8%B2%AF%E8%94%B5%E5%BA%AB"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "plt-blue-rose-pansy",
+    "category": "植物",
+    "prompt": "サントリーが開発した「青いバラ」には、どの花の青色色素を作る遺伝子が入っている？",
+    "choices": [
+      "アサガオ",
+      "パンジー",
+      "ツユクサ",
+      "リンドウ"
+    ],
+    "answer": 1,
+    "explanation": "バラは青色色素デルフィニジンを作る遺伝子を持たず、青いバラは不可能とされてきました。サントリーはパンジーの遺伝子を導入して2004年に開発に成功し、2009年に「アプローズ」の名で発売しました。",
+    "hint": "春の花壇でよく見かける、顔のような模様の花びらを持つ花です。",
+    "art": "leaf",
+    "reference": {
+      "title": "サントリー「誕生ストーリー（SUNTORY blue rose APPLAUSE）」",
+      "url": "https://www.suntory.co.jp/flower/applause/story/profile.html"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "plt-tulip-mania",
+    "category": "植物",
+    "prompt": "17世紀に「チューリップ・バブル」と呼ばれる、球根の価格の高騰と暴落が起きた国は？",
+    "choices": [
+      "オランダ",
+      "イギリス",
+      "フランス",
+      "トルコ"
+    ],
+    "answer": 0,
+    "explanation": "オスマン帝国から伝わったチューリップは当時のオランダで大人気となり、1630年代には球根1個が家1軒ほどの値で取引されることもありました。1637年に価格が暴落し、世界初のバブル経済とも言われます。",
+    "hint": "当時、東インド会社を作って海外貿易で栄えていた国です。",
+    "art": "leaf",
+    "reference": {
+      "title": "Wikipedia「チューリップ・バブル」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%A5%E3%83%BC%E3%83%AA%E3%83%83%E3%83%97%E3%83%BB%E3%83%90%E3%83%96%E3%83%AB"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      "トルコの地を治めたオスマン帝国ではチューリップの栽培が盛んで、そこからヨーロッパへ伝わりました。"
+    ]
+  },
+  {
+    "id": "plt-nemunoki-name",
+    "category": "植物",
+    "prompt": "「ネムノキ」という木の名前は、どんな性質から付いた？",
+    "choices": [
+      "花の香りで眠くなる",
+      "樹皮が眠り薬になる",
+      "夜に葉を閉じて垂れる",
+      "冬に長く芽吹かない"
+    ],
+    "answer": 2,
+    "explanation": "ネムノキは夜になると小さな葉が合わさって閉じ、垂れ下がる「就眠運動」をします。この眠っているような姿が名前の由来です。葉の付け根にある葉枕が内部の圧力を変えて、葉を開いたり閉じたりしています。",
+    "hint": "オジギソウやモンキーポッドにも見られる動きです。",
+    "art": "leaf",
+    "reference": {
+      "title": "Wikipedia「ネムノキ」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%8D%E3%83%A0%E3%83%8E%E3%82%AD"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "plt-shirotsumekusa-name",
+    "category": "植物",
+    "prompt": "シロツメクサ（クローバー）の「ツメクサ」という名前の由来は？",
+    "choices": [
+      "葉の形が爪に似ている",
+      "花を摘んで遊んだ",
+      "冷たい土地に生える",
+      "荷物の詰め物にした"
+    ],
+    "answer": 3,
+    "explanation": "江戸時代、オランダから長崎に運ばれたガラス器を守るため、乾かしたクローバーが緩衝材として箱に詰められていました。この「詰め草」に、白い花を表す「白」が付いた名前です。",
+    "hint": "江戸時代のオランダとの貿易での使われ方が関係しています。",
+    "art": "leaf",
+    "reference": {
+      "title": "Wikipedia「シロツメクサ」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%AD%E3%83%84%E3%83%A1%E3%82%AF%E3%82%B5"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「ムラサキツメクサ」",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%A0%E3%83%A9%E3%82%B5%E3%82%AD%E3%83%84%E3%83%A1%E3%82%AF%E3%82%B5"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "plt-tomato-vegetable-ruling",
+    "category": "植物",
+    "prompt": "1893年、アメリカの最高裁判所が関税をめぐる裁判で「野菜」と判断した作物は？",
+    "choices": [
+      "キュウリ",
+      "カボチャ",
+      "ナス",
+      "トマト"
+    ],
+    "answer": 3,
+    "explanation": "当時の関税法では、野菜には関税がかかり果物は免税でした。輸入業者は植物学上は果実だと主張しましたが、最高裁は日常の食べ方を基準に野菜と判断しました。「ニックス対ヘッデン事件」と呼ばれます。",
+    "hint": "南米のアンデス地方が原産の、ナス科の作物です。",
+    "art": "leaf",
+    "reference": {
+      "title": "Wikipedia「ニックス対ヘッデン事件」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%8B%E3%83%83%E3%82%AF%E3%82%B9%E5%AF%BE%E3%83%98%E3%83%83%E3%83%87%E3%83%B3%E4%BA%8B%E4%BB%B6"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "plt-corn-silk-pistil",
+    "category": "植物",
+    "prompt": "トウモロコシの実の先から房のように出ている「ひげ」の正体は？",
+    "choices": [
+      "めしべ",
+      "おしべ",
+      "根",
+      "葉"
+    ],
+    "answer": 0,
+    "explanation": "ひげは雌花のめしべ（花柱）が長く伸びたもので、「絹糸」とも呼ばれます。風で運ばれた花粉がひげに付くと根元の雌花が膨らんで粒になるため、ひげ1本が粒1つにつながっています。",
+    "hint": "茎のてっぺんに咲く穂から、花粉が風に乗って飛んできます。",
+    "art": "leaf",
+    "reference": {
+      "title": "Wikipedia「トウモロコシ」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%82%A6%E3%83%A2%E3%83%AD%E3%82%B3%E3%82%B7"
+    },
+    "choiceNotes": [
+      null,
+      "トウモロコシのおしべは、茎のてっぺんに付く穂状の雄花の中にあります。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "plt-cacao-cauliflory",
+    "category": "植物",
+    "prompt": "チョコレートの原料になるカカオの木で、花が咲き実がなるのは主にどこ？",
+    "choices": [
+      "枝の先端",
+      "幹",
+      "葉の付け根",
+      "地面の下"
+    ],
+    "answer": 1,
+    "explanation": "カカオは幹に直接、小さな花を房のように付ける「幹生花」の代表例です。実（カカオポッド）も幹からぶら下がり、枝先に届かない動物でも受粉や採食をしやすいと考えられています。",
+    "hint": "大きく重い実を支えるのに向いた場所です。",
+    "art": "leaf",
+    "reference": {
+      "title": "Wikipedia「カカオ」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%82%AB%E3%82%AA"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「幹生花」",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B9%B9%E7%94%9F%E8%8A%B1"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "plt-willow-aspirin",
+    "category": "植物",
+    "prompt": "解熱鎮痛薬アスピリンが生まれるもとになった成分を、樹皮に含む木は？",
+    "choices": [
+      "ヤナギ",
+      "イチイ",
+      "キナノキ",
+      "クスノキ"
+    ],
+    "answer": 0,
+    "explanation": "ヤナギの樹皮には、体内でサリチル酸に変わるサリシンが含まれ、古くから痛みや熱の手当てに使われてきました。胃腸への負担が大きいサリチル酸を、副作用の少ない形に改良したのがアスピリンです。",
+    "hint": "水辺に植えられ、枝が長く垂れ下がる種類がよく知られています。",
+    "art": "leaf",
+    "reference": {
+      "title": "Wikipedia「サリシン」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%AA%E3%82%B7%E3%83%B3"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「サリチル酸」",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%AA%E3%83%81%E3%83%AB%E9%85%B8"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      "イチイの仲間からは、抗がん剤パクリタキセルの原料となる成分が見つかっています。",
+      "キナノキの樹皮からは、マラリアの薬として使われたキニーネが採れます。",
+      null
+    ]
+  },
+  {
+    "id": "plt-metasequoia-fossil",
+    "category": "植物",
+    "prompt": "化石として先に名前が付けられ、後に中国で生きた木が見つかった樹木は？",
+    "choices": [
+      "イチョウ",
+      "ソテツ",
+      "メタセコイア",
+      "ナンヨウスギ"
+    ],
+    "answer": 2,
+    "explanation": "1941年、植物学者の三木茂が、日本の地層から見つかった化石を基にメタセコイアと名付けて発表しました。その後、中国中部で生きた木が見つかって1948年に現生種として発表され、「生きている化石」として話題になりました。",
+    "hint": "秋には葉を落とす、円すい形の樹形の針葉樹です。",
+    "art": "leaf",
+    "reference": {
+      "title": "Wikipedia「メタセコイア」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%BF%E3%82%BB%E3%82%B3%E3%82%A4%E3%82%A2"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「三木茂 (植物学者)」",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E6%9C%A8%E8%8C%82_(%E6%A4%8D%E7%89%A9%E5%AD%A6%E8%80%85)"
+      }
+    ],
+    "choiceNotes": [
+      "イチョウも「生きている化石」と呼ばれますが、古くから中国や日本で植えられてきた木です。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "plt-kinmokusei-male-trees",
+    "category": "植物",
+    "prompt": "日本で庭木などに植えられているキンモクセイが、ほとんど実を付けない理由は？",
+    "choices": [
+      "花粉を運ぶ虫がいない",
+      "雄株しか植えられていない",
+      "寒さで実が落ちる",
+      "花がすぐに散ってしまう"
+    ],
+    "answer": 1,
+    "explanation": "キンモクセイは雄株と雌株が分かれた雌雄異株で、日本には江戸時代頃に、花付きの良い雄株だけが中国から伝わりました。実ができないため、挿し木で全国に増やされてきました。",
+    "hint": "イチョウのギンナンが全ての木にはならないのと、似た理由です。",
+    "art": "leaf",
+    "reference": {
+      "title": "Wikipedia「キンモクセイ」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%B3%E3%83%A2%E3%82%AF%E3%82%BB%E3%82%A4"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "plt-seedless-watermelon-triploid",
+    "category": "植物",
+    "prompt": "種なしスイカの株は、染色体の組をいくつ持つ「何倍体」？",
+    "choices": [
+      "2倍体",
+      "3倍体",
+      "4倍体",
+      "6倍体"
+    ],
+    "answer": 1,
+    "explanation": "コルヒチンで作った4倍体のめしべに、普通の2倍体の花粉をかけると3倍体の種ができます。3倍体は染色体がうまく分かれないため種が育たず、種なしの実になります。遺伝学者の木原均が栽培法を開発しました。",
+    "hint": "母親になる株と花粉を出す株で、染色体の組の数が違います。",
+    "art": "leaf",
+    "reference": {
+      "title": "Wikipedia「種なしスイカ」",
+      "url": "https://ja.wikipedia.org/wiki/%E7%A8%AE%E3%81%AA%E3%81%97%E3%82%B9%E3%82%A4%E3%82%AB"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「木原均」",
+        "url": "https://ja.wikipedia.org/wiki/%E6%9C%A8%E5%8E%9F%E5%9D%87"
+      }
+    ],
+    "choiceNotes": [
+      "普通のスイカは2倍体で、父母から1組ずつ、計2組の染色体を持ちます。",
+      null,
+      "4倍体は、種なしスイカを作る途中で母親になる株として使われます。",
+      null
+    ]
+  },
+  {
+    "id": "plt-itadori-britain",
+    "category": "植物",
+    "prompt": "19世紀にイギリスへ観賞用に渡り、今では建物や舗装を傷める厄介者となった日本の植物は？",
+    "choices": [
+      "クズ",
+      "ススキ",
+      "イタドリ",
+      "ドクダミ"
+    ],
+    "answer": 2,
+    "explanation": "イタドリは強い地下茎で広がり、アスファルトやコンクリートを突き破るほどです。「世界の侵略的外来種ワースト100」に選ばれ、イギリスは2010年に天敵の昆虫を輸入して駆除に乗り出しました。",
+    "hint": "日本では道端や空き地でよく見かける、大きく育つタデ科の草です。",
+    "art": "leaf",
+    "reference": {
+      "title": "Wikipedia「イタドリ」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%A4%E3%82%BF%E3%83%89%E3%83%AA"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「世界の侵略的外来種ワースト100」",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%96%E7%95%8C%E3%81%AE%E4%BE%B5%E7%95%A5%E7%9A%84%E5%A4%96%E6%9D%A5%E7%A8%AE%E3%83%AF%E3%83%BC%E3%82%B9%E3%83%88100"
+      }
+    ],
+    "choiceNotes": [
+      "クズは、日本などからアメリカへ渡り、南東部で大繁殖したことで知られるつる植物です。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "mus-cristofori-piano-inventor",
+    "category": "音楽",
+    "prompt": "1700年頃、フィレンツェのメディチ家に仕えながらピアノを発明した楽器製作者は？",
+    "choices": [
+      "シュタインウェイ",
+      "エラール",
+      "クリストフォリ",
+      "ベーゼンドルファー"
+    ],
+    "answer": 2,
+    "explanation": "パドヴァ生まれのバルトロメオ・クリストフォリは、弦を爪ではじくチェンバロの仕組みをハンマーで打つ方式に改め、強弱を付けて弾ける鍵盤楽器を生み出しました。現存する彼のピアノは3台です。",
+    "hint": "宮廷の楽器の管理を任され、チェンバロを改良する中で生み出しました。",
+    "art": "music",
+    "reference": {
+      "title": "メトロポリタン美術館「The Piano: The Pianofortes of Bartolomeo Cristofori (1655–1731)」",
+      "url": "https://www.metmuseum.org/essays/the-piano-the-pianofortes-of-bartolomeo-cristofori-1655-1731"
+    },
+    "choiceNotes": [
+      "ドイツから移住したシュタインヴェーク家が、1853年にニューヨークで創業したピアノメーカーです。",
+      "フランスの製作者セバスチャン・エラールの名で、同じ鍵を素早く連打できるダブル・エスケープメント機構を1821年に特許化しました。",
+      null,
+      "1828年にウィーンで創業したメーカーで、通常より低い音まで出せる97鍵の「インペリアル」で知られます。"
+    ]
+  },
+  {
+    "id": "mus-adolphe-sax-belgium",
+    "category": "音楽",
+    "prompt": "サクソフォーンを考案し、1846年に特許を取ったアドルフ・サックスはどこの国の出身？",
+    "choices": [
+      "フランス",
+      "ベルギー",
+      "ドイツ",
+      "オランダ"
+    ],
+    "answer": 1,
+    "explanation": "アドルフ・サックスは1814年、ベルギーのディナンで楽器製作者の家に生まれました。サクソフォーンより前に、バス・クラリネットの改良で名を上げています。",
+    "hint": "パリで活躍しましたが、生まれたのはムーズ川沿いの町ディナンです。",
+    "art": "music",
+    "reference": {
+      "title": "Encyclopaedia Britannica「Adolphe Sax」",
+      "url": "https://britannica.com/biography/Antoine-Joseph-Sax"
+    },
+    "choiceNotes": [
+      "サックスが1840年代初めに移り住んで工房を構え、サクソフォーンの特許を取った国です。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "mus-franklin-glass-armonica",
+    "category": "音楽",
+    "prompt": "回転するガラスの器のふちを濡れた指でこすって鳴らす「グラス・ハーモニカ」を1761年に考案したのは？",
+    "choices": [
+      "ベンジャミン・フランクリン",
+      "トーマス・エジソン",
+      "グラハム・ベル",
+      "トーマス・ジェファーソン"
+    ],
+    "answer": 0,
+    "explanation": "ワイングラスを指でこする演奏をヒントに、フランクリンは大きさの違う37個のガラスの器を横向きの軸に通し、足踏みで回す仕組みを作りました。器のふちは音ごとに色分けされていました。",
+    "hint": "アメリカ独立宣言の起草にも関わった人物です。",
+    "art": "music",
+    "reference": {
+      "title": "The Franklin Institute「Benjamin Franklin's Glass Armonica」",
+      "url": "https://fi.edu/en/science-and-education/collection/benjamin-franklins-glass-armonica"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      "第3代アメリカ大統領で、独立宣言の主な起草者です。自身もヴァイオリンを熱心に弾きました。"
+    ]
+  },
+  {
+    "id": "mus-hohle-fels-vulture-flute",
+    "category": "音楽",
+    "prompt": "ドイツのホーレ・フェルス洞窟で見つかった、3万5千年以上前の笛の材料は？",
+    "choices": [
+      "マンモスの牙",
+      "トナカイの角",
+      "ホラアナグマの骨",
+      "ハゲワシの骨"
+    ],
+    "answer": 3,
+    "explanation": "2008年に発掘されたこの笛は、シロエリハゲワシの翼の骨に5つの指穴とV字形の吹き口を刻んだもので、12の破片をつなぎ合わせて復元されました。人類が作った楽器として最古級のものです。",
+    "hint": "笛の管にするには、もともと中が空洞で細長い素材が向いています。",
+    "art": "music",
+    "reference": {
+      "title": "National Geographic「Bone Flute Is Oldest Instrument, Study Says」",
+      "url": "https://www.nationalgeographic.com/culture/article/bone-flute-is-oldest-instrument--study-says"
+    },
+    "choiceNotes": [
+      "同じ地層からは、マンモスの牙を削って作った笛の破片も見つかっています。",
+      null,
+      "スロベニアで見つかった穴の並ぶホラアナグマの骨は、ネアンデルタール人の笛とする説と、肉食獣のかみ跡とする説があります。",
+      null
+    ]
+  },
+  {
+    "id": "mus-piano-lowest-key-a",
+    "category": "音楽",
+    "prompt": "標準的な88鍵のピアノで、一番左にある最も低い音の鍵盤の音名は？",
+    "choices": [
+      "ド",
+      "ミ",
+      "ソ",
+      "ラ"
+    ],
+    "answer": 3,
+    "explanation": "88鍵ピアノの左端はラ（A0）で、周波数は約27.5Hzです。調律の基準音A4＝440Hzから4オクターブ下がった、16分の1の周波数に当たります。",
+    "hint": "鍵盤全体は7オクターブと4分の1にわたり、ちょうどのオクターブ単位では始まりません。",
+    "art": "music",
+    "reference": {
+      "title": "Yamaha「Musical Instrument Guide – Piano Trivia」",
+      "url": "https://www.yamaha.com/en/musical_instrument_guide/piano/trivia/trivia007.html"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「Piano key frequencies」",
+        "url": "https://en.wikipedia.org/wiki/Frequencies_of_notes"
+      }
+    ],
+    "choiceNotes": [
+      "右端の最高音が「ド」（C8、約4186Hz）なので、最低音もドだと思われがちです。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "mus-piano-three-strings",
+    "category": "音楽",
+    "prompt": "一般的なアコースティックピアノの中音域から高音域では、1つの鍵盤につき何本の弦が張られている？",
+    "choices": [
+      "1本",
+      "2本",
+      "3本",
+      "4本"
+    ],
+    "answer": 2,
+    "explanation": "ハンマー1つで、同じ高さに調律した3本の弦を同時に打ちます。複数にするのは音量を増すためだけでなく、音色を豊かにするためでもあり、弦の総数は約230本になります。",
+    "hint": "1本の弦だけでは、高い音ほど音量が足りなくなってしまいます。",
+    "art": "music",
+    "reference": {
+      "title": "Yamaha「The Structure of the Piano」",
+      "url": "https://www.yamaha.com/en/musical_instrument_guide/piano/mechanism/mechanism004.html"
+    },
+    "choiceNotes": [
+      "最低音域の鍵盤には、銅線を巻き付けた太い弦が1本ずつ張られています。",
+      "低音域では、1つの鍵盤につき2本の弦が張られています。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "mus-viola-alto-clef",
+    "category": "音楽",
+    "prompt": "オーケストラの弦楽器のうち、楽譜が主に「アルト記号」（ハ音記号の一種）で書かれるのは？",
+    "choices": [
+      "ヴァイオリン",
+      "ヴィオラ",
+      "チェロ",
+      "コントラバス"
+    ],
+    "answer": 1,
+    "explanation": "アルト記号はハ音記号を五線の第3線に置き、その線が真ん中のドを表します。ヴィオラの音域にちょうど合って加線が少なくて済むため使われ、高い音域ではト音記号に切り替えます。",
+    "hint": "ト音記号では低すぎ、ヘ音記号では高すぎる音域の楽器を考えてみましょう。",
+    "art": "music",
+    "reference": {
+      "title": "Wikipedia「ヴィオラ」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A3%E3%82%AA%E3%83%A9"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「音部記号」",
+        "url": "https://ja.wikipedia.org/wiki/%E9%9F%B3%E9%83%A8%E8%A8%98%E5%8F%B7"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      "チェロは主にヘ音記号で書かれ、高い音域ではハ音記号の一種のテノール記号も使います。",
+      "コントラバスはヘ音記号で、実際に鳴る音より1オクターブ高く記譜されます。"
+    ]
+  },
+  {
+    "id": "mus-haydn-farewell-symphony",
+    "category": "音楽",
+    "prompt": "終楽章で奏者が1人ずつ譜面台のろうそくを消して退場していく、交響曲『告別』の作曲家は？",
+    "choices": [
+      "ハイドン",
+      "モーツァルト",
+      "ベートーヴェン",
+      "シューベルト"
+    ],
+    "answer": 0,
+    "explanation": "1772年、エステルハージ侯の夏の離宮に長く留め置かれ、家族の元へ帰りたがる楽団員の思いを、ハイドンは曲で伝えました。侯は意図を察し、帰還を命じたと伝えられます。",
+    "hint": "作曲者自身も、ハンガリーの貴族に仕える楽長でした。",
+    "art": "music",
+    "reference": {
+      "title": "Wikipedia「Symphony No. 45 (Haydn)」",
+      "url": "https://en.wikipedia.org/wiki/Symphony_No._45_(Haydn)"
+    },
+    "references": [
+      {
+        "title": "J-CAST「宮廷楽長・ハイドンの絶妙な休暇願いだった交響曲第45番『告別』」",
+        "url": "https://www.j-cast.com/trend/2016/04/19264506.html?p=all"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      "ベートーヴェンの作品では、ピアノソナタ第26番が『告別』の愛称で呼ばれます。",
+      null
+    ]
+  },
+  {
+    "id": "mus-paganini-24-caprices",
+    "category": "音楽",
+    "prompt": "無伴奏ヴァイオリンのための『24の奇想曲』を書き、超絶技巧から「悪魔に魂を売った」と噂された奏者は？",
+    "choices": [
+      "サラサーテ",
+      "パガニーニ",
+      "クライスラー",
+      "ヴィエニャフスキ"
+    ],
+    "answer": 1,
+    "explanation": "ジェノヴァ生まれのパガニーニは当代随一の名手で、1820年に出版された『24の奇想曲』は今も難曲の代表です。第24番の主題は、ブラームスやラフマニノフらが変奏曲の題材にしました。",
+    "hint": "19世紀前半に活躍し、各地の演奏会で熱狂を巻き起こした人物です。",
+    "art": "music",
+    "reference": {
+      "title": "Wikipedia「24 Caprices for Solo Violin (Paganini)」",
+      "url": "https://en.wikipedia.org/wiki/24_Caprices_for_Solo_Violin_(Paganini)"
+    },
+    "references": [
+      {
+        "title": "Encyclopaedia Britannica「Niccolò Paganini」",
+        "url": "https://www.britannica.com/biography/Niccolo-Paganini"
+      }
+    ],
+    "choiceNotes": [
+      "スペインのヴァイオリニストで、ロマの旋律を取り入れた『ツィゴイネルワイゼン』の作曲者です。",
+      null,
+      "オーストリア出身のヴァイオリニストで、『愛の喜び』『愛の悲しみ』などの小品で知られます。",
+      null
+    ]
+  },
+  {
+    "id": "mus-perfect-fifth-ratio",
+    "category": "音楽",
+    "prompt": "周波数の比がちょうど2:3になる2つの音の間の音程を何という？",
+    "choices": [
+      "完全4度",
+      "長3度",
+      "完全5度",
+      "長6度"
+    ],
+    "answer": 2,
+    "explanation": "ドとソのように完全5度離れた2音は周波数比が2:3で、ラ（440Hz）の完全5度上のミは660Hzになります。この五度を積み重ねて音階を作る方法を「ピタゴラス音律」といいます。",
+    "hint": "ギターのパワーコードのように、2音だけでも力強く安定して響く組み合わせです。",
+    "art": "music",
+    "reference": {
+      "title": "Wikipedia「ピタゴラス音律」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%82%BF%E3%82%B4%E3%83%A9%E3%82%B9%E9%9F%B3%E5%BE%8B"
+    },
+    "choiceNotes": [
+      "周波数比3:4の音程で、ドとファの関係に当たります。",
+      "純正な長3度は4:5ですが、五度を積み重ねるピタゴラス音律では、これより少し広くなります。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "mus-equal-temperament-semitone",
+    "category": "音楽",
+    "prompt": "現代のピアノで一般的な十二平均律では、半音1つ上がると周波数はおよそ何倍になる？",
+    "choices": [
+      "約1.03倍",
+      "約1.06倍",
+      "約1.12倍",
+      "約1.5倍"
+    ],
+    "answer": 1,
+    "explanation": "1オクターブで周波数は2倍になり、それを12の半音に等しく分けるため、半音の比は2の12乗根（約1.059）です。どの調でも同じ響きで弾けますが、オクターブ以外の音程は純正からわずかにずれます。",
+    "hint": "同じ倍率を12回掛け合わせると、ちょうど2倍（1オクターブ）になります。",
+    "art": "music",
+    "reference": {
+      "title": "Wikipedia「平均律」",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E5%9D%87%E5%BE%8B"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「2の12乗根」",
+        "url": "https://ja.wikipedia.org/wiki/2%E3%81%AE12%E4%B9%97%E6%A0%B9"
+      }
+    ],
+    "choiceNotes": [
+      "約1.03倍は、半音をさらに半分に分けた「四分音」の比に当たります。",
+      null,
+      "約1.12倍は半音2つ分、つまり全音の周波数比です。",
+      "1.5倍に近いのは半音7つ分で、平均律では約1.498倍とわずかに小さくなります。"
+    ]
+  },
+  {
+    "id": "mus-beats-tuning",
+    "category": "音楽",
+    "prompt": "周波数がわずかに違う2つの音を同時に鳴らした時に、音量が周期的に強まったり弱まったりする現象は？",
+    "choices": [
+      "共鳴",
+      "反響",
+      "ハウリング",
+      "うなり"
+    ],
+    "answer": 3,
+    "explanation": "強弱が繰り返される回数は2つの音の周波数の差に当たり、高さが近づくほどゆっくりになります。ピアノの調律では、このうなりを耳で聞き取り、消えるところに合わせて音の高さをそろえます。",
+    "hint": "「ワウン、ワウン」と、音が波打つように揺れて聞こえます。",
+    "art": "music",
+    "reference": {
+      "title": "Wikipedia「うなり」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%81%86%E3%81%AA%E3%82%8A"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「ピアノ調律」",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%82%A2%E3%83%8E%E8%AA%BF%E5%BE%8B"
+      }
+    ],
+    "choiceNotes": [
+      "物体が自分の固有振動数と同じ周期の振動を受けて大きく揺れる現象で、楽器の胴が音を豊かにする仕組みにも関わります。",
+      null,
+      "マイクが拾ったスピーカーの音が再び増幅され、「キーン」と鳴り続ける現象です。",
+      null
+    ]
+  },
+  {
+    "id": "mus-solfege-john-baptist",
+    "category": "音楽",
+    "prompt": "「ドレミ」の階名は、ある聖歌の各行の最初の音節から取られた。その聖歌がたたえる人物は？",
+    "choices": [
+      "聖母マリア",
+      "洗礼者ヨハネ",
+      "聖ペテロ",
+      "聖ゲオルギウス"
+    ],
+    "answer": 1,
+    "explanation": "ラテン語の聖歌「Ut queant laxis」は各行の最初の音が1音ずつ上がり、その頭の音節ut・re・mi・fa・sol・laが階名になりました。歌いにくいutは後にdoに変わり、siも加えられました。",
+    "hint": "この聖歌は、毎年6月24日の祝日に歌われてきました。",
+    "art": "music",
+    "reference": {
+      "title": "Wikipedia「聖ヨハネ賛歌」",
+      "url": "https://ja.wikipedia.org/wiki/%E8%81%96%E3%83%A8%E3%83%8F%E3%83%8D%E8%B3%9B%E6%AD%8C"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「音名と階名」",
+        "url": "https://ja.wikipedia.org/wiki/%E9%9F%B3%E5%90%8D%E3%81%A8%E9%9A%8E%E5%90%8D"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "mus-neume-four-line-staff",
+    "category": "音楽",
+    "prompt": "グレゴリオ聖歌の楽譜（ネウマ譜）で伝統的に使われている譜線の本数は？",
+    "choices": [
+      "2本",
+      "3本",
+      "4本",
+      "5本"
+    ],
+    "answer": 2,
+    "explanation": "11世紀に譜線を使うネウマが現れ、13世紀には音部記号を付けた4本線の上に四角い音符を置く書き方が主流になりました。現代のカトリック教会の聖歌集でも4本線が使われています。",
+    "hint": "聖歌の旋律は音域が狭いので、今の楽譜より線が少なくても足りました。",
+    "art": "music",
+    "reference": {
+      "title": "Wikipedia「ネウマ譜」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%8D%E3%82%A6%E3%83%9E%E8%AD%9C"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「楽譜」",
+        "url": "https://ja.wikipedia.org/wiki/%E6%A5%BD%E8%AD%9C"
+      },
+      {
+        "title": "Wikipedia「中世西洋音楽」",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E4%B8%96%E8%A5%BF%E6%B4%8B%E9%9F%B3%E6%A5%BD"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      "11世紀のグイード・ダレッツォは、等間隔の3〜4本の線に音符を置く方法を工夫しました。",
+      null,
+      "今の楽譜で標準の五線譜が定着したのは、17世紀に入ってからです。"
+    ]
+  },
+  {
+    "id": "mus-tempo-rubato-stolen",
+    "category": "音楽",
+    "prompt": "テンポを自由に揺らして演奏する「テンポ・ルバート」の「ルバート」は、イタリア語で何という意味？",
+    "choices": [
+      "揺らされた",
+      "解き放たれた",
+      "歌われた",
+      "盗まれた"
+    ],
+    "answer": 3,
+    "explanation": "tempo rubatoを直訳すると「盗まれた時間」です。本来はある音符の長さを少し盗んで他の音符に回し、全体の速さは保つ技法でしたが、19世紀以降はテンポを柔軟に変える意味でも使われます。",
+    "hint": "ショパンは、右手でこれを使っても左手のテンポは保つべきだと語ったとされます。",
+    "art": "music",
+    "reference": {
+      "title": "Wikipedia「テンポ・ルバート」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%83%B3%E3%83%9D%E3%83%BB%E3%83%AB%E3%83%90%E3%83%BC%E3%83%88"
+    },
+    "choiceNotes": [
+      null,
+      "演奏者の自由に任せる指示には、ラテン語で「随意に」を意味する「アド・リビトゥム」があります。",
+      "「歌うように」を表す音楽用語は「カンタービレ（cantabile）」です。",
+      null
+    ]
+  },
+  {
+    "id": "mus-miyagi-haru-no-umi",
+    "category": "音楽",
+    "prompt": "箏と尺八の二重奏曲『春の海』を1929年に作曲したのは誰？",
+    "choices": [
+      "八橋検校",
+      "吉田晴風",
+      "宮城道雄",
+      "山田検校"
+    ],
+    "answer": 2,
+    "explanation": "1930年の歌会始の勅題「海辺の巖」にちなみ、瀬戸内海の印象を描いた曲です。フランスのヴァイオリニスト、ルネ・シュメーが演奏したヴァイオリン版のレコードが1932年に日米仏で発売され、世界に知られました。",
+    "hint": "作曲者は幼い頃に視力を失い、低音を補う十七絃箏などの新しい楽器も考案しました。",
+    "art": "music",
+    "reference": {
+      "title": "Wikipedia「春の海」",
+      "url": "https://ja.wikipedia.org/wiki/%E6%98%A5%E3%81%AE%E6%B5%B7"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「宮城道雄」",
+        "url": "https://ja.wikipedia.org/wiki/%E5%AE%AE%E5%9F%8E%E9%81%93%E9%9B%84"
+      }
+    ],
+    "choiceNotes": [
+      "江戸時代初期の箏曲家で、『六段の調』の作曲者とされます。",
+      "尺八奏者で、宮城とともに『春の海』を初演しました。",
+      null,
+      "江戸時代中期の箏曲家で、山田流箏曲の祖です。"
+    ]
+  },
+  {
+    "id": "mus-shamisen-sansagari",
+    "category": "音楽",
+    "prompt": "三味線の代表的な3つの調弦は、「本調子」「二上り」とあと1つは何？",
+    "choices": [
+      "一上り",
+      "二下り",
+      "三下り",
+      "三上り"
+    ],
+    "answer": 2,
+    "explanation": "本調子は二の糸を一の糸の完全4度上、三の糸をオクターブ上に合わせます。三下りはそこから三の糸を全音下げた形で、地歌などでは1曲の途中で調弦を変えることもよくあります。",
+    "hint": "二上りは二の糸を上げますが、こちらは別の糸を下げて作ります。",
+    "art": "music",
+    "reference": {
+      "title": "Wikipedia「三味線」",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E5%91%B3%E7%B7%9A"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "mus-shakuhachi-five-holes",
+    "category": "音楽",
+    "prompt": "一般的な尺八に開けられている指孔は、表と裏を合わせて全部でいくつ？",
+    "choices": [
+      "3つ",
+      "4つ",
+      "5つ",
+      "6つ"
+    ],
+    "answer": 2,
+    "explanation": "尺八の指孔は表に4つ、裏に1つの計5つだけです。そのため、孔を半分ふさいだり、あごを引いて音を下げる「メリ」、あごを出して上げる「カリ」などの技法で様々な高さの音を出します。",
+    "hint": "演奏する時、小指は基本的に使いません。",
+    "art": "music",
+    "reference": {
+      "title": "Wikipedia「尺八」",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%BA%E5%85%AB"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      "祭囃子などで使う篠笛には、指孔が6つのものと7つのものがあります。"
+    ]
+  },
+  {
+    "id": "mus-koto-tsume-three-fingers",
+    "category": "音楽",
+    "prompt": "箏（こと）を演奏する時、右手の何本の指に「爪」をはめる？",
+    "choices": [
+      "2本",
+      "3本",
+      "4本",
+      "5本"
+    ],
+    "answer": 1,
+    "explanation": "箏爪は右手の親指・人差し指・中指の3本に、白い板の面を指の腹側に向けてはめます。生田流は角ばった爪、山田流は先の丸い爪を使い、爪の形に合わせて楽器への構え方も変わります。",
+    "hint": "左手は爪をはめず、弦を押して音の高さを変えるのに使います。",
+    "art": "music",
+    "reference": {
+      "title": "Wikipedia「箏」",
+      "url": "https://ja.wikipedia.org/wiki/%E7%AE%8F"
+    },
+    "references": [
+      {
+        "title": "日本芸術文化振興会 文化デジタルライブラリー「楽器図鑑 箏（こと）」",
+        "url": "https://www2.ntj.jac.go.jp/dglib/contents/learn/edc6/edc_new/html/101_koto.html"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "mus-cajon-peru",
+    "category": "音楽",
+    "prompt": "箱にまたがって座り、素手で叩いて演奏する打楽器「カホン」が生まれた国は？",
+    "choices": [
+      "スペイン",
+      "メキシコ",
+      "ブラジル",
+      "ペルー"
+    ],
+    "answer": 3,
+    "explanation": "カホンはスペイン語で「大きな箱」を意味し、アフリカ系ペルー人の音楽の中で育った楽器です。ペルーは2001年にカホンを国の文化遺産に指定しました。",
+    "hint": "その国の公用語の一つはスペイン語で、太平洋に面しています。",
+    "art": "music",
+    "reference": {
+      "title": "Wikipedia「Cajón」",
+      "url": "https://en.wikipedia.org/wiki/Caj%C3%B3n"
+    },
+    "references": [
+      {
+        "title": "Global Voices「Peru: The Festival of the Peruvian Cajon」",
+        "url": "https://globalvoices.org/2012/04/26/peru-the-festival-of-the-peruvian-cajon/"
+      }
+    ],
+    "choiceNotes": [
+      "1970年代、フラメンコギタリストのパコ・デ・ルシアがペルーで贈られたのをきっかけに、フラメンコでも使われるようになったとされます。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "mus-khoomei-mongolia",
+    "category": "音楽",
+    "prompt": "1人の歌い手が低い持続音の上に笛のような高い音を同時に響かせる、モンゴルの伝統的な歌唱法は？",
+    "choices": [
+      "ホーミー",
+      "ヨーデル",
+      "ケチャ",
+      "ファド"
+    ],
+    "answer": 0,
+    "explanation": "ホーミーでは1人で2〜3の声を同時に出し、持続する低音の上に1つか2つの高い旋律が聞こえます。鳥から学んだ歌い方と考えられ、国の大きな儀式から家庭の祝い事まで様々な場で歌われてきました。",
+    "hint": "名前は「喉」を意味する言葉に由来するといわれます。",
+    "art": "music",
+    "reference": {
+      "title": "UNESCO「Mongolian art of singing, Khoomei」",
+      "url": "https://ich.unesco.org/en/RL/mongolian-art-of-singing-khoomei-00210"
+    },
+    "choiceNotes": [
+      null,
+      "アルプス地方などで、地声と裏声を素早く切り替えて歌う歌唱法です。",
+      "インドネシアのバリ島で、大勢の男性が「チャッ、チャッ」と声を重ねる合唱劇です。",
+      "ポルトガルのリスボンで生まれた、哀愁を帯びた歌謡です。"
+    ]
+  },
+  {
+    "id": "mus-ukulele-madeira",
+    "category": "音楽",
+    "prompt": "ウクレレの元になった小型弦楽器を、1879年頃にハワイへ持ち込んだ移民はどこの国から来た？",
+    "choices": [
+      "ポルトガル",
+      "スペイン",
+      "日本",
+      "フィリピン"
+    ],
+    "answer": 0,
+    "explanation": "大西洋に浮かぶポルトガル領マデイラ島の移民が、「マシェーテ（ブラギーニャ）」などの小型弦楽器を持ち込みました。マデイラ出身の家具職人だった3人が、最初のウクレレ製作者とされています。",
+    "hint": "移民たちは、大西洋に浮かぶ島から長い航海をしてやって来ました。",
+    "art": "music",
+    "reference": {
+      "title": "Wikipedia「Music of Madeira」",
+      "url": "https://en.wikipedia.org/wiki/Music_of_Madeira"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「Machete (musical instrument)」",
+        "url": "https://en.wikipedia.org/wiki/Machete_(musical_instrument)"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      "日本からハワイへの官約移民は、1885年に始まりました。",
+      null
+    ]
+  },
+  {
+    "id": "mus-beatles-love-me-do",
+    "category": "音楽",
+    "prompt": "1962年10月に発売された、ビートルズのデビュー・シングルの曲名は？",
+    "choices": [
+      "ラヴ・ミー・ドゥ",
+      "プリーズ・プリーズ・ミー",
+      "シー・ラヴズ・ユー",
+      "抱きしめたい"
+    ],
+    "answer": 0,
+    "explanation": "「ラヴ・ミー・ドゥ」の全英チャート最高位は17位でした。デビュー盤ではリンゴ・スターがドラムを叩いた録音が使われましたが、後の再発盤などではセッション・ドラマーのアンディ・ホワイトの演奏が採用されています。",
+    "hint": "プロデューサーは外部の作家の曲を勧めましたが、メンバーは自作曲での発売にこだわりました。",
+    "art": "music",
+    "reference": {
+      "title": "Wikipedia「ラヴ・ミー・ドゥ」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%83%B4%E3%83%BB%E3%83%9F%E3%83%BC%E3%83%BB%E3%83%89%E3%82%A5"
+    },
+    "choiceNotes": [
+      null,
+      "1963年1月に出た2枚目のシングルで、同じ題名のデビュー・アルバムも作られました。",
+      null,
+      "1963年に発売され、ビートルズがアメリカで初めて1位を獲得したシングルです。"
+    ]
+  },
+  {
+    "id": "mus-motown-detroit",
+    "category": "音楽",
+    "prompt": "1959年に創業したレコード会社「モータウン」の名前の由来になった都市は？",
+    "choices": [
+      "デトロイト",
+      "シカゴ",
+      "メンフィス",
+      "ナッシュビル"
+    ],
+    "answer": 0,
+    "explanation": "モータウンは、自動車産業で知られるデトロイトの通称「Motor Town」を縮めた名前です。ベリー・ゴーディ・ジュニアがタムラ・レコードとして創業し、翌1960年にモータウン・レコードとなりました。",
+    "hint": "名前の前半は、英語で「エンジン」や「自動車」に関わる言葉です。",
+    "art": "music",
+    "reference": {
+      "title": "Wikipedia「モータウン」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%BC%E3%82%BF%E3%82%A6%E3%83%B3"
+    },
+    "choiceNotes": [
+      null,
+      "チェス・レコードを拠点に、エレキギターを使ったシカゴ・ブルースが栄えた街です。",
+      "サン・レコードがあり、エルヴィス・プレスリーが最初の録音をした街です。",
+      "カントリー音楽の中心地で、「ミュージック・シティ」の愛称があります。"
+    ]
+  },
+  {
+    "id": "mus-grammy-gramophone-berliner",
+    "category": "音楽",
+    "prompt": "グラミー賞の名前の由来になり、トロフィーにもかたどられている蓄音機「グラモフォン」の発明者は？",
+    "choices": [
+      "トーマス・エジソン",
+      "グラハム・ベル",
+      "マルコーニ",
+      "エミール・ベルリナー"
+    ],
+    "answer": 3,
+    "explanation": "グラモフォンは平らな円盤に溝を刻んで音を記録・再生する蓄音機で、今のレコードの元祖です。グラミー賞の命名では、エジソンにちなむ「エディー賞」も候補に挙がりました。",
+    "hint": "ドイツ生まれで、アメリカに渡って活躍した発明家です。",
+    "art": "music",
+    "reference": {
+      "title": "Wikipedia「グラミー賞」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%BC%E8%B3%9E"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「エミール・ベルリナー」",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%9F%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%99%E3%83%AB%E3%83%AA%E3%83%8A%E3%83%BC"
+      }
+    ],
+    "choiceNotes": [
+      "1877年に、円筒に音を刻む蓄音機「フォノグラフ」を発明しました。",
+      null,
+      "無線通信を実用化し、1909年にノーベル物理学賞を受けたイタリアの発明家です。",
+      null
+    ]
+  },
+  {
+    "id": "his-aizawa-iwajuku",
+    "category": "歴史",
+    "prompt": "納豆の行商をしながら独学で考古学を学び、群馬県の岩宿で旧石器を見つけた人物は？",
+    "choices": [
+      "杉原荘介",
+      "相沢忠洋",
+      "エドワード・モース",
+      "坪井正五郎"
+    ],
+    "answer": 1,
+    "explanation": "相沢忠洋は1946年に岩宿の関東ローム層の切り通しで石片を見つけ、1949年には黒曜石の槍先形尖頭器を発見しました。縄文時代より前の日本列島に人は住んでいなかったとする当時の定説を覆す発見でした。",
+    "hint": "明治大学の研究者たちは、この人物の採集品を見て岩宿の本格的な発掘に乗り出しました。",
+    "art": "scroll",
+    "reference": {
+      "title": "Wikipedia「相沢忠洋」",
+      "url": "https://ja.wikipedia.org/wiki/%E7%9B%B8%E6%B2%A2%E5%BF%A0%E6%B4%8B"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「岩宿遺跡」",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B2%A9%E5%AE%BF%E9%81%BA%E8%B7%A1"
+      }
+    ],
+    "choiceNotes": [
+      "杉原荘介は明治大学の考古学者で、この発見を受けて1949年に岩宿の発掘調査を主導し、旧石器時代の存在を学界に示しました。",
+      null,
+      "エドワード・モースはアメリカの動物学者で、1877年に東京の大森貝塚を発掘し、日本の近代考古学の出発点を築きました。",
+      null
+    ]
+  },
+  {
+    "id": "his-takamatsuzuka-murals",
+    "category": "歴史",
+    "prompt": "1972年に石室から「飛鳥美人」と呼ばれる女性たちの姿などの極彩色の壁画が見つかった古墳は？",
+    "choices": [
+      "キトラ古墳",
+      "石舞台古墳",
+      "高松塚古墳",
+      "箸墓古墳"
+    ],
+    "answer": 2,
+    "explanation": "高松塚古墳は奈良県明日香村にある7世紀末から8世紀初めの古墳で、壁画は1974年に国宝に指定されました。発見は全国的な飛鳥ブーム・考古学ブームを巻き起こしました。",
+    "hint": "壁画の劣化が進んだため、2007年に石室を解体して修理が行われました。",
+    "art": "scroll",
+    "reference": {
+      "title": "時事通信「発見50年で壁画報道公開 高松塚古墳―奈良」",
+      "url": "https://sp.m.jiji.com/english/show/18668"
+    },
+    "choiceNotes": [
+      "キトラ古墳も明日香村にある壁画古墳で、青龍・白虎などの四神や天文図が描かれていることで知られます。",
+      "石舞台古墳は盛り土が失われ、巨大な石を組んだ石室がむき出しになった古墳で、蘇我馬子の墓とする説があります。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "his-fuhonsen-asukaike",
+    "category": "歴史",
+    "prompt": "奈良県の飛鳥池遺跡で鋳型などと一緒に出土し、和同開珎より古いことが分かった銅銭は？",
+    "choices": [
+      "富本銭",
+      "開元通宝",
+      "永楽通宝",
+      "寛永通宝"
+    ],
+    "answer": 0,
+    "explanation": "富本銭は7世紀後半の地層から未完成品や鋳型とともに見つかり、飛鳥時代にこの場所で造られていたことが分かりました。708年の和同開珎より古く、『日本書紀』の683年の銅銭に関する記事と結び付けて考えられています。",
+    "hint": "天武天皇の時代、飛鳥の都の工房で造られていたと考えられています。",
+    "art": "scroll",
+    "reference": {
+      "title": "文化遺産オンライン「奈良県飛鳥池遺跡出土品」",
+      "url": "https://online.bunka.go.jp/index.php/heritages/detail/570311"
+    },
+    "references": [
+      {
+        "title": "三菱UFJ銀行 貨幣史料館「富本銭」",
+        "url": "https://www.bk.mufg.jp/currency_museum/exhibit/fuhonsen/index.html"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      "開元通宝は621年に唐で造られ始めた銅銭で、富本銭はこれとほぼ同じ大きさ・重さで造られたとされています。",
+      "永楽通宝は明で造られた銅銭で、室町時代の日本に大量に輸入されて使われました。",
+      null
+    ]
+  },
+  {
+    "id": "his-abe-no-nakamaro",
+    "category": "歴史",
+    "prompt": "717年に留学生として唐へ渡り、玄宗に仕えて高官となったが、日本へ帰れないまま唐で没した人物は？",
+    "choices": [
+      "吉備真備",
+      "玄昉",
+      "山上憶良",
+      "阿倍仲麻呂"
+    ],
+    "answer": 3,
+    "explanation": "阿倍仲麻呂は753年に遣唐使の藤原清河らと帰国の船に乗りましたが、嵐で安南（現在のベトナム）に流れ着き、長安へ戻りました。その後も唐に仕えて安南都護などを務め、770年に73歳で亡くなりました。",
+    "hint": "望郷の思いを詠んだとされる「天の原ふりさけ見れば…」の歌が『小倉百人一首』に収められています。",
+    "art": "scroll",
+    "reference": {
+      "title": "Wikipedia「阿倍仲麻呂」",
+      "url": "https://ja.wikipedia.org/wiki/%E9%98%BF%E5%80%8D%E4%BB%B2%E9%BA%BB%E5%91%82"
+    },
+    "choiceNotes": [
+      "吉備真備は同じ717年の遣唐使で唐へ渡った学者で、帰国後に右大臣まで昇進しました。",
+      "玄昉も同じ遣唐使で唐へ渡った僧で、帰国の際に多くの経典を持ち帰りました。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "his-chusonji-kiyohira",
+    "category": "歴史",
+    "prompt": "1124年に完成した岩手県平泉の中尊寺金色堂を建てた、奥州藤原氏の初代は？",
+    "choices": [
+      "藤原秀衡",
+      "藤原基衡",
+      "藤原泰衡",
+      "藤原清衡"
+    ],
+    "answer": 3,
+    "explanation": "金色堂は内外を黒漆と金箔で覆った小さなお堂で、棟木に残る銘から1124年の完成と分かります。清衡の没後は奥州藤原氏の墓所となり、清衡・基衡・秀衡の棺などが納められています。",
+    "hint": "後三年の役の後に、中尊寺の造営を始めた人物です。",
+    "art": "scroll",
+    "reference": {
+      "title": "文化遺産オンライン「中尊寺金色堂」",
+      "url": "https://online.bunka.go.jp/db/heritages/detail/199039"
+    },
+    "choiceNotes": [
+      "藤原秀衡は3代目で、源頼朝と対立した源義経を平泉にかくまったことで知られます。",
+      "藤原基衡は清衡の子で2代目にあたり、平泉の毛越寺の伽藍を整えたことで知られます。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "his-kamakura-daibutsu-amida",
+    "category": "歴史",
+    "prompt": "鎌倉の高徳院にある国宝「鎌倉大仏」は、何という仏を表した像？",
+    "choices": [
+      "釈迦如来",
+      "盧舎那仏",
+      "阿弥陀如来",
+      "大日如来"
+    ],
+    "answer": 2,
+    "explanation": "鎌倉大仏は銅造の阿弥陀如来坐像で、1252年に造立が始まったと記録されています。もとは大仏殿に納められていましたが、1369年に倒壊した後は再建された形跡がなく、屋外に座る「露坐の大仏」となっています。",
+    "hint": "高さ約11mの銅造の像で、両手を膝の上で組む「定印」を結んでいます。",
+    "art": "scroll",
+    "reference": {
+      "title": "Wikipedia「鎌倉大仏」",
+      "url": "https://ja.wikipedia.org/wiki/%E9%8E%8C%E5%80%89%E5%A4%A7%E4%BB%8F"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「高徳院」",
+        "url": "https://ja.wikipedia.org/wiki/%E9%AB%98%E5%BE%B3%E9%99%A2"
+      }
+    ],
+    "choiceNotes": [
+      "鎌倉時代の歴史書『吾妻鏡』には「釈迦如来」の大仏を造り始めたとありますが、阿弥陀如来の誤記とみるのが定説です。",
+      "盧舎那仏は奈良・東大寺の大仏が表す仏で、『華厳経』で世界をあまねく照らす存在とされます。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "his-seki-takakazu",
+    "category": "歴史",
+    "prompt": "生前に出版した唯一の著書が『発微算法』で、後に「算聖」とも呼ばれた江戸時代の和算家は？",
+    "choices": [
+      "吉田光由",
+      "関孝和",
+      "建部賢弘",
+      "渋川春海"
+    ],
+    "answer": 1,
+    "explanation": "関孝和は方程式の解き方や円周率の計算などで優れた成果を上げました。18世紀後半には、俳聖・松尾芭蕉や茶聖・千利休にならって「算聖」と呼ばれることもありました。",
+    "hint": "没後の1712年には、円周率の計算などを記した遺著『括要算法』が刊行されました。",
+    "art": "scroll",
+    "reference": {
+      "title": "国立国会図書館「日本人と数 江戸庶民の数学」",
+      "url": "https://www.ndl.go.jp/math/s1/2.html"
+    },
+    "choiceNotes": [
+      "吉田光由は1627年に、そろばんの使い方や日常の計算を絵入りで解説した和算書『塵劫記』を著しました。",
+      null,
+      "建部賢弘は関孝和の弟子で、師の『発微算法』の解き方を詳しく説明した『発微算法演段諺解』を著しました。",
+      null
+    ]
+  },
+  {
+    "id": "his-koishikawa-yojosho",
+    "category": "歴史",
+    "prompt": "町医者・小川笙船の目安箱への投書をきっかけに、江戸幕府が設けた貧しい人々のための医療施設は？",
+    "choices": [
+      "小石川養生所",
+      "長崎養生所",
+      "お玉ヶ池種痘所",
+      "適塾"
+    ],
+    "answer": 0,
+    "explanation": "幕府の薬草園だった小石川御薬園の中に設けられ、笙船は肝煎（責任者）を務めました。跡地は東京大学の小石川植物園の一部で、国の史跡・名勝に指定されています。",
+    "hint": "8代将軍徳川吉宗の享保の改革の中で実現しました。",
+    "art": "scroll",
+    "reference": {
+      "title": "Wikipedia「小石川養生所」",
+      "url": "https://ja.wikipedia.org/wiki/%E5%B0%8F%E7%9F%B3%E5%B7%9D%E9%A4%8A%E7%94%9F%E6%89%80"
+    },
+    "choiceNotes": [
+      null,
+      "長崎養生所は1861年にオランダ海軍軍医ポンペの尽力で開かれた、日本初の本格的な西洋式病院です。",
+      "お玉ヶ池種痘所は1858年に江戸の蘭方医たちが開いた天然痘予防の施設で、東京大学医学部の源流とされます。",
+      null
+    ]
+  },
+  {
+    "id": "his-hanaoka-seishu",
+    "category": "歴史",
+    "prompt": "1804年に麻酔薬「通仙散」を使い、全身麻酔による乳がんの摘出手術に成功した江戸時代の外科医は？",
+    "choices": [
+      "杉田玄白",
+      "緒方洪庵",
+      "華岡青洲",
+      "高野長英"
+    ],
+    "answer": 2,
+    "explanation": "通仙散はチョウセンアサガオ（曼陀羅華）にトリカブトなどを配合した飲み薬でした。確かな記録が残る全身麻酔の手術として、欧米でエーテル麻酔の公開実験が行われた1846年より40年以上早いものです。",
+    "hint": "紀伊国（現在の和歌山県）で医業を営み、全国から多くの門人が集まりました。",
+    "art": "scroll",
+    "reference": {
+      "title": "Wikipedia「全身麻酔の歴史」",
+      "url": "https://ja.wikipedia.org/wiki/%E5%85%A8%E8%BA%AB%E9%BA%BB%E9%85%94%E3%81%AE%E6%AD%B4%E5%8F%B2"
+    },
+    "choiceNotes": [
+      "杉田玄白は『解体新書』の翻訳で知られる蘭方医で、晩年には回想録『蘭学事始』を著しました。",
+      null,
+      null,
+      "高野長英は長崎でシーボルトに学んだ蘭方医・蘭学者で、医学書や海外事情の翻訳を多く手がけました。"
+    ]
+  },
+  {
+    "id": "his-lascaux-cave",
+    "category": "歴史",
+    "prompt": "1940年に飼い犬を助けようとした少年たちが見つけた、旧石器時代の動物の壁画で知られるフランスの洞窟は？",
+    "choices": [
+      "アルタミラ洞窟",
+      "ラスコー洞窟",
+      "ショーヴェ洞窟",
+      "コスケール洞窟"
+    ],
+    "answer": 1,
+    "explanation": "ラスコー洞窟はフランス南西部ドルドーニュ県にあり、壁や天井に馬・野牛・鹿などが色鮮やかに描かれています。1940年9月12日、穴に落ちた犬を救い出そうとした少年たちによって発見されました。",
+    "hint": "ドルドーニュ県モンティニャック村の近くにあり、全長は200mほどの洞窟です。",
+    "art": "scroll",
+    "reference": {
+      "title": "Wikipedia「ラスコー洞窟」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%B9%E3%82%B3%E3%83%BC%E6%B4%9E%E7%AA%9F"
+    },
+    "choiceNotes": [
+      "アルタミラ洞窟はスペイン北部にある旧石器時代の壁画洞窟で、ラスコーと並ぶ先史美術の代表として知られます。",
+      null,
+      "ショーヴェ洞窟は1994年にフランス南部で見つかった洞窟で、さらに古い時代の壁画が残っています。",
+      null
+    ]
+  },
+  {
+    "id": "his-carter-tutankhamun",
+    "category": "歴史",
+    "prompt": "1922年にエジプトの王家の谷で、ツタンカーメン王の墓を発見したイギリスの考古学者は？",
+    "choices": [
+      "ハインリヒ・シュリーマン",
+      "アーサー・エヴァンズ",
+      "レナード・ウーリー",
+      "ハワード・カーター"
+    ],
+    "answer": 3,
+    "explanation": "カーターはカーナーヴォン伯の資金援助を受けて王家の谷の発掘を続け、1922年11月に墓へ続く階段を見つけました。墓はほとんど盗掘されておらず、膨大な副葬品の記録と搬出には10年かかりました。",
+    "hint": "発掘に資金を出したイギリスの貴族カーナーヴォン伯とともに、墓の封印を解きました。",
+    "art": "scroll",
+    "reference": {
+      "title": "Wikipedia「ハワード・カーター」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%AF%E3%83%BC%E3%83%89%E3%83%BB%E3%82%AB%E3%83%BC%E3%82%BF%E3%83%BC"
+    },
+    "choiceNotes": [
+      "シュリーマンはドイツの実業家・考古学者で、ホメロスの叙事詩を手がかりにトロイアの遺跡を発掘しました。",
+      "エヴァンズはイギリスの考古学者で、クレタ島のクノッソス宮殿を発掘し、ミノア文明の名付け親となりました。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "his-lydia-electrum-coins",
+    "category": "歴史",
+    "prompt": "紀元前7世紀頃、金と銀の自然合金「エレクトラム」で世界最古の硬貨を造ったとされる、小アジアの王国は？",
+    "choices": [
+      "リュディア",
+      "アッシリア",
+      "フェニキア",
+      "ヒッタイト"
+    ],
+    "answer": 0,
+    "explanation": "リュディアは貴金属に恵まれ、パクトロス川では砂金状のエレクトラムが採れました。ここで生まれた「エレクトロン貨」は、やがてギリシャ世界にも広まりました。",
+    "hint": "都をサルディスに置き、莫大な富で伝説となったクロイソス王でも知られる国です。",
+    "art": "scroll",
+    "reference": {
+      "title": "Wikipedia「エレクトロン貨」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AD%E3%83%B3%E8%B2%A8"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「リュディア」",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%AA%E3%83%A5%E3%83%87%E3%82%A3%E3%82%A2"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      "フェニキア人は地中海交易で活躍し、その文字がアルファベットの源流となりました。",
+      "ヒッタイトはアナトリアで栄えた古代王国で、早くから鉄器を使ったことで知られます。"
+    ]
+  },
+  {
+    "id": "his-olympia-olive-crown",
+    "category": "歴史",
+    "prompt": "古代オリンピックで、優勝者に授与された冠は何の木の葉で作られていた？",
+    "choices": [
+      "月桂樹",
+      "松",
+      "オリーブ",
+      "ツタ"
+    ],
+    "answer": 2,
+    "explanation": "古代オリンピックの優勝者には、ゼウスの神官からオリーブの葉冠が授けられました。デルポイなど他の競技祭では、別の植物の冠が使われていました。",
+    "hint": "平和の象徴とされ、実から油が採れる木です。",
+    "art": "scroll",
+    "reference": {
+      "title": "Wikipedia「古代オリンピック」",
+      "url": "https://ja.wikipedia.org/wiki/%E5%8F%A4%E4%BB%A3%E3%82%AA%E3%83%AA%E3%83%B3%E3%83%94%E3%83%83%E3%82%AF"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「ピューティア大祭」",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%94%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%82%A2%E5%A4%A7%E7%A5%AD"
+      }
+    ],
+    "choiceNotes": [
+      "月桂樹の冠は、デルポイで開かれたピューティア大祭の競技の優勝者に贈られました。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "his-appian-way",
+    "category": "歴史",
+    "prompt": "紀元前312年に建設が始まり、「街道の女王」と呼ばれる古代ローマの街道は？",
+    "choices": [
+      "フラミニア街道",
+      "アウレリア街道",
+      "エグナティア街道",
+      "アッピア街道"
+    ],
+    "answer": 3,
+    "explanation": "アッピア街道は監察官アッピウス・クラウディウス・カエクスの主導で造られ、ローマとカプアを結ぶ軍用道路として重要でした。2024年にはユネスコの世界遺産に登録されました。",
+    "hint": "名前は、工事を推し進めた監察官（ケンソル）の名に由来します。",
+    "art": "scroll",
+    "reference": {
+      "title": "Wikipedia「アッピア街道」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%83%E3%83%94%E3%82%A2%E8%A1%97%E9%81%93"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      "エグナティア街道はバルカン半島を横断し、アドリア海側とビザンティオンを結んだローマ街道です。",
+      null
+    ]
+  },
+  {
+    "id": "his-xuanzang",
+    "category": "歴史",
+    "prompt": "唐の時代に国禁を犯してインドへ旅し、多くの経典を持ち帰って『西遊記』の三蔵法師のモデルとなった僧は？",
+    "choices": [
+      "法顕",
+      "義浄",
+      "鳩摩羅什",
+      "玄奘"
+    ],
+    "answer": 3,
+    "explanation": "玄奘は629年に唐を出国してインドで学び、膨大な経典を持ち帰って翻訳しました。旅の記録は太宗の求めで『大唐西域記』にまとめられ、のちの『西遊記』の下敷きになりました。",
+    "hint": "帰国後は長安で、持ち帰った経典の翻訳に力を尽くしました。",
+    "art": "scroll",
+    "reference": {
+      "title": "Wikipedia「玄奘」",
+      "url": "https://ja.wikipedia.org/wiki/%E7%8E%84%E5%A5%98"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「三蔵法師」",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%89%E8%94%B5%E6%B3%95%E5%B8%AB"
+      }
+    ],
+    "choiceNotes": [
+      "法顕は東晋の僧で、玄奘より200年以上前にインドへ渡り、旅行記『仏国記』を残しました。",
+      null,
+      "鳩摩羅什も多くの経典を漢訳し、玄奘と同じく「三蔵法師」の称号で呼ばれる僧です。",
+      null
+    ]
+  },
+  {
+    "id": "his-jiaozi",
+    "category": "歴史",
+    "prompt": "北宋の時代に四川で鉄銭の預り証から生まれ、世界最古の紙幣とされるものは？",
+    "choices": [
+      "飛銭",
+      "交子",
+      "会子",
+      "宝鈔"
+    ],
+    "answer": 1,
+    "explanation": "重くて価値の低い鉄銭が流通した四川で、商人たちが鉄銭を預かって発行した証書が紙幣として使われるようになりました。発行しすぎて価値が下がり、1107年には「銭引」に切り替えられました。",
+    "hint": "初めは民間が発行していましたが、1023年に政府が発行を独占しました。",
+    "art": "scroll",
+    "reference": {
+      "title": "Wikipedia「交子」",
+      "url": "https://ja.wikipedia.org/wiki/%E4%BA%A4%E5%AD%90"
+    },
+    "choiceNotes": [
+      "飛銭は唐の時代に使われた送金用の手形で、離れた土地で銭を受け取れる仕組みでした。",
+      null,
+      "会子は南宋で大量に発行された紙幣です。",
+      null
+    ]
+  },
+  {
+    "id": "his-zheng-he",
+    "category": "歴史",
+    "prompt": "15世紀前半、明の永楽帝の命で大艦隊を率いて南海へ遠征し、分隊がアフリカ東岸まで達した人物は？",
+    "choices": [
+      "鄭和",
+      "張騫",
+      "班超",
+      "甘英"
+    ],
+    "answer": 0,
+    "explanation": "鄭和の艦隊は第1次航海で大船62隻、乗組員2万7800人余りという大規模なものでした。本隊はペルシア湾のホルムズまで、分隊はインド洋を横断して現在のケニアのマリンディまで達しました。",
+    "hint": "イスラム教徒の家に生まれ、宦官として永楽帝に仕えた人物です。",
+    "art": "scroll",
+    "reference": {
+      "title": "Wikipedia「鄭和」",
+      "url": "https://ja.wikipedia.org/wiki/%E9%84%AD%E5%92%8C"
+    },
+    "choiceNotes": [
+      null,
+      "張騫は前漢の武帝の命で西域へ旅し、東西交易路が開かれるきっかけを作りました。",
+      null,
+      "甘英は後漢の班超の部下で、大秦（ローマ帝国）を目指して西へ向かいましたが、途中で引き返しました。"
+    ]
+  },
+  {
+    "id": "his-angkor-wat-hindu",
+    "category": "歴史",
+    "prompt": "12世紀前半に創建されたカンボジアのアンコール・ワットは、もともと何教の寺院として建てられた？",
+    "choices": [
+      "仏教",
+      "ジャイナ教",
+      "ヒンドゥー教",
+      "イスラム教"
+    ],
+    "answer": 2,
+    "explanation": "アンコール・ワットは、スーリヤヴァルマン2世が篤く信仰したヴィシュヌ神を祀る寺院として建てられました。のちに仏教寺院に改修され、現在も上座部仏教の寺院として使われています。",
+    "hint": "インドから伝わった宗教で、今のカンボジアで主流の宗教とは違います。",
+    "art": "scroll",
+    "reference": {
+      "title": "Wikipedia「アンコール・ワット」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%B3%E3%82%B3%E3%83%BC%E3%83%AB%E3%83%BB%E3%83%AF%E3%83%83%E3%83%88"
+    },
+    "choiceNotes": [
+      "仏教寺院になったのは後の時代の改修によるもので、本堂のヴィシュヌ神像が仏像に置き換えられたと伝わります。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "his-inca-quipu",
+    "category": "歴史",
+    "prompt": "文字を持たなかったインカ帝国で、人口や作物などの数を記録するのに使われた、結び目のある紐は？",
+    "choices": [
+      "ユパナ",
+      "キープ",
+      "チャスキ",
+      "タンボ"
+    ],
+    "answer": 1,
+    "explanation": "キープは羊毛などの紐に結び目を付けたもので、紐の色や結び目の形・位置で数を表し、十進法が使われていたことが分かっています。記録を扱う役人は「キープカマヨック」と呼ばれました。",
+    "hint": "ケチュア語で「結び目」を意味する言葉が名前の由来です。",
+    "art": "scroll",
+    "reference": {
+      "title": "Wikipedia「キープ (インカ)」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%AD%E3%83%BC%E3%83%97_(%E3%82%A4%E3%83%B3%E3%82%AB)"
+    },
+    "choiceNotes": [
+      "ユパナはインカで使われた計算用の器具で、計算ができないキープとは別の道具でした。",
+      null,
+      "チャスキはインカ道を走って、キープや伝言をリレーで届けた飛脚です。",
+      null
+    ]
+  },
+  {
+    "id": "his-tenochtitlan",
+    "category": "歴史",
+    "prompt": "湖に浮かぶ島の上に築かれ、現在のメキシコシティの地にあったアステカの首都は？",
+    "choices": [
+      "テノチティトラン",
+      "テオティワカン",
+      "クスコ",
+      "チチェン・イッツァ"
+    ],
+    "answer": 0,
+    "explanation": "テノチティトランは14世紀にテスココ湖の島に建設され、堤道で岸と結ばれていました。1521年にスペインのコルテス軍に征服され、その跡地にメキシコシティが築かれました。",
+    "hint": "今のメキシコシティ中心部では、大神殿テンプロ・マヨールの遺跡が発掘されています。",
+    "art": "scroll",
+    "reference": {
+      "title": "Wikipedia「テノチティトラン」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%86%E3%83%8E%E3%83%81%E3%83%86%E3%82%A3%E3%83%88%E3%83%A9%E3%83%B3"
+    },
+    "choiceNotes": [
+      null,
+      "テオティワカンはメキシコ盆地にある、アステカより前に栄えた都市の遺跡で、「太陽のピラミッド」で知られます。",
+      "クスコはアンデスの山中にあったインカ帝国の首都です。",
+      null
+    ]
+  },
+  {
+    "id": "his-gregorian-oct15",
+    "category": "歴史",
+    "prompt": "1582年にグレゴリオ暦へ切り替えた際、ユリウス暦の10月4日（木曜日）の翌日は何月何日とされた？",
+    "choices": [
+      "10月5日",
+      "10月10日",
+      "10月14日",
+      "10月15日"
+    ],
+    "answer": 3,
+    "explanation": "暦と季節のずれを直すため日付を10日分飛ばし、翌日を10月15日（金曜日）としました。曜日は途切れずに続いたため、スペインやポルトガル、イタリア諸邦の多くでは10月5日〜14日が存在しない日付になりました。",
+    "hint": "日付は飛ばしましたが、曜日は途切れずに続けました（翌日は金曜日）。",
+    "art": "scroll",
+    "reference": {
+      "title": "Wikipedia「グレゴリオ暦」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%AC%E3%82%B4%E3%83%AA%E3%82%AA%E6%9A%A6"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "his-mayflower",
+    "category": "歴史",
+    "prompt": "1620年にピルグリム・ファーザーズを乗せてイングランドから北アメリカへ渡った船は？",
+    "choices": [
+      "サンタ・マリア号",
+      "ビクトリア号",
+      "ゴールデン・ハインド号",
+      "メイフラワー号"
+    ],
+    "answer": 3,
+    "explanation": "一行は本来ハドソン川の河口を目指していましたが、嵐で針路を外れてケープコッドの先端に着きました。冬の間は船内で過ごし、やがて現在のマサチューセッツ州にプリマス植民地を築きました。",
+    "hint": "出港地はイングランド南西部の港町プリマスで、入植者が上陸した土地も同じ名で呼ばれています。",
+    "art": "scroll",
+    "reference": {
+      "title": "Wikipedia「メイフラワー号」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%82%A4%E3%83%95%E3%83%A9%E3%83%AF%E3%83%BC%E5%8F%B7"
+    },
+    "choiceNotes": [
+      "サンタ・マリア号は、1492年にコロンブスが大西洋を横断した最初の航海の旗艦です。",
+      "ビクトリア号はマゼランの艦隊の1隻で、1522年に世界一周を果たしてスペインに帰着しました。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "his-crystal-palace-hyde-park",
+    "category": "歴史",
+    "prompt": "1851年のロンドン万国博覧会の会場として、鉄とガラスの巨大な建物「水晶宮」が建てられた場所は？",
+    "choices": [
+      "リージェンツ・パーク",
+      "ハイド・パーク",
+      "グリーン・パーク",
+      "セント・ジェームズ・パーク"
+    ],
+    "answer": 1,
+    "explanation": "水晶宮は温室の設計で知られた造園家ジョゼフ・パクストンが手がけ、プレハブ建築の先駆けともいわれます。博覧会の後、建物はロンドン南郊のシドナムに移され、その地名もクリスタル・パレスに改められました。",
+    "hint": "ロンドン中心部にある王立公園で、スピーカーズ・コーナーやサーペンタイン池で知られます。",
+    "art": "scroll",
+    "reference": {
+      "title": "Wikipedia「水晶宮」",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E6%99%B6%E5%AE%AE"
+    },
+    "choiceNotes": [
+      "リージェンツ・パークはロンドン中心部の北側にある王立公園で、園内にロンドン動物園があります。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "his-statue-of-liberty-eiffel",
+    "category": "歴史",
+    "prompt": "1886年に完成した自由の女神像（ニューヨーク）で、内部を支える鉄の骨組みを設計したことで知られる技師は？",
+    "choices": [
+      "ギュスターヴ・エッフェル",
+      "フレデリク・バルトルディ",
+      "シャルル・ガルニエ",
+      "ジョルジュ・オスマン"
+    ],
+    "answer": 0,
+    "explanation": "像の鉄の骨組みはエッフェルの設計とされ、エッフェル社の技術者モーリス・ケクランも設計に携わりました。ここで試された技術は、1889年完成のエッフェル塔にも生かされました。",
+    "hint": "鉄橋の設計で名を上げたフランスの技師です。",
+    "art": "scroll",
+    "reference": {
+      "title": "Wikipedia「自由の女神像 (ニューヨーク)」",
+      "url": "https://ja.wikipedia.org/wiki/%E8%87%AA%E7%94%B1%E3%81%AE%E5%A5%B3%E7%A5%9E%E5%83%8F_(%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%A8%E3%83%BC%E3%82%AF)"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「モーリス・ケクラン」",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%BC%E3%83%AA%E3%82%B9%E3%83%BB%E3%82%B1%E3%82%AF%E3%83%A9%E3%83%B3"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      "バルトルディは自由の女神像の姿をデザインしたフランスの彫刻家です。",
+      "シャルル・ガルニエはパリのオペラ座（ガルニエ宮）を設計した建築家です。",
+      null
+    ]
+  },
+  {
+    "id": "his-niepce-le-gras",
+    "category": "歴史",
+    "prompt": "現存する最古のカメラ写真とされる『ル・グラの窓からの眺め』を撮影した発明家は？",
+    "choices": [
+      "ルイ・ダゲール",
+      "フォックス・タルボット",
+      "ニセフォール・ニエプス",
+      "ナダール"
+    ],
+    "answer": 2,
+    "explanation": "1826〜1827年頃、ニエプスはカメラ・オブスクラを使い、アスファルトの一種を塗った金属板に自宅の窓からの景色を写し取りました。露光に約8時間かかったため、建物は左右両側から日が当たったように写っています。",
+    "hint": "自分の技法を、太陽で描くという意味の「ヘリオグラフィー」と呼びました。",
+    "art": "scroll",
+    "reference": {
+      "title": "Wikipedia「ル・グラの窓からの眺め」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%AB%E3%83%BB%E3%82%B0%E3%83%A9%E3%81%AE%E7%AA%93%E3%81%8B%E3%82%89%E3%81%AE%E7%9C%BA%E3%82%81"
+    },
+    "choiceNotes": [
+      "ダゲールはニエプスと共同研究を行い、1839年に銀板写真「ダゲレオタイプ」を発表しました。",
+      "フォックス・タルボットはイギリスの科学者で、1枚のネガから何枚も焼き付けられるカロタイプ（ネガ・ポジ法）を考案しました。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "sci-rainbow-outer-color",
+    "category": "科学",
+    "prompt": "雨上がりに見える普通の虹（主虹）で、一番外側に並ぶ色は？",
+    "choices": [
+      "紫",
+      "赤",
+      "青",
+      "緑"
+    ],
+    "answer": 1,
+    "explanation": "普通の虹は外側が赤、内側が紫と決まっています。太陽と反対側の点から見て、赤い光は約42度、紫の光は約40度の方向に現れるため、この順に並びます。",
+    "hint": "主虹では、水滴の中で曲げられ方が最も小さい色が一番外側に来ます。",
+    "art": "flask",
+    "reference": {
+      "title": "気象庁「雲・大気現象・大気光象について」",
+      "url": "https://www.jma.go.jp/jma/kishou/know/faq/faq13.html"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「虹」",
+        "url": "https://ja.wikipedia.org/wiki/%E8%99%B9"
+      }
+    ],
+    "choiceNotes": [
+      "主虹の外側に時々見える薄い副虹では、色の並びが逆になり、紫が一番外側に来ます。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "sci-leidenfrost-effect",
+    "category": "科学",
+    "prompt": "十分に熱したフライパンに水滴を落とすと、すぐに蒸発せず玉になって転がる現象は？",
+    "choices": [
+      "マグヌス効果",
+      "コアンダ効果",
+      "ペルチェ効果",
+      "ライデンフロスト効果"
+    ],
+    "answer": 3,
+    "explanation": "水滴の下側が一気に蒸発して薄い蒸気の層ができ、それがフライパンからの熱の伝わりを妨げるため、水滴は長く残ります。名前は18世紀の医師ヨハン・ライデンフロストにちなみます。",
+    "hint": "水滴とフライパンの間には、目に見えない薄いクッションができています。",
+    "art": "flask",
+    "reference": {
+      "title": "Wikipedia「ライデンフロスト効果」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%A9%E3%82%A4%E3%83%87%E3%83%B3%E3%83%95%E3%83%AD%E3%82%B9%E3%83%88%E5%8A%B9%E6%9E%9C"
+    },
+    "choiceNotes": [
+      "回転しながら進むボールに横向きの力が働く現象で、野球の変化球などの説明に使われます。",
+      "流体の流れが、近くにある曲面に沿って曲がる現象です。",
+      "2種類の金属などの接合部に電流を流すと、熱を吸収したり放出したりする現象で、電子冷却に利用されます。",
+      null
+    ]
+  },
+  {
+    "id": "sci-dilatancy-starch",
+    "category": "科学",
+    "prompt": "片栗粉に少なめの水を混ぜたものを強くたたくと、一瞬固くなる性質を何という？",
+    "choices": [
+      "ダイラタンシー",
+      "チキソトロピー",
+      "表面張力",
+      "毛細管現象"
+    ],
+    "answer": 0,
+    "explanation": "急な力を受けると粒の並びが変わってすき間が広がり、水がすき間に引き込まれて固体のようにふるまいます。濡れた砂浜を踏むと、足の周りが一瞬乾いて見えるのも同じ現象です。",
+    "hint": "言葉の由来は、「膨らむ・広がる」という意味の英語です。",
+    "art": "flask",
+    "reference": {
+      "title": "Wikipedia「ダイラタンシー」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%80%E3%82%A4%E3%83%A9%E3%82%BF%E3%83%B3%E3%82%B7%E3%83%BC"
+    },
+    "references": [
+      {
+        "title": "コトバンク「ダイラタンシー」",
+        "url": "https://kotobank.jp/word/%E3%83%80%E3%82%A4%E3%83%A9%E3%82%BF%E3%83%B3%E3%82%B7%E3%83%BC-157544"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      "かき混ぜたり振ったりすると柔らかく流れやすくなり、置いておくと再び固まる性質で、ペンキなどに見られます。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "sci-tyndall-effect",
+    "category": "科学",
+    "prompt": "霧の中で車のライトの光の筋が見えるように、微粒子が光を散乱して光の通り道が見える現象は？",
+    "choices": [
+      "ブロッケン現象",
+      "蜃気楼",
+      "チンダル現象",
+      "グリーンフラッシュ"
+    ],
+    "answer": 2,
+    "explanation": "イギリスの物理学者ジョン・ティンダルにちなむ名前です。牛乳を薄めた水のようなコロイド溶液では光の通り道が見えますが、食塩水のような普通の溶液では見えないため、両者を見分ける目印になります。",
+    "hint": "木漏れ日が光の筋になって見えるのも、同じ仕組みです。",
+    "art": "flask",
+    "reference": {
+      "title": "Wikipedia「チンダル現象」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%B3%E3%83%80%E3%83%AB%E7%8F%BE%E8%B1%A1"
+    },
+    "references": [
+      {
+        "title": "コトバンク「チンダル現象」",
+        "url": "https://kotobank.jp/word/%E3%81%A1%E3%82%93%E3%81%A0%E3%82%8B%E7%8F%BE%E8%B1%A1-3159373"
+      }
+    ],
+    "choiceNotes": [
+      "太陽を背にして霧や雲に向かうと、自分の影の周りに虹色の光の輪が見える現象です。",
+      "温度の違う空気の層で光が曲がり、遠くの景色が浮き上がったり逆さまに見えたりする現象です。",
+      null,
+      "日の入りや日の出の瞬間に、太陽の上の縁が一瞬緑色に光って見える現象です。"
+    ]
+  },
+  {
+    "id": "sci-bimetal-thermostat",
+    "category": "科学",
+    "prompt": "熱による膨らみ方が違う2種類の金属板を貼り合わせ、温度で曲がる性質を利用した部品は？",
+    "choices": [
+      "サーミスタ",
+      "熱電対",
+      "ヒートパイプ",
+      "バイメタル"
+    ],
+    "answer": 3,
+    "explanation": "温度が上がると、膨らみ方の小さい金属の側へ曲がります。この曲がりで電気の接点を開け閉めするサーモスタットとして、電気こたつやアイロンなどの温度調節に使われてきました。",
+    "hint": "18世紀に、精密な時計を作ろうとした時計職人が考案したとされます。",
+    "art": "flask",
+    "reference": {
+      "title": "コトバンク「バイメタル」",
+      "url": "https://kotobank.jp/word/%E3%81%B0%E3%81%84%E3%82%81%E3%81%9F%E3%82%8B-3164040"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「バイメタル」",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%90%E3%82%A4%E3%83%A1%E3%82%BF%E3%83%AB"
+      }
+    ],
+    "choiceNotes": [
+      "温度によって電気抵抗が大きく変わる半導体の素子で、電子体温計などの温度センサーに使われます。",
+      "2種類の金属線をつないだ部分に温度差があると電圧が生じることを利用した温度センサーです。",
+      "内部に封じた液体の蒸発と凝縮で熱を運ぶ部品で、パソコンの冷却などに使われます。",
+      null
+    ]
+  },
+  {
+    "id": "sci-mach-number",
+    "category": "科学",
+    "prompt": "「マッハ2」のように、ジェット機などの速さを表すマッハ数は、何に対する倍率？",
+    "choices": [
+      "光速",
+      "音速",
+      "第一宇宙速度",
+      "地球の自転速度"
+    ],
+    "answer": 1,
+    "explanation": "マッハ数は、物体や流れの速さを音速で割った値です。音速は気温などで変わるため、同じマッハ1でも実際の速さは条件によって異なります。名前はオーストリアの物理学者エルンスト・マッハにちなみます。",
+    "hint": "名前の由来になった物理学者は、弾丸が生む衝撃波を研究しました。",
+    "art": "flask",
+    "reference": {
+      "title": "Wikipedia「マッハ数」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%9E%E3%83%83%E3%83%8F%E6%95%B0"
+    },
+    "references": [
+      {
+        "title": "コトバンク「マッハ数」",
+        "url": "https://kotobank.jp/word/%E3%81%BE%E3%81%A4%E3%81%AF%E6%95%B0-3171340"
+      }
+    ],
+    "choiceNotes": [
+      "光は真空中を秒速約30万kmで進み、空気中の音のおよそ88万倍の速さです。",
+      null,
+      "地表すれすれの高さで地球を回り続けるために必要な速さで、秒速約7.9kmです。",
+      "赤道上の地面は自転によって時速約1,700kmで動いており、地上付近の音速（時速約1,200km）より速くなります。"
+    ]
+  },
+  {
+    "id": "sci-sievert-unit",
+    "category": "科学",
+    "prompt": "放射線を受けた時、人体への影響の大きさを表すのに使う単位はどれ？",
+    "choices": [
+      "ベクレル",
+      "グレイ",
+      "シーベルト",
+      "キュリー"
+    ],
+    "answer": 2,
+    "explanation": "シーベルト（Sv）は、体が受けた放射線のエネルギーに、放射線の種類による影響の違いなどを考慮して求めた線量の単位です。同じ1シーベルトなら、人体への影響の程度は同じとみなせます。",
+    "hint": "名前は、放射線防護の研究に取り組んだスウェーデンの物理学者にちなみます。",
+    "art": "flask",
+    "reference": {
+      "title": "環境省「放射能の単位『ベクレル』と『シーベルト』はどう違うのですか」",
+      "url": "https://www.env.go.jp/content/900413897.pdf"
+    },
+    "references": [
+      {
+        "title": "文部科学省「ベクレル、グレイ、シーベルトの説明」",
+        "url": "https://www.mext.go.jp/component/b_menu/other/__icsFiles/afieldfile/2013/09/09/1339125_12.pdf"
+      }
+    ],
+    "choiceNotes": [
+      "放射性物質が放射線を出す能力（放射能）の強さを表す単位で、1秒間に壊れる原子核の数を表します。",
+      "物質1kgが放射線から受け取ったエネルギー（吸収線量）を表す単位で、1グレイは1kg当たり1ジュールです。",
+      null,
+      "放射能の古い単位で、ラジウム1gが持つ放射能を基に決められました。"
+    ]
+  },
+  {
+    "id": "sci-neon-sign-color",
+    "category": "科学",
+    "prompt": "ネオンサインの管にネオンガスだけを封じて放電させると、主に何色に光る？",
+    "choices": [
+      "赤橙色",
+      "青色",
+      "緑色",
+      "白色"
+    ],
+    "answer": 0,
+    "explanation": "ネオンは電圧をかけると赤橙色に光ります。ネオンサインのそれ以外の色は、アルゴンなど別の気体を封じたり、管の内側に蛍光物質を塗ったりして出しています。",
+    "hint": "ネオンが出す光の大部分は、可視光のうち波長の長い側に集まっています。",
+    "art": "flask",
+    "reference": {
+      "title": "Wikipedia「ネオンサイン」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%8D%E3%82%AA%E3%83%B3%E3%82%B5%E3%82%A4%E3%83%B3"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「ネオン」",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%8D%E3%82%AA%E3%83%B3"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      "アルゴンを封じた透明な管は青く光るため、ネオンサインの青色に使われます。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "sci-tinplate-buriki",
+    "category": "科学",
+    "prompt": "缶詰の缶などに使われる「ブリキ」は、鉄板の表面に何をめっきしたもの？",
+    "choices": [
+      "亜鉛",
+      "ニッケル",
+      "クロム",
+      "スズ"
+    ],
+    "answer": 3,
+    "explanation": "ブリキはスズをめっきした鋼板で、缶詰の缶などの食品容器に使われてきました。名前は、オランダ語やドイツ語で薄い金属板を表す言葉に由来するといわれます。",
+    "hint": "融点が約232℃と低く、はんだの主な成分としても知られる金属です。",
+    "art": "flask",
+    "reference": {
+      "title": "Wikipedia「ブリキ」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AA%E3%82%AD"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「トタン」",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%88%E3%82%BF%E3%83%B3"
+      }
+    ],
+    "choiceNotes": [
+      "鉄板に亜鉛をめっきしたものは「トタン」と呼ばれ、屋根材などに使われます。傷で鉄が出ても亜鉛が先に溶け、鉄のさびを遅らせます。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "sci-kairo-iron-powder",
+    "category": "科学",
+    "prompt": "使い捨てカイロの中身のうち、空気中の酸素と反応して熱を出しているのはどれ？",
+    "choices": [
+      "活性炭",
+      "塩類",
+      "保水剤",
+      "鉄粉"
+    ],
+    "answer": 3,
+    "explanation": "鉄粉が空気中の酸素と結び付いて酸化鉄になる、つまりさびる時に出る熱を利用しています。使う前は酸素に触れないよう密封されており、外袋を開けると反応が始まります。",
+    "hint": "濡れたまま放っておくと赤茶色にさびてしまう、身近な金属が使われています。",
+    "art": "flask",
+    "reference": {
+      "title": "日本カイロ工業会「使いすてカイロについて」",
+      "url": "https://www.kairo.jp/mamechishiki/kairo/"
+    },
+    "choiceNotes": [
+      "活性炭は空気中の酸素を吸着して、周りの酸素の濃度を高める役割をしています。",
+      "水と一緒に入っている塩類は、鉄がさびる速さを速める役割をしています。",
+      "保水剤は水分を保ち、中身がべたつくのを防ぐ役割をしています。",
+      null
+    ]
+  },
+  {
+    "id": "sci-chlorine-acid-cleaner",
+    "category": "科学",
+    "prompt": "「まぜるな危険」と表示された塩素系の洗剤と混ぜると、有毒な塩素ガスが発生するのはどのタイプの洗剤？",
+    "choices": [
+      "中性タイプ",
+      "酸性タイプ",
+      "アルカリ性タイプ",
+      "酵素入りタイプ"
+    ],
+    "answer": 1,
+    "explanation": "塩素系洗剤の主成分の次亜塩素酸ナトリウムは、塩酸などの酸と反応して塩素ガスを出します。そのため酸性タイプの洗剤にも「まぜるな危険」の表示があり、続けて使う時は前の洗剤をよく洗い流し、換気することが勧められています。",
+    "hint": "塩素系の洗剤自体は、アルカリ性の性質を持っています。",
+    "art": "flask",
+    "reference": {
+      "title": "国民生活センター「住宅用塩素系洗浄剤の使い方－まぜるな危険！浴室などで事故が発生しています－」",
+      "url": "https://www.kokusen.go.jp/news/data/n-20260318_1.html"
+    },
+    "references": [
+      {
+        "title": "製品評価技術基盤機構（NITE）「身の回りの製品に含まれる化学物質シリーズ 家庭用洗剤」",
+        "url": "https://www.nite.go.jp/data/000097447.pdf"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "sci-argon-third-gas",
+    "category": "科学",
+    "prompt": "水蒸気を除いた空気に含まれる気体のうち、窒素・酸素の次に多いものは？",
+    "choices": [
+      "二酸化炭素",
+      "ヘリウム",
+      "アルゴン",
+      "水素"
+    ],
+    "answer": 2,
+    "explanation": "アルゴンは乾燥した空気の体積の約0.93%を占め、希ガスの中では大気に最も多く含まれます。他の物質とほとんど反応しないため、溶接の時に金属が空気に触れるのを防ぐガスなどに使われます。",
+    "hint": "名前は、ギリシャ語で「怠け者」を意味する言葉に由来します。",
+    "art": "flask",
+    "reference": {
+      "title": "Wikipedia「アルゴン」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%82%B4%E3%83%B3"
+    },
+    "references": [
+      {
+        "title": "コトバンク「空気」",
+        "url": "https://kotobank.jp/word/%E7%A9%BA%E6%B0%97-54843"
+      }
+    ],
+    "choiceNotes": [
+      "二酸化炭素は体積で約0.04%しかなく、アルゴンの20分の1にも満たない量です。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "sci-shirakawa-conductive-polymer",
+    "category": "科学",
+    "prompt": "2000年に白川英樹らがノーベル化学賞を受けた業績はどれ？",
+    "choices": [
+      "電気を通すプラスチックの発見",
+      "青色発光ダイオードの発明",
+      "リチウムイオン電池の開発",
+      "緑色蛍光タンパク質の発見"
+    ],
+    "answer": 0,
+    "explanation": "白川英樹は、ポリアセチレンの薄膜にヨウ素などを加えると金属並みに電気を通すことを示し、アラン・ヒーガー、アラン・マクダイアミッドと共に受賞しました。研究のきっかけは、触媒の量を誤って偶然できた薄い膜でした。",
+    "hint": "現在はタッチパネルなどにも応用されている「材料」の研究です。",
+    "art": "flask",
+    "reference": {
+      "title": "Wikipedia「白川英樹」",
+      "url": "https://ja.wikipedia.org/wiki/%E7%99%BD%E5%B7%9D%E8%8B%B1%E6%A8%B9"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「導電性高分子」",
+        "url": "https://ja.wikipedia.org/wiki/%E5%B0%8E%E9%9B%BB%E6%80%A7%E9%AB%98%E5%88%86%E5%AD%90"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      "青色発光ダイオードの発明では、赤﨑勇・天野浩・中村修二の3氏が2014年のノーベル物理学賞を受けました。",
+      "リチウムイオン電池の開発では、吉野彰らが2019年のノーベル化学賞を受けました。",
+      "緑色蛍光タンパク質（GFP）の発見と応用では、下村脩らが2008年のノーベル化学賞を受けました。"
+    ]
+  },
+  {
+    "id": "sci-corundum-ruby-sapphire",
+    "category": "科学",
+    "prompt": "宝石のルビーとサファイアは、鉱物としてはどちらも同じ何という鉱物？",
+    "choices": [
+      "石英",
+      "ベリル",
+      "トルマリン",
+      "コランダム"
+    ],
+    "answer": 3,
+    "explanation": "コランダムは酸化アルミニウムの結晶で、微量のクロムを含んで赤くなったものがルビー、それ以外の色のものがサファイアと呼ばれます。モース硬度は9で、ダイヤモンドに次ぐ硬さです。",
+    "hint": "研磨剤にも使われるほど硬く、日本語では「鋼玉」とも呼ばれます。",
+    "art": "flask",
+    "reference": {
+      "title": "コトバンク「コランダム」",
+      "url": "https://kotobank.jp/word/%E3%81%93%E3%82%89%E3%82%93%E3%81%A0%E3%82%80-3152029"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「サファイア」",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%B5%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2"
+      }
+    ],
+    "choiceNotes": [
+      "石英の無色透明な結晶は水晶と呼ばれ、紫色のものはアメシスト（紫水晶）として知られます。",
+      "ベリル（緑柱石）のうち、緑色のものはエメラルド、青色のものはアクアマリンと呼ばれます。",
+      "熱や圧力を加えると電気を帯びる性質から、日本語で「電気石」とも呼ばれます。",
+      null
+    ]
+  },
+  {
+    "id": "sci-jade-national-stone",
+    "category": "科学",
+    "prompt": "2016年に日本鉱物科学会が、日本の「国石」に選んだ石は？",
+    "choices": [
+      "ひすい",
+      "水晶",
+      "めのう",
+      "黒曜石"
+    ],
+    "answer": 0,
+    "explanation": "ひすい（ひすい輝石およびひすい輝石岩）は、新潟県の糸魚川地域などで採れます。2016年9月、金沢大学で開かれた日本鉱物科学会の総会で、専門家の投票によって国石に選ばれました。",
+    "hint": "縄文時代から装飾品に加工されてきた、緑色のものがよく知られる石です。",
+    "art": "flask",
+    "reference": {
+      "title": "国立科学博物館「国石ひすい 展示解説（2016年）」",
+      "url": "https://web.kahaku.go.jp/event/2016/10jade/jade_exhibit2016.pdf"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      "火山ガラスの一種で、割ると鋭い縁ができるため、石器の材料に使われました。"
+    ]
+  },
+  {
+    "id": "sci-inner-core-solid-iron",
+    "category": "科学",
+    "prompt": "地球の中心部にある「内核」は、主に何でできていると考えられている？",
+    "choices": [
+      "液体の鉄",
+      "固体の鉄",
+      "液体の岩石",
+      "固体の岩石"
+    ],
+    "answer": 1,
+    "explanation": "内核は、ニッケルを含む鉄が主成分の固体と考えられています。温度は数千℃にもなりますが、非常に高い圧力がかかっているため、鉄が溶けずに固体のままでいられます。",
+    "hint": "地震のS波は液体の中を伝わらない性質があり、これが地球内部を調べる手がかりになりました。",
+    "art": "flask",
+    "reference": {
+      "title": "Wikipedia「内核」",
+      "url": "https://ja.wikipedia.org/wiki/%E5%86%85%E6%A0%B8"
+    },
+    "references": [
+      {
+        "title": "コトバンク「内核」",
+        "url": "https://kotobank.jp/word/%E5%86%85%E6%A0%B8-586999"
+      }
+    ],
+    "choiceNotes": [
+      "内核を取り巻く外核は液体の鉄が主成分で、その流れが地球の磁場を生み出していると考えられています。",
+      null,
+      null,
+      "岩石でできているのは、核より外側のマントルや地殻です。"
+    ]
+  },
+  {
+    "id": "sci-jma-shindo-ten-levels",
+    "category": "科学",
+    "prompt": "気象庁が発表する震度は、震度0から震度7までの全部で何段階に分かれている？",
+    "choices": [
+      "7段階",
+      "8段階",
+      "10段階",
+      "12段階"
+    ],
+    "answer": 2,
+    "explanation": "震度5と震度6がそれぞれ「弱」と「強」に分かれているため、0、1、2、3、4、5弱、5強、6弱、6強、7の10段階になります。震度は、震度計で観測した揺れから計算する「計測震度」を基に決められます。",
+    "hint": "被害の出方が大きく変わりやすい2つの階級が、更に2つずつに分けられています。",
+    "art": "flask",
+    "reference": {
+      "title": "気象庁「震度について」",
+      "url": "https://www.jma.go.jp/jma/kishou/know/shindo/index.html"
+    },
+    "references": [
+      {
+        "title": "気象庁「計測震度の算出方法」",
+        "url": "https://www.jma.go.jp/jma/kishou/know/jishin/kyoshin/kaisetsu/calc_sindo.html"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      "海外で広く使われている改正メルカリ震度階級は、ⅠからⅫまでの12段階です。"
+    ]
+  },
+  {
+    "id": "sci-tsunami-speed-deep-sea",
+    "category": "科学",
+    "prompt": "水深5000メートルほどの深い海を伝わる津波の速さは、時速およそ何キロ？",
+    "choices": [
+      "約40km",
+      "約150km",
+      "約800km",
+      "約3,000km"
+    ],
+    "answer": 2,
+    "explanation": "津波は海が深いほど速く進み、水深5000mではジェット機並みの時速約800kmに達します。陸に近づいて浅くなると速さは落ちますが、後ろの波が追いつくため波が高くなります。",
+    "hint": "津波の速さは、重力加速度と水深を掛けた値の平方根で求められます。",
+    "art": "flask",
+    "reference": {
+      "title": "気象庁「津波防災啓発リーフレット」",
+      "url": "https://www.jma.go.jp/jma/kishou/know/jishin/tsunami_bosai/img/leaflet_tsunami_bosai.pdf"
+    },
+    "references": [
+      {
+        "title": "気象庁「津波発生と伝播のしくみ」",
+        "url": "https://www.data.jma.go.jp/eqev/data/tsunami/generation.html"
+      }
+    ],
+    "choiceNotes": [
+      "水深10mほどの浅い所でも、津波は時速約36kmで進み、人が走って逃げ切れる速さではありません。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "sci-precipitation-probability",
+    "category": "科学",
+    "prompt": "気象庁の天気予報の「降水確率」は、何mm以上の雨や雪が降る確率のこと？",
+    "choices": [
+      "0.1mm",
+      "1mm",
+      "5mm",
+      "10mm"
+    ],
+    "answer": 1,
+    "explanation": "降水確率は、予報区内で一定の時間内に1mm以上の雨や雪が降る確率です。30%なら、同じ予報を100回出した時におよそ30回は1mm以上降るという意味で、雨の強さや量を表すものではありません。",
+    "hint": "6時間ごとに10%刻みで発表され、強い雨でも弱い雨でも同じ基準で数えます。",
+    "art": "flask",
+    "reference": {
+      "title": "気象庁「天気予報」",
+      "url": "https://www.jma.go.jp/jma/kishou/know/kurashi/yoho.html"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "sci-chibanian-geomagnetic",
+    "category": "科学",
+    "prompt": "地質時代の名前「チバニアン」の決め手になった千葉県の地層には、何が逆転した記録が残っている？",
+    "choices": [
+      "海流の向き",
+      "自転の向き",
+      "地磁気の向き",
+      "季節風の向き"
+    ],
+    "answer": 2,
+    "explanation": "約77万年前に地磁気のN極とS極が入れ替わった、最も新しい逆転の記録が残っています。2020年に千葉県市原市の地層が国際的な基準の地層に選ばれ、この時代は「チバニアン（千葉時代）」と名付けられました。",
+    "hint": "岩石に含まれる小さな磁性鉱物が、当時の向きを記録しています。",
+    "art": "flask",
+    "reference": {
+      "title": "産業技術総合研究所 地質標本館「祝チバニアン誕生！―国際境界模式層と地磁気の逆転とは？―」",
+      "url": "https://www.gsj.jp/Muse/exhibition/archives/2020/2020_chibanian.html"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「チバニアン」",
+        "url": "https://ja.wikipedia.org/wiki/%E3%83%81%E3%83%90%E3%83%8B%E3%82%A2%E3%83%B3"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "sci-nakaya-artificial-snow",
+    "category": "科学",
+    "prompt": "1936年、世界で初めて人工的に雪の結晶を作ることに成功した日本の物理学者は？",
+    "choices": [
+      "寺田寅彦",
+      "湯川秀樹",
+      "長岡半太郎",
+      "中谷宇吉郎"
+    ],
+    "answer": 3,
+    "explanation": "中谷宇吉郎は北海道帝国大学の低温実験室で、ウサギの毛の先に雪の結晶を成長させて人工雪を作りました。「雪は天から送られた手紙である」という言葉でも知られます。",
+    "hint": "石川県加賀市には、この人物の名を冠した雪の科学館があります。",
+    "art": "flask",
+    "reference": {
+      "title": "北海道大学「人工雪誕生の碑」",
+      "url": "https://costep.open-ed.hokudai.ac.jp/like_hokudai/article/36502"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「中谷宇吉郎」",
+        "url": "https://ja.wikipedia.org/wiki/%E4%B8%AD%E8%B0%B7%E5%AE%87%E5%90%89%E9%83%8E"
+      }
+    ],
+    "choiceNotes": [
+      "随筆家としても知られる物理学者で、中谷宇吉郎の師に当たります。",
+      null,
+      "1904年に、正の電気を帯びた中心の周りを電子が回る土星型の原子模型を発表しました。",
+      null
+    ]
+  },
+  {
+    "id": "sci-carat-mass",
+    "category": "科学",
+    "prompt": "ダイヤモンドなど宝石の質量に使われる単位「1カラット」は何グラム？",
+    "choices": [
+      "0.2g",
+      "0.5g",
+      "2g",
+      "5g"
+    ],
+    "answer": 0,
+    "explanation": "1カラットは200ミリグラム（0.2g）で、1907年に国際的にこの値に統一されました。金の純度を表す「24金」などのカラットは、同じ名前でも意味の異なる単位です。",
+    "hint": "由来は、粒の重さがそろっているとされたイナゴマメの種だといわれます。",
+    "art": "flask",
+    "reference": {
+      "title": "Wikipedia「カラット」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%A9%E3%83%83%E3%83%88"
+    },
+    "references": [
+      {
+        "title": "大阪府「単位の話」",
+        "url": "https://www.pref.osaka.lg.jp/o110120/keiryo/tanni2023/index.html"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "sci-nautical-mile",
+    "category": "科学",
+    "prompt": "船や航空機の距離に使われる単位「1海里」は、何メートルと決められている？",
+    "choices": [
+      "1,000m",
+      "1,609m",
+      "1,852m",
+      "2,000m"
+    ],
+    "answer": 2,
+    "explanation": "1海里は1852mで、もともとは地球の緯度1分（1度の60分の1）に当たる子午線の長さに由来します。1時間に1海里進む速さを1ノットといい、船の速さを表すのに使われます。",
+    "hint": "地球の周囲約4万kmを、角度の「分」の数（360×60）で割った長さに近い値です。",
+    "art": "flask",
+    "reference": {
+      "title": "Wikipedia「海里」",
+      "url": "https://ja.wikipedia.org/wiki/%E6%B5%B7%E9%87%8C"
+    },
+    "references": [
+      {
+        "title": "海難審判所「海の知識『○○海里って？』」",
+        "url": "https://www.mlit.go.jp/jmat/monoshiri/houki/houkinyumon/umichisiki.htm"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      "陸上で使われる長さの単位、1マイル（約1,609m）に当たる値です。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "sci-fahrenheit-boiling",
+    "category": "科学",
+    "prompt": "アメリカなどで使われる華氏温度（°F）で、1気圧の水が沸騰する温度は何度？",
+    "choices": [
+      "100°F",
+      "180°F",
+      "212°F",
+      "273°F"
+    ],
+    "answer": 2,
+    "explanation": "華氏では、水が凍る温度を32°F、沸騰する温度を212°Fとしています。ドイツの物理学者ファーレンハイトが1724年に提唱した目盛りで、「華氏」は中国語での音訳「華倫海」に由来します。",
+    "hint": "摂氏の温度を1.8倍して32を足すと、華氏の温度になります。",
+    "art": "flask",
+    "reference": {
+      "title": "Wikipedia「華氏」",
+      "url": "https://ja.wikipedia.org/wiki/%E8%8F%AF%E6%B0%8F"
+    },
+    "references": [
+      {
+        "title": "コトバンク「華氏温度目盛」",
+        "url": "https://kotobank.jp/word/%E8%8F%AF%E6%B0%8F%E6%B8%A9%E5%BA%A6%E7%9B%AE%E7%9B%9B-788192"
+      }
+    ],
+    "choiceNotes": [
+      "100°Fは摂氏で約37.8℃に当たり、人の体温より少し高い温度です。",
+      "212°Fから32°Fを引いた180が、水が凍ってから沸騰するまでの目盛りの数です。",
+      null,
+      "273という数は、0℃を絶対温度で表した値（273.15K）に近いものです。"
+    ]
+  },
+  {
+    "id": "sci-rutherford-nucleus",
+    "category": "科学",
+    "prompt": "薄い金箔にアルファ粒子を当てる実験から、原子の中心に小さな原子核があることを示した科学者は？",
+    "choices": [
+      "アーネスト・ラザフォード",
+      "J・J・トムソン",
+      "ニールス・ボーア",
+      "ジェームズ・チャドウィック"
+    ],
+    "answer": 0,
+    "explanation": "ほとんどのアルファ粒子は金箔を素通りしましたが、ごく一部は大きく跳ね返されました。この結果から、原子の正の電気と質量の大部分が中心の小さな核に集まっていると考え、1911年に発表しました。",
+    "hint": "ニュージーランド出身で、イギリスのマンチェスター大学などで研究した物理学者です。",
+    "art": "flask",
+    "reference": {
+      "title": "コトバンク「ラザフォードの実験」",
+      "url": "https://kotobank.jp/word/%E3%82%89%E3%81%96%E3%81%B5%E3%81%8A%E3%83%BC%E3%81%A9%E3%81%AE%E5%AE%9F%E9%A8%93-1605413"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「原子核」",
+        "url": "https://ja.wikipedia.org/wiki/%E5%8E%9F%E5%AD%90%E6%A0%B8"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      "1897年に電子を発見し、正の電気の中に電子が散らばる原子模型を考えました。",
+      "原子核の周りの電子は決まった軌道だけを回るとする原子模型を、1913年に発表しました。",
+      "1932年に、原子核を構成する中性子を発見しました。"
+    ]
+  },
+  {
+    "id": "sci-bluetooth-name-origin",
+    "category": "科学",
+    "prompt": "無線通信の規格「Bluetooth」の名前の由来になった人物は？",
+    "choices": [
+      "ニコラ・テスラ",
+      "グリエルモ・マルコーニ",
+      "ハインリヒ・ヘルツ",
+      "ハーラル1世"
+    ],
+    "answer": 3,
+    "explanation": "10世紀にデンマークとノルウェーを治めた王ハーラル1世の、「青歯王」というあだ名に由来します。国々を統一した王にちなみ、乱立する無線規格をまとめる願いが込められ、ロゴも王のイニシャルのルーン文字を組み合わせたものです。",
+    "hint": "名前は、ある人物の本名ではなく、あだ名に由来します。",
+    "art": "flask",
+    "reference": {
+      "title": "Bluetooth SIG「The story behind how Bluetooth® technology got its name」",
+      "url": "https://bluetooth.com/about-us/bluetooth-origin/"
+    },
+    "choiceNotes": [
+      "交流の電力システムの発展に貢献した発明家で、磁束密度の単位テスラにその名が残っています。",
+      "無線電信を実用化し、1909年にノーベル物理学賞を受けました。",
+      "電磁波の存在を実験で確かめた物理学者で、周波数の単位Hzの由来です。",
+      null
+    ]
+  },
+  {
+    "id": "sci-computer-bug-moth",
+    "category": "科学",
+    "prompt": "1947年、コンピューター「ハーバード・マークII」の不具合を調べた時、リレーに挟まって見つかった虫は？",
+    "choices": [
+      "ハエ",
+      "蛾",
+      "蚊",
+      "アリ"
+    ],
+    "answer": 1,
+    "explanation": "見つかった蛾は作業記録に貼られ、「バグが見つかった最初の実例」と書き添えられました。この記録簿はアメリカのスミソニアン協会が所蔵しています。不具合を「バグ」と呼ぶこと自体は、19世紀から技術者の間で使われていました。",
+    "hint": "夜、明かりに集まってくることが多い虫です。",
+    "art": "flask",
+    "reference": {
+      "title": "スミソニアン協会「Log Book With Computer Bug」",
+      "url": "https://www.si.edu/object/log-book-computer-bug:nmah_334663"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "sci-flight-recorder-color",
+    "category": "科学",
+    "prompt": "「ブラックボックス」とも呼ばれる旅客機のフライトレコーダーは、実物の外装が主に何色？",
+    "choices": [
+      "オレンジ色",
+      "黒色",
+      "銀色",
+      "緑色"
+    ],
+    "answer": 0,
+    "explanation": "事故の後、残骸の中から見つけやすいように、明るいオレンジ色などの目立つ色で塗られています。「ブラックボックス」という呼び名は色を表すものではなく、その由来には諸説あります。",
+    "hint": "事故現場のがれきの中から、すぐに見つけられることが重視されています。",
+    "art": "flask",
+    "reference": {
+      "title": "Wikipedia「ブラックボックス (航空)」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9_(%E8%88%AA%E7%A9%BA)"
+    },
+    "references": [
+      {
+        "title": "海上保安庁「フライトレコーダのはなし」",
+        "url": "https://www.kaiho.mlit.go.jp/05kanku/kansai/FDR%20CVR.pdf"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "sci-nict-standard-time",
+    "category": "科学",
+    "prompt": "原子時計を使って日本標準時を決め、標準電波などで送り届けている機関はどこ？",
+    "choices": [
+      "国立天文台",
+      "情報通信研究機構",
+      "気象庁",
+      "産業技術総合研究所"
+    ],
+    "answer": 1,
+    "explanation": "情報通信研究機構（NICT）は、東京都小金井市の本部と神戸の副局にある原子時計を組み合わせて協定世界時UTC(NICT)を作り、それを9時間進めたものを日本標準時としています。",
+    "hint": "時刻の情報は、福島県と佐賀県にある送信所から長波の標準電波で送られています。",
+    "art": "flask",
+    "reference": {
+      "title": "情報通信研究機構「日本標準時」",
+      "url": "https://www.nict.go.jp/sts/jst.html"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      "長さや質量などの国の計量標準を担う研究機関です。"
+    ]
+  },
+  {
+    "id": "sci-fluorescent-lamp-uv",
+    "category": "科学",
+    "prompt": "蛍光灯の管の内側に塗られた蛍光体は、水銀から出る何を目に見える光に変えている？",
+    "choices": [
+      "赤外線",
+      "X線",
+      "マイクロ波",
+      "紫外線"
+    ],
+    "answer": 3,
+    "explanation": "管の中で放電させると、水銀の原子が目に見えない紫外線を出します。この紫外線が管の内側の蛍光体に当たって可視光に変わり、蛍光体の種類を変えると光の色も変えられます。",
+    "hint": "水銀が出すこの光の主な波長は約254ナノメートルで、人の目には見えません。",
+    "art": "flask",
+    "reference": {
+      "title": "Wikipedia「蛍光灯」",
+      "url": "https://ja.wikipedia.org/wiki/%E8%9B%8D%E5%85%89%E7%81%AF"
+    },
+    "references": [
+      {
+        "title": "環境省「不思議な水銀の話 紫外線の光源となる水銀」",
+        "url": "https://www.env.go.jp/chemi/tmms/husigi/hg_husigi_07.pdf"
+      }
+    ],
+    "choiceNotes": [
+      "主に熱として感じられる目に見えない光で、テレビのリモコンなどにも使われています。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "fod-worcestershire-england",
+    "category": "食と生活",
+    "prompt": "ウスターソースの「ウスター」は、どこの国にある地名に由来する？",
+    "choices": [
+      "アメリカ",
+      "ドイツ",
+      "イギリス",
+      "オランダ"
+    ],
+    "answer": 2,
+    "explanation": "ウスターソースは19世紀にイングランドのウスターシャー地方で生まれたソースで、その地名が名前になりました。日本には明治時代に伝わり、独自の進化を遂げました。",
+    "hint": "18世紀に世界で最初に産業革命が始まった国です。",
+    "art": "teapot",
+    "reference": {
+      "title": "キッコーマン「Glossary: Worcestershire Sauce」",
+      "url": "https://www.kikkoman.com/en/cookbook/glossary/worcestershiresauce.html"
+    },
+    "choiceNotes": [
+      null,
+      "ドイツの地名に由来する食べ物には、ハンブルクにちなむハンバーグや、フランクフルトにちなむソーセージがあります。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "fod-mocha-yemen-port",
+    "category": "食と生活",
+    "prompt": "コーヒー豆の銘柄「モカ」の名前の由来となった港町がある国は？",
+    "choices": [
+      "イエメン",
+      "エチオピア",
+      "ケニア",
+      "ブラジル"
+    ],
+    "answer": 0,
+    "explanation": "「モカ」は、アラビア半島南西部にあるイエメンの港町モカ（アル・ムハー）にちなむ名前です。かつてコーヒー豆が主にこの港から積み出されたため、港の名が豆の呼び名になりました。",
+    "hint": "紅海の入り口に面し、対岸にアフリカ大陸を望む港町です。",
+    "art": "teapot",
+    "reference": {
+      "title": "ブリタニカ百科事典「Mocha」",
+      "url": "https://www.britannica.com/place/Mocha-Yemen"
+    },
+    "references": [
+      {
+        "title": "スミソニアン・マガジン「Your Mocha is Named After the Birthplace of the Coffee Trade」",
+        "url": "https://www.smithsonianmag.com/smart-news/your-mocha-named-after-birthplace-coffee-trade-180965016/"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      "エチオピア産の豆もかつてモカ港から積み出されたため、「モカシダモ」「モカハラー」のように「モカ」の名で呼ばれます。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "fod-earl-grey-bergamot",
+    "category": "食と生活",
+    "prompt": "紅茶「アールグレイ」の特徴的な香りづけに使われる柑橘は？",
+    "choices": [
+      "ユズ",
+      "ライム",
+      "ダイダイ",
+      "ベルガモット"
+    ],
+    "answer": 3,
+    "explanation": "アールグレイは、柑橘のベルガモットで香りづけしたフレーバーティーです。主に果皮から採れる精油が使われ、ベルガモットの多くは南イタリアで栽培されています。",
+    "hint": "香水やオーデコロンの原料としても古くから使われてきた柑橘です。",
+    "art": "teapot",
+    "reference": {
+      "title": "トワイニング「What is Bergamot?」",
+      "url": "https://twinings.co.uk/blogs/news/what-is-bergamot"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      "ダイダイは、正月の鏡餅の上に飾られることでも知られる柑橘です。",
+      null
+    ]
+  },
+  {
+    "id": "fod-garum-roman-fish-sauce",
+    "category": "食と生活",
+    "prompt": "古代ローマで広く使われた、魚を塩漬けにして発酵させた調味料は？",
+    "choices": [
+      "ガルム",
+      "ナンプラー",
+      "ニョクマム",
+      "しょっつる"
+    ],
+    "answer": 0,
+    "explanation": "ガルムは魚と塩を長い時間をかけて発酵させて作る魚醤で、古代ローマの料理に欠かせない調味料でした。地中海沿岸の各地で大規模に生産され、広く取引されました。",
+    "hint": "古代ギリシャで作られていたものが、ローマで大いに広まりました。",
+    "art": "teapot",
+    "reference": {
+      "title": "ワールド・ヒストリー・エンサイクロペディア「Fish Sauce in the Ancient World」",
+      "url": "https://www.worldhistory.org/article/1276/fish-sauce-in-the-ancient-world/"
+    },
+    "choiceNotes": [
+      null,
+      "ナンプラーはタイの魚醤で、主にカタクチイワシから作られます。",
+      "ニョクマムはベトナムの魚醤で、フォーなどの料理の味付けに使われます。",
+      "しょっつるは秋田県に伝わる魚醤で、ハタハタなどから作られます。"
+    ]
+  },
+  {
+    "id": "fod-tempeh-rhizopus",
+    "category": "食と生活",
+    "prompt": "インドネシアの伝統的な大豆発酵食品「テンペ」を作る時に使う微生物は？",
+    "choices": [
+      "納豆菌",
+      "クモノスカビ",
+      "麹菌",
+      "乳酸菌"
+    ],
+    "answer": 1,
+    "explanation": "テンペは、ゆでた大豆にクモノスカビ（リゾプス属）を繁殖させて作ります。白い菌糸が大豆のすき間に広がり、全体をブロック状に固めるのが特徴です。",
+    "hint": "納豆と違い、細菌ではなくカビの仲間を使います。",
+    "art": "teapot",
+    "reference": {
+      "title": "茨城県産業技術イノベーションセンター「研究報告 第35号」（PDF）",
+      "url": "https://www.itic.pref.ibaraki.jp/publication/doc/research/h18/vol35-07.pdf"
+    },
+    "choiceNotes": [
+      "納豆菌は枯草菌の仲間の細菌で、蒸した大豆を発酵させて納豆を作ります。",
+      null,
+      "麹菌（ニホンコウジカビ）は味噌・醤油・日本酒づくりに使われるカビで、クモノスカビとは別の仲間です。",
+      null
+    ]
+  },
+  {
+    "id": "fod-tequila-agave",
+    "category": "食と生活",
+    "prompt": "メキシコの蒸留酒「テキーラ」の主な原料となる植物は？",
+    "choices": [
+      "サボテン",
+      "サトウキビ",
+      "アガベ",
+      "トウモロコシ"
+    ],
+    "answer": 2,
+    "explanation": "テキーラは、リュウゼツランの仲間のブルーアガベを原料とする蒸留酒です。葉ではなく地下の大きな球茎「ピニャ」を使い、収穫まで6〜10年かかるとされます。",
+    "hint": "アロエに似た、トゲのある厚い葉を放射状に広げる植物です。",
+    "art": "teapot",
+    "reference": {
+      "title": "サントリー「テキーラとは（サウザ）」",
+      "url": "https://www.suntory.co.jp/wnb/sauza/whats_tequila.html"
+    },
+    "choiceNotes": [
+      "トゲのある見た目からよく混同されますが、テキーラの原料はサボテンの仲間ではありません。",
+      "サトウキビの搾り汁や糖蜜から作る蒸留酒はラム酒です。",
+      null,
+      "トウモロコシを主な原料とする蒸留酒には、アメリカのバーボンウイスキーがあります。"
+    ]
+  },
+  {
+    "id": "fod-paella-pan",
+    "category": "食と生活",
+    "prompt": "スペイン・バレンシア地方の米料理「パエリア」の名前は、もともと何を指す言葉？",
+    "choices": [
+      "黄金色の米",
+      "平たい鍋",
+      "日曜日の昼食",
+      "漁師の網"
+    ],
+    "answer": 1,
+    "explanation": "「パエリア」はバレンシア語などで浅く平たい鍋を指す言葉で、ラテン語の「パテッラ（平皿・鍋）」にさかのぼるとされます。調理に使う鍋の名前が、そのまま料理の名前になりました。",
+    "hint": "この料理を作る時に欠かせない、ある物と関係があります。",
+    "art": "teapot",
+    "reference": {
+      "title": "Dictionary.com「paella」",
+      "url": "https://www.dictionary.com/browse/paella"
+    },
+    "references": [
+      {
+        "title": "Wikipedia（英語版）「Paella」",
+        "url": "https://en.wikipedia.org/wiki/Paella"
+      }
+    ],
+    "choiceNotes": [
+      "パエリアの黄色は、サフランで色づけすることによるものです。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "fod-kansui-chinese-noodles",
+    "category": "食と生活",
+    "prompt": "中華麺に特有の黄色みとコシを生むため、小麦粉に練り込む添加物は？",
+    "choices": [
+      "かんすい",
+      "にがり",
+      "ミョウバン",
+      "クエン酸"
+    ],
+    "answer": 0,
+    "explanation": "かんすいは炭酸カリウムや炭酸ナトリウムなどを含むアルカリ性の添加物です。小麦粉に加えると麺が黄色みを帯びて硬く締まり、中華麺特有のコシと風味が生まれます。",
+    "hint": "沖縄そばでは昔、これの代わりに木を燃やした灰が使われていました。",
+    "art": "teapot",
+    "reference": {
+      "title": "J-STAGE「日本食品科学工学会大会講演要旨集」",
+      "url": "https://www.jstage.jst.go.jp/article/aamjsfst/71/0/71_103/_article/-char/ja"
+    },
+    "references": [
+      {
+        "title": "CiNii「Effects of \"Kansui\" (Alkaline Solution) on Physical Property of Noodle」",
+        "url": "https://cir.nii.ac.jp/crid/1390001206334614016?lang=en"
+      },
+      {
+        "title": "ニュースイッチ「昔ながらの木灰を使った「沖縄そば」再現!アルカリ剤改良し減塩効果も」",
+        "url": "https://newswitch.jp/index.php/p/1241"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      "にがりは海水から塩を取った後に残る液で、主成分の塩化マグネシウムは豆腐を固めるのに使われます。",
+      "ミョウバンは、ナスの漬物の色止めや、ウニの形崩れを防ぐ処理などに使われる添加物です。",
+      null
+    ]
+  },
+  {
+    "id": "fod-yuzukosho-chili",
+    "category": "食と生活",
+    "prompt": "九州生まれの調味料「柚子胡椒」の「胡椒」は、何を指す言葉？",
+    "choices": [
+      "黒コショウ",
+      "山椒",
+      "唐辛子",
+      "ショウガ"
+    ],
+    "answer": 2,
+    "explanation": "九州の一部では唐辛子を方言で「こしょう」と呼ぶことから、ユズの皮と唐辛子、塩で作る調味料が「柚子胡椒」と名付けられました。一般的なコショウは入っていません。",
+    "hint": "青いものは青い実、赤いものは赤く熟した実を使って作ります。",
+    "art": "teapot",
+    "reference": {
+      "title": "雑学ネタ帳「柚子胡椒には胡椒が入っていない」",
+      "url": "https://zatsuneta.com/archives/004435.html"
+    },
+    "references": [
+      {
+        "title": "360life「料理を引き立てる柚子胡椒は何にでも合う万能調味料」",
+        "url": "https://360life.shinyusha.co.jp/articles/-/15543"
+      }
+    ],
+    "choiceNotes": [
+      "九州の一部では、一般的なコショウを「洋胡椒」と呼んで区別することがあるとされます。",
+      "山椒はミカン科の植物で、実や葉が香辛料として使われ、ウナギのかば焼きなどに添えられます。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "fod-ganmodoki-wild-goose",
+    "category": "食と生活",
+    "prompt": "豆腐料理「がんもどき」の名前に入っている「がん」とは何のこと？",
+    "choices": [
+      "岩（岩石）",
+      "眼（目）",
+      "丸（丸い形）",
+      "雁（鳥）"
+    ],
+    "answer": 3,
+    "explanation": "「がんもどき」は「雁擬き」と書き、「雁に似せたもの」という意味です。肉を使わない精進料理で、雁の肉の味に似せたことが名の由来として広く知られています。関西では「ひろうす」とも呼ばれます。",
+    "hint": "「もどき」は「〜に似せたもの」という意味で、肉の代わりとなる料理に関係します。",
+    "art": "teapot",
+    "reference": {
+      "title": "Wikipedia（英語版）「Ganmodoki」",
+      "url": "https://en.wikipedia.org/wiki/Ganmodoki"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "fod-anpan-sakadane",
+    "category": "食と生活",
+    "prompt": "明治時代に東京・銀座の木村屋が考案したあんパンで、生地を膨らませるのに使われたものは？",
+    "choices": [
+      "ビール酵母",
+      "ベーキングパウダー",
+      "ホップ種",
+      "酒種"
+    ],
+    "answer": 3,
+    "explanation": "木村屋のあんパンは、米と麹から起こした「酒種」で生地を発酵させ、和菓子のようなしっとりした食感と風味を生み出しました。1875年には明治天皇に献上されたと伝わります。",
+    "hint": "当時の日本人になじみのあった、酒まんじゅうがヒントになったとされます。",
+    "art": "teapot",
+    "reference": {
+      "title": "nippon.com「Anpan: Japan’s Classic Sweet Snack Bread」",
+      "url": "https://www.nippon.com/en/guide-to-japan/cs00023/"
+    },
+    "choiceNotes": [
+      null,
+      "ベーキングパウダーは重曹に酸性剤などを混ぜた膨張剤で、酵母を使わずに化学反応で炭酸ガスを発生させます。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "fod-katakuriko-potato",
+    "category": "食と生活",
+    "prompt": "本来はカタクリの球根から作られた「片栗粉」。現在の市販品の主な原料は？",
+    "choices": [
+      "トウモロコシ",
+      "ジャガイモ",
+      "サツマイモ",
+      "小麦"
+    ],
+    "answer": 1,
+    "explanation": "自生するカタクリが減る一方、明治以降の北海道開拓でジャガイモの栽培が広がり、性質の似たジャガイモでんぷんが代わりに使われるようになりました。名前だけが元のまま残っています。",
+    "hint": "カタクリと同じく、地下にでんぷんをためる作物です。",
+    "art": "teapot",
+    "reference": {
+      "title": "農畜産業振興機構「消費者コーナー」",
+      "url": "https://alic.go.jp/koho/kikaku03_001461.html"
+    },
+    "choiceNotes": [
+      "トウモロコシのでんぷんは「コーンスターチ」と呼ばれ、カスタードクリームのとろみ付けなどに使われます。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "fod-awamori-black-koji",
+    "category": "食と生活",
+    "prompt": "沖縄の蒸留酒「泡盛」づくりで、米を麹にする時に使われる麹菌は？",
+    "choices": [
+      "黄麹菌",
+      "黒麹菌",
+      "白麹菌",
+      "紅麹菌"
+    ],
+    "answer": 1,
+    "explanation": "泡盛は、原料の米全てを黒麹菌で麹にする「全麹仕込み」で造られます。黒麹菌はクエン酸を多く作って雑菌の繁殖を抑えるため、高温多湿の沖縄でも安定して酒造りができます。",
+    "hint": "名前は、胞子の濃い色に由来します。",
+    "art": "teapot",
+    "reference": {
+      "title": "観光庁 多言語解説文データベース「泡盛の特別な原料：黒麹」",
+      "url": "https://www.mlit.go.jp/tagengo-db/en/R1-01301.html"
+    },
+    "references": [
+      {
+        "title": "ジェトロ「日本産食材ピックアップ 泡盛」",
+        "url": "https://www.jetro.go.jp/agriportal/pickup/awamori.html"
+      }
+    ],
+    "choiceNotes": [
+      "黄麹菌（ニホンコウジカビ）は、日本酒・味噌・醤油づくりに広く使われる麹菌です。",
+      null,
+      "白麹菌は黒麹菌から生まれた変異株で、主に九州の本格焼酎づくりに使われます。",
+      "紅麹菌は赤い色素を作るカビで、沖縄の発酵食品「豆腐よう」などに使われます。"
+    ]
+  },
+  {
+    "id": "fod-oyatsu-yatsudoki",
+    "category": "食と生活",
+    "prompt": "間食を指す「おやつ」の語源となった江戸時代の時刻「八つ時」は、現在の何時頃？",
+    "choices": [
+      "午前6〜8時頃",
+      "午前10〜12時頃",
+      "午後2〜4時頃",
+      "午後6〜8時頃"
+    ],
+    "answer": 2,
+    "explanation": "江戸時代の時刻で「八つ」は現在の午後3時頃に当たります。1日2食が一般的だった頃、この時刻にとる間食が「おやつ」と呼ばれるようになったとされます。",
+    "hint": "正午頃は「九つ」と呼ばれ、そこから時を告げる数が減っていきました。",
+    "art": "teapot",
+    "reference": {
+      "title": "農林水産省「子どもの食育（おやつのクイズ）」",
+      "url": "https://www.maff.go.jp/j/syokuiku/kodomo_navi/oneday/quiz_a4.html"
+    },
+    "references": [
+      {
+        "title": "All About ニュース「なぜ「3時のおやつ」なの? 「snack」と「スナック」の違いは? 【おやつの豆知識】」",
+        "url": "https://news.allabout.co.jp/articles/o/47132/"
+      }
+    ],
+    "choiceNotes": [
+      "夜明けの頃は「明け六つ」と呼ばれ、この時刻を告げる鐘が1日の始まりの合図でした。",
+      "午前10時頃は「四つ」と呼ばれた時刻です。",
+      null,
+      "日暮れの頃は「暮れ六つ」と呼ばれ、夕方を告げる鐘が鳴らされました。"
+    ]
+  },
+  {
+    "id": "fod-tatami-kyoma-largest",
+    "category": "食と生活",
+    "prompt": "地域などで大きさが異なる畳の規格のうち、1畳の面積が最も大きいものは？",
+    "choices": [
+      "京間",
+      "団地間",
+      "江戸間",
+      "中京間"
+    ],
+    "answer": 0,
+    "explanation": "京間（本間）の畳は約191×95.5cmで、関西など西日本に多く見られます。関東などの江戸間（約176×88cm）や集合住宅向けの団地間（約170×85cm）と比べると、同じ6畳でも部屋の広さがかなり違います。",
+    "hint": "平安時代から長く都が置かれた地域の名前が付いた規格です。",
+    "art": "teapot",
+    "reference": {
+      "title": "三井のリハウス「「部屋の広さ」が違う?一畳で最大20センチの違い!江戸間、京間、団地間…それぞれの特徴を見極める」",
+      "url": "https://www.rehouse.co.jp/relifemode/column/life-column/mr-0574"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      "江戸間は関東を中心に全国で使われ、田舎間・関東間とも呼ばれます。",
+      "中京間は名古屋を中心とする中京地方などで使われ、京間と江戸間の中間の大きさです。"
+    ]
+  },
+  {
+    "id": "fod-kashiwamochi-leaf",
+    "category": "食と生活",
+    "prompt": "端午の節句の柏餅で、柏の葉が縁起がよいとされてきた理由とされる性質は？",
+    "choices": [
+      "冬も葉が緑のまま",
+      "新芽まで古葉が落ちない",
+      "葉が対になって付く",
+      "夜に葉を閉じる"
+    ],
+    "answer": 1,
+    "explanation": "カシワは冬に枯れた葉が枝に残り、春に新芽が育つまで落ちません。この性質が「家系が途切れない」ことに結びつけられ、子孫繁栄を願う端午の節句の菓子に使われるようになったとされます。",
+    "hint": "世代交代が途切れずに進むことを連想させる性質です。",
+    "art": "teapot",
+    "reference": {
+      "title": "農林水産省 広報誌aff「特集2」",
+      "url": "https://www.maff.go.jp/j/pr/aff/2001/spe2_01.html"
+    },
+    "references": [
+      {
+        "title": "HugKum「なぜ、5月5日の端午の節句には「柏餅」を食べるの?【榮太樓のお菓子歳時記】」",
+        "url": "https://hugkum.sho.jp/122368"
+      }
+    ],
+    "choiceNotes": [
+      "冬も緑の葉を保つ常緑樹の代表には、門松にも使われるマツがあります。",
+      null,
+      null,
+      "夜に葉を閉じる「就眠運動」は、ネムノキやオジギソウなどマメ科の植物でよく見られます。"
+    ]
+  },
+  {
+    "id": "fod-velcro-burdock",
+    "category": "食と生活",
+    "prompt": "面ファスナー（マジックテープ）は、技術者が犬との散歩中に服や毛に付いた何を見て発明した？",
+    "choices": [
+      "カエデの種",
+      "タンポポの綿毛",
+      "ゴボウの実",
+      "マツの葉"
+    ],
+    "answer": 2,
+    "explanation": "スイスの技術者ジョルジュ・デ・メストラルは、服や犬の毛にくっつくゴボウの実を顕微鏡で観察し、無数の小さなかぎ状のトゲが輪に引っかかる仕組みに気付きました。商標「ベルクロ」は、フランス語のビロードとかぎ針を組み合わせた名前です。",
+    "hint": "根を食べる野菜としても知られる植物です。",
+    "art": "teapot",
+    "reference": {
+      "title": "レメルソン-MIT「George de Mestral」",
+      "url": "https://lemelson.mit.edu/resources/george-de-mestral"
+    },
+    "references": [
+      {
+        "title": "Wikipedia（英語版）「George de Mestral」",
+        "url": "https://en.wikipedia.org/wiki/George_de_Mestral"
+      }
+    ],
+    "choiceNotes": [
+      "カエデの種は2枚の羽を持ち、回転しながら風に乗って遠くへ運ばれます。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "fod-noshi-abalone",
+    "category": "食と生活",
+    "prompt": "贈り物に付ける「のし」は、もともと何を薄く伸ばして干したもの？",
+    "choices": [
+      "アワビ",
+      "イカ",
+      "昆布",
+      "ナマコ"
+    ],
+    "answer": 0,
+    "explanation": "「のし」は「熨斗鮑（のしあわび）」の略で、長寿や生命力の象徴とされたアワビを薄く伸ばして干したものを贈り物に添えたことに由来します。現在は印刷された飾りが一般的です。",
+    "hint": "海女が潜って採ることでも知られる、高級な貝です。",
+    "art": "teapot",
+    "reference": {
+      "title": "高島屋「ギフトナビ（進物のマナー）」",
+      "url": "https://www.takashimaya.co.jp/giftnavi/shinmotu_03.html"
+    },
+    "choiceNotes": [
+      null,
+      "干したイカ「スルメ」は、結納の品では「寿留女」と書かれる縁起物です。",
+      "昆布は「よろこぶ」に通じるとして、結納品やおせち料理に使われる縁起物です。",
+      "ナマコの腸の塩辛は「このわた」と呼ばれ、日本三大珍味の一つに数えられます。"
+    ]
+  },
+  {
+    "id": "fod-japan-lacquerware",
+    "category": "食と生活",
+    "prompt": "英語で小文字の「china」が磁器を指すように、かつて小文字の「japan」が指した工芸品は？",
+    "choices": [
+      "和紙",
+      "扇子",
+      "七宝焼",
+      "漆器"
+    ],
+    "answer": 3,
+    "explanation": "日本の漆器は欧州で最高級品として珍重され、英国では「china」が磁器を指すのと同じように「japan」が漆器を指すようになりました。漆器をまねて塗料を塗り重ねる欧州の技法は「ジャパニング」と呼ばれます。",
+    "hint": "木地に樹液を何度も塗り重ねて仕上げる、つやのある器です。",
+    "art": "teapot",
+    "reference": {
+      "title": "ヴィクトリア&アルバート博物館「East Asian lacquer influence」",
+      "url": "https://www.vam.ac.uk/articles/east-asian-lacquer-influence"
+    },
+    "references": [
+      {
+        "title": "Wikipedia（英語版）「Japanning」",
+        "url": "https://en.wikipedia.org/wiki/Japanning"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      "七宝焼は、金属の素地にガラス質のうわぐすりを焼き付けて模様を表す工芸です。",
+      null
+    ]
+  },
+  {
+    "id": "fod-cravat-croatia",
+    "category": "食と生活",
+    "prompt": "ネクタイの原型とされる首巻き「クラバット」の名前は、どこの人々を指す言葉に由来する？",
+    "choices": [
+      "スコットランド",
+      "ハンガリー",
+      "ポーランド",
+      "クロアチア"
+    ],
+    "answer": 3,
+    "explanation": "17世紀の三十年戦争の頃、フランスに仕えたクロアチア人兵士が首に巻いていた布が注目されました。フランス語で「クロアチア人」を指す言葉がなまって、この首巻きは「クラバット（cravate）」と呼ばれるようになりました。",
+    "hint": "アドリア海に面し、ドゥブロヴニクなどの港町で知られる国の人々です。",
+    "art": "teapot",
+    "reference": {
+      "title": "ブリタニカ百科事典「cravat」",
+      "url": "https://www.britannica.com/topic/cravat"
+    },
+    "references": [
+      {
+        "title": "Wikipedia（英語版）「Necktie」",
+        "url": "https://en.wikipedia.org/wiki/Necktie"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "fod-denim-nimes",
+    "category": "食と生活",
+    "prompt": "ジーンズの生地「デニム」の名前の由来とされる都市ニームは、どこの国にある？",
+    "choices": [
+      "イタリア",
+      "フランス",
+      "アメリカ",
+      "ベルギー"
+    ],
+    "answer": 1,
+    "explanation": "デニムは、フランス南部の都市ニームの織物を指す「セルジュ・ド・ニーム（ニームのサージ）」が縮まった言葉とされます。この名前が厚手の綿の綾織物を指すようになったのは、19世紀のアメリカでした。",
+    "hint": "古代ローマの円形闘技場が残る、地中海に近い都市です。",
+    "art": "teapot",
+    "reference": {
+      "title": "メリアム・ウェブスター「denim」",
+      "url": "https://merriam-webster.com/dictionary/denim"
+    },
+    "choiceNotes": [
+      "「ジーンズ」の名前は、イタリアの港町ジェノバに由来するとされます。",
+      null,
+      "ジーンズに金属のリベットを打って補強する方法は、19世紀のアメリカで特許が取られました。",
+      null
+    ]
+  },
+  {
+    "id": "fod-dewar-flask-liquefied-gas",
+    "category": "食と生活",
+    "prompt": "1892年にジェームズ・デュワーが考案した、魔法瓶の原型となる真空断熱容器の本来の用途は？",
+    "choices": [
+      "液化した気体の保存",
+      "温かい紅茶の保温",
+      "牛乳の長距離輸送",
+      "ワインの熟成"
+    ],
+    "answer": 0,
+    "explanation": "英国の科学者デュワーは、極低温の研究で液化した気体を蓄えるため、二重の容器の間を真空にした「デュワー瓶」を考案しました。彼は特許を取らず、1904年にドイツで商品化された製品は「サーモス」と名付けられました。",
+    "hint": "デュワーは、極めて低い温度を扱う研究で知られる科学者です。",
+    "art": "teapot",
+    "reference": {
+      "title": "英国王立研究所「James Dewar's vacuum flask」",
+      "url": "https://www.rigb.org/node/3131"
+    },
+    "references": [
+      {
+        "title": "Wikipedia（英語版）「Vacuum flask」",
+        "url": "https://en.wikipedia.org/wiki/Vacuum_flask"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "fod-kuzumochi-wheat-starch",
+    "category": "食と生活",
+    "prompt": "亀戸天神や川崎大師の名物として知られる関東の「くず餅（久寿餅）」の主な原料は？",
+    "choices": [
+      "葛粉",
+      "わらび粉",
+      "米粉",
+      "小麦でんぷん"
+    ],
+    "answer": 3,
+    "explanation": "関東の久寿餅は、小麦でんぷんを乳酸菌で発酵させてから蒸して作る、和菓子では珍しい発酵食品です。葛粉で作る関西の透明な葛餅とは別物で、白く濁った見た目ともちもちした弾力が特徴です。",
+    "hint": "パンやうどんの原料と同じ穀物から取り出したでんぷんを使います。",
+    "art": "teapot",
+    "reference": {
+      "title": "農畜産業振興機構「でん粉情報」",
+      "url": "https://alic.go.jp/joho-s/joho07_002929.html"
+    },
+    "choiceNotes": [
+      "葛粉はマメ科の植物クズの根から取るでんぷんで、奈良県の吉野葛が名産として知られます。",
+      "わらび粉はシダ植物のワラビの根茎から取るでんぷんで、わらび餅の原料です。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "cul-ok-oll-korrect",
+    "category": "言葉と文化",
+    "prompt": "「OK」の語源として定説になっているのは、1839年に米国の新聞が使ったどの語句の略？",
+    "choices": [
+      "Old Kinderhook",
+      "oll korrect",
+      "0 killed",
+      "Ober-Kommando"
+    ],
+    "answer": 1,
+    "explanation": "1839年3月23日付のボストンの新聞で、all correct をわざと崩して綴った「oll korrect」の略として使われたのが、確かな最初の例です。当時は綴りを崩した略語の言葉遊びが流行していました。",
+    "hint": "当時の新聞では、綴りをわざと崩した言葉を略す遊びが流行していました。",
+    "art": "book",
+    "reference": {
+      "title": "Merriam-Webster「The Hilarious History of 'OK'」",
+      "url": "https://www.merriam-webster.com/wordplay/the-hilarious-history-of-ok-okay"
+    },
+    "choiceNotes": [
+      "1840年の大統領選で、OKがマーティン・ヴァン・ビューレンの愛称「Old Kinderhook」と結び付けられ、支持者が「O.K.クラブ」を作ったことで全米に広まりました。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "cul-ragusa-quarantine-30",
+    "category": "言葉と文化",
+    "prompt": "1377年、アドリア海の港町ラグーザ（現ドゥブロヴニク）がペスト対策で定めた隔離期間は？",
+    "choices": [
+      "7日間",
+      "14日間",
+      "30日間",
+      "60日間"
+    ],
+    "answer": 2,
+    "explanation": "ペストの流行地から来た人を30日間隔離する決まりで、「trentino」と呼ばれました。その後、各地で期間が40日間に延びて「quarantino」となり、英語で検疫を表す quarantine の語源になりました。",
+    "hint": "後に延長された期間が、英語で「検疫」を表す quarantine の語源になりました。",
+    "art": "book",
+    "reference": {
+      "title": "CDC「Emerging Infectious Diseases Volume 19, Number 2—February 2013」",
+      "url": "https://wwwnc.cdc.gov/eid/article/19/2/ET-1902"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "cul-shampoo-hindi",
+    "category": "言葉と文化",
+    "prompt": "英語の「shampoo（シャンプー）」の語源となったヒンディー語の本来の意味は？",
+    "choices": [
+      "もみほぐす",
+      "泡立てる",
+      "髪を洗う",
+      "香りをつける"
+    ],
+    "answer": 0,
+    "explanation": "ヒンディー語 chāmpnā（もみほぐす、マッサージする）の命令形 chāmpo に由来し、英語でも最初はマッサージを指しました。1815年にはインド出身のサケ・ディーン・マホメドが、英国ブライトンでこの施術を行う浴場を開きました。",
+    "hint": "18世紀に英語に入った時は、髪ではなく体に施すものを指していました。",
+    "art": "book",
+    "reference": {
+      "title": "Wikipedia（英語版）「Shampoo (massage)」",
+      "url": "https://en.wikipedia.org/wiki/Shampoo_(massage)"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      "英語で「髪を洗う」の意味が記録されるのは1860年頃で、洗髪剤の意味はその数年後に加わりました。",
+      null
+    ]
+  },
+  {
+    "id": "cul-soccer-association",
+    "category": "言葉と文化",
+    "prompt": "英語の「soccer（サッカー）」は、もとはどの単語を縮めて作られた俗語？",
+    "choices": [
+      "sock（靴下）",
+      "social（社交の）",
+      "socket（受け口）",
+      "association（協会）"
+    ],
+    "answer": 3,
+    "explanation": "1863年に設立されたフットボール協会のルールによる「association football」を、ラグビー式と区別する呼び名でした。Assoc. に、当時オックスフォード大学の学生の間で流行した語尾 -er を付けて生まれました。",
+    "hint": "ラグビーを「rugger」と呼ぶのと同じ作り方で、競技のルールを定めた団体と関係があります。",
+    "art": "book",
+    "reference": {
+      "title": "Dictionary.com「Why Is It Called Soccer?」",
+      "url": "https://www.dictionary.com/articles/why-is-it-called-soccer"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "cul-orgel-dutch",
+    "category": "言葉と文化",
+    "prompt": "「オルゴール」の語源とされるオランダ語「orgel」は、本来どんな楽器を指す言葉？",
+    "choices": [
+      "鐘",
+      "オルガン",
+      "琴",
+      "ハープ"
+    ],
+    "answer": 1,
+    "explanation": "orgel はオルガン類を指す言葉で、江戸時代に自動演奏のオルガンを呼んだ名が、幕末に伝わった小さな自動演奏装置にも使われたとされます。オランダ語ではオルゴールを speeldoos（演奏する箱）と呼びます。",
+    "hint": "ドイツ語でも、同じ綴りの Orgel が同じ楽器を指します。",
+    "art": "book",
+    "reference": {
+      "title": "Wikipedia「オルゴール」",
+      "url": "https://ja.wikipedia.org/wiki/%E3%82%AA%E3%83%AB%E3%82%B4%E3%83%BC%E3%83%AB"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「カリヨン」",
+        "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%AA%E3%83%A8%E3%83%B3"
+      }
+    ],
+    "choiceNotes": [
+      "教会の鐘を自動で鳴らすカリヨンの仕組みは、オルゴールの先祖とされています。",
+      null,
+      "オルゴールは明治時代に「自鳴琴（じめいきん）」とも呼ばれましたが、これは漢字で作った別の呼び名です。",
+      null
+    ]
+  },
+  {
+    "id": "cul-kabuki-juhachiban",
+    "category": "言葉と文化",
+    "prompt": "得意な芸を「十八番（おはこ）」と呼ぶ由来とされる「歌舞伎十八番」は、どの家の芸を集めたもの？",
+    "choices": [
+      "市川團十郎家",
+      "尾上菊五郎家",
+      "中村勘三郎家",
+      "松本幸四郎家"
+    ],
+    "answer": 0,
+    "explanation": "天保年間（1832〜1840年頃）に七代目市川團十郎が、代々の團十郎が演じてきた当たり役から18演目を選んで定めました。台本を箱に入れて大切にしたことから「おはこ」と読むという説が知られています。",
+    "hint": "江戸の荒事を代表する家で、当主が代々同じ名を継ぎ、七代目がこの18演目を選びました。",
+    "art": "book",
+    "reference": {
+      "title": "JAANUS「kabuki jūhachiban 歌舞伎十八番」",
+      "url": "https://projects.mcah.columbia.edu/jaanus/node/3533"
+    },
+    "references": [
+      {
+        "title": "HugKum「『十八番』と書いて『おはこ』と読むのはなぜ?【知って得する日本語ウンチク塾】」",
+        "url": "https://hugkum.sho.jp/808888"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "cul-mottainai-maathai",
+    "category": "言葉と文化",
+    "prompt": "日本語の「もったいない」を、環境を守る世界共通語「MOTTAINAI」として広めようと提唱した人物は？",
+    "choices": [
+      "マララ・ユスフザイ",
+      "アル・ゴア",
+      "ワンガリ・マータイ",
+      "マザー・テレサ"
+    ],
+    "answer": 2,
+    "explanation": "ケニアの環境活動家で、環境分野で初めてノーベル平和賞を受けたマータイさんは、2005年の来日時にこの言葉を知りました。3R（削減・再使用・再資源化）の精神を一言で表す言葉だと感銘を受けたといいます。",
+    "hint": "アフリカで木を植える運動を続けた環境活動家です。",
+    "art": "book",
+    "reference": {
+      "title": "環境イノベーション情報機構「EICネット 環境用語集」",
+      "url": "https://eic.or.jp/ecoterm/?act=view&serial=3713"
+    },
+    "choiceNotes": [
+      null,
+      "地球温暖化問題の啓発により、2007年にIPCC（気候変動に関する政府間パネル）とともにノーベル平和賞を受けた米国の元副大統領です。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "cul-ichigo-ichie-naosuke",
+    "category": "言葉と文化",
+    "prompt": "茶の湯の心得「一期一会」を、著書『茶湯一会集』の巻頭に掲げて広めた大名は？",
+    "choices": [
+      "古田織部",
+      "小堀遠州",
+      "松平不昧",
+      "井伊直弼"
+    ],
+    "answer": 3,
+    "explanation": "彦根藩主で幕末に大老も務めた井伊直弼は、石州流の茶人でもありました。この考え方の源流は、千利休の弟子・山上宗二が記した「一期に一度の会」という言葉とされています。",
+    "hint": "幕末の政治の中心にいた人物で、茶人としての名は「宗観」です。",
+    "art": "book",
+    "reference": {
+      "title": "Wikipedia「一期一会」",
+      "url": "https://ja.wikipedia.org/wiki/%E4%B8%80%E6%9C%9F%E4%B8%80%E4%BC%9A"
+    },
+    "references": [
+      {
+        "title": "コトバンク「茶湯一会集」",
+        "url": "https://kotobank.jp/word/%E8%8C%B6%E6%B9%AF%E4%B8%80%E4%BC%9A%E9%9B%86-326311"
+      }
+    ],
+    "choiceNotes": [
+      "千利休の弟子で、ゆがんだ形や斬新な文様の「織部焼」にその名を残しています。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "cul-emoji-moma",
+    "category": "言葉と文化",
+    "prompt": "1999年にNTTドコモが公開した携帯電話用の絵文字176個を、2016年に収蔵したニューヨークの美術館は？",
+    "choices": [
+      "ニューヨーク近代美術館",
+      "メトロポリタン美術館",
+      "グッゲンハイム美術館",
+      "ホイットニー美術館"
+    ],
+    "answer": 0,
+    "explanation": "栗田穣崇さんが中心となってデザインした初期の絵文字で、12×12ドットの小さなマス目で描かれています。ドコモから寄贈され、デザイン作品として同館（MoMA）のコレクションに加わりました。",
+    "hint": "絵画や彫刻だけでなく、椅子や家電など工業デザインの名品も多く収蔵する美術館です。",
+    "art": "book",
+    "reference": {
+      "title": "MoMA「Shigetaka Kurita. Emoji」",
+      "url": "https://www.moma.org/collection/works/196070?locale=en"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      "フランク・ロイド・ライトが設計した、らせん状の展示空間をもつ建物で知られます。",
+      null
+    ]
+  },
+  {
+    "id": "cul-ampersand-latin-et",
+    "category": "言葉と文化",
+    "prompt": "記号「&」（アンパサンド）は、もともとどの言語で「そして」を意味する語を1字に続け書きしたもの？",
+    "choices": [
+      "ギリシャ語",
+      "ラテン語",
+      "フランス語",
+      "ヘブライ語"
+    ],
+    "answer": 1,
+    "explanation": "ラテン語の et の e と t を続けて書いた合字が起源です。英国では & をZの次の「27番目の文字」として唱え、その唱え方「and per se and」がなまって「ampersand」という名になりました。",
+    "hint": "古代ローマで使われ、今も生き物の学名などに使われる言語です。",
+    "art": "book",
+    "reference": {
+      "title": "Merriam-Webster「The History of 'Ampersand'」",
+      "url": "https://merriam-webster.com/grammar/the-history-of-ampersand"
+    },
+    "references": [
+      {
+        "title": "Wikipedia（英語版）「Ampersand」",
+        "url": "https://en.wikipedia.org/wiki/Ampersand"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      "フランス語でも「そして」は et と書きますが、この続け書きはフランス語が生まれる前の古代ローマ時代から見られます。",
+      null
+    ]
+  },
+  {
+    "id": "cul-at-sign-danish-trunk",
+    "category": "言葉と文化",
+    "prompt": "記号「@」を、デンマーク語では何にたとえて呼ぶ？",
+    "choices": [
+      "カタツムリ",
+      "サルの尾",
+      "子犬",
+      "象の鼻"
+    ],
+    "answer": 3,
+    "explanation": "デンマーク語では「snabel-a」（象の鼻のa）と呼び、スウェーデン語でも同じように呼びます。@には言語ごとに動物などにたとえた呼び名が多く、ギリシャ語では「アヒルの子」とも呼ばれます。",
+    "hint": "aの字から長く伸びて丸まる線を、大きな動物の体の一部に見立てた名前です。",
+    "art": "book",
+    "reference": {
+      "title": "Mental Floss「15 Names for the @ Symbol Around the World」",
+      "url": "https://www.mentalfloss.com/language/13-names-symbol-around-world"
+    },
+    "choiceNotes": [
+      "イタリア語では、渦巻きの形から chiocciola（カタツムリ）と呼びます。",
+      "オランダ語では apenstaartje（サルのしっぽ）と呼びます。",
+      "ロシア語では「子犬」を意味する sobachka と呼びます。",
+      null
+    ]
+  },
+  {
+    "id": "cul-letter-a-aleph-ox",
+    "category": "言葉と文化",
+    "prompt": "アルファベット「A」の起源とされるフェニキア文字「アレフ」は、何を意味する言葉？",
+    "choices": [
+      "家",
+      "水",
+      "牛",
+      "目"
+    ],
+    "answer": 2,
+    "explanation": "アレフはセム語で「牛」を意味し、字の形も牛の頭をかたどった古い記号に由来すると考えられています。ギリシャ人がこの文字を母音の a に使って「アルファ」と呼び、ローマを経て今の A になりました。",
+    "hint": "古代の人々にとって、畑を耕し荷を運ぶ大切な家畜でした。",
+    "art": "book",
+    "reference": {
+      "title": "Britannica「A letter」",
+      "url": "https://www.britannica.com/topic/A-letter"
+    },
+    "choiceNotes": [
+      "「家」を意味するフェニキア文字はベートで、ギリシャ文字のベータを経てBになりました。",
+      null,
+      null,
+      "「目」を意味するフェニキア文字はアインで、Oの起源とされます。"
+    ]
+  },
+  {
+    "id": "cul-greek-question-mark",
+    "category": "言葉と文化",
+    "prompt": "現代のギリシャ語の文章で、疑問文の終わりに付ける疑問符はどの記号？",
+    "choices": [
+      "؟",
+      ";",
+      "·",
+      "¿"
+    ],
+    "answer": 1,
+    "explanation": "ギリシャ語では英語のセミコロンと同じ形の「;」が疑問符で、「ερωτηματικό（エロティマティコ）」と呼ばれます。Unicodeには専用の文字（U+037E）もありますが、セミコロンと同じ文字として扱われます。",
+    "hint": "英語の文章では、文と文を区切る別の役割で見かける記号です。",
+    "art": "book",
+    "reference": {
+      "title": "Elon.io「Greek Punctuation: ; and ·」",
+      "url": "https://elon.io/grammar/greek/pronunciation/punctuation"
+    },
+    "references": [
+      {
+        "title": "Codepoints.net「U+037E GREEK QUESTION MARK」",
+        "url": "https://codepoints.net/U+037E?lang=en"
+      }
+    ],
+    "choiceNotes": [
+      "アラビア語などで使われる疑問符で、右から左へ書く文字に合わせて「?」を左右反転させた形です。",
+      null,
+      "ギリシャ語では、行の上のほうに打つこの点（アノ・テリア）が、英語のセミコロンに近い役割を果たします。",
+      "スペイン語で、疑問文の始めに付ける逆さの疑問符です。"
+    ]
+  },
+  {
+    "id": "cul-papua-new-guinea-languages",
+    "category": "言葉と文化",
+    "prompt": "2025年時点で、話されている言語の数が世界で最も多い国はどこ？",
+    "choices": [
+      "インド",
+      "インドネシア",
+      "ナイジェリア",
+      "パプアニューギニア"
+    ],
+    "answer": 3,
+    "explanation": "言語の調査資料『エスノローグ』によると約840の言語が話され、世界の言語の1割以上にあたります。険しい山や深い谷が人々の集団を隔ててきたことが、言語の多さの理由とされます。",
+    "hint": "険しい山と深い谷が多い、オセアニアの国です。",
+    "art": "book",
+    "reference": {
+      "title": "Ethnologue「What countries have the most languages?」",
+      "url": "https://ethnologue.com/insights/countries-most-languages"
+    },
+    "choiceNotes": [
+      null,
+      "700を超える言語が話され、パプアニューギニアに次いで世界で2番目に多い国です。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "cul-zamenhof-oculist",
+    "category": "言葉と文化",
+    "prompt": "1887年に国際語エスペラントを発表したザメンホフの本業は何？",
+    "choices": [
+      "眼科医",
+      "外交官",
+      "言語学の教授",
+      "新聞記者"
+    ],
+    "answer": 0,
+    "explanation": "ザメンホフは、ロシア帝国領だったビャウィストク（現ポーランド）生まれの眼科医です。発表した時の筆名「エスペラント（希望する者）」が、そのまま言語の名前になりました。",
+    "hint": "モスクワやワルシャワで学んだ、医療の専門職です。",
+    "art": "book",
+    "reference": {
+      "title": "Britannica「L.L. Zamenhof」",
+      "url": "https://www.britannica.com/biography/L-L-Zamenhof"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "cul-dante-virgil-guide",
+    "category": "言葉と文化",
+    "prompt": "ダンテの『神曲』で、地獄と煉獄を巡るダンテを案内する詩人は誰？",
+    "choices": [
+      "ホメロス",
+      "オウィディウス",
+      "ウェルギリウス",
+      "ペトラルカ"
+    ],
+    "answer": 2,
+    "explanation": "古代ローマの詩人ウェルギリウスが地獄と煉獄を案内し、天国ではダンテが慕った女性ベアトリーチェが導き手になります。作品は地獄篇・煉獄篇・天国篇の3部、全100歌から成ります。",
+    "hint": "ローマ建国の物語を描いた叙事詩『アエネーイス』の作者です。",
+    "art": "book",
+    "reference": {
+      "title": "Britannica「The Divine Comedy」",
+      "url": "https://www.britannica.com/topic/The-Divine-Comedy"
+    },
+    "choiceNotes": [
+      "『神曲』では、地獄の入り口近くのリンボにいる古代の大詩人の一人として登場します。",
+      null,
+      null,
+      "ダンテより後の世代のイタリアの詩人で、ソネット（14行詩）で知られます。"
+    ]
+  },
+  {
+    "id": "cul-frankenstein-scientist",
+    "category": "言葉と文化",
+    "prompt": "メアリー・シェリーの小説『フランケンシュタイン』で、フランケンシュタインとは誰の名？",
+    "choices": [
+      "造られた怪物",
+      "手紙を書く探検家",
+      "怪物を造った科学者",
+      "科学者の婚約者"
+    ],
+    "answer": 2,
+    "explanation": "1818年に匿名で出版された小説で、若い科学者ヴィクター・フランケンシュタインが命ある存在を造り出します。造られた側には作中で名前が付けられていません。作者のシェリーは出版当時20歳でした。",
+    "hint": "その人物の姓が題名になっていて、物語の主人公でもあります。",
+    "art": "book",
+    "reference": {
+      "title": "Britannica「Frankenstein」",
+      "url": "https://www.britannica.com/topic/Frankenstein-or-The-Modern-Prometheus"
+    },
+    "choiceNotes": [
+      null,
+      "北極を目指す探検家ロバート・ウォルトンで、彼が姉に宛てた手紙が物語の枠組みになっています。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "cul-world-book-day-1616",
+    "category": "言葉と文化",
+    "prompt": "ユネスコが定めた4月23日の「世界本と著作権の日」は、1616年に誰が亡くなった日にちなむ？",
+    "choices": [
+      "ダンテとペトラルカ",
+      "ゲーテとシラー",
+      "ユーゴーとデュマ",
+      "セルバンテスとシェイクスピア"
+    ],
+    "answer": 3,
+    "explanation": "スペインのセルバンテス、イングランドのシェイクスピア、ペルー出身のインカ・ガルシラーソ・デ・ラ・ベーガの命日とされる日です。ただし当時は国によって使う暦が違い、実際に同じ日に亡くなったわけではありません。",
+    "hint": "それぞれスペイン語と英語の文学を代表する作家です。",
+    "art": "book",
+    "reference": {
+      "title": "UNESCO「World Book and Copyright Day」",
+      "url": "https://en.unesco.org/commemorations/worldbookday"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "cul-dali-persistence-memory",
+    "category": "言葉と文化",
+    "prompt": "溶けて垂れ下がる時計が描かれた1931年の絵画『記憶の固執』の作者は？",
+    "choices": [
+      "ルネ・マグリット",
+      "サルバドール・ダリ",
+      "ジョルジョ・デ・キリコ",
+      "マックス・エルンスト"
+    ],
+    "answer": 1,
+    "explanation": "ダリ自身は、柔らかい時計の着想を溶けたカマンベールチーズだと語っています。背景の海岸は故郷カタルーニャの風景がもとになっており、作品は1934年からニューヨーク近代美術館が所蔵しています。",
+    "hint": "夢のような不思議な光景を、写真のように細かく描いた画家です。",
+    "art": "book",
+    "reference": {
+      "title": "MoMA「Salvador Dalí. The Persistence of Memory」",
+      "url": "https://www.moma.org/collection/works/79018?locale=en"
+    },
+    "references": [
+      {
+        "title": "Britannica「The Persistence of Memory」",
+        "url": "https://britannica.com/topic/The-Persistence-of-Memory"
+      }
+    ],
+    "choiceNotes": [
+      "パイプの絵に「これはパイプではない」と書き添えた作品で知られるベルギーの画家です。",
+      null,
+      "人けのない広場や長い影を描いた「形而上絵画」で、シュルレアリスムに影響を与えた画家です。",
+      null
+    ]
+  },
+  {
+    "id": "cul-chojugiga-kozanji",
+    "category": "言葉と文化",
+    "prompt": "ウサギやカエル、サルが人のように遊ぶ姿を描いた国宝『鳥獣人物戯画』が伝わる京都の寺は？",
+    "choices": [
+      "高山寺",
+      "仁和寺",
+      "醍醐寺",
+      "東寺"
+    ],
+    "answer": 0,
+    "explanation": "全4巻で12〜13世紀の作とされ、作者は分かっていません。特に有名な甲巻には、ウサギとカエルが相撲を取る場面や、カエルの本尊の前でサルの僧が経を読む場面が描かれています。",
+    "hint": "京都市北西部の栂尾（とがのお）にあり、明恵上人が再興した寺です。",
+    "art": "book",
+    "reference": {
+      "title": "観光庁 多言語解説文データベース「鳥獣人物戯画」",
+      "url": "https://www.mlit.go.jp/tagengo-db/R1-00419.html"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      "平安京の時代に空海に与えられた寺で、五重塔は木造の塔として日本一の高さです。"
+    ]
+  },
+  {
+    "id": "cul-kintsugi-urushi",
+    "category": "言葉と文化",
+    "prompt": "割れた器を金で飾って直す「金継ぎ」で、破片どうしの接着に使う伝統的な材料は？",
+    "choices": [
+      "膠（にかわ）",
+      "松やに",
+      "蜜ろう",
+      "漆"
+    ],
+    "answer": 3,
+    "explanation": "接着の主役は金ではなく漆で、生漆に小麦粉を練り合わせた「麦漆」で破片をつなぎます。金粉は、継ぎ目を漆で整えた後の仕上げの飾りとして蒔かれます。",
+    "hint": "日本では縄文時代から、器を塗ったり物を接着したりするのに使われてきた木の樹液です。",
+    "art": "book",
+    "reference": {
+      "title": "Wikipedia「金継ぎ」",
+      "url": "https://ja.wikipedia.org/wiki/%E9%87%91%E7%B6%99%E3%81%8E"
+    },
+    "references": [
+      {
+        "title": "JSTサイエンスポータル「天然の接着剤 工芸品から医療まで用途が広がる【今に息づく 和の伝統】」",
+        "url": "https://scienceportal.jst.go.jp/gateway/sciencewindow/20231115_w01/index.html"
+      }
+    ],
+    "choiceNotes": [
+      "動物の皮や骨を煮て作る接着剤で、日本画では絵の具を紙に定着させるのにも使われます。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "cul-jack-o-lantern-turnip",
+    "category": "言葉と文化",
+    "prompt": "ハロウィンのジャック・オー・ランタンは、アイルランドではもともと何をくり抜いて作られた？",
+    "choices": [
+      "カボチャ",
+      "カブ",
+      "リンゴ",
+      "スイカ"
+    ],
+    "answer": 1,
+    "explanation": "伝説では、天国にも地獄にも入れなかった「けちなジャック」が、悪魔からもらった燃える石炭をくり抜いたカブに入れ、明かりにしてさまよったとされます。",
+    "hint": "アイルランドで手に入りやすかった、根を食べる野菜です。",
+    "art": "book",
+    "reference": {
+      "title": "クレムソン大学「The Origins of the Jack O'Lantern」",
+      "url": "https://hgic.clemson.edu/the-origins-of-the-jack-olantern/"
+    },
+    "references": [
+      {
+        "title": "Britannica「Why Do We Carve Pumpkins at Halloween?」",
+        "url": "https://www.britannica.com/story/why-do-we-carve-pumpkins-at-halloween"
+      }
+    ],
+    "choiceNotes": [
+      "カボチャはアイルランドにはなく、北米に渡った移民が、彫りやすいカボチャを使うようになりました。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "cul-hat-trick-cricket",
+    "category": "言葉と文化",
+    "prompt": "サッカーなどで1試合3得点を指す「ハットトリック」は、もとはどの競技の言葉？",
+    "choices": [
+      "クリケット",
+      "野球",
+      "アイスホッケー",
+      "ゴルフ"
+    ],
+    "answer": 0,
+    "explanation": "1858年、クリケットの選手H・H・スティーブンソンが3球続けて打者をアウトにし、その活躍をたたえて帽子が贈られたことに由来するとされます。",
+    "hint": "イギリスで生まれた、バットとボールを使う競技です。",
+    "art": "book",
+    "reference": {
+      "title": "Wikipedia（英語版）「Hat-trick」",
+      "url": "https://en.wikipedia.org/wiki/Hat-trick"
+    },
+    "references": [
+      {
+        "title": "Wikipedia（英語版）「H. H. Stephenson」",
+        "url": "https://en.wikipedia.org/wiki/H._H._Stephenson"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      "アイスホッケーでも1試合3得点をハットトリックと呼び、観客が帽子を氷上に投げ入れて祝う習慣があります。",
+      null
+    ]
+  },
+  {
+    "id": "cul-wednesday-woden",
+    "category": "言葉と文化",
+    "prompt": "英語の「Wednesday（水曜日）」の名は、北欧神話のどの神と同じ神に由来する？",
+    "choices": [
+      "トール",
+      "ロキ",
+      "オーディン",
+      "フレイ"
+    ],
+    "answer": 2,
+    "explanation": "古英語の Wōdnesdæg（ウォーデンの日）が語源で、ウォーデンは北欧神話の主神オーディンの古英語での名です。ローマの「メルクリウスの日」を訳した名で、フランス語の mercredi などはメルクリウスに由来します。",
+    "hint": "北欧神話の最高神で、知恵を得るために片目を差し出したとされます。",
+    "art": "book",
+    "reference": {
+      "title": "Wikipedia（英語版）「Wednesday」",
+      "url": "https://en.wikipedia.org/wiki/Wednesday"
+    },
+    "references": [
+      {
+        "title": "Merriam-Webster「Etymologies for Every Day of the Week」",
+        "url": "https://merriam-webster.com/wordplay/etymologies-for-every-day-of-the-week"
+      }
+    ],
+    "choiceNotes": [
+      "雷神トールは、Thursday（木曜日）の名の由来です。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "cul-amenouzume-iwato",
+    "category": "言葉と文化",
+    "prompt": "日本神話で天照大御神が天岩戸に隠れた時、戸の前で踊って神々を沸かせた女神は？",
+    "choices": [
+      "イザナミ",
+      "コノハナサクヤビメ",
+      "クシナダヒメ",
+      "アメノウズメ"
+    ],
+    "answer": 3,
+    "explanation": "世界が闇に包まれたため、神々は岩戸の前で歌や踊りの祭りを開き、アメノウズメが舞いました。外のにぎわいを不思議に思った天照大御神が戸を少し開けたところを、神々が戸を開いて光が戻ったと伝えられます。",
+    "hint": "芸能の神として、各地の神社に祀られている女神です。",
+    "art": "book",
+    "reference": {
+      "title": "観光庁 多言語解説文データベース「高千穂町観光協会 神話『天岩戸開き』」",
+      "url": "https://www.mlit.go.jp/tagengo-db/H30-01334.html"
+    },
+    "choiceNotes": [
+      "イザナギとともに国生みを行った女神です。",
+      null,
+      "スサノオがヤマタノオロチから救い、妻とした女神です。",
+      null
+    ]
+  },
+  {
+    "id": "bdy-hyoid-floating-bone",
+    "category": "からだ",
+    "prompt": "他のどの骨とも関節でつながらず、首の筋肉に支えられている骨はどれ？",
+    "choices": [
+      "膝蓋骨",
+      "舌骨",
+      "鎖骨",
+      "尾骨"
+    ],
+    "answer": 1,
+    "explanation": "舌骨は顎と喉の間にあるU字形の骨で、他の骨と関節を作らず、首の筋肉に支えられて舌の付け根を支えます。英名のhyoidは、形がギリシャ文字のΥ（ウプシロン）に似ることに由来します。",
+    "hint": "顎の下、喉の上あたりにあるU字形の小さな骨です。",
+    "art": "heart",
+    "reference": {
+      "title": "Wikipedia「舌骨」",
+      "url": "https://ja.wikipedia.org/wiki/%E8%88%8C%E9%AA%A8"
+    },
+    "references": [
+      {
+        "title": "JoVE「The Hyoid Bone」",
+        "url": "https://app.jove.com/ja/science-education/v/14034/the-hyoid-bone"
+      }
+    ],
+    "choiceNotes": [
+      "膝蓋骨（膝のお皿）は太ももの筋肉の腱の中にできる骨ですが、大腿骨と関節を作っています。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "bdy-sartorius-longest-muscle",
+    "category": "からだ",
+    "prompt": "太ももの前面を斜めに横切って走る、人体で最も長いとされる筋肉はどれ？",
+    "choices": [
+      "大腿直筋",
+      "薄筋",
+      "半腱様筋",
+      "縫工筋"
+    ],
+    "answer": 3,
+    "explanation": "縫工筋は骨盤の前の出っ張りから膝の内側の脛骨まで、太ももを斜めに横切る細長い筋肉です。英名のsartoriusはラテン語の「仕立て屋」に由来し、仕立て屋があぐらをかいて座る姿勢との関係などが説かれます。",
+    "hint": "股関節と膝関節の両方をまたいで、斜めに長く伸びています。",
+    "art": "heart",
+    "reference": {
+      "title": "Wikipedia「Sartorius muscle」",
+      "url": "https://en.wikipedia.org/wiki/Sartorius_muscle"
+    },
+    "references": [
+      {
+        "title": "Wikipedia「縫工筋」",
+        "url": "https://ja.wikipedia.org/wiki/%E7%B8%AB%E5%B7%A5%E7%AD%8B"
+      }
+    ],
+    "choiceNotes": [
+      "大腿直筋は太ももの前にある大腿四頭筋の1つで、太ももの中央をまっすぐ縦に走ります。",
+      "薄筋は太ももの内側を走る細長い筋肉で、縫工筋・半腱様筋とともに膝の内側で「鵞足」と呼ばれる部分を作ります。",
+      "半腱様筋は太ももの裏にあるハムストリングスの1つで、下半分ほどが細長い腱になっていることが名前の由来です。",
+      null
+    ]
+  },
+  {
+    "id": "bdy-hand-27-bones",
+    "category": "からだ",
+    "prompt": "手首から指先まで、片方の手には通常いくつの骨がある？",
+    "choices": [
+      "8個",
+      "14個",
+      "27個",
+      "54個"
+    ],
+    "answer": 2,
+    "explanation": "片手の骨は、手首・手のひら・指の骨を合わせて27個が基本で、両手では全身の骨の4分の1以上を占めます。これとは別に、腱の中などに小さな種子骨が見られることもあります。",
+    "hint": "手首、手のひら、指の3つの部分にある骨を合計した数です。",
+    "art": "heart",
+    "reference": {
+      "title": "コトバンク「手骨」",
+      "url": "https://kotobank.jp/word/%E6%89%8B%E9%AA%A8-528437"
+    },
+    "choiceNotes": [
+      "8個は手首にある「手根骨」の数で、2列に4個ずつ並んでいます。",
+      "14個は指の骨「指骨」の数です。手のひらには、これとは別に中手骨が5個あります。",
+      null,
+      "54個は、両手の骨を合わせた数です。"
+    ]
+  },
+  {
+    "id": "bdy-thumb-two-phalanges",
+    "category": "からだ",
+    "prompt": "手の指のうち、指の骨（指骨）が3個ではなく2個しかないのはどれ？",
+    "choices": [
+      "親指",
+      "人差し指",
+      "中指",
+      "小指"
+    ],
+    "answer": 0,
+    "explanation": "親指の指骨は付け根側の基節骨と先端の末節骨の2個だけで、他の4本の指にある真ん中の中節骨がありません。そのため片手の指骨は、2個と3個×4本を合わせて14個になります。",
+    "hint": "指を曲げた時に曲がる所の数を、指ごとに比べてみましょう。",
+    "art": "heart",
+    "reference": {
+      "title": "Wikipedia「指骨」",
+      "url": "https://ja.wikipedia.org/wiki/%E6%8C%87%E9%AA%A8"
+    },
+    "references": [
+      {
+        "title": "コトバンク「指骨」",
+        "url": "https://kotobank.jp/word/%E6%8C%87%E9%AA%A8-73094"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "bdy-atlas-first-vertebra",
+    "category": "からだ",
+    "prompt": "頭を真下から支える第1頸椎は、ギリシャ神話の誰にちなんだ名前で呼ばれる？",
+    "choices": [
+      "ヘラクレス",
+      "プロメテウス",
+      "アトラス",
+      "ポセイドン"
+    ],
+    "answer": 2,
+    "explanation": "第1頸椎は英語でatlasと呼ばれ、天空を担ぐ巨人アトラスのように頭の重さを支えることにちなみます。日本語では環椎といい、他の椎骨と違って本体の椎体がない輪の形をしています。",
+    "hint": "ゼウスに逆らった罰として、天空を担ぎ続けることになったとされる巨人です。",
+    "art": "heart",
+    "reference": {
+      "title": "Wikipedia「Atlas (anatomy)」",
+      "url": "https://en.wikipedia.org/wiki/Atlas_(anatomy)"
+    },
+    "choiceNotes": [
+      "ヘラクレスは、神話でアトラスの代わりに一時的に天空を支えたとされる英雄です。",
+      "プロメテウスはアトラスの兄弟で、天上の火を盗んで人間に与えたとされる神です。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "bdy-muscle-little-mouse",
+    "category": "からだ",
+    "prompt": "英語のmuscle（筋肉）の語源となったラテン語musculusは、元々どんな意味？",
+    "choices": [
+      "小さなネズミ",
+      "小さな魚",
+      "細い綱",
+      "若い牛"
+    ],
+    "answer": 0,
+    "explanation": "musculusは「ネズミ」を表すmusに「小さな」の意味の語尾が付いた語で、力こぶなどの動きをネズミに見立てたとされます。ギリシャ語のmysも「ネズミ」と「筋肉」の両方を指し、医学用語のmyo-の元になりました。",
+    "hint": "皮膚の下で筋肉が動く様子を、身近な小さな動物に見立てた言葉です。",
+    "art": "heart",
+    "reference": {
+      "title": "Online Etymology Dictionary「muscle」",
+      "url": "https://www.etymonline.com/word/muscle"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "bdy-pupil-little-doll",
+    "category": "からだ",
+    "prompt": "瞳孔を表す英語pupilの語源となったラテン語pupillaは、元々どんな意味？",
+    "choices": [
+      "暗い井戸",
+      "小さな人形",
+      "黒い真珠",
+      "小さな窓"
+    ],
+    "answer": 1,
+    "explanation": "pupillaは「少女・人形」を表すpupaに「小さな」の意味の語尾が付いた語です。人の瞳をのぞくと自分の姿が小さく映って見えることから、瞳孔を指すようになったとされます。「生徒」を表すpupilも同じ語に遡ります。",
+    "hint": "誰かの目をのぞき込んだ時に、瞳の中に何が見えるかを思い浮かべてみましょう。",
+    "art": "heart",
+    "reference": {
+      "title": "Online Etymology Dictionary「pupil」",
+      "url": "https://www.etymonline.com/index.php?term=pupil"
+    },
+    "references": [
+      {
+        "title": "Merriam-Webster「Puppies, Puppets, and Pupils: A Little History」",
+        "url": "https://www.merriam-webster.com/wordplay/the-word-history-of-puppy-puppet-and-pupil"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "bdy-height-morning-tallest",
+    "category": "からだ",
+    "prompt": "1日のうちで、身長が最も高くなりやすいのはいつ？",
+    "choices": [
+      "昼食の後",
+      "夕方",
+      "夜寝る前",
+      "朝起きた直後"
+    ],
+    "answer": 3,
+    "explanation": "起きている間は体重で背骨の椎間板から水分が押し出されて少しずつ縮み、横になって眠る間に戻ります。差は1日で最大2cm程度とされ、起きてから1時間ほどで、夜の間に伸びた分の半分以上が縮むという報告もあります。",
+    "hint": "背骨の骨と骨の間にあるクッションは、重さがかからない間に厚みを取り戻します。",
+    "art": "heart",
+    "reference": {
+      "title": "PubMed Central「Diurnal T2-changes of the intervertebral discs of the entire spine and the influence of weightlifting」",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7462995/"
+    },
+    "references": [
+      {
+        "title": "PubMed Central「Diurnal variation of the distance between cranium and the third lumbar vertebra and its implications for craniospinal irradiation」",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12036028/"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "bdy-goosebumps-arrector-pili",
+    "category": "からだ",
+    "prompt": "寒い時に鳥肌が立つのは、毛の根元につながる何が縮むから？",
+    "choices": [
+      "汗腺",
+      "皮脂腺",
+      "立毛筋",
+      "毛細血管"
+    ],
+    "answer": 2,
+    "explanation": "寒さを感じると交感神経が働き、毛の根元につながる小さな筋肉「立毛筋」が縮んで毛が立ち、周りの皮膚が盛り上がります。ハーバード大学のマウスの研究では、この仕組みが毛の成長にも関わることが分かりました。",
+    "hint": "怖い時や感動した時に鳥肌が立つのも、同じものの働きです。",
+    "art": "heart",
+    "reference": {
+      "title": "NIH「What goosebumps are for」",
+      "url": "https://www.nih.gov/news-events/nih-research-matters/what-goosebumps-are"
+    },
+    "references": [
+      {
+        "title": "ハーバード大学 幹細胞・再生生物学部「The real reason behind goosebumps」",
+        "url": "https://hscrb.harvard.edu/news/the-real-reason-behind-goosebumps"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "bdy-hair-growth-phase-years",
+    "category": "からだ",
+    "prompt": "頭髪の1本1本が伸び続ける「成長期」は、通常どのくらい続く？",
+    "choices": [
+      "2〜6日",
+      "2〜6週間",
+      "2〜6か月",
+      "2〜6年"
+    ],
+    "answer": 3,
+    "explanation": "頭髪の成長期は2〜6年と長く、そのため髪は長く伸ばすことができます。成長期が終わると毛は伸びるのをやめて休む時期に入り、やがて抜け落ちて、同じ毛穴で新しい毛が育ちます。",
+    "hint": "髪を切らずにいると、腰に届くほど長く伸びる人もいます。",
+    "art": "heart",
+    "reference": {
+      "title": "MSDマニュアル家庭版「毛髪の成長の概要」",
+      "url": "https://www.msdmanuals.com/ja-jp/home/17-%E7%9A%AE%E8%86%9A%E3%81%AE%E7%97%85%E6%B0%97/%E6%AF%9B%E3%81%AE%E7%97%85%E6%B0%97/%E6%AF%9B%E9%AB%AA%E3%81%AE%E6%88%90%E9%95%B7%E3%81%AE%E6%A6%82%E8%A6%81"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "bdy-scalp-hair-count",
+    "category": "からだ",
+    "prompt": "日本人の頭髪の本数は、おおよそ何本とされる？",
+    "choices": [
+      "約1000本",
+      "約1万本",
+      "約10万本",
+      "約100万本"
+    ],
+    "answer": 2,
+    "explanation": "日本人の頭髪はおよそ10万本とされます。正常でも毎日50〜100本ほどが寿命を迎えて抜けますが、全体の0.1%以下にすぎないため、見た目はほとんど変わりません。",
+    "hint": "選択肢は10倍ずつ違います。頭全体をびっしり覆う数を想像してみましょう。",
+    "art": "heart",
+    "reference": {
+      "title": "現代ビジネス「髪の毛は1日に何本くらい抜けている? 総本数は約10万本ですが…」",
+      "url": "https://gendai.media/articles/-/76258"
+    },
+    "references": [
+      {
+        "title": "MSDマニュアル家庭版「毛髪の成長の概要」",
+        "url": "https://www.msdmanuals.com/ja-jp/home/17-%E7%9A%AE%E8%86%9A%E3%81%AE%E7%97%85%E6%B0%97/%E6%AF%9B%E3%81%AE%E7%97%85%E6%B0%97/%E6%AF%9B%E9%AB%AA%E3%81%AE%E6%88%90%E9%95%B7%E3%81%AE%E6%A6%82%E8%A6%81"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "bdy-identical-twin-fingerprints",
+    "category": "からだ",
+    "prompt": "遺伝子がほぼ同じ一卵性双生児同士では、指紋はどうなっている？",
+    "choices": [
+      "完全に一致する",
+      "互いに異なる",
+      "左右反転して一致する",
+      "親指だけ一致する"
+    ],
+    "answer": 1,
+    "explanation": "指紋の細かな模様は、遺伝だけでなく、胎児期の子宮内での位置や指の成長の速さなど、わずかな環境の違いにも影響されて決まります。そのため一卵性双生児でも指紋は一致せず、個人の識別に使われます。",
+    "hint": "指紋の模様は、生まれる前、母親のおなかの中にいる間に決まります。",
+    "art": "heart",
+    "reference": {
+      "title": "コトバンク「指紋」",
+      "url": "https://kotobank.jp/word/%E6%8C%87%E7%B4%8B-75433"
+    },
+    "references": [
+      {
+        "title": "Live Science「Do identical twins have identical fingerprints?」",
+        "url": "https://www.livescience.com/32247-do-identical-twins-have-identical-fingerprints.html"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "bdy-blind-spot-optic-nerve",
+    "category": "からだ",
+    "prompt": "ヒトの目の「盲点」は、眼球の奥のどんな場所にある？",
+    "choices": [
+      "視神経が眼球から出ていく所",
+      "網膜の中心のくぼみ",
+      "水晶体のすぐ後ろ",
+      "網膜の一番外側の縁"
+    ],
+    "answer": 0,
+    "explanation": "視神経の束が眼球から出ていく視神経乳頭には光を感じる視細胞がなく、そこに映った物は見えません。普段は脳が周りの様子やもう片方の目の情報で補うため気付きません。1660年代にフランスのマリオットが初めて記録しました。",
+    "hint": "その場所には、光を受け取る細胞が並んでいません。",
+    "art": "heart",
+    "reference": {
+      "title": "Wikipedia「Blind spot (vision)」",
+      "url": "https://en.wikipedia.org/wiki/Blind_spot_(vision)"
+    },
+    "references": [
+      {
+        "title": "The Ophthalmologist「Visualizing the Blind Spot」",
+        "url": "https://theophthalmologist.com/subspecialties/visualizing-the-blind-spot"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      "網膜の中心のくぼみは中心窩と呼ばれ、色を感じる視細胞が密集した、最もはっきり見える場所です。",
+      "水晶体の後ろには、眼球の中を満たすゼリー状の硝子体があります。",
+      null
+    ]
+  },
+  {
+    "id": "bdy-squid-eye-no-blind-spot",
+    "category": "からだ",
+    "prompt": "ヒトの目には盲点があるが、目の作りが違うため盲点がないとされる動物は？",
+    "choices": [
+      "ネコ",
+      "ワシ",
+      "カエル",
+      "イカ"
+    ],
+    "answer": 3,
+    "explanation": "ヒトなど脊椎動物の目では、視神経が網膜の内側を通って1か所から眼球の外へ出るため、盲点ができます。イカやタコの目は見た目が似ていますが、視神経が視細胞の後ろ側からつながるので、網膜に穴が開いていません。",
+    "hint": "ヒトとは全く別の道筋で、カメラのような目を進化させた動物です。",
+    "art": "heart",
+    "reference": {
+      "title": "Wikipedia「Blind spot (vision)」",
+      "url": "https://en.wikipedia.org/wiki/Blind_spot_(vision)"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "bdy-cornea-tears-oxygen",
+    "category": "からだ",
+    "prompt": "黒目の表面を覆う透明な「角膜」へ、酸素を運ぶ役目をしているのは主に何？",
+    "choices": [
+      "涙",
+      "血液",
+      "リンパ液",
+      "脳脊髄液"
+    ],
+    "answer": 0,
+    "explanation": "角膜には血管がなく、まばたきで目の表面に広げられる涙が、酸素や栄養分を角膜へ届けます。血管がないことは、光をよく通す透明さを保つのに役立っています。",
+    "hint": "角膜には、体の多くの組織と違って、ある「管」が通っていません。",
+    "art": "heart",
+    "reference": {
+      "title": "MSDマニュアル家庭版「眼の保護機能」",
+      "url": "https://www.msdmanuals.com/ja-jp/home/20-%E7%9C%BC%E3%81%AE%E7%97%85%E6%B0%97/%E7%9C%BC%E3%81%AE%E7%94%9F%E7%89%A9%E5%AD%A6/%E7%9C%BC%E3%81%AE%E4%BF%9D%E8%AD%B7%E6%A9%9F%E8%83%BD"
+    },
+    "references": [
+      {
+        "title": "MSDマニュアル家庭版「目の構造と機能」",
+        "url": "https://www.msdmanuals.com/ja-jp/home/20-%E7%9C%BC%E3%81%AE%E7%97%85%E6%B0%97/%E7%9C%BC%E3%81%AE%E7%94%9F%E7%89%A9%E5%AD%A6/%E7%9B%AE%E3%81%AE%E6%A7%8B%E9%80%A0%E3%81%A8%E6%A9%9F%E8%83%BD"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      "脳脊髄液は、脳と脊髄の周りを満たして衝撃から守っている液体です。"
+    ]
+  },
+  {
+    "id": "bdy-ishihara-color-plates",
+    "category": "からだ",
+    "prompt": "色の点で描いた数字などを読み取らせて色覚を調べる検査表を考案した日本の医師は？",
+    "choices": [
+      "北里柴三郎",
+      "志賀潔",
+      "秦佐八郎",
+      "石原忍"
+    ],
+    "answer": 3,
+    "explanation": "石原忍は陸軍の軍医から眼科に専門を移した医師で、色の点の中に描いた数字などを読み取らせる色覚検査表を作りました。この検査表は「石原表」と呼ばれ、国外でも広く使われています。",
+    "hint": "検査表には、考案した人の名字がそのまま付いています。",
+    "art": "heart",
+    "reference": {
+      "title": "Wikipedia「Shinobu Ishihara」",
+      "url": "https://en.wikipedia.org/wiki/Shinobu_Ishihara"
+    },
+    "choiceNotes": [
+      "北里柴三郎は破傷風の血清療法を確立した細菌学者で、2024年発行の千円札の肖像になりました。",
+      "志賀潔は1897年に赤痢菌を発見した細菌学者で、菌の学名Shigellaは彼の名にちなみます。",
+      "秦佐八郎はドイツのエールリヒとともに、梅毒の治療薬サルバルサンを開発した細菌学者です。",
+      null
+    ]
+  },
+  {
+    "id": "bdy-broca-area-speech",
+    "category": "からだ",
+    "prompt": "1861年にフランスの医師ブローカが見つけた脳の「ブローカ野」は、主に何に関わる？",
+    "choices": [
+      "言葉を聞いて理解する",
+      "話す言葉を作り出す",
+      "人の顔を見分ける",
+      "体の平衡を保つ"
+    ],
+    "answer": 1,
+    "explanation": "ブローカは、言葉は理解できるのに「タン」としか言えなかった患者の脳を調べ、左の前頭葉に損傷を見つけました。この領域は話す言葉を作り出す働きに関わるとされ、後にブローカ野と呼ばれました。",
+    "hint": "手がかりになった患者は、周りの話は分かるのに、ある一言しか言えませんでした。",
+    "art": "heart",
+    "reference": {
+      "title": "BrainFacts.org「Struggling to Speak: The Brain Map of Patient Tan」",
+      "url": "https://www.brainfacts.org/thinking-sensing-and-behaving/language/2016/struggling-to-speak-the-brain-map-of-patient-tan-062916"
+    },
+    "choiceNotes": [
+      "言葉を聞いて理解する働きに関わる領域は、ドイツの医師の名からウェルニッケ野と呼ばれます。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "bdy-earwax-type-gene",
+    "category": "からだ",
+    "prompt": "耳あかが乾いた型になるか、湿った型になるかを主に決めているのは？",
+    "choices": [
+      "1つの遺伝子の違い",
+      "食生活の違い",
+      "住む土地の湿度",
+      "耳掃除の回数"
+    ],
+    "answer": 0,
+    "explanation": "2006年に長崎大学などの研究チームが、ABCC11という遺伝子のわずか1か所の違いで耳あかの型が決まることを突き止めました。乾いた型は日本人を含む東アジアの人に多く、他の多くの地域では湿った型が多数派です。",
+    "hint": "親子でよく似る性質です。",
+    "art": "heart",
+    "reference": {
+      "title": "科学技術振興機構「科学技術振興機構報 第248号」",
+      "url": "https://www.jst.go.jp/pr/info/info248/index.html"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "bdy-heartbeats-per-day",
+    "category": "からだ",
+    "prompt": "安静にしている大人の心臓は、1日におよそ何回拍動する？",
+    "choices": [
+      "約1万回",
+      "約10万回",
+      "約100万回",
+      "約1000万回"
+    ],
+    "answer": 1,
+    "explanation": "1分間に70回拍動するとすると、1時間で約4200回、1日で約10万回になります。一生では約30億回にもなる計算で、心臓はその間ずっと休まず動き続けます。",
+    "hint": "1分間の脈拍数に、1日の分数（1440分）を掛けてみましょう。",
+    "art": "heart",
+    "reference": {
+      "title": "現代ビジネス「心臓の拍動は『1日10万回』! なぜ休まず動き続けられるのか?」",
+      "url": "https://gendai.media/articles/-/44829"
+    },
+    "references": [
+      {
+        "title": "日本心臓財団「刊行物 No.17」",
+        "url": "https://www.jhf.or.jp/publish/upload_images/No17.pdf"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "bdy-saliva-daily-volume",
+    "category": "からだ",
+    "prompt": "大人が1日に分泌する唾液の量は、およそどのくらいとされる？",
+    "choices": [
+      "約15mL",
+      "約150mL",
+      "約1〜1.5L",
+      "約10L"
+    ],
+    "answer": 2,
+    "explanation": "唾液は主に耳下腺・顎下腺・舌下腺という3つの大きな唾液腺から出て、1日に1〜1.5Lほどになるとされます。ただし、分泌量の個人差は大きいことが知られています。",
+    "hint": "大きめのペットボトル1本分くらいを思い浮かべてみましょう。",
+    "art": "heart",
+    "reference": {
+      "title": "医書.jp「増刊号 血液・尿以外の体液検査法」",
+      "url": "https://webview.isho.jp/journal/detail/abs/10.11477/mf.1543900158"
+    },
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "bdy-primary-urine-volume",
+    "category": "からだ",
+    "prompt": "腎臓が血液をろ過して1日に作る「原尿」の量は、成人でおよそどれくらい？",
+    "choices": [
+      "約1.5L",
+      "約15L",
+      "約150L",
+      "約1500L"
+    ],
+    "answer": 2,
+    "explanation": "腎臓では1日に150L前後（資料によっては200L近く）の原尿が作られますが、その約99%は尿細管で再吸収されて血液に戻ります。水分だけでなく、ブドウ糖なども回収されています。",
+    "hint": "実際に尿として出る量より、はるかに多い量です。",
+    "art": "heart",
+    "reference": {
+      "title": "コトバンク「原尿」",
+      "url": "https://kotobank.jp/word/%E5%8E%9F%E5%B0%BF-492878"
+    },
+    "references": [
+      {
+        "title": "看護roo!「1日にどれくらいの尿が生成されるの？｜尿の生成」",
+        "url": "https://www.kango-roo.com/learning/2785/"
+      }
+    ],
+    "choiceNotes": [
+      "約1.5Lは、再吸収を経て実際に尿として出る1日の量の目安です。",
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "bdy-sinoatrial-node-pacemaker",
+    "category": "からだ",
+    "prompt": "心臓の拍動のリズムを作り出す「ペースメーカー」の役目をしている部分は？",
+    "choices": [
+      "洞房結節",
+      "房室結節",
+      "プルキンエ線維",
+      "大動脈弁"
+    ],
+    "answer": 0,
+    "explanation": "洞房結節は右心房の上大静脈とつながる辺りにあり、1分間に70〜80回ほどの電気的な興奮を自ら作り出します。この興奮が刺激伝導系を通って心房から心室へ伝わり、心臓が規則正しく縮みます。",
+    "hint": "心臓の右上の部屋の、太い静脈が入ってくる辺りにあります。",
+    "art": "heart",
+    "reference": {
+      "title": "看護roo!「刺激伝導系と心拍動の自動性｜循環」",
+      "url": "https://www.kango-roo.com/learning/2228/"
+    },
+    "choiceNotes": [
+      null,
+      "房室結節は心房と心室の境にあり、洞房結節から届いた興奮を少し遅らせて心室へ伝える中継点です。",
+      "プルキンエ線維は心室の壁に広がる刺激伝導系の末端で、興奮を心室の筋肉全体へ素早く届けます。",
+      null
+    ]
+  },
+  {
+    "id": "bdy-red-blood-cell-lifespan",
+    "category": "からだ",
+    "prompt": "血液中の赤血球が働き続ける期間（寿命）は、およそどのくらい？",
+    "choices": [
+      "約1日",
+      "約10日",
+      "約30日",
+      "約120日"
+    ],
+    "answer": 3,
+    "explanation": "赤血球は血液中を約120日巡った後、主に脾臓や肝臓で壊されます。健康な人では1時間に100億個ほどの赤血球が入れ替わっており、骨髄で絶えず新しく作られています。",
+    "hint": "季節が1つ以上変わるくらいの長さです。",
+    "art": "heart",
+    "reference": {
+      "title": "看護roo!「赤血球の働き(1)｜ヘモグロビンの働き」",
+      "url": "https://www.kango-roo.com/learning/2192/"
+    },
+    "references": [
+      {
+        "title": "医書.jp「増刊号 血液検査実践マニュアル」",
+        "url": "https://webview.isho.jp/journal/detail/abs/10.11477/mf.1543905404"
+      }
+    ],
+    "choiceNotes": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "id": "bdy-funny-bone-ulnar-nerve",
+    "category": "からだ",
+    "prompt": "肘の内側をぶつけた時に指先までビリッとしびれるのは、主にどの神経が刺激されるから？",
+    "choices": [
+      "橈骨神経",
+      "正中神経",
+      "腋窩神経",
+      "尺骨神経"
+    ],
+    "answer": 3,
+    "explanation": "肘の内側の後ろでは、尺骨神経が骨と皮膚の間を通り、筋肉や脂肪にほとんど守られていません。ここを打つと神経が圧迫され、この神経が感覚を受け持つ薬指や小指までしびれが走ります。英語ではfunny boneと呼ばれます。",
+    "hint": "しびれは、主に小指の側に広がります。",
+    "art": "heart",
+    "reference": {
+      "title": "Houston Methodist「Why Does Hitting Your Funny Bone Hurt So Much?」",
+      "url": "https://houstonmethodist.org/blog/articles/2021/feb/why-does-hitting-your-funny-bone-hurt-so-much"
+    },
+    "choiceNotes": [
+      "橈骨神経は上腕の後ろを回り込む神経で、手首や指を伸ばす筋肉を動かします。",
+      "正中神経は手首の手根管を通る神経で、親指から薬指の親指側までの感覚を受け持ちます。",
+      null,
+      null
+    ]
+  },
+  {
+    "id": "bdy-hippocrates-father-of-medicine",
+    "category": "からだ",
+    "prompt": "病気を呪術ではなく観察に基づいて扱い、「医学の父」と呼ばれる古代ギリシャの医師は？",
+    "choices": [
+      "ガレノス",
+      "ヒポクラテス",
+      "アスクレピオス",
+      "アリストテレス"
+    ],
+    "answer": 1,
+    "explanation": "ヒポクラテスは紀元前460年頃にコス島で生まれたとされる医師で、臨床での観察を重んじ、医学を独立した学問にしたとされます。医師の倫理を述べた「ヒポクラテスの誓い」は、形を変えて今も受け継がれています。",
+    "hint": "医師が守るべき倫理を述べた有名な「誓い」に、その名が残っています。",
+    "art": "heart",
+    "reference": {
+      "title": "ブリタニカ百科事典「Hippocrates」",
+      "url": "https://www.britannica.com/biography/Hippocrates"
+    },
+    "choiceNotes": [
+      "ガレノスは2世紀のローマ帝国で活躍したギリシャ人の医師で、その医学は千年以上にわたり権威とされました。",
+      null,
+      "アスクレピオスはギリシャ神話の医術の神で、蛇が巻きついた杖は今も医療の象徴になっています。",
+      "アリストテレスは紀元前4世紀の哲学者で、多くの動物を観察して生物学の基礎を築きました。"
+    ]
   }
 ];
-window.QUIZ_QUESTION_IMAGES = {"moon-cycle":"full-moon","equator":"globe-with-meridians","potato":"potato","piano-hammer":"musical-keyboard","giraffe-neck":"giraffe","whale-mammal":"spouting-whale","penguin-hemisphere":"penguin","cheetah-speed":"stopwatch","camel-hump":"camel","chameleon-eyes":"eyes","bat-echolocation":"bat","honeybee-dance":"honeybee","sea-otter-stone":"oyster","platypus-eggs":"egg","shark-bones":"shark","ostrich-bird":"feather","blue-whale":"straight-ruler","flamingo-color":"flamingo","polar-bear-skin":"polar-bear","frog-amphibian":"frog","panda-diet":"panda","firefly-light":"sparkles","ant-legs":"magnifying-glass-tilted-left","sun-light-time":"sun","jupiter-largest":"telescope","mercury-closest":"sun","mars-red":"rocket","saturn-rings":"telescope","venus-rotation":"globe-showing-asia-australia","solar-eclipse":"globe-showing-americas","lunar-eclipse":"globe-showing-europe-africa","polaris-direction":"night-with-stars","milky-way":"telescope","halley-comet":"comet","earth-tilt":"globe-showing-asia-australia","shooting-star":"shooting-star","moon-gravity":"full-moon","neptune-farthest":"sun","summer-triangle":"tanabata-tree","leap-year":"calendar","aurora-cause":"milky-way","everest-height":"snow-capped-mountain","mariana-trench":"diving-mask","pacific-ocean":"water-wave","vatican-smallest":"magnifying-glass-tilted-left","russia-largest":"world-map","sahara-desert":"desert","biwa-lake":"map-of-japan","shinano-river":"map-of-japan","hokkaido-largest":"straight-ruler","kagawa-smallest":"map-of-japan","greenwich-meridian":"telescope","amazon-river":"globe-showing-americas","australia-capital":"globe-showing-asia-australia","brazil-capital":"globe-showing-americas","dead-sea":"ring-buoy","suez-canal":"ship","panama-canal":"passenger-ship","fuji-prefectures":"mount-fuji","antarctica-continent":"ice","sweet-potato":"roasted-sweet-potato","onion-part":"onion","photosynthesis-gas":"leaf-fluttering-in-wind","photosynthesis-output":"seedling","chlorophyll":"deciduous-tree","stomata":"microscope","sunflower-name":"sun","venus-flytrap":"herb","bamboo-growth":"straight-ruler","cactus-spines":"cactus","lotus-root":"lotus","peanut-growth":"shovel","ginkgo-fossil":"sauropod","tree-rings":"wood","dandelion-seeds":"blossom","cacao-seed":"chocolate-bar","moss-spores":"potted-plant","banana-herb":"banana","autumn-leaves":"maple-leaf","piano-keys":"musical-keyboard","octave-notes":"musical-keyboard","treble-clef":"musical-score","forte-meaning":"musical-score","piano-dynamic":"musical-score","crescendo-meaning":"musical-score","fermata-meaning":"musical-score","beethoven-ninth":"musical-score","vivaldi-seasons":"violin","chopin-piano":"musical-keyboard","timpani-percussion":"long-drum","staccato-meaning":"musical-score","a-cappella":"microphone","ani-dolphin-sleep":"dolphin","ani-koala-eucalyptus":"koala","ani-hippo-red-secretion":"hippopotamus","ani-wombat-cube-poop":"globe-showing-asia-australia","ani-elephant-trunk-bones":"elephant","ani-sloth-algae-fur":"sloth","ani-kangaroo-walk-backward":"kangaroo","ani-beaver-iron-teeth":"beaver","ani-cat-sweet-taste":"cat","ani-dog-paw-sweat":"dog","ani-tiger-striped-skin":"tiger","ani-pangolin-keratin-scales":"paw-prints","ani-naked-mole-rat-eusocial":"mouse","ani-okapi-giraffe-family":"deciduous-tree","ani-sperm-whale-brain":"light-bulb","ani-capybara-largest-rodent":"mouse","ani-cow-four-stomachs":"cow","ani-musasabi-gliding":"chipmunk","ani-hummingbird-backward-flight":"hibiscus","ani-owl-silent-feathers":"owl","ani-cuckoo-brood-parasitism":"nest-with-eggs","ani-peregrine-falcon-dive":"stopwatch","ani-albatross-wingspan":"wing","ani-arctic-tern-migration":"globe-showing-americas","ani-kiwi-beak-nostrils":"bird","ani-bird-hollow-bones":"bird","ani-crow-walnut-cars":"black-bird","ani-kingfisher-shinkansen":"bullet-train","ani-peacock-tail-coverts":"peacock","ani-pigeon-crop-milk":"dove","ani-seahorse-male-birth":"water-wave","ani-clownfish-sex-change":"tropical-fish","ani-starfish-regeneration":"spiral-shell","ani-nautilus-living-fossil":"spiral-shell","ani-electric-eel-voltage":"high-voltage","ani-pufferfish-diet-toxin":"blowfish","ani-squid-ten-arms":"water-wave","ani-jellyfish-water-body":"jellyfish","ani-immortal-jellyfish":"infinity","ani-tuna-ram-ventilation":"fish","ani-flounder-larva-eyes":"water-wave","ani-mantis-shrimp-punch":"boxing-glove","ani-anglerfish-dorsal-fin":"red-paper-lantern","ani-narwhal-tusk-tooth":"whale","ani-crocodile-temp-sex":"crocodile","ani-snake-tongue-smell":"magnifying-glass-tilted-left","ani-gecko-van-der-waals":"window","ani-komodo-dragon-largest":"desert-island","ani-turtle-shell-ribs":"turtle","ani-axolotl-neoteny":"globe-showing-americas","ani-lizard-tail-autotomy":"lizard","ani-sea-turtle-salt-tears":"turtle","ani-poison-dart-frog-skin":"frog","ani-spider-radial-threads":"thread","ani-mosquito-female-blood":"magnifying-glass-tilted-right","ani-butterfly-taste-feet":"butterfly","ani-dragonfly-nymph-water":"magnifying-glass-tilted-left","ani-cicada-underground-nymph":"magnifying-glass-tilted-right","ani-mantis-forelegs":"magnifying-glass-tilted-left","ani-dung-beetle-milky-way":"desert","ani-earthworm-hermaphrodite":"seedling","ani-snail-calcium-concrete":"snail","ani-monarch-butterfly-migration":"globe-showing-americas","ani-pillbug-crustacean":"fallen-leaf","ani-termite-cockroach-order":"wood","ani-birds-theropod-dinosaurs":"t-rex","ani-pterosaur-not-dinosaur":"bone","ani-archaeopteryx-fossil":"bone","ani-dodo-mauritius":"desert-island","ani-triceratops-three-horns":"sauropod","ani-coelacanth-1938":"water-wave","ani-ammonite-cephalopod":"rock","ani-japanese-giant-salamander":"map-of-japan","ani-japanese-macaque-north":"hot-springs","ani-japanese-serow-bovid":"deciduous-tree","ani-yanbaru-kuina-okinawa":"palm-tree","ani-salmon-homing-smell":"fish","ani-ptarmigan-winter-white":"mountain","ani-stick-insect-mimicry":"leafless-tree","ani-coral-cnidarian":"coral","ast-uranus-axial-tilt":"telescope","ast-mars-olympus-mons":"volcano","ast-jupiter-great-red-spot":"cyclone","ast-pluto-dwarf-planet":"telescope","ast-jupiter-fastest-rotation":"stopwatch","ast-saturn-density-water":"ring-buoy","ast-asteroid-belt-location":"rock","ast-ceres-dwarf-planet":"telescope","ast-kuiper-belt":"ice","ast-oort-cloud":"comet","ast-sun-main-element":"sun","ast-sunspot-temperature":"sun","ast-solar-corona":"sun","ast-mercury-no-atmosphere":"thermometer","ast-venus-hottest-planet":"thermometer","ast-comet-tail-direction":"comet","ast-titan-thick-atmosphere":"ringed-planet","ast-europa-subsurface-ocean":"ice","ast-io-volcanism":"volcano","ast-enceladus-plumes":"ringed-planet","ast-moon-tidal-locking":"full-moon","ast-galilean-moons":"telescope","ast-moon-maria-basalt":"moon-viewing-ceremony","ast-sirius-brightest-star":"glowing-star","ast-proxima-centauri":"star","ast-winter-triangle":"night-with-stars","ast-betelgeuse-red-supergiant":"glowing-star","ast-canopus-second-brightest":"star","ast-southern-cross-smallest":"night-with-stars","ast-hydra-largest-constellation":"milky-way","ast-iau-88-constellations":"night-with-stars","ast-star-color-temperature":"thermometer","ast-pleiades-subaru":"sparkles","ast-antares-scorpius":"scorpius","ast-big-dipper-ursa-major":"night-with-stars","ast-star-magnitude-scale":"glowing-star","ast-supernova-explosion":"star","ast-andromeda-galaxy":"milky-way","ast-sagittarius-a-star":"milky-way","ast-event-horizon":"hole","ast-eht-m87-blackhole":"hole","ast-big-bang-theory":"sparkles","ast-cmb-radiation":"satellite","ast-dark-matter":"milky-way","ast-crab-nebula-1054":"scroll","ast-orion-nebula-m42":"telescope","ast-neutron-star-pulsar":"satellite-antenna","ast-magellanic-clouds":"night-with-stars","ast-gravitational-wave-ligo":"water-wave","ast-sputnik-1":"satellite","ast-yuri-gagarin":"rocket","ast-apollo-11-armstrong":"astronaut","ast-voyager-1-interstellar":"satellite","ast-alma-telescope":"satellite-antenna","ast-hayabusa-itokawa":"rock","ast-leonov-first-spacewalk":"astronaut","ast-iss-altitude":"satellite","ast-kibo-jaxa-module":"astronaut","ast-hubble-space-telescope":"telescope","ast-jwst-infrared":"telescope","ast-ohsumi-first-japan-satellite":"satellite","ast-tereshkova-first-woman":"rocket","ast-akiyama-first-japanese-space":"rocket","ast-copernicus-heliocentrism":"sun","ast-kepler-elliptical-orbit":"ringed-planet","ast-hubble-expanding-universe":"milky-way","ast-herschel-uranus":"telescope","ast-messier-catalog":"comet","ast-newton-reflecting-telescope":"telescope","ast-tombaugh-pluto":"camera","ast-shibukawa-shunkai-jokyo":"spiral-calendar","ast-astronomical-unit":"straight-ruler","ast-parsec-unit":"triangular-ruler","ast-ecliptic-sun-path":"sun","ast-karman-line":"rocket","ast-cosmological-redshift":"telescope","ast-habitable-zone":"droplet","geo-turkey-capital":"globe-showing-europe-africa","geo-canada-capital":"globe-showing-americas","geo-new-zealand-capital":"globe-showing-asia-australia","geo-switzerland-bern":"globe-showing-europe-africa","geo-iceland-reykjavik":"globe-showing-europe-africa","geo-morocco-capital":"globe-showing-europe-africa","geo-pakistan-capital":"globe-showing-asia-australia","geo-vietnam-capital":"globe-showing-asia-australia","geo-danube-countries":"globe-showing-europe-africa","geo-caspian-sea":"water-wave","geo-lake-baikal":"water-wave","geo-lake-superior":"globe-showing-americas","geo-angel-falls":"national-park","geo-iguazu-falls":"national-park","geo-victoria-falls":"national-park","geo-yangtze-river":"globe-showing-asia-australia","geo-lake-titicaca":"canoe","geo-nile-mediterranean":"globe-showing-europe-africa","geo-andes-range":"mountain","geo-kilimanjaro":"snow-capped-mountain","geo-mont-blanc":"globe-showing-europe-africa","geo-atacama-desert":"desert","geo-gobi-desert":"desert","geo-uluru":"rock","geo-tibetan-plateau":"globe-showing-asia-australia","geo-mauna-kea":"desert-island","geo-aconcagua":"snow-capped-mountain","geo-greenland-island":"world-map","geo-gibraltar-strait":"globe-showing-europe-africa","geo-bering-strait":"world-map","geo-malacca-strait":"ship","geo-bosphorus-strait":"mosque","geo-arabian-peninsula":"world-map","geo-borneo-three-countries":"globe-showing-asia-australia","geo-sargasso-sea":"water-wave","geo-hormuz-strait":"oil-drum","geo-madagascar-island":"desert-island","geo-dover-strait":"train","geo-tropic-of-cancer":"sun","geo-international-date-line":"tear-off-calendar","geo-utc-japan-offset":"map-of-japan","geo-akashi-meridian":"mantelpiece-clock","geo-koppen-climate":"thermometer","geo-mediterranean-climate":"sun-behind-rain-cloud","geo-china-single-timezone":"alarm-clock","geo-lesotho-enclave":"globe-showing-europe-africa","geo-san-marino-enclave":"globe-showing-europe-africa","geo-double-landlocked":"world-map","geo-great-barrier-reef":"coral","geo-galapagos-ecuador":"turtle","geo-grand-canyon":"globe-showing-americas","geo-yellowstone-park":"national-park","geo-bolivia-uyuni":"salt","geo-norway-fjord":"passenger-ship","geo-canada-longest-coastline":"world-map","geo-chile-narrow-country":"moai","geo-japan-minamitorishima":"desert-island","geo-japan-yonaguni":"map-of-japan","geo-japan-cape-soya":"lighthouse","geo-japan-tone-river":"water-wave","geo-japan-lake-tazawa":"map-of-japan","geo-japan-kitadake":"mountain","geo-japan-landlocked-prefs":"map-of-japan","geo-japan-nagano-borders":"map-of-japan","geo-japan-kanmon-strait":"map-of-japan","geo-japan-tsugaru-strait":"train","geo-japan-seto-inland-sea":"ferry","geo-japan-awaji-island":"desert-island","geo-japan-suruga-bay":"water-wave","geo-japan-ariake-sea":"water-wave","geo-japan-shirakami-sanchi":"deciduous-tree","geo-japan-yakushima":"evergreen-tree","geo-japan-shiretoko":"ice","geo-japan-noto-peninsula":"map-of-japan","geo-japan-kii-peninsula":"map-of-japan","geo-japan-akiyoshidai":"rock","geo-japan-tottori-dunes":"desert","geo-japan-shimanto-river":"canoe","geo-japan-fossa-magna":"map-of-japan","geo-japan-kuroshio-current":"water-wave","plt-flower-pistil-ovary":"hibiscus","plt-flower-stamen-anther":"hibiscus","plt-ovule-becomes-seed":"seedling","plt-gymnosperm-definition":"evergreen-tree","plt-cycad-gymnosperm":"evergreen-tree","plt-monocot-parallel-veins":"sheaf-of-rice","plt-dicot-vascular-ring":"microscope","plt-wind-pollinated-flower":"ear-of-corn","plt-double-fertilization":"tulip","plt-chrysanthemum-capitulum":"blossom","plt-poinsettia-bracts":"christmas-tree","plt-phytoncide-forest":"deciduous-tree","plt-rafflesia-largest-flower":"globe-showing-asia-australia","plt-titan-arum-inflorescence":"globe-showing-asia-australia","plt-baobab-water-trunk":"globe-showing-europe-africa","plt-mangrove-brackish-water":"water-wave","plt-coast-redwood-tallest":"evergreen-tree","plt-timberline-alpine":"mountain","plt-welwitschia-two-leaves":"desert","plt-banyan-aerial-roots":"deciduous-tree","plt-eucalyptus-koala":"koala","plt-victoria-amazonica":"globe-showing-americas","plt-coconut-mesocarp":"coconut","plt-papyrus-egypt":"scroll","plt-someiyoshino-parents":"cherry-blossom","plt-sakura-petal-notch":"magnifying-glass-tilted-left","plt-hydrangea-soil-ph":"umbrella-with-rain-drops","plt-sugi-japanese-cedar":"evergreen-tree","plt-hinoki-cypress":"bathtub","plt-yakusugi-age":"evergreen-tree","plt-karamatsu-deciduous-conifer":"evergreen-tree","plt-beech-shirakami":"deciduous-tree","plt-camphor-tree-camphor":"shinto-shrine","plt-akamatsu-matsutake":"brown-mushroom","plt-ooga-lotus":"lotus","plt-lycoris-radiata-poison":"fallen-leaf","plt-camellia-mejiro":"snowflake","plt-ume-rosaceae":"blossom","plt-kudzu-starch":"moon-viewing-ceremony","plt-strawberry-receptacle":"strawberry","plt-pineapple-multiple-fruit":"pineapple","plt-tomato-solanaceae":"tomato","plt-cucumber-cucurbitaceae":"cucumber","plt-poaceae-staple-crops":"ear-of-corn","plt-buckwheat-polygonaceae":"steaming-bowl","plt-wasabi-brassicaceae":"sushi","plt-coffee-bean-seed":"hot-beverage","plt-tea-camellia-family":"teacup-without-handle","plt-laurel-forest-japan":"deciduous-tree","plt-avocado-lauraceae":"avocado","plt-vanilla-orchid":"soft-ice-cream","plt-saffron-stigma":"shallow-pan-of-food","plt-cinnamon-bark":"curry-rice","plt-chili-capsaicin-placenta":"hot-pepper","plt-kiwi-matatabi-genus":"cat","plt-nepenthes-pitcher":"potted-plant","plt-drosera-sticky":"potted-plant","plt-utricularia-suction":"water-wave","plt-carnivorous-nitrogen":"potted-plant","plt-mistletoe-hemiparasite":"leafless-tree","plt-monotropastrum-ghost":"deciduous-tree","plt-epiphyte-definition":"deciduous-tree","plt-skunk-cabbage-heat":"thermometer","plt-eelgrass-marine-angiosperm":"water-wave","plt-germination-three-conditions":"seedling","plt-endosperm-rice-corn":"sheaf-of-rice","plt-impatiens-explosive-seeds":"seedling","plt-elaiosome-ant-dispersal":"seedling","plt-xanthium-burr":"dog","plt-mimosa-turgor-pressure":"herb","plt-morning-glory-twining":"potted-plant","plt-xylem-water-transport":"droplet","plt-phloem-sugar-transport":"leaf-fluttering-in-wind","plt-transpiration-phenomenon":"droplet","plt-rhizobium-legumes":"shamrock","plt-apple-ethylene-hormone":"red-apple","plt-gibberellin-seedless-grape":"grapes","plt-cellulose-cell-wall":"microscope","plt-cork-oak-family":"bottle-with-popping-cork","mus-mozart-salzburg":"musical-keyboard","mus-bach-father-of-music":"musical-score","mus-handel-messiah":"musical-score","mus-haydn-father-of-symphony":"violin","mus-schubert-king-of-song":"microphone","mus-tchaikovsky-ballet":"ballet-shoes","mus-debussy-clair-de-lune":"crescent-moon","mus-ravel-bolero":"drum","mus-brahms-three-bs":"letter-b","mus-wagner-bayreuth":"performing-arts","mus-verdi-aida":"trumpet","mus-mahler-symphony-eight":"musical-score","mus-stravinsky-rite-of-spring":"blossom","mus-gershwin-rhapsody-in-blue":"musical-keyboard","mus-beethoven-pastoral":"national-park","mus-dvorak-new-world":"musical-score","mus-smetana-vltava":"water-wave","mus-mendelssohn-wedding-march":"wedding","mus-puccini-turandot":"crown","mus-bizet-carmen":"performing-arts","mus-saint-saens-carnival":"swan","mus-holst-planets":"ringed-planet","mus-bassoon-fagotto":"wood","mus-oboe-tuning":"violin","mus-harp-pedals":"harp","mus-pipe-organ-mechanism":"church","mus-harpsichord-pluck":"musical-score","mus-horn-left-hand":"postal-horn","mus-celesta-tchaikovsky":"fairy","mus-snare-drum-wires":"drum","mus-stradivarius-cremona":"violin","mus-theremin-contactless":"electric-plug","mus-shinobue-bamboo":"red-paper-lantern","mus-shamisen-sanshin":"hibiscus","mus-shakuhachi-length":"straight-ruler","mus-taishogoto-keys":"keyboard","mus-biwa-heike":"scroll","mus-gagaku-sankan":"shinto-shrine","mus-sho-bamboo-pipes":"shinto-shrine","mus-wadaiko-nagado":"wood","mus-noh-hayashi":"performing-arts","mus-kokyu-bowed":"horse","mus-sitar-india":"hindu-temple","mus-ukulele-strings":"hibiscus","mus-bagpipe-scotland":"castle","mus-didgeridoo-australia":"kangaroo","mus-djembe-west-africa":"globe-showing-europe-africa","mus-erhu-china":"dragon","mus-bandoneon-tango":"globe-showing-americas","mus-gamelan-indonesia":"globe-showing-asia-australia","mus-steelpan-trinidad":"oil-drum","mus-balalaika-russia":"nesting-dolls","mus-tempo-allegro":"musical-score","mus-tempo-adagio":"musical-score","mus-tempo-andante":"musical-score","mus-sharp-semitone-up":"musical-score","mus-flat-semitone-down":"musical-score","mus-da-capo-return":"musical-score","mus-triad-chord":"musical-keyboard","mus-pentatonic-scale":"musical-score","mus-symphony-movements":"violin","mus-concerto-soloist":"musical-keyboard","mus-sonata-form":"musical-score","mus-opera-italy":"performing-arts","mus-jazz-new-orleans":"saxophone","mus-blues-american-south":"globe-showing-americas","mus-bossa-nova-brazil":"beach-with-umbrella","his-jomon-pottery":"amphora","his-sannai-maruyama":"hut","his-yoshinogari":"hut","his-gold-seal":"crown","his-himiko-gishi":"books","his-daisen-kofun":"national-park","his-horyuji-wood":"wood","his-seventeen-article-constitution":"balance-scale","his-isshi-incident":"crossed-swords","his-wado-kaichin":"coin","his-kojiki-oldest":"open-book","his-shosoin":"treasure-chest","his-ganjin":"sailboat","his-heian-kyo":"japanese-dolls","his-sugawara-michizane":"sailboat","his-genji-monogatari":"writing-hand","his-byodoin-coin":"coin","his-dannoura-1185":"water-wave","his-minamoto-yoritomo":"bow-and-arrow","his-goseibai-shikimoku":"balance-scale","his-mongol-invasions":"sailboat","his-kenmu-restoration":"japanese-dolls","his-onin-war":"crossed-swords","his-tanegashima-gun":"desert-island","his-francis-xavier":"church","his-okehazama-1560":"crossed-swords","his-nagashino-1575":"crossed-swords","his-honnoji-1582":"crossed-swords","his-taiko-kenchi":"sheaf-of-rice","his-sword-hunt":"farmer","his-sen-no-rikyu":"teacup-without-handle","his-sekigahara-1600":"crossed-swords","his-himeji-castle":"japanese-castle","his-tensho-embassy":"church","his-kawanakajima":"horse","his-sankin-kotai":"japanese-castle","his-dejima-nagasaki":"anchor","his-kaitai-shinsho":"books","his-ino-tadataka":"map-of-japan","his-katsushika-hokusai":"water-wave","his-tokaido-53":"footprints","his-perry-uraga":"ship","his-treaty-kanagawa":"anchor","his-satcho-alliance":"handshake","his-taisei-hokan":"japanese-castle","his-boshin-war":"crossed-swords","his-goryokaku":"star","his-terakoya":"abacus","his-shimabara-rebellion":"japanese-castle","his-haihan-chiken":"map-of-japan","his-first-railway-japan":"locomotive","his-tomioka-silk-mill":"thread","his-meiji-constitution":"balance-scale","his-ito-hirobumi":"classical-building","his-noguchi-hideyo":"microscope","his-great-kanto-earthquake":"rescue-workers-helmet","his-tokaido-shinkansen":"high-speed-train-with-bullet-nose","his-yukawa-nobel":"atom-symbol","his-san-francisco-treaty":"fountain-pen","his-osaka-expo-1970":"globe-with-meridians","his-okinawa-reversion":"map-of-japan","his-rosetta-stone":"magnifying-glass-tilted-left","his-papyrus":"camel","his-hammurabi-code":"balance-scale","his-cuneiform":"writing-hand","his-mohenjo-daro":"globe-showing-asia-australia","his-parthenon":"owl","his-marathon-origin":"running-shoe","his-alexander-great":"crown","his-colosseum":"shield","his-pompeii-vesuvius":"volcano","his-julius-caesar":"game-die","his-qin-shi-huang":"balance-scale","his-silk-road":"two-hump-camel","his-cai-lun-paper":"page-facing-up","his-magna-carta":"page-with-curl","his-genghis-khan":"horse","his-marco-polo":"world-map","his-jeanne-darc":"fleur-de-lis","his-gutenberg-press":"books","his-leonardo-mona-lisa":"framed-picture","his-martin-luther":"church","his-vasco-da-gama":"sailboat","his-magellan-expedition":"globe-with-meridians","his-machu-picchu":"mountain","his-taj-mahal":"white-heart","his-watt-steam-engine":"gear","his-american-independence":"statue-of-liberty","his-bastille-1789":"castle","his-napoleon-waterloo":"crossed-swords","his-lincoln-gettysburg":"ballot-box-with-ballot","his-edison-lightbulb":"light-bulb","his-wright-brothers":"small-airplane","his-sarajevo-1914":"globe-showing-europe-africa","his-wall-street-1929":"chart-decreasing","his-united-nations-1945":"dove","his-gandhi-nonviolence":"globe-showing-asia-australia","his-apollo-11":"astronaut","his-berlin-wall-1989":"bricks","sci-hydrogen-lightest":"atom-symbol","sci-silver-symbol":"electric-plug","sci-iron-symbol":"nut-and-bolt","sci-mercury-liquid":"droplet","sci-sodium-symbol":"salt","sci-helium-balloon":"balloon","sci-diamond-graphite":"gem-stone","sci-nitrogen-air":"globe-showing-asia-australia","sci-oxygen-air":"candle","sci-tungsten-filament":"light-bulb","sci-bromine-liquid":"test-tube","sci-silicon-semiconductor":"laptop","sci-aluminum-earth":"rock","sci-copper-verdigris":"coin","sci-flame-test-sodium":"salt","sci-potassium-symbol":"seedling","sci-nihonium-113":"atom-symbol","sci-periodic-table-mendeleev":"alembic","sci-isotope-neutrons":"atom-symbol","sci-ph-neutral":"test-tube","sci-litmus-acid":"lemon","sci-phenolphthalein-base":"test-tube","sci-limewater-co2":"bubbles","sci-dry-ice-substance":"ice-cream","sci-water-density-4c":"droplet","sci-ice-floats":"ice-cube","sci-catalyst-role":"test-tube","sci-electrolysis-water":"battery","sci-neutralization-salt":"test-tube","sci-ammonia-smell":"fountain","sci-stainless-steel-alloy":"fork-and-knife","sci-bronze-alloy":"3rd-place-medal","sci-brass-alloy":"trumpet","sci-boiling-point-mountain":"mountain","sci-brownian-motion":"microscope","sci-inertia-law":"curling-stone","sci-action-reaction":"rocket","sci-archimedes-buoyancy":"ring-buoy","sci-pascal-principle":"droplet","sci-bernoulli-principle":"airplane","sci-hooke-law":"straight-ruler","sci-ohm-law":"high-voltage","sci-doppler-effect":"ambulance","sci-sound-speed-air":"loudspeaker","sci-sound-vacuum":"milky-way","sci-light-speed":"flashlight","sci-refraction-straw":"cup-with-straw","sci-prism-violet":"rainbow","sci-rayleigh-scattering":"sun","sci-absolute-zero":"thermometer","sci-heat-transfer-radiation":"sun","sci-pendulum-isochronism":"stopwatch","sci-ac-dc-power":"electric-plug","sci-fleming-left-hand":"magnet","sci-superconductivity":"snowflake","sci-friction-force":"curling-stone","sci-centrifugal-force":"ferris-wheel","sci-total-internal-reflection":"flashlight","sci-static-electricity":"coat","sci-primary-colors-light":"television","sci-ultrasound-frequency":"ear","sci-seismic-p-wave":"landslide","sci-plate-tectonics":"globe-showing-asia-australia","sci-continental-drift":"world-map","sci-earth-layers":"globe-showing-europe-africa","sci-ozone-layer":"sun","sci-troposphere-weather":"cloud-with-rain","sci-cumulonimbus-cloud":"cloud-with-lightning-and-rain","sci-typhoon-rotation":"umbrella-with-rain-drops","sci-magnitude-vs-intensity":"landslide","sci-foehn-phenomenon":"mountain","sci-standard-pressure":"water-wave","sci-caldera-volcano":"volcano","sci-igneous-rock-granite":"rock","sci-index-fossil":"spiral-shell","sci-mohs-hardness":"gem-stone","sci-earth-magnetic-field":"compass","sci-newton-gravity":"open-book","sci-einstein-nobel":"sports-medal","sci-curie-double-nobel":"sports-medal","sci-faraday-induction":"magnet","sci-mendel-peas":"pea-pod","sci-darwin-evolution":"sailboat","sci-edison-phonograph":"light-bulb","sci-nobel-dynamite":"hammer-and-pick","sci-roentgen-xrays":"1st-place-medal","sci-yukawa-meson":"atom-symbol","sci-fleming-penicillin":"pill","sci-lavoisier-mass":"balance-scale","sci-led-blue-nobel":"sports-medal","sci-si-unit-current":"battery","sci-unit-frequency-hz":"radio","sci-unit-power-watt":"locomotive","sci-unit-energy-joule":"fire","sci-magnet-break":"magnet","sci-microwave-water":"bento-box","sci-gps-relativity":"satellite","fod-umami-ikeda":"test-tube","fod-kombu-umami":"pot-of-food","fod-katsuobushi-umami":"fish","fod-shiitake-umami":"brown-mushroom","fod-katsuobushi-honkarebushi":"fish","fod-tofu-nigari":"beans","fod-natto-straw":"beans","fod-miso-mame":"pot-of-food","fod-shoyu-wheat":"beans","fod-sake-heiko":"sake","fod-sake-seimai":"sake","fod-mirin-alcohol":"cooking","fod-tea-same-plant":"teacup-without-handle","fod-matcha-theanine":"teacup-without-handle","fod-sencha-steaming":"herb","fod-wasabi-pungency":"sushi","fod-konjac-coagulant":"oden","fod-soba-nihachi":"steaming-bowl","fod-rice-amylopectin":"cooked-rice","fod-sushi-gari":"sushi","fod-sushi-narezushi":"sushi","fod-udon-salt":"steaming-bowl","fod-nukazuke-lactic":"cucumber","fod-yuba-film":"glass-of-milk","fod-koyadofu-freeze":"beans","fod-pizza-margherita":"pizza","fod-pasta-durum":"spaghetti","fod-pasta-aldente":"spaghetti","fod-croissant-origin":"croissant","fod-curry-turmeric":"curry-rice","fod-chili-capsaicin":"hot-pepper","fod-saffron-stigma":"shallow-pan-of-food","fod-cinnamon-bark":"pie","fod-cheese-rennet":"cheese-wedge","fod-blue-cheese-three":"wine-glass","fod-butter-churning":"butter","fod-yogurt-coagulation":"glass-of-milk","fod-white-chocolate":"chocolate-bar","fod-coffee-robusta":"hot-beverage","fod-espresso-pressure":"hot-beverage","fod-olive-oil-acidity":"olive","fod-bread-yeast-gas":"bread","fod-champagne-aoc":"bottle-with-popping-cork","fod-beer-hops":"beer-mug","fod-balsamic-grape":"green-salad","fod-vanilla-orchid":"ice-cream","fod-maple-syrup":"pancakes","fod-honey-botulism":"honey-pot","fod-bagel-boil":"bagel","fod-maillard-reaction":"cut-of-meat","fod-caramelization":"custard","fod-baking-soda-chem":"cookie","fod-gelatin-collagen":"candy","fod-agar-seaweed":"dango","fod-pectin-jam":"strawberry","fod-mayonnaise-emulsion":"green-salad","fod-apple-oxidation":"red-apple","fod-pineapple-protease":"pineapple","fod-meringue-fat":"egg","fod-onsen-tamago-temp":"egg","fod-salt-preservation":"salt","fod-pressure-cooker":"pot-of-food","fod-microwave-water":"bento-box","fod-ih-induction":"cooking","fod-wheat-gluten":"bread","fod-starch-gelatinization":"cooked-rice","fod-starch-retrogradation":"rice-ball","fod-vinegar-antibacterial":"sushi","fod-milk-homogenize":"glass-of-milk","fod-ice-salt-freezing":"ice","fod-soda-temperature":"cup-with-straw","fod-vitamin-water-soluble":"pill","fod-sashisuseso-sugar":"pot-of-food","fod-potato-solanine":"potato","fod-paper-a4-ratio":"page-facing-up","fod-pencil-hb":"pencil","fod-eraser-pvc":"eraser","fod-leap-year-rule":"calendar","fod-calendar-gregorian":"spiral-calendar","fod-february-short":"tear-off-calendar","fod-cotton-seed-hair":"t-shirt","fod-silk-silkworm":"kimono","fod-linen-flax":"thread","fod-jeans-rivets":"jeans","fod-coin-1yen-weight":"coin","fod-coin-50yen-hole":"coin","fod-coin-500yen-bicolor":"coin","fod-banknote-mitsumata":"yen-banknote","fod-postal-mark-teishin":"japanese-post-office","fod-barcode-jan-japan":"shopping-cart","fod-traffic-stop-shape":"automobile","fod-traffic-signal-red":"oncoming-automobile","fod-clock-clockwise":"mantelpiece-clock","fod-doyo-no-ushi":"ox","fod-setsubun-risshun":"beans","fod-toji-yuzu":"bathtub","fod-nanakusa-date":"bowl-with-spoon","fod-toshikoshi-soba":"steaming-bowl","fod-soap-surfactant":"soap","cul-pan-portuguese":"bread","cul-randoseru-dutch":"school-backpack","cul-enquete-french":"clipboard","cul-ikura-russian":"nesting-dolls","cul-robot-czech":"robot","cul-daiji-kanji":"receipt","cul-haiku-kigo":"cherry-blossom","cul-mujun-origin":"shield","cul-suiko-origin":"memo","cul-garyo-tensei":"dragon","cul-shimen-soka":"crossed-swords","cul-haisui-no-jin":"water-wave","cul-chosan-boshi":"sunrise","cul-gashin-shotan":"wood","cul-saio-ga-uma":"horse","cul-gojippo-hyappo":"footprints","cul-kannazuki-month":"shinto-shrine","cul-genji-54":"japanese-dolls","cul-makura-seishonagon":"sunrise-over-mountains","cul-taketori-oldest":"scroll","cul-kojiki-compiler":"scroll","cul-manyoshu-count":"scroll","cul-kokinwakashu-tsurayuki":"scroll","cul-hyakunin-isshu-teika":"flower-playing-cards","cul-tsurezuregusa-kenko":"scroll","cul-hojoki-chomei":"water-wave","cul-heike-biwa":"bell","cul-basho-hosomichi":"footprints","cul-soseki-hototogisu":"cat","cul-akutagawa-konjaku":"books","cul-dazai-merosu":"person-running","cul-miyazawa-campanella":"milky-way","cul-kawabata-nobel":"snowflake","cul-kikuchi-kan-prizes":"trophy","cul-shakespeare-tragedies":"performing-arts","cul-andersen-denmark":"duck","cul-grimm-germany":"red-apple","cul-aesop-greece":"turtle","cul-verne-fogg":"globe-showing-europe-africa","cul-holmes-baker-street":"detective","cul-quixote-windmill":"horse","cul-hugo-valjean":"baguette-bread","cul-exupery-rose":"prince","cul-carroll-rabbit":"hole","cul-homer-iliad":"classical-building","cul-greek-zeus":"high-voltage","cul-greek-achilles":"foot","cul-greek-pandora":"amphora","cul-greek-medusa":"rock","cul-norse-mjolnir":"hammer","cul-hokusai-fugaku":"water-wave","cul-hiroshige-tokaido":"framed-picture","cul-sharaku-yakusha":"framed-picture","cul-sotatsu-fujin":"artist-palette","cul-davinci-louvre":"framed-picture","cul-davinci-milan":"artist-palette","cul-gogh-netherlands":"sunflower","cul-monet-sunrise":"artist-palette","cul-picasso-guernica":"dove","cul-michelangelo-david":"rock","cul-rodin-gates":"thought-balloon","cul-munch-scream":"bridge-at-night","cul-vermeer-pearl":"glass-of-milk","cul-botticelli-venus":"spiral-shell","cul-gaudi-sagrada":"church","cul-horyuji-wooden":"wood","cul-parthenon-athens":"owl","cul-kabuki-okuni":"folding-hand-fan","cul-kabuki-kumadori":"performing-arts","cul-noh-zeami":"performing-arts","cul-bunraku-three":"performing-arts","cul-rakugo-tenugui":"speech-balloon","cul-chado-rikyu":"teacup-without-handle","cul-ikebana-ikenobo":"bouquet","cul-bunbo-shiho":"paintbrush","cul-sumo-dohyo-size":"people-wrestling","cul-sumo-ozeki":"people-wrestling","cul-kyoto-gion":"shinto-shrine","cul-aomori-nebuta":"map-of-japan","cul-setsubun-origin":"beans","cul-olympic-five-rings":"link","cul-calendar-july":"spiral-calendar","cul-calendar-august":"spiral-calendar","bdy-adult-bones":"bone","bdy-femur-longest":"bone","bdy-stapes-smallest":"ear","bdy-tendon-muscle-bone":"flexed-biceps","bdy-ligament-bone-bone":"bone","bdy-achilles-tendon":"foot","bdy-cervical-vertebrae":"bone","bdy-rib-pairs":"bone","bdy-bone-marrow":"microscope","bdy-cardiac-muscle":"microscope","bdy-smooth-muscle":"magnifying-glass-tilted-left","bdy-permanent-teeth":"tooth","bdy-heart-chambers":"red-heart","bdy-left-ventricle":"beating-heart","bdy-coronary-artery":"red-heart","bdy-liver-largest-organ":"balance-scale","bdy-bile-production":"butter","bdy-stomach-acid":"test-tube","bdy-pepsin-enzyme":"cut-of-meat","bdy-amylase-saliva":"cooked-rice","bdy-small-intestine-villi":"microscope","bdy-large-intestine-water":"droplet","bdy-pancreas-insulin":"chart-decreasing","bdy-glucagon-hormone":"chart-increasing","bdy-epiglottis-swallow":"fork-and-knife","bdy-red-blood-cell-nucleus":"microscope","bdy-platelets-clotting":"adhesive-bandage","bdy-white-blood-cell":"shield","bdy-abo-landsteiner":"ab-button-blood-type","bdy-antibody-bcell":"shield","bdy-macrophage-phagocytosis":"broom","bdy-anaphylaxis-allergy":"honeybee","bdy-vaccine-mechanism":"hospital","bdy-cerebellum-balance":"brain","bdy-brainstem-vital":"brain","bdy-hippocampus-memory":"brain","bdy-hypothalamus-temp":"thermometer","bdy-rem-sleep-meaning":"bed","bdy-sympathetic-nerve":"beating-heart","bdy-parasympathetic-nerve":"couch-and-lamp","bdy-melatonin-sleep":"crescent-moon","bdy-circadian-rhythm":"alarm-clock","bdy-synapse-junction":"brain","bdy-patellar-reflex":"leg","bdy-adrenaline-hormone":"roller-coaster","bdy-thyroid-hormone":"butterfly","bdy-brain-energy-glucose":"brain","bdy-retina-light":"eye","bdy-cones-color":"eye","bdy-rods-dark":"night-with-stars","bdy-iris-pupil":"camera","bdy-crystalline-lens":"eye","bdy-cochlea-hearing":"ear","bdy-semicircular-canals":"dizzy","bdy-eustachian-tube":"ear","bdy-taste-buds":"tongue","bdy-five-basic-tastes":"tongue","bdy-olfactory-cells":"nose","bdy-melanin-skin":"beach-with-umbrella","bdy-keratin-nail-hair":"nail-polish","bdy-eccrine-sweat":"sweat-droplets","bdy-vitamin-a-vision":"eye","bdy-vitamin-b1-beriberi":"pill","bdy-vitamin-c-scurvy":"sailboat","bdy-vitamin-d-sunlight":"sun","bdy-vitamin-k-clotting":"beans","bdy-fat-soluble-vitamins":"pill","bdy-calcium-bone":"bone","bdy-essential-amino-acids":"fork-and-knife-with-plate","bdy-three-major-nutrients":"fork-and-knife-with-plate","bdy-collagen-protein":"bone","bdy-human-chromosomes":"dna","bdy-sex-chromosomes":"dna","bdy-dna-double-helix":"microscope","bdy-mitochondria-atp":"battery","bdy-ribosome-protein":"microscope","bdy-ips-cell-yamanaka":"petri-dish","bdy-body-water-ratio":"droplet","bdy-umbilical-cord":"pregnant-woman","bdy-stethoscope-laennec":"beating-heart","bdy-xray-roentgen":"bone","bdy-penicillin-fleming":"petri-dish","bdy-jenner-smallpox":"cow","bdy-bmi-formula":"straight-ruler","bdy-ecg-heart":"beating-heart","bdy-pulse-oximeter":"index-pointing-up","bio-amami-puffer-nest":"blowfish","astro-subaru-laser-square":"telescope","geo-japan-datum-transit":"map-of-japan","mus-sho-warming":"fire","hist-meiji-calendar-next-day":"tear-off-calendar","sci-skytree-optical-clock":"mantelpiece-clock","food-heshiko-rice-bran":"fish","cul-ukiyoe-karazuri":"framed-picture","bdy-rubber-hand-synchrony":"hand-with-fingers-splayed","bio-barred-mudskipper-fins":"fish","astro-slim-lev1-hop":"full-moon","geo-kushiro-first-ramsar":"national-park","mus-shosoin-biwa-neck":"treasure-chest","hist-dragon-stamp-mon":"envelope","sci-shinkai-glass-buoyancy":"water-wave","food-shimotsukare-onioroshi":"carrot","cul-kisoba-hentaigana":"steaming-bowl","bdy-foot-transverse-arch":"foot","astro-ryugu-crater-name":"satellite","geo-nishinoshima-lava":"volcano","hist-takanawa-embankment":"locomotive","sci-pyramid-muon-imaging":"desert","food-iburigakko-smoking":"root-vegetable","cul-kabuki-yukioto":"snowflake","astro-akatsuki-venus-bow":"satellite","sci-yakusugi-carbon14":"wood","bio-black-faced-spoonbill-feeding":"bird","astro-tomoe-gozen-84-sensors":"video-camera","geo-aogashima-maruyama":"volcano","plt-yakushima-balanophora-rabbit":"seedling","mus-nokan-throat":"flute","hist-tomioka-timber-brick":"thread","sci-chikyu-riser-fluid":"ship","food-domyoji-sakuramochi-grain":"cherry-blossom","cul-yose-lettering-space":"folding-hand-fan","bdy-rotating-snakes-illusion":"eye","bio-garden-eel-current-feeding":"water-wave","astro-alma-antenna-spacing":"satellite-antenna","geo-hashiguiiwa-erosion":"rock","plt-sankayou-transparent-petals":"white-flower","mus-sanshin-kunkunshi":"banjo","hist-ryudosui-fire-pump":"dragon","sci-sacla-xfel-pulse-width":"stopwatch","food-chicken-ramen-tempura":"steaming-bowl","cul-edo-rebus-hanzomon":"elephant","bdy-nasal-cycle-alternation":"nose","astro-xrism-hot-gas-xrays":"satellite","geo-ine-funaya-first-floor":"houses","sci-nict-rain-radar-10s":"cloud-with-rain","food-shottsuru-hatahata":"fish","bio-upside-down-jellyfish-algae":"jellyfish","astro-vera-two-beams":"satellite-antenna","geo-naruto-tidal-height":"cyclone","plt-giant-waterlily-leaf-veins":"lotus","hist-tokyo-station-dome-zodiac":"station","sci-e-defense-shake-directions":"office-building","food-kakinoha-sushi-pressing":"sushi","cul-edo-kiriko-nanako":"tumbler-glass","bdy-mcgurk-lip-movements":"ear","bio-akategani-larvae-release":"crab","astro-kaguya-stereo-angles":"satellite","geo-muroto-marine-terrace":"lighthouse","plt-tarayou-leaf-writing":"leaf-fluttering-in-wind","mus-ginza-bamboo-organ":"musical-keyboard","hist-diet-building-fossils":"classical-building","sci-aist-silicon28-sphere":"balance-scale","cul-tenugui-cut-edges":"scissors","bdy-scapula-upward-rotation":"flexed-biceps","astro-mio-spin-heat":"satellite","geo-kiso-waju-enclosure":"water-wave","food-karashi-renkon-filling":"lotus","bio-hermit-crab-anemone-shell":"spiral-shell","astro-seimei-fan-mirrors":"telescope","geo-notsuke-spit-deposition":"map-of-japan","plt-kumagaisou-bee-exit":"honeybee","hist-early-payphone-coins":"telephone","sci-maglev-figure-eight-coils":"bullet-train","cul-edo-sashimono-joinery":"wood","bdy-baby-tooth-root-resorption":"tooth","bio-nuthatch-headfirst":"bird","astro-ikaros-sail-thickness":"sailboat","geo-tateyama-glacier-motion":"snow-capped-mountain","plt-soapberry-foam-saponin":"bubbles","mus-noh-kotsuzumi-moisture":"drum","hist-shimazu-daguerreotype":"camera","sci-aist-spring-water-thermal-power":"thermometer","food-ise-udon-tamari":"steaming-bowl","cul-ise-katagami-kiribori":"kimono","bdy-thumb-opposition":"ok-hand","astro-kagra-sapphire-mirrors":"mirror","geo-keage-incline-boats":"canoe","sci-kyushu-solar-pet-co2":"sun","food-shibazuke-red-shiso":"eggplant","bio-japanese-green-pigeon-seawater":"dove","astro-arase-aurora-chorus":"satellite","geo-nishiizu-ishiki-pillow-lava":"rock","plt-karasuuri-night-flower":"white-flower","mus-okinawa-sanba-cord":"wood","hist-goryokaku-ravelin":"japanese-castle","sci-miraikan-geo-cosmos-panels":"globe-showing-asia-australia","food-miyagi-zunda-edamame":"chopsticks","cul-kuwana-linked-cranes":"bird","body-forearm-pronation-crossing":"flexed-biceps","bio-manatee-sensory-hairs":"coral","astro-hinode-sunspot-light-bridge":"sun","geo-urabandai-goshikinuma-landslide":"national-park","plt-dove-tree-white-bracts":"deciduous-tree","mus-violyre-bow":"guitar","hist-inubosaki-local-bricks":"lighthouse","sci-riken-nihonium-bismuth":"atom-symbol","food-omihachiman-red-konnyaku-iron":"oden","cul-nambu-iron-kamayaki":"teapot","body-tear-drainage-nose":"eye","astro-jasmine-near-infrared-core":"milky-way","geo-hakuba-snow-shape-farm-calendar":"snow-capped-mountain","sci-negative-thermal-expansion-volume":"thermometer","food-akashiyaki-jinko-starch":"egg","bio-little-grebe-back-riding":"duck","astro-eht-m87-polarization-field":"satellite-antenna","geo-tottori-dune-ripple-dry-sand":"desert","plt-adonis-flower-warming":"blossom","mus-gagaku-shoko-kikin":"shinto-shrine","hist-kanmon-road-tunnel":"automobile","sci-alos2-cloud-night-radar":"satellite","food-miyazaki-hiyajiru-roasted-miso":"bowl-with-spoon","cul-satsuma-kiriko-bokashi":"tumbler-glass","body-blink-attention-network":"brain","bio-japanese-squirrel-walnut-seam":"chipmunk","astro-hayabusa-itokawa-ll-chondrite":"satellite","geo-amanohashidate-sand-transport":"map-of-japan","plt-katsura-leaf-maltol":"fallen-leaf","mus-amami-sanshin-bamboo":"banjo","hist-otaru-bank-steel":"bank","sci-ncv-cellulose-fuel-economy":"automobile","food-aizu-kozuyu-dried-scallop":"bowl-with-spoon","cul-koishiwara-tobikanna-clock":"teacup-without-handle","body-pinna-up-down-sound":"ear","astro-iss-maxi-orbit-scan":"milky-way","geo-saroma-lagoon-okhotsk":"water-wave","sci-self-healing-concrete-calcium-carbonate":"building-construction","food-hakata-okyuto-ego-seaweed":"chopsticks","supp-001-tokyo-bay-datum":"water-wave","supp-002-datum-crystal-plate":"straight-ruler","supp-003-datum-2011-revision":"straight-ruler","supp-004-japan-island-count":"map-of-japan","supp-005-island-perimeter-threshold":"desert-island","supp-006-lake-toya-nakajima":"national-park","supp-007-ino-map-official-name":"map-of-japan","supp-008-ino-large-map-scale":"map-of-japan","supp-009-ino-map-loc-discovery":"world-map","supp-010-tax-office-map-symbol":"round-pushpin","supp-011-fire-station-map-symbol":"fire-extinguisher","supp-012-tea-field-map-symbol":"teacup-without-handle","supp-013-meiji-calendar-reform":"spiral-calendar","supp-014-shibukawa-harumi-calendar":"spiral-calendar","supp-015-yamato-calendar-name":"spiral-calendar","supp-016-doyo-four-times":"spiral-calendar","supp-017-higan-seven-days":"sun","supp-018-hangesho-solar-longitude":"sun","supp-019-sakura-dozaki-rule":"cherry-blossom","supp-020-sakura-full-bloom-ratio":"cherry-blossom","supp-021-ginkgo-yellow-leaves-day":"deciduous-tree","supp-022-first-japanese-postbox":"postbox","supp-023-black-pillar-postbox-wood":"postbox","supp-024-red-postbox-rotating-slot":"postbox","supp-025-airmail-postbox-cities":"airplane","supp-026-holeless-5yen-coin":"coin","supp-027-100yen-silver-coin-motif":"coin","supp-028-giza-10yen-years":"coin","supp-029-500yen-coin-specs":"coin","supp-030-new-currency-act-1871":"yen-banknote","supp-031-takasaki-line-origin-plan":"locomotive","supp-032-yaesu-jan-joosten":"sailboat","supp-033-dutch-factory-hirado":"sailboat","supp-034-dejima-wakini-trade":"package","supp-035-oranda-fusetsugaki":"sailboat","supp-036-washi-kozo-material":"page-facing-up","supp-037-sekishu-banshi-washi":"ledger","supp-038-hon-minoshi-yokoyuri":"page-facing-up","supp-039-choyo-september-festival":"spiral-calendar","supp-040-hishimochi-colors":"japanese-dolls","supp-041-kasho-wagashi-day":"japanese-castle","supp-043-el-caracol":"telescope","supp-044-petra-nabataeans":"camel","supp-045-bayon-temple":"hindu-temple","supp-046-borobudur-stupas":"hindu-temple","supp-047-mont-saint-michel":"castle","supp-048-generalife-garden":"fountain","supp-049-el-escorial-philip2":"crown","supp-050-nan-madol-pohnpei":"desert-island","supp-051-rapa-nui-easter-island":"moai","supp-052-mesa-verde-pueblo":"house","supp-053-lanse-aux-meadows":"hut","supp-054-timbuktu-mali":"mosque","supp-055-lalibela-churches":"church","supp-056-tokaj-wine-cellars":"grapes","supp-057-lima-city-of-kings":"crown","supp-058-machu-picchu-elevation":"mountain","supp-059-silbo-gomero":"speech-balloon","supp-060-georgian-qvevri":"wine-glass","supp-061-korean-kimjang":"leafy-green","supp-062-french-baguette":"fork-and-knife-with-plate","supp-063-georgian-alphabets":"black-nib","supp-064-rosetta-stone-scripts":"rock","supp-065-gutenberg-bible-lines":"open-book","supp-066-dunlap-broadside":"scroll","supp-067-penny-black-queen":"envelope","supp-068-braille-six-dots":"open-book","supp-069-first-website-hostname":"globe-with-meridians","supp-070-first-web-server-next":"desktop-computer","supp-071-web-public-domain-1993":"globe-with-meridians","supp-072-qr-code-finder-ratio":"mobile-phone","supp-073-qr-code-1994":"mobile-phone","supp-074-rfc2606-example-domains":"globe-with-meridians","supp-075-rfc2606-invalid-tld":"globe-with-meridians","supp-076-http-206-partial-content":"laptop","supp-077-http-304-not-modified":"globe-with-meridians","supp-078-utf8-max-bytes":"keyboard","supp-079-utf8-bom":"page-facing-up","supp-080-iec-mib":"floppy-disk","supp-083-si-unit-candela":"flashlight","supp-084-kilogram-planck":"balance-scale","supp-085-metre-speed-of-light":"straight-ruler","supp-086-litre-symbol":"droplet","supp-087-second-cesium-133":"stopwatch","supp-088-mole-avogadro":"atom-symbol","supp-089-synodic-month":"waxing-crescent-moon","supp-090-moon-tidal-locking":"full-moon","supp-091-new-moon-far-side":"first-quarter-moon","supp-092-lunar-libration":"full-moon","supp-093-earthshine":"crescent-moon","supp-094-venus-rotation-vs-orbit":"sun","supp-095-venus-sunrise-direction":"sunrise","supp-096-venus-morning-evening":"sunrise-over-mountains","supp-097-ceres-asteroid-belt":"rock","supp-098-dawn-ceres":"satellite","supp-099-neptune-prediction":"memo","supp-100-neptune-pluto-resonance":"ringed-planet","supp-101-voyager2-neptune":"satellite","supp-102-uranus-axial-tilt":"telescope","supp-103-herschel-uranus":"telescope","supp-104-mars-sol":"rocket","supp-105-mars-moon-phobos":"telescope","supp-106-valles-marineris-length":"straight-ruler","supp-107-hayabusa2-australia":"parachute","supp-108-hayabusa2-crater-purpose":"satellite","supp-109-hayabusa2-sample-mass":"balance-scale","supp-110-lunar-eclipse-plane":"full-moon","supp-111-annular-solar-eclipse":"sunglasses","supp-112-hr-diagram":"glowing-star","supp-113-earthquake-epicenter":"globe-showing-asia-australia","supp-114-earthquake-p-wave":"stopwatch","supp-115-earthquake-ps-time":"stopwatch","supp-116-volcanic-glass":"volcano","supp-117-earthquake-intensity":"map-of-japan","supp-118-earthquake-magnitude-energy":"high-voltage","supp-119-soil-liquefaction":"house","supp-120-typhoon-intensity-criteria":"cyclone","supp-121-typhoon-number-reset":"cyclone","supp-122-extratropical-cyclone-front":"cyclone","supp-123-weather-radar-radio-waves":"cloud-with-rain","supp-124-drizzle-droplet-diameter":"umbrella-with-rain-drops","supp-125-linear-rainband":"cloud-with-lightning-and-rain","supp-126-spring-tide-moon-phase":"water-wave","supp-127-neap-tide-moon-phase":"water-wave","supp-128-tidal-range":"water-wave","supp-129-sound-speed-in-ocean":"spouting-whale","supp-130-why-ocean-is-blue":"water-wave","supp-131-coral-bleaching-zooxanthellae":"coral","supp-132-hydrothermal-chemosynthesis":"water-wave","supp-133-bioluminescence":"jellyfish","supp-134-lux-and-lumen":"flashlight","supp-136-platypus-electroreceptors":"water-wave","supp-139-orchid-seeds-fungi":"seedling","supp-140-orchid-wind-dispersal":"seedling","supp-141-ginkgo-butyric-acid":"nose","supp-142-water-max-density-4c":"droplet","supp-143-why-ice-floats":"ice","supp-144-sublimation-snow-ice":"snowflake","supp-145-triangulation-station-symbol":"round-pushpin","supp-146-nihyakutoka-risshun":"spiral-calendar","supp-147-sunrise-definition-upper-limb":"sun","supp-148-first-japanese-railway-stations":"locomotive","supp-149-satsuma-kiriko-bokashi":"tumbler-glass","supp-150-sigiriya-lion-statue":"rock","supp-151-rietveld-schroder-house-partitions":"house","supp-152-hunminjeongeum":"scroll","supp-153-http-head-method":"laptop","supp-154-titan-atmosphere-nitrogen":"ringed-planet","supp-155-jma-ice-day-definition":"snowman","supp-156-bat-wing-fingers":"bat"};
+window.QUIZ_QUESTION_IMAGES = {"moon-cycle":"full-moon","equator":"globe-with-meridians","potato":"potato","piano-hammer":"musical-keyboard","giraffe-neck":"giraffe","whale-mammal":"spouting-whale","penguin-hemisphere":"penguin","cheetah-speed":"stopwatch","camel-hump":"camel","chameleon-eyes":"eyes","bat-echolocation":"bat","honeybee-dance":"honeybee","sea-otter-stone":"oyster","platypus-eggs":"egg","shark-bones":"shark","ostrich-bird":"feather","blue-whale":"straight-ruler","flamingo-color":"flamingo","polar-bear-skin":"polar-bear","frog-amphibian":"frog","panda-diet":"panda","firefly-light":"sparkles","ant-legs":"magnifying-glass-tilted-left","sun-light-time":"sun","jupiter-largest":"telescope","mercury-closest":"sun","mars-red":"rocket","saturn-rings":"telescope","venus-rotation":"globe-showing-asia-australia","solar-eclipse":"globe-showing-americas","lunar-eclipse":"globe-showing-europe-africa","polaris-direction":"night-with-stars","milky-way":"telescope","halley-comet":"comet","earth-tilt":"globe-showing-asia-australia","shooting-star":"shooting-star","moon-gravity":"full-moon","neptune-farthest":"sun","summer-triangle":"tanabata-tree","leap-year":"calendar","aurora-cause":"milky-way","everest-height":"snow-capped-mountain","mariana-trench":"diving-mask","pacific-ocean":"water-wave","vatican-smallest":"magnifying-glass-tilted-left","russia-largest":"world-map","sahara-desert":"desert","biwa-lake":"map-of-japan","shinano-river":"map-of-japan","hokkaido-largest":"straight-ruler","kagawa-smallest":"map-of-japan","greenwich-meridian":"telescope","amazon-river":"globe-showing-americas","australia-capital":"globe-showing-asia-australia","brazil-capital":"globe-showing-americas","dead-sea":"ring-buoy","suez-canal":"ship","panama-canal":"passenger-ship","fuji-prefectures":"mount-fuji","antarctica-continent":"ice","sweet-potato":"roasted-sweet-potato","onion-part":"onion","photosynthesis-gas":"leaf-fluttering-in-wind","photosynthesis-output":"seedling","chlorophyll":"deciduous-tree","stomata":"microscope","sunflower-name":"sun","venus-flytrap":"herb","bamboo-growth":"straight-ruler","cactus-spines":"cactus","lotus-root":"lotus","peanut-growth":"shovel","ginkgo-fossil":"sauropod","tree-rings":"wood","dandelion-seeds":"blossom","cacao-seed":"chocolate-bar","moss-spores":"potted-plant","banana-herb":"banana","autumn-leaves":"maple-leaf","piano-keys":"musical-keyboard","octave-notes":"musical-keyboard","treble-clef":"musical-score","forte-meaning":"musical-score","piano-dynamic":"musical-score","crescendo-meaning":"musical-score","fermata-meaning":"musical-score","beethoven-ninth":"musical-score","vivaldi-seasons":"violin","chopin-piano":"musical-keyboard","timpani-percussion":"long-drum","staccato-meaning":"musical-score","a-cappella":"microphone","ani-dolphin-sleep":"dolphin","ani-koala-eucalyptus":"koala","ani-hippo-red-secretion":"hippopotamus","ani-wombat-cube-poop":"globe-showing-asia-australia","ani-elephant-trunk-bones":"elephant","ani-sloth-algae-fur":"sloth","ani-kangaroo-walk-backward":"kangaroo","ani-beaver-iron-teeth":"beaver","ani-cat-sweet-taste":"cat","ani-dog-paw-sweat":"dog","ani-tiger-striped-skin":"tiger","ani-pangolin-keratin-scales":"paw-prints","ani-naked-mole-rat-eusocial":"mouse","ani-okapi-giraffe-family":"deciduous-tree","ani-sperm-whale-brain":"light-bulb","ani-capybara-largest-rodent":"mouse","ani-cow-four-stomachs":"cow","ani-musasabi-gliding":"chipmunk","ani-hummingbird-backward-flight":"hibiscus","ani-owl-silent-feathers":"owl","ani-cuckoo-brood-parasitism":"nest-with-eggs","ani-peregrine-falcon-dive":"stopwatch","ani-albatross-wingspan":"wing","ani-arctic-tern-migration":"globe-showing-americas","ani-kiwi-beak-nostrils":"bird","ani-bird-hollow-bones":"bird","ani-crow-walnut-cars":"black-bird","ani-kingfisher-shinkansen":"bullet-train","ani-peacock-tail-coverts":"peacock","ani-pigeon-crop-milk":"dove","ani-seahorse-male-birth":"water-wave","ani-clownfish-sex-change":"tropical-fish","ani-starfish-regeneration":"spiral-shell","ani-nautilus-living-fossil":"spiral-shell","ani-electric-eel-voltage":"high-voltage","ani-pufferfish-diet-toxin":"blowfish","ani-squid-ten-arms":"water-wave","ani-jellyfish-water-body":"jellyfish","ani-immortal-jellyfish":"infinity","ani-tuna-ram-ventilation":"fish","ani-flounder-larva-eyes":"water-wave","ani-mantis-shrimp-punch":"boxing-glove","ani-anglerfish-dorsal-fin":"red-paper-lantern","ani-narwhal-tusk-tooth":"whale","ani-crocodile-temp-sex":"crocodile","ani-snake-tongue-smell":"magnifying-glass-tilted-left","ani-gecko-van-der-waals":"window","ani-komodo-dragon-largest":"desert-island","ani-turtle-shell-ribs":"turtle","ani-axolotl-neoteny":"globe-showing-americas","ani-lizard-tail-autotomy":"lizard","ani-sea-turtle-salt-tears":"turtle","ani-poison-dart-frog-skin":"frog","ani-spider-radial-threads":"thread","ani-mosquito-female-blood":"magnifying-glass-tilted-right","ani-butterfly-taste-feet":"butterfly","ani-dragonfly-nymph-water":"magnifying-glass-tilted-left","ani-cicada-underground-nymph":"magnifying-glass-tilted-right","ani-mantis-forelegs":"magnifying-glass-tilted-left","ani-dung-beetle-milky-way":"desert","ani-earthworm-hermaphrodite":"seedling","ani-snail-calcium-concrete":"snail","ani-monarch-butterfly-migration":"globe-showing-americas","ani-pillbug-crustacean":"fallen-leaf","ani-termite-cockroach-order":"wood","ani-birds-theropod-dinosaurs":"t-rex","ani-pterosaur-not-dinosaur":"bone","ani-archaeopteryx-fossil":"bone","ani-dodo-mauritius":"desert-island","ani-triceratops-three-horns":"sauropod","ani-coelacanth-1938":"water-wave","ani-ammonite-cephalopod":"rock","ani-japanese-giant-salamander":"map-of-japan","ani-japanese-macaque-north":"hot-springs","ani-japanese-serow-bovid":"deciduous-tree","ani-yanbaru-kuina-okinawa":"palm-tree","ani-salmon-homing-smell":"fish","ani-ptarmigan-winter-white":"mountain","ani-stick-insect-mimicry":"leafless-tree","ani-coral-cnidarian":"coral","ast-uranus-axial-tilt":"telescope","ast-mars-olympus-mons":"volcano","ast-jupiter-great-red-spot":"cyclone","ast-pluto-dwarf-planet":"telescope","ast-jupiter-fastest-rotation":"stopwatch","ast-saturn-density-water":"ring-buoy","ast-asteroid-belt-location":"rock","ast-ceres-dwarf-planet":"telescope","ast-kuiper-belt":"ice","ast-oort-cloud":"comet","ast-sun-main-element":"sun","ast-sunspot-temperature":"sun","ast-solar-corona":"sun","ast-mercury-no-atmosphere":"thermometer","ast-venus-hottest-planet":"thermometer","ast-comet-tail-direction":"comet","ast-titan-thick-atmosphere":"ringed-planet","ast-europa-subsurface-ocean":"ice","ast-io-volcanism":"volcano","ast-enceladus-plumes":"ringed-planet","ast-moon-tidal-locking":"full-moon","ast-galilean-moons":"telescope","ast-moon-maria-basalt":"moon-viewing-ceremony","ast-sirius-brightest-star":"glowing-star","ast-proxima-centauri":"star","ast-winter-triangle":"night-with-stars","ast-betelgeuse-red-supergiant":"glowing-star","ast-canopus-second-brightest":"star","ast-southern-cross-smallest":"night-with-stars","ast-hydra-largest-constellation":"milky-way","ast-iau-88-constellations":"night-with-stars","ast-star-color-temperature":"thermometer","ast-pleiades-subaru":"sparkles","ast-antares-scorpius":"scorpius","ast-big-dipper-ursa-major":"night-with-stars","ast-star-magnitude-scale":"glowing-star","ast-supernova-explosion":"star","ast-andromeda-galaxy":"milky-way","ast-sagittarius-a-star":"milky-way","ast-event-horizon":"hole","ast-eht-m87-blackhole":"hole","ast-big-bang-theory":"sparkles","ast-cmb-radiation":"satellite","ast-dark-matter":"milky-way","ast-crab-nebula-1054":"scroll","ast-orion-nebula-m42":"telescope","ast-neutron-star-pulsar":"satellite-antenna","ast-magellanic-clouds":"night-with-stars","ast-gravitational-wave-ligo":"water-wave","ast-sputnik-1":"satellite","ast-yuri-gagarin":"rocket","ast-apollo-11-armstrong":"astronaut","ast-voyager-1-interstellar":"satellite","ast-alma-telescope":"satellite-antenna","ast-hayabusa-itokawa":"rock","ast-leonov-first-spacewalk":"astronaut","ast-iss-altitude":"satellite","ast-kibo-jaxa-module":"astronaut","ast-hubble-space-telescope":"telescope","ast-jwst-infrared":"telescope","ast-ohsumi-first-japan-satellite":"satellite","ast-tereshkova-first-woman":"rocket","ast-akiyama-first-japanese-space":"rocket","ast-copernicus-heliocentrism":"sun","ast-kepler-elliptical-orbit":"ringed-planet","ast-hubble-expanding-universe":"milky-way","ast-herschel-uranus":"telescope","ast-messier-catalog":"comet","ast-newton-reflecting-telescope":"telescope","ast-tombaugh-pluto":"camera","ast-shibukawa-shunkai-jokyo":"spiral-calendar","ast-astronomical-unit":"straight-ruler","ast-parsec-unit":"triangular-ruler","ast-ecliptic-sun-path":"sun","ast-karman-line":"rocket","ast-cosmological-redshift":"telescope","ast-habitable-zone":"droplet","geo-turkey-capital":"globe-showing-europe-africa","geo-canada-capital":"globe-showing-americas","geo-new-zealand-capital":"globe-showing-asia-australia","geo-switzerland-bern":"globe-showing-europe-africa","geo-iceland-reykjavik":"globe-showing-europe-africa","geo-morocco-capital":"globe-showing-europe-africa","geo-pakistan-capital":"globe-showing-asia-australia","geo-vietnam-capital":"globe-showing-asia-australia","geo-danube-countries":"globe-showing-europe-africa","geo-caspian-sea":"water-wave","geo-lake-baikal":"water-wave","geo-lake-superior":"globe-showing-americas","geo-angel-falls":"national-park","geo-iguazu-falls":"national-park","geo-victoria-falls":"national-park","geo-yangtze-river":"globe-showing-asia-australia","geo-lake-titicaca":"canoe","geo-nile-mediterranean":"globe-showing-europe-africa","geo-andes-range":"mountain","geo-kilimanjaro":"snow-capped-mountain","geo-mont-blanc":"globe-showing-europe-africa","geo-atacama-desert":"desert","geo-gobi-desert":"desert","geo-uluru":"rock","geo-tibetan-plateau":"globe-showing-asia-australia","geo-mauna-kea":"desert-island","geo-aconcagua":"snow-capped-mountain","geo-greenland-island":"world-map","geo-gibraltar-strait":"globe-showing-europe-africa","geo-bering-strait":"world-map","geo-malacca-strait":"ship","geo-bosphorus-strait":"mosque","geo-arabian-peninsula":"world-map","geo-borneo-three-countries":"globe-showing-asia-australia","geo-sargasso-sea":"water-wave","geo-hormuz-strait":"oil-drum","geo-madagascar-island":"desert-island","geo-dover-strait":"train","geo-tropic-of-cancer":"sun","geo-international-date-line":"tear-off-calendar","geo-utc-japan-offset":"map-of-japan","geo-akashi-meridian":"mantelpiece-clock","geo-koppen-climate":"thermometer","geo-mediterranean-climate":"sun-behind-rain-cloud","geo-china-single-timezone":"alarm-clock","geo-lesotho-enclave":"globe-showing-europe-africa","geo-san-marino-enclave":"globe-showing-europe-africa","geo-double-landlocked":"world-map","geo-great-barrier-reef":"coral","geo-galapagos-ecuador":"turtle","geo-grand-canyon":"globe-showing-americas","geo-yellowstone-park":"national-park","geo-bolivia-uyuni":"salt","geo-norway-fjord":"passenger-ship","geo-canada-longest-coastline":"world-map","geo-chile-narrow-country":"moai","geo-japan-minamitorishima":"desert-island","geo-japan-yonaguni":"map-of-japan","geo-japan-cape-soya":"lighthouse","geo-japan-tone-river":"water-wave","geo-japan-lake-tazawa":"map-of-japan","geo-japan-kitadake":"mountain","geo-japan-landlocked-prefs":"map-of-japan","geo-japan-nagano-borders":"map-of-japan","geo-japan-kanmon-strait":"map-of-japan","geo-japan-tsugaru-strait":"train","geo-japan-seto-inland-sea":"ferry","geo-japan-awaji-island":"desert-island","geo-japan-suruga-bay":"water-wave","geo-japan-ariake-sea":"water-wave","geo-japan-shirakami-sanchi":"deciduous-tree","geo-japan-yakushima":"evergreen-tree","geo-japan-shiretoko":"ice","geo-japan-noto-peninsula":"map-of-japan","geo-japan-kii-peninsula":"map-of-japan","geo-japan-akiyoshidai":"rock","geo-japan-tottori-dunes":"desert","geo-japan-shimanto-river":"canoe","geo-japan-fossa-magna":"map-of-japan","geo-japan-kuroshio-current":"water-wave","plt-flower-pistil-ovary":"hibiscus","plt-flower-stamen-anther":"hibiscus","plt-ovule-becomes-seed":"seedling","plt-gymnosperm-definition":"evergreen-tree","plt-cycad-gymnosperm":"evergreen-tree","plt-monocot-parallel-veins":"sheaf-of-rice","plt-dicot-vascular-ring":"microscope","plt-wind-pollinated-flower":"ear-of-corn","plt-double-fertilization":"tulip","plt-chrysanthemum-capitulum":"blossom","plt-poinsettia-bracts":"christmas-tree","plt-phytoncide-forest":"deciduous-tree","plt-rafflesia-largest-flower":"globe-showing-asia-australia","plt-titan-arum-inflorescence":"globe-showing-asia-australia","plt-baobab-water-trunk":"globe-showing-europe-africa","plt-mangrove-brackish-water":"water-wave","plt-coast-redwood-tallest":"evergreen-tree","plt-timberline-alpine":"mountain","plt-welwitschia-two-leaves":"desert","plt-banyan-aerial-roots":"deciduous-tree","plt-eucalyptus-koala":"koala","plt-victoria-amazonica":"globe-showing-americas","plt-coconut-mesocarp":"coconut","plt-papyrus-egypt":"scroll","plt-someiyoshino-parents":"cherry-blossom","plt-sakura-petal-notch":"magnifying-glass-tilted-left","plt-hydrangea-soil-ph":"umbrella-with-rain-drops","plt-sugi-japanese-cedar":"evergreen-tree","plt-hinoki-cypress":"bathtub","plt-yakusugi-age":"evergreen-tree","plt-karamatsu-deciduous-conifer":"evergreen-tree","plt-beech-shirakami":"deciduous-tree","plt-camphor-tree-camphor":"shinto-shrine","plt-akamatsu-matsutake":"brown-mushroom","plt-ooga-lotus":"lotus","plt-lycoris-radiata-poison":"fallen-leaf","plt-camellia-mejiro":"snowflake","plt-ume-rosaceae":"blossom","plt-kudzu-starch":"moon-viewing-ceremony","plt-strawberry-receptacle":"strawberry","plt-pineapple-multiple-fruit":"pineapple","plt-tomato-solanaceae":"tomato","plt-cucumber-cucurbitaceae":"cucumber","plt-poaceae-staple-crops":"ear-of-corn","plt-buckwheat-polygonaceae":"steaming-bowl","plt-wasabi-brassicaceae":"sushi","plt-coffee-bean-seed":"hot-beverage","plt-tea-camellia-family":"teacup-without-handle","plt-laurel-forest-japan":"deciduous-tree","plt-avocado-lauraceae":"avocado","plt-vanilla-orchid":"soft-ice-cream","plt-saffron-stigma":"shallow-pan-of-food","plt-cinnamon-bark":"curry-rice","plt-chili-capsaicin-placenta":"hot-pepper","plt-kiwi-matatabi-genus":"cat","plt-nepenthes-pitcher":"potted-plant","plt-drosera-sticky":"potted-plant","plt-utricularia-suction":"water-wave","plt-carnivorous-nitrogen":"potted-plant","plt-mistletoe-hemiparasite":"leafless-tree","plt-monotropastrum-ghost":"deciduous-tree","plt-epiphyte-definition":"deciduous-tree","plt-skunk-cabbage-heat":"thermometer","plt-eelgrass-marine-angiosperm":"water-wave","plt-germination-three-conditions":"seedling","plt-endosperm-rice-corn":"sheaf-of-rice","plt-impatiens-explosive-seeds":"seedling","plt-elaiosome-ant-dispersal":"seedling","plt-xanthium-burr":"dog","plt-mimosa-turgor-pressure":"herb","plt-morning-glory-twining":"potted-plant","plt-xylem-water-transport":"droplet","plt-phloem-sugar-transport":"leaf-fluttering-in-wind","plt-transpiration-phenomenon":"droplet","plt-rhizobium-legumes":"shamrock","plt-apple-ethylene-hormone":"red-apple","plt-gibberellin-seedless-grape":"grapes","plt-cellulose-cell-wall":"microscope","plt-cork-oak-family":"bottle-with-popping-cork","mus-mozart-salzburg":"musical-keyboard","mus-bach-father-of-music":"musical-score","mus-handel-messiah":"musical-score","mus-haydn-father-of-symphony":"violin","mus-schubert-king-of-song":"microphone","mus-tchaikovsky-ballet":"ballet-shoes","mus-debussy-clair-de-lune":"crescent-moon","mus-ravel-bolero":"drum","mus-brahms-three-bs":"letter-b","mus-wagner-bayreuth":"performing-arts","mus-verdi-aida":"trumpet","mus-mahler-symphony-eight":"musical-score","mus-stravinsky-rite-of-spring":"blossom","mus-gershwin-rhapsody-in-blue":"musical-keyboard","mus-beethoven-pastoral":"national-park","mus-dvorak-new-world":"musical-score","mus-smetana-vltava":"water-wave","mus-mendelssohn-wedding-march":"wedding","mus-puccini-turandot":"crown","mus-bizet-carmen":"performing-arts","mus-saint-saens-carnival":"swan","mus-holst-planets":"ringed-planet","mus-bassoon-fagotto":"wood","mus-oboe-tuning":"violin","mus-harp-pedals":"harp","mus-pipe-organ-mechanism":"church","mus-harpsichord-pluck":"musical-score","mus-horn-left-hand":"postal-horn","mus-celesta-tchaikovsky":"fairy","mus-snare-drum-wires":"drum","mus-stradivarius-cremona":"violin","mus-theremin-contactless":"electric-plug","mus-shinobue-bamboo":"red-paper-lantern","mus-shamisen-sanshin":"hibiscus","mus-shakuhachi-length":"straight-ruler","mus-taishogoto-keys":"keyboard","mus-biwa-heike":"scroll","mus-gagaku-sankan":"shinto-shrine","mus-sho-bamboo-pipes":"shinto-shrine","mus-wadaiko-nagado":"wood","mus-noh-hayashi":"performing-arts","mus-kokyu-bowed":"horse","mus-sitar-india":"hindu-temple","mus-ukulele-strings":"hibiscus","mus-bagpipe-scotland":"castle","mus-didgeridoo-australia":"kangaroo","mus-djembe-west-africa":"globe-showing-europe-africa","mus-erhu-china":"dragon","mus-bandoneon-tango":"globe-showing-americas","mus-gamelan-indonesia":"globe-showing-asia-australia","mus-steelpan-trinidad":"oil-drum","mus-balalaika-russia":"nesting-dolls","mus-tempo-allegro":"musical-score","mus-tempo-adagio":"musical-score","mus-tempo-andante":"musical-score","mus-sharp-semitone-up":"musical-score","mus-flat-semitone-down":"musical-score","mus-da-capo-return":"musical-score","mus-triad-chord":"musical-keyboard","mus-pentatonic-scale":"musical-score","mus-symphony-movements":"violin","mus-concerto-soloist":"musical-keyboard","mus-sonata-form":"musical-score","mus-opera-italy":"performing-arts","mus-jazz-new-orleans":"saxophone","mus-blues-american-south":"globe-showing-americas","mus-bossa-nova-brazil":"beach-with-umbrella","his-jomon-pottery":"amphora","his-sannai-maruyama":"hut","his-yoshinogari":"hut","his-gold-seal":"crown","his-himiko-gishi":"books","his-daisen-kofun":"national-park","his-horyuji-wood":"wood","his-seventeen-article-constitution":"balance-scale","his-isshi-incident":"crossed-swords","his-wado-kaichin":"coin","his-kojiki-oldest":"open-book","his-shosoin":"treasure-chest","his-ganjin":"sailboat","his-heian-kyo":"japanese-dolls","his-sugawara-michizane":"sailboat","his-genji-monogatari":"writing-hand","his-byodoin-coin":"coin","his-dannoura-1185":"water-wave","his-minamoto-yoritomo":"bow-and-arrow","his-goseibai-shikimoku":"balance-scale","his-mongol-invasions":"sailboat","his-kenmu-restoration":"japanese-dolls","his-onin-war":"crossed-swords","his-tanegashima-gun":"desert-island","his-francis-xavier":"church","his-okehazama-1560":"crossed-swords","his-nagashino-1575":"crossed-swords","his-honnoji-1582":"crossed-swords","his-taiko-kenchi":"sheaf-of-rice","his-sword-hunt":"farmer","his-sen-no-rikyu":"teacup-without-handle","his-sekigahara-1600":"crossed-swords","his-himeji-castle":"japanese-castle","his-tensho-embassy":"church","his-kawanakajima":"horse","his-sankin-kotai":"japanese-castle","his-dejima-nagasaki":"anchor","his-kaitai-shinsho":"books","his-ino-tadataka":"map-of-japan","his-katsushika-hokusai":"water-wave","his-tokaido-53":"footprints","his-perry-uraga":"ship","his-treaty-kanagawa":"anchor","his-satcho-alliance":"handshake","his-taisei-hokan":"japanese-castle","his-boshin-war":"crossed-swords","his-goryokaku":"star","his-terakoya":"abacus","his-shimabara-rebellion":"japanese-castle","his-haihan-chiken":"map-of-japan","his-first-railway-japan":"locomotive","his-tomioka-silk-mill":"thread","his-meiji-constitution":"balance-scale","his-ito-hirobumi":"classical-building","his-noguchi-hideyo":"microscope","his-great-kanto-earthquake":"rescue-workers-helmet","his-tokaido-shinkansen":"high-speed-train-with-bullet-nose","his-yukawa-nobel":"atom-symbol","his-san-francisco-treaty":"fountain-pen","his-osaka-expo-1970":"globe-with-meridians","his-okinawa-reversion":"map-of-japan","his-rosetta-stone":"magnifying-glass-tilted-left","his-papyrus":"camel","his-hammurabi-code":"balance-scale","his-cuneiform":"writing-hand","his-mohenjo-daro":"globe-showing-asia-australia","his-parthenon":"owl","his-marathon-origin":"running-shoe","his-alexander-great":"crown","his-colosseum":"shield","his-pompeii-vesuvius":"volcano","his-julius-caesar":"game-die","his-qin-shi-huang":"balance-scale","his-silk-road":"two-hump-camel","his-cai-lun-paper":"page-facing-up","his-magna-carta":"page-with-curl","his-genghis-khan":"horse","his-marco-polo":"world-map","his-jeanne-darc":"fleur-de-lis","his-gutenberg-press":"books","his-leonardo-mona-lisa":"framed-picture","his-martin-luther":"church","his-vasco-da-gama":"sailboat","his-magellan-expedition":"globe-with-meridians","his-machu-picchu":"mountain","his-taj-mahal":"white-heart","his-watt-steam-engine":"gear","his-american-independence":"statue-of-liberty","his-bastille-1789":"castle","his-napoleon-waterloo":"crossed-swords","his-lincoln-gettysburg":"ballot-box-with-ballot","his-edison-lightbulb":"light-bulb","his-wright-brothers":"small-airplane","his-sarajevo-1914":"globe-showing-europe-africa","his-wall-street-1929":"chart-decreasing","his-united-nations-1945":"dove","his-gandhi-nonviolence":"globe-showing-asia-australia","his-apollo-11":"astronaut","his-berlin-wall-1989":"bricks","sci-hydrogen-lightest":"atom-symbol","sci-silver-symbol":"electric-plug","sci-iron-symbol":"nut-and-bolt","sci-mercury-liquid":"droplet","sci-sodium-symbol":"salt","sci-helium-balloon":"balloon","sci-diamond-graphite":"gem-stone","sci-nitrogen-air":"globe-showing-asia-australia","sci-oxygen-air":"candle","sci-tungsten-filament":"light-bulb","sci-bromine-liquid":"test-tube","sci-silicon-semiconductor":"laptop","sci-aluminum-earth":"rock","sci-copper-verdigris":"coin","sci-flame-test-sodium":"salt","sci-potassium-symbol":"seedling","sci-nihonium-113":"atom-symbol","sci-periodic-table-mendeleev":"alembic","sci-isotope-neutrons":"atom-symbol","sci-ph-neutral":"test-tube","sci-litmus-acid":"lemon","sci-phenolphthalein-base":"test-tube","sci-limewater-co2":"bubbles","sci-dry-ice-substance":"ice-cream","sci-water-density-4c":"droplet","sci-ice-floats":"ice-cube","sci-catalyst-role":"test-tube","sci-electrolysis-water":"battery","sci-neutralization-salt":"test-tube","sci-ammonia-smell":"fountain","sci-stainless-steel-alloy":"fork-and-knife","sci-bronze-alloy":"3rd-place-medal","sci-brass-alloy":"trumpet","sci-boiling-point-mountain":"mountain","sci-brownian-motion":"microscope","sci-inertia-law":"curling-stone","sci-action-reaction":"rocket","sci-archimedes-buoyancy":"ring-buoy","sci-pascal-principle":"droplet","sci-bernoulli-principle":"airplane","sci-hooke-law":"straight-ruler","sci-ohm-law":"high-voltage","sci-doppler-effect":"ambulance","sci-sound-speed-air":"loudspeaker","sci-sound-vacuum":"milky-way","sci-light-speed":"flashlight","sci-refraction-straw":"cup-with-straw","sci-prism-violet":"rainbow","sci-rayleigh-scattering":"sun","sci-absolute-zero":"thermometer","sci-heat-transfer-radiation":"sun","sci-pendulum-isochronism":"stopwatch","sci-ac-dc-power":"electric-plug","sci-fleming-left-hand":"magnet","sci-superconductivity":"snowflake","sci-friction-force":"curling-stone","sci-centrifugal-force":"ferris-wheel","sci-total-internal-reflection":"flashlight","sci-static-electricity":"coat","sci-primary-colors-light":"television","sci-ultrasound-frequency":"ear","sci-seismic-p-wave":"landslide","sci-plate-tectonics":"globe-showing-asia-australia","sci-continental-drift":"world-map","sci-earth-layers":"globe-showing-europe-africa","sci-ozone-layer":"sun","sci-troposphere-weather":"cloud-with-rain","sci-cumulonimbus-cloud":"cloud-with-lightning-and-rain","sci-typhoon-rotation":"umbrella-with-rain-drops","sci-magnitude-vs-intensity":"landslide","sci-foehn-phenomenon":"mountain","sci-standard-pressure":"water-wave","sci-caldera-volcano":"volcano","sci-igneous-rock-granite":"rock","sci-index-fossil":"spiral-shell","sci-mohs-hardness":"gem-stone","sci-earth-magnetic-field":"compass","sci-newton-gravity":"open-book","sci-einstein-nobel":"sports-medal","sci-curie-double-nobel":"sports-medal","sci-faraday-induction":"magnet","sci-mendel-peas":"pea-pod","sci-darwin-evolution":"sailboat","sci-edison-phonograph":"light-bulb","sci-nobel-dynamite":"hammer-and-pick","sci-roentgen-xrays":"1st-place-medal","sci-yukawa-meson":"atom-symbol","sci-fleming-penicillin":"pill","sci-lavoisier-mass":"balance-scale","sci-led-blue-nobel":"sports-medal","sci-si-unit-current":"battery","sci-unit-frequency-hz":"radio","sci-unit-power-watt":"locomotive","sci-unit-energy-joule":"fire","sci-magnet-break":"magnet","sci-microwave-water":"bento-box","sci-gps-relativity":"satellite","fod-umami-ikeda":"test-tube","fod-kombu-umami":"pot-of-food","fod-katsuobushi-umami":"fish","fod-shiitake-umami":"brown-mushroom","fod-katsuobushi-honkarebushi":"fish","fod-tofu-nigari":"beans","fod-natto-straw":"beans","fod-miso-mame":"pot-of-food","fod-shoyu-wheat":"beans","fod-sake-heiko":"sake","fod-sake-seimai":"sake","fod-mirin-alcohol":"cooking","fod-tea-same-plant":"teacup-without-handle","fod-matcha-theanine":"teacup-without-handle","fod-sencha-steaming":"herb","fod-wasabi-pungency":"sushi","fod-konjac-coagulant":"oden","fod-soba-nihachi":"steaming-bowl","fod-rice-amylopectin":"cooked-rice","fod-sushi-gari":"sushi","fod-sushi-narezushi":"sushi","fod-udon-salt":"steaming-bowl","fod-nukazuke-lactic":"cucumber","fod-yuba-film":"glass-of-milk","fod-koyadofu-freeze":"beans","fod-pizza-margherita":"pizza","fod-pasta-durum":"spaghetti","fod-pasta-aldente":"spaghetti","fod-croissant-origin":"croissant","fod-curry-turmeric":"curry-rice","fod-chili-capsaicin":"hot-pepper","fod-saffron-stigma":"shallow-pan-of-food","fod-cinnamon-bark":"pie","fod-cheese-rennet":"cheese-wedge","fod-blue-cheese-three":"wine-glass","fod-butter-churning":"butter","fod-yogurt-coagulation":"glass-of-milk","fod-white-chocolate":"chocolate-bar","fod-coffee-robusta":"hot-beverage","fod-espresso-pressure":"hot-beverage","fod-olive-oil-acidity":"olive","fod-bread-yeast-gas":"bread","fod-champagne-aoc":"bottle-with-popping-cork","fod-beer-hops":"beer-mug","fod-balsamic-grape":"green-salad","fod-vanilla-orchid":"ice-cream","fod-maple-syrup":"pancakes","fod-honey-botulism":"honey-pot","fod-bagel-boil":"bagel","fod-maillard-reaction":"cut-of-meat","fod-caramelization":"custard","fod-baking-soda-chem":"cookie","fod-gelatin-collagen":"candy","fod-agar-seaweed":"dango","fod-pectin-jam":"strawberry","fod-mayonnaise-emulsion":"green-salad","fod-apple-oxidation":"red-apple","fod-pineapple-protease":"pineapple","fod-meringue-fat":"egg","fod-onsen-tamago-temp":"egg","fod-salt-preservation":"salt","fod-pressure-cooker":"pot-of-food","fod-microwave-water":"bento-box","fod-ih-induction":"cooking","fod-wheat-gluten":"bread","fod-starch-gelatinization":"cooked-rice","fod-starch-retrogradation":"rice-ball","fod-vinegar-antibacterial":"sushi","fod-milk-homogenize":"glass-of-milk","fod-ice-salt-freezing":"ice","fod-soda-temperature":"cup-with-straw","fod-vitamin-water-soluble":"pill","fod-sashisuseso-sugar":"pot-of-food","fod-potato-solanine":"potato","fod-paper-a4-ratio":"page-facing-up","fod-pencil-hb":"pencil","fod-eraser-pvc":"eraser","fod-leap-year-rule":"calendar","fod-calendar-gregorian":"spiral-calendar","fod-february-short":"tear-off-calendar","fod-cotton-seed-hair":"t-shirt","fod-silk-silkworm":"kimono","fod-linen-flax":"thread","fod-jeans-rivets":"jeans","fod-coin-1yen-weight":"coin","fod-coin-50yen-hole":"coin","fod-coin-500yen-bicolor":"coin","fod-banknote-mitsumata":"yen-banknote","fod-postal-mark-teishin":"japanese-post-office","fod-barcode-jan-japan":"shopping-cart","fod-traffic-stop-shape":"automobile","fod-traffic-signal-red":"oncoming-automobile","fod-clock-clockwise":"mantelpiece-clock","fod-doyo-no-ushi":"ox","fod-setsubun-risshun":"beans","fod-toji-yuzu":"bathtub","fod-nanakusa-date":"bowl-with-spoon","fod-toshikoshi-soba":"steaming-bowl","fod-soap-surfactant":"soap","cul-pan-portuguese":"bread","cul-randoseru-dutch":"school-backpack","cul-enquete-french":"clipboard","cul-ikura-russian":"nesting-dolls","cul-robot-czech":"robot","cul-daiji-kanji":"receipt","cul-haiku-kigo":"cherry-blossom","cul-mujun-origin":"shield","cul-suiko-origin":"memo","cul-garyo-tensei":"dragon","cul-shimen-soka":"crossed-swords","cul-haisui-no-jin":"water-wave","cul-chosan-boshi":"sunrise","cul-gashin-shotan":"wood","cul-saio-ga-uma":"horse","cul-gojippo-hyappo":"footprints","cul-kannazuki-month":"shinto-shrine","cul-genji-54":"japanese-dolls","cul-makura-seishonagon":"sunrise-over-mountains","cul-taketori-oldest":"scroll","cul-kojiki-compiler":"scroll","cul-manyoshu-count":"scroll","cul-kokinwakashu-tsurayuki":"scroll","cul-hyakunin-isshu-teika":"flower-playing-cards","cul-tsurezuregusa-kenko":"scroll","cul-hojoki-chomei":"water-wave","cul-heike-biwa":"bell","cul-basho-hosomichi":"footprints","cul-soseki-hototogisu":"cat","cul-akutagawa-konjaku":"books","cul-dazai-merosu":"person-running","cul-miyazawa-campanella":"milky-way","cul-kawabata-nobel":"snowflake","cul-kikuchi-kan-prizes":"trophy","cul-shakespeare-tragedies":"performing-arts","cul-andersen-denmark":"duck","cul-grimm-germany":"red-apple","cul-aesop-greece":"turtle","cul-verne-fogg":"globe-showing-europe-africa","cul-holmes-baker-street":"detective","cul-quixote-windmill":"horse","cul-hugo-valjean":"baguette-bread","cul-exupery-rose":"prince","cul-carroll-rabbit":"hole","cul-homer-iliad":"classical-building","cul-greek-zeus":"high-voltage","cul-greek-achilles":"foot","cul-greek-pandora":"amphora","cul-greek-medusa":"rock","cul-norse-mjolnir":"hammer","cul-hokusai-fugaku":"water-wave","cul-hiroshige-tokaido":"framed-picture","cul-sharaku-yakusha":"framed-picture","cul-sotatsu-fujin":"artist-palette","cul-davinci-louvre":"framed-picture","cul-davinci-milan":"artist-palette","cul-gogh-netherlands":"sunflower","cul-monet-sunrise":"artist-palette","cul-picasso-guernica":"dove","cul-michelangelo-david":"rock","cul-rodin-gates":"thought-balloon","cul-munch-scream":"bridge-at-night","cul-vermeer-pearl":"glass-of-milk","cul-botticelli-venus":"spiral-shell","cul-gaudi-sagrada":"church","cul-horyuji-wooden":"wood","cul-parthenon-athens":"owl","cul-kabuki-okuni":"folding-hand-fan","cul-kabuki-kumadori":"performing-arts","cul-noh-zeami":"performing-arts","cul-bunraku-three":"performing-arts","cul-rakugo-tenugui":"speech-balloon","cul-chado-rikyu":"teacup-without-handle","cul-ikebana-ikenobo":"bouquet","cul-bunbo-shiho":"paintbrush","cul-sumo-dohyo-size":"people-wrestling","cul-sumo-ozeki":"people-wrestling","cul-kyoto-gion":"shinto-shrine","cul-aomori-nebuta":"map-of-japan","cul-setsubun-origin":"beans","cul-olympic-five-rings":"link","cul-calendar-july":"spiral-calendar","cul-calendar-august":"spiral-calendar","bdy-adult-bones":"bone","bdy-femur-longest":"bone","bdy-stapes-smallest":"ear","bdy-tendon-muscle-bone":"flexed-biceps","bdy-ligament-bone-bone":"bone","bdy-achilles-tendon":"foot","bdy-cervical-vertebrae":"bone","bdy-rib-pairs":"bone","bdy-bone-marrow":"microscope","bdy-cardiac-muscle":"microscope","bdy-smooth-muscle":"magnifying-glass-tilted-left","bdy-permanent-teeth":"tooth","bdy-heart-chambers":"red-heart","bdy-left-ventricle":"beating-heart","bdy-coronary-artery":"red-heart","bdy-liver-largest-organ":"balance-scale","bdy-bile-production":"butter","bdy-stomach-acid":"test-tube","bdy-pepsin-enzyme":"cut-of-meat","bdy-amylase-saliva":"cooked-rice","bdy-small-intestine-villi":"microscope","bdy-large-intestine-water":"droplet","bdy-pancreas-insulin":"chart-decreasing","bdy-glucagon-hormone":"chart-increasing","bdy-epiglottis-swallow":"fork-and-knife","bdy-red-blood-cell-nucleus":"microscope","bdy-platelets-clotting":"adhesive-bandage","bdy-white-blood-cell":"shield","bdy-abo-landsteiner":"ab-button-blood-type","bdy-antibody-bcell":"shield","bdy-macrophage-phagocytosis":"broom","bdy-anaphylaxis-allergy":"honeybee","bdy-vaccine-mechanism":"hospital","bdy-cerebellum-balance":"brain","bdy-brainstem-vital":"brain","bdy-hippocampus-memory":"brain","bdy-hypothalamus-temp":"thermometer","bdy-rem-sleep-meaning":"bed","bdy-sympathetic-nerve":"beating-heart","bdy-parasympathetic-nerve":"couch-and-lamp","bdy-melatonin-sleep":"crescent-moon","bdy-circadian-rhythm":"alarm-clock","bdy-synapse-junction":"brain","bdy-patellar-reflex":"leg","bdy-adrenaline-hormone":"roller-coaster","bdy-thyroid-hormone":"butterfly","bdy-brain-energy-glucose":"brain","bdy-retina-light":"eye","bdy-cones-color":"eye","bdy-rods-dark":"night-with-stars","bdy-iris-pupil":"camera","bdy-crystalline-lens":"eye","bdy-cochlea-hearing":"ear","bdy-semicircular-canals":"dizzy","bdy-eustachian-tube":"ear","bdy-taste-buds":"tongue","bdy-five-basic-tastes":"tongue","bdy-olfactory-cells":"nose","bdy-melanin-skin":"beach-with-umbrella","bdy-keratin-nail-hair":"nail-polish","bdy-eccrine-sweat":"sweat-droplets","bdy-vitamin-a-vision":"eye","bdy-vitamin-b1-beriberi":"pill","bdy-vitamin-c-scurvy":"sailboat","bdy-vitamin-d-sunlight":"sun","bdy-vitamin-k-clotting":"beans","bdy-fat-soluble-vitamins":"pill","bdy-calcium-bone":"bone","bdy-essential-amino-acids":"fork-and-knife-with-plate","bdy-three-major-nutrients":"fork-and-knife-with-plate","bdy-collagen-protein":"bone","bdy-human-chromosomes":"dna","bdy-sex-chromosomes":"dna","bdy-dna-double-helix":"microscope","bdy-mitochondria-atp":"battery","bdy-ribosome-protein":"microscope","bdy-ips-cell-yamanaka":"petri-dish","bdy-body-water-ratio":"droplet","bdy-umbilical-cord":"pregnant-woman","bdy-stethoscope-laennec":"beating-heart","bdy-xray-roentgen":"bone","bdy-penicillin-fleming":"petri-dish","bdy-jenner-smallpox":"cow","bdy-bmi-formula":"straight-ruler","bdy-ecg-heart":"beating-heart","bdy-pulse-oximeter":"index-pointing-up","bio-amami-puffer-nest":"blowfish","astro-subaru-laser-square":"telescope","geo-japan-datum-transit":"map-of-japan","mus-sho-warming":"fire","hist-meiji-calendar-next-day":"tear-off-calendar","sci-skytree-optical-clock":"mantelpiece-clock","food-heshiko-rice-bran":"fish","cul-ukiyoe-karazuri":"framed-picture","bdy-rubber-hand-synchrony":"hand-with-fingers-splayed","bio-barred-mudskipper-fins":"fish","astro-slim-lev1-hop":"full-moon","geo-kushiro-first-ramsar":"national-park","mus-shosoin-biwa-neck":"treasure-chest","hist-dragon-stamp-mon":"envelope","sci-shinkai-glass-buoyancy":"water-wave","food-shimotsukare-onioroshi":"carrot","cul-kisoba-hentaigana":"steaming-bowl","bdy-foot-transverse-arch":"foot","astro-ryugu-crater-name":"satellite","geo-nishinoshima-lava":"volcano","hist-takanawa-embankment":"locomotive","sci-pyramid-muon-imaging":"desert","food-iburigakko-smoking":"root-vegetable","cul-kabuki-yukioto":"snowflake","astro-akatsuki-venus-bow":"satellite","sci-yakusugi-carbon14":"wood","bio-black-faced-spoonbill-feeding":"bird","astro-tomoe-gozen-84-sensors":"video-camera","geo-aogashima-maruyama":"volcano","plt-yakushima-balanophora-rabbit":"seedling","mus-nokan-throat":"flute","hist-tomioka-timber-brick":"thread","sci-chikyu-riser-fluid":"ship","food-domyoji-sakuramochi-grain":"cherry-blossom","cul-yose-lettering-space":"folding-hand-fan","bdy-rotating-snakes-illusion":"eye","bio-garden-eel-current-feeding":"water-wave","astro-alma-antenna-spacing":"satellite-antenna","geo-hashiguiiwa-erosion":"rock","plt-sankayou-transparent-petals":"white-flower","mus-sanshin-kunkunshi":"banjo","hist-ryudosui-fire-pump":"dragon","sci-sacla-xfel-pulse-width":"stopwatch","food-chicken-ramen-tempura":"steaming-bowl","cul-edo-rebus-hanzomon":"elephant","bdy-nasal-cycle-alternation":"nose","astro-xrism-hot-gas-xrays":"satellite","geo-ine-funaya-first-floor":"houses","sci-nict-rain-radar-10s":"cloud-with-rain","food-shottsuru-hatahata":"fish","bio-upside-down-jellyfish-algae":"jellyfish","astro-vera-two-beams":"satellite-antenna","geo-naruto-tidal-height":"cyclone","plt-giant-waterlily-leaf-veins":"lotus","hist-tokyo-station-dome-zodiac":"station","sci-e-defense-shake-directions":"office-building","food-kakinoha-sushi-pressing":"sushi","cul-edo-kiriko-nanako":"tumbler-glass","bdy-mcgurk-lip-movements":"ear","bio-akategani-larvae-release":"crab","astro-kaguya-stereo-angles":"satellite","geo-muroto-marine-terrace":"lighthouse","plt-tarayou-leaf-writing":"leaf-fluttering-in-wind","mus-ginza-bamboo-organ":"musical-keyboard","hist-diet-building-fossils":"classical-building","sci-aist-silicon28-sphere":"balance-scale","cul-tenugui-cut-edges":"scissors","bdy-scapula-upward-rotation":"flexed-biceps","astro-mio-spin-heat":"satellite","geo-kiso-waju-enclosure":"water-wave","food-karashi-renkon-filling":"lotus","bio-hermit-crab-anemone-shell":"spiral-shell","astro-seimei-fan-mirrors":"telescope","geo-notsuke-spit-deposition":"map-of-japan","plt-kumagaisou-bee-exit":"honeybee","hist-early-payphone-coins":"telephone","sci-maglev-figure-eight-coils":"bullet-train","cul-edo-sashimono-joinery":"wood","bdy-baby-tooth-root-resorption":"tooth","bio-nuthatch-headfirst":"bird","astro-ikaros-sail-thickness":"sailboat","geo-tateyama-glacier-motion":"snow-capped-mountain","plt-soapberry-foam-saponin":"bubbles","mus-noh-kotsuzumi-moisture":"drum","hist-shimazu-daguerreotype":"camera","sci-aist-spring-water-thermal-power":"thermometer","food-ise-udon-tamari":"steaming-bowl","cul-ise-katagami-kiribori":"kimono","bdy-thumb-opposition":"ok-hand","astro-kagra-sapphire-mirrors":"mirror","geo-keage-incline-boats":"canoe","sci-kyushu-solar-pet-co2":"sun","food-shibazuke-red-shiso":"eggplant","bio-japanese-green-pigeon-seawater":"dove","astro-arase-aurora-chorus":"satellite","geo-nishiizu-ishiki-pillow-lava":"rock","plt-karasuuri-night-flower":"white-flower","mus-okinawa-sanba-cord":"wood","hist-goryokaku-ravelin":"japanese-castle","sci-miraikan-geo-cosmos-panels":"globe-showing-asia-australia","food-miyagi-zunda-edamame":"chopsticks","cul-kuwana-linked-cranes":"bird","body-forearm-pronation-crossing":"flexed-biceps","bio-manatee-sensory-hairs":"coral","astro-hinode-sunspot-light-bridge":"sun","geo-urabandai-goshikinuma-landslide":"national-park","plt-dove-tree-white-bracts":"deciduous-tree","mus-violyre-bow":"guitar","hist-inubosaki-local-bricks":"lighthouse","sci-riken-nihonium-bismuth":"atom-symbol","food-omihachiman-red-konnyaku-iron":"oden","cul-nambu-iron-kamayaki":"teapot","body-tear-drainage-nose":"eye","astro-jasmine-near-infrared-core":"milky-way","geo-hakuba-snow-shape-farm-calendar":"snow-capped-mountain","sci-negative-thermal-expansion-volume":"thermometer","food-akashiyaki-jinko-starch":"egg","bio-little-grebe-back-riding":"duck","astro-eht-m87-polarization-field":"satellite-antenna","geo-tottori-dune-ripple-dry-sand":"desert","plt-adonis-flower-warming":"blossom","mus-gagaku-shoko-kikin":"shinto-shrine","hist-kanmon-road-tunnel":"automobile","sci-alos2-cloud-night-radar":"satellite","food-miyazaki-hiyajiru-roasted-miso":"bowl-with-spoon","cul-satsuma-kiriko-bokashi":"tumbler-glass","body-blink-attention-network":"brain","bio-japanese-squirrel-walnut-seam":"chipmunk","astro-hayabusa-itokawa-ll-chondrite":"satellite","geo-amanohashidate-sand-transport":"map-of-japan","plt-katsura-leaf-maltol":"fallen-leaf","mus-amami-sanshin-bamboo":"banjo","hist-otaru-bank-steel":"bank","sci-ncv-cellulose-fuel-economy":"automobile","food-aizu-kozuyu-dried-scallop":"bowl-with-spoon","cul-koishiwara-tobikanna-clock":"teacup-without-handle","body-pinna-up-down-sound":"ear","astro-iss-maxi-orbit-scan":"milky-way","geo-saroma-lagoon-okhotsk":"water-wave","sci-self-healing-concrete-calcium-carbonate":"building-construction","food-hakata-okyuto-ego-seaweed":"chopsticks","supp-001-tokyo-bay-datum":"water-wave","supp-002-datum-crystal-plate":"straight-ruler","supp-003-datum-2011-revision":"straight-ruler","supp-004-japan-island-count":"map-of-japan","supp-005-island-perimeter-threshold":"desert-island","supp-006-lake-toya-nakajima":"national-park","supp-007-ino-map-official-name":"map-of-japan","supp-008-ino-large-map-scale":"map-of-japan","supp-009-ino-map-loc-discovery":"world-map","supp-010-tax-office-map-symbol":"round-pushpin","supp-011-fire-station-map-symbol":"fire-extinguisher","supp-012-tea-field-map-symbol":"teacup-without-handle","supp-013-meiji-calendar-reform":"spiral-calendar","supp-014-shibukawa-harumi-calendar":"spiral-calendar","supp-015-yamato-calendar-name":"spiral-calendar","supp-016-doyo-four-times":"spiral-calendar","supp-017-higan-seven-days":"sun","supp-018-hangesho-solar-longitude":"sun","supp-019-sakura-dozaki-rule":"cherry-blossom","supp-020-sakura-full-bloom-ratio":"cherry-blossom","supp-021-ginkgo-yellow-leaves-day":"deciduous-tree","supp-022-first-japanese-postbox":"postbox","supp-023-black-pillar-postbox-wood":"postbox","supp-024-red-postbox-rotating-slot":"postbox","supp-025-airmail-postbox-cities":"airplane","supp-026-holeless-5yen-coin":"coin","supp-027-100yen-silver-coin-motif":"coin","supp-028-giza-10yen-years":"coin","supp-029-500yen-coin-specs":"coin","supp-030-new-currency-act-1871":"yen-banknote","supp-031-takasaki-line-origin-plan":"locomotive","supp-032-yaesu-jan-joosten":"sailboat","supp-033-dutch-factory-hirado":"sailboat","supp-034-dejima-wakini-trade":"package","supp-035-oranda-fusetsugaki":"sailboat","supp-036-washi-kozo-material":"page-facing-up","supp-037-sekishu-banshi-washi":"ledger","supp-038-hon-minoshi-yokoyuri":"page-facing-up","supp-039-choyo-september-festival":"spiral-calendar","supp-040-hishimochi-colors":"japanese-dolls","supp-041-kasho-wagashi-day":"japanese-castle","supp-043-el-caracol":"telescope","supp-044-petra-nabataeans":"camel","supp-045-bayon-temple":"hindu-temple","supp-046-borobudur-stupas":"hindu-temple","supp-047-mont-saint-michel":"castle","supp-048-generalife-garden":"fountain","supp-049-el-escorial-philip2":"crown","supp-050-nan-madol-pohnpei":"desert-island","supp-051-rapa-nui-easter-island":"moai","supp-052-mesa-verde-pueblo":"house","supp-053-lanse-aux-meadows":"hut","supp-054-timbuktu-mali":"mosque","supp-055-lalibela-churches":"church","supp-056-tokaj-wine-cellars":"grapes","supp-057-lima-city-of-kings":"crown","supp-058-machu-picchu-elevation":"mountain","supp-059-silbo-gomero":"speech-balloon","supp-060-georgian-qvevri":"wine-glass","supp-061-korean-kimjang":"leafy-green","supp-062-french-baguette":"fork-and-knife-with-plate","supp-063-georgian-alphabets":"black-nib","supp-064-rosetta-stone-scripts":"rock","supp-065-gutenberg-bible-lines":"open-book","supp-066-dunlap-broadside":"scroll","supp-067-penny-black-queen":"envelope","supp-068-braille-six-dots":"open-book","supp-069-first-website-hostname":"globe-with-meridians","supp-070-first-web-server-next":"desktop-computer","supp-071-web-public-domain-1993":"globe-with-meridians","supp-072-qr-code-finder-ratio":"mobile-phone","supp-073-qr-code-1994":"mobile-phone","supp-074-rfc2606-example-domains":"globe-with-meridians","supp-075-rfc2606-invalid-tld":"globe-with-meridians","supp-076-http-206-partial-content":"laptop","supp-077-http-304-not-modified":"globe-with-meridians","supp-078-utf8-max-bytes":"keyboard","supp-079-utf8-bom":"page-facing-up","supp-080-iec-mib":"floppy-disk","supp-083-si-unit-candela":"flashlight","supp-084-kilogram-planck":"balance-scale","supp-085-metre-speed-of-light":"straight-ruler","supp-086-litre-symbol":"droplet","supp-087-second-cesium-133":"stopwatch","supp-088-mole-avogadro":"atom-symbol","supp-089-synodic-month":"waxing-crescent-moon","supp-090-moon-tidal-locking":"full-moon","supp-091-new-moon-far-side":"first-quarter-moon","supp-092-lunar-libration":"full-moon","supp-093-earthshine":"crescent-moon","supp-094-venus-rotation-vs-orbit":"sun","supp-095-venus-sunrise-direction":"sunrise","supp-096-venus-morning-evening":"sunrise-over-mountains","supp-097-ceres-asteroid-belt":"rock","supp-098-dawn-ceres":"satellite","supp-099-neptune-prediction":"memo","supp-100-neptune-pluto-resonance":"ringed-planet","supp-101-voyager2-neptune":"satellite","supp-102-uranus-axial-tilt":"telescope","supp-103-herschel-uranus":"telescope","supp-104-mars-sol":"rocket","supp-105-mars-moon-phobos":"telescope","supp-106-valles-marineris-length":"straight-ruler","supp-107-hayabusa2-australia":"parachute","supp-108-hayabusa2-crater-purpose":"satellite","supp-109-hayabusa2-sample-mass":"balance-scale","supp-110-lunar-eclipse-plane":"full-moon","supp-111-annular-solar-eclipse":"sunglasses","supp-112-hr-diagram":"glowing-star","supp-113-earthquake-epicenter":"globe-showing-asia-australia","supp-114-earthquake-p-wave":"stopwatch","supp-115-earthquake-ps-time":"stopwatch","supp-116-volcanic-glass":"volcano","supp-117-earthquake-intensity":"map-of-japan","supp-118-earthquake-magnitude-energy":"high-voltage","supp-119-soil-liquefaction":"house","supp-120-typhoon-intensity-criteria":"cyclone","supp-121-typhoon-number-reset":"cyclone","supp-122-extratropical-cyclone-front":"cyclone","supp-123-weather-radar-radio-waves":"cloud-with-rain","supp-124-drizzle-droplet-diameter":"umbrella-with-rain-drops","supp-125-linear-rainband":"cloud-with-lightning-and-rain","supp-126-spring-tide-moon-phase":"water-wave","supp-127-neap-tide-moon-phase":"water-wave","supp-128-tidal-range":"water-wave","supp-129-sound-speed-in-ocean":"spouting-whale","supp-130-why-ocean-is-blue":"water-wave","supp-131-coral-bleaching-zooxanthellae":"coral","supp-132-hydrothermal-chemosynthesis":"water-wave","supp-133-bioluminescence":"jellyfish","supp-134-lux-and-lumen":"flashlight","supp-136-platypus-electroreceptors":"water-wave","supp-139-orchid-seeds-fungi":"seedling","supp-140-orchid-wind-dispersal":"seedling","supp-141-ginkgo-butyric-acid":"nose","supp-142-water-max-density-4c":"droplet","supp-143-why-ice-floats":"ice","supp-144-sublimation-snow-ice":"snowflake","supp-145-triangulation-station-symbol":"round-pushpin","supp-146-nihyakutoka-risshun":"spiral-calendar","supp-147-sunrise-definition-upper-limb":"sun","supp-148-first-japanese-railway-stations":"locomotive","supp-149-satsuma-kiriko-bokashi":"tumbler-glass","supp-150-sigiriya-lion-statue":"rock","supp-151-rietveld-schroder-house-partitions":"house","supp-152-hunminjeongeum":"scroll","supp-153-http-head-method":"laptop","supp-154-titan-atmosphere-nitrogen":"ringed-planet","supp-155-jma-ice-day-definition":"snowman","supp-156-bat-wing-fingers":"bat","ani-elephant-tusk-incisor":"elephant","ani-armadillo-identical-quadruplets":"paw-prints","ani-reindeer-female-antlers":"deer","ani-rabbit-cecotrophs":"rabbit","ani-orca-dolphin-family":"water-wave","ani-humpback-male-song":"musical-notes","ani-emperor-penguin-male-incubation":"penguin","ani-woodpecker-tongue-skull":"deciduous-tree","ani-owl-head-270":"owl","ani-common-swift-10-months":"bird","ani-kakapo-heaviest-parrot":"parrot","ani-ocean-sunfish-eggs":"fish","ani-japanese-eel-spawning-area":"compass","ani-japanese-eel-new-moon":"calendar","ani-cleaner-wrasse-mirror":"mirror","ani-greenland-shark-eye-lens":"shark","ani-greenland-shark-maturity":"hourglass-with-flowing-sand","ani-barreleye-tubular-eyes":"diving-mask","ani-giant-isopod-fasting":"hourglass-not-done","ani-frog-eyes-swallowing":"frog","ani-wood-frog-freezing":"snowflake","ani-basilisk-water-running":"lizard","ani-leatherback-jellyfish":"turtle","ani-leafcutter-ant-fungus":"ant","ani-periodical-cicada-17-years":"spiral-calendar","ani-cricket-ears-forelegs":"cricket","ani-ladybug-name-sun":"lady-beetle","ani-tyrannosaurus-two-fingers":"t-rex","ani-iguanodon-first-dinosauria":"scroll","ani-dinosaur-name-terrible-lizard":"sauropod","ast-mercury-spin-orbit-resonance":"sun","ast-mars-approach-interval":"telescope","ast-eris-planet-definition":"telescope","ast-moon-receding-rate":"full-moon","ast-change4-far-side-landing":"new-moon","ast-slim-fifth-country":"crescent-moon","ast-sunspot-cycle":"sun","ast-geminids-phaethon":"shooting-star","ast-halley-two-meteor-showers":"comet","ast-shoemaker-levy-9-jupiter":"telescope","ast-dart-dimorphos-period":"rock","ast-uranus-moons-shakespeare":"ringed-planet","ast-herschel-georgium-sidus":"crown","ast-laika-first-orbit":"dog","ast-mir-space-station":"satellite","ast-ingenuity-wright-fabric":"helicopter","ast-golden-record-shakuhachi":"musical-notes","ast-tycho-supernova-1572":"glowing-star","ast-leavitt-period-luminosity":"telescope","ast-51-pegasi-b-hot-jupiter":"star","ast-sidereal-day-length":"globe-showing-asia-australia","ast-lunar-eclipse-red-color":"full-moon","ast-geostationary-orbit-altitude":"satellite","ast-ophiuchus-ecliptic":"sun","ast-sun-galactic-orbit":"milky-way","geo-chikuma-river-nagano":"water-wave","geo-kobushigatake-shinano-source":"mountain","geo-seta-river-lake-biwa":"sailboat","geo-japan-alps-gowland":"snow-capped-mountain","geo-ainu-betsu-river":"round-pushpin","geo-izu-peninsula-collision":"map-of-japan","geo-sakurajima-taisho-lava":"volcano","geo-showa-shinzan-field-uplift":"seedling","geo-ogata-40n-140e":"globe-with-meridians","geo-yamase-wind":"wind-face","geo-three-rapid-rivers-kuma":"canoe","geo-kussharo-caldera-lake":"national-park","geo-ogasawara-oceanic-islands":"desert-island","geo-k2-karakoram-survey":"snow-capped-mountain","geo-cape-agulhas-southernmost":"globe-showing-europe-africa","geo-chimborazo-farthest-from-center":"mountain","geo-south-africa-three-capitals":"classical-building","geo-argentina-name-silver":"coin","geo-rio-river-of-january":"globe-showing-americas","geo-ha-long-bay-dragon":"sailboat","geo-karst-kras-slovenia":"rock","geo-us-canada-49th-parallel":"world-map","geo-mercator-projection":"ship","geo-kiribati-four-hemispheres":"desert-island","geo-iceland-thingvellir-plates":"volcano","plt-sunflower-fibonacci-spirals":"sunflower","plt-cam-night-stomata":"cactus","plt-short-day-plants":"blossom","plt-abscission-layer":"fallen-leaf","plt-lettuce-light-germination":"leafy-green","plt-hirase-ginkgo-sperm":"microscope","plt-hikarigoke-reflection":"sparkles","plt-tsukushi-horsetail":"seedling","plt-marimo-green-alga":"water-wave","plt-nori-drew-baker":"rice-ball","plt-coco-de-mer-seed":"palm-tree","plt-wolffia-smallest":"magnifying-glass-tilted-left","plt-svalbard-seed-vault":"snow-capped-mountain","plt-blue-rose-pansy":"rose","plt-tulip-mania":"tulip","plt-nemunoki-name":"deciduous-tree","plt-shirotsumekusa-name":"four-leaf-clover","plt-tomato-vegetable-ruling":"balance-scale","plt-corn-silk-pistil":"ear-of-corn","plt-cacao-cauliflory":"chocolate-bar","plt-willow-aspirin":"pill","plt-metasequoia-fossil":"rock","plt-kinmokusei-male-trees":"bouquet","plt-seedless-watermelon-triploid":"watermelon","plt-itadori-britain":"bricks","mus-cristofori-piano-inventor":"musical-keyboard","mus-adolphe-sax-belgium":"saxophone","mus-franklin-glass-armonica":"wine-glass","mus-hohle-fels-vulture-flute":"flute","mus-piano-lowest-key-a":"musical-keyboard","mus-piano-three-strings":"musical-keyboard","mus-viola-alto-clef":"musical-score","mus-haydn-farewell-symphony":"candle","mus-paganini-24-caprices":"violin","mus-perfect-fifth-ratio":"musical-note","mus-equal-temperament-semitone":"musical-keyboard","mus-beats-tuning":"speaker-high-volume","mus-solfege-john-baptist":"musical-score","mus-neume-four-line-staff":"church","mus-tempo-rubato-stolen":"hourglass-not-done","mus-miyagi-haru-no-umi":"water-wave","mus-shakuhachi-five-holes":"flute","mus-cajon-peru":"drum","mus-ukulele-madeira":"guitar","mus-beatles-love-me-do":"musical-notes","mus-motown-detroit":"microphone","mus-grammy-gramophone-berliner":"trophy","his-aizawa-iwajuku":"rock","his-takamatsuzuka-murals":"framed-picture","his-fuhonsen-asukaike":"coin","his-abe-no-nakamaro":"sailboat","his-seki-takakazu":"abacus","his-koishikawa-yojosho":"envelope","his-hanaoka-seishu":"herb","his-lascaux-cave":"bison","his-carter-tutankhamun":"desert","his-lydia-electrum-coins":"coin","his-olympia-olive-crown":"trophy","his-xuanzang":"monkey","his-jiaozi":"money-bag","his-zheng-he":"compass","his-inca-quipu":"llama","his-tenochtitlan":"cactus","his-gregorian-oct15":"tear-off-calendar","his-mayflower":"sailboat","his-crystal-palace-hyde-park":"national-park","his-statue-of-liberty-eiffel":"statue-of-liberty","his-niepce-le-gras":"camera","sci-rainbow-outer-color":"rainbow","sci-leidenfrost-effect":"droplet","sci-dilatancy-starch":"bowl-with-spoon","sci-tyndall-effect":"flashlight","sci-bimetal-thermostat":"electric-plug","sci-mach-number":"airplane","sci-neon-sign-color":"cityscape-at-dusk","sci-tinplate-buriki":"canned-food","sci-kairo-iron-powder":"gloves","sci-chlorine-acid-cleaner":"sponge","sci-argon-third-gas":"wind-face","sci-shirakawa-conductive-polymer":"test-tube","sci-corundum-ruby-sapphire":"gem-stone","sci-jade-national-stone":"map-of-japan","sci-inner-core-solid-iron":"globe-showing-asia-australia","sci-jma-shindo-ten-levels":"house","sci-tsunami-speed-deep-sea":"water-wave","sci-precipitation-probability":"umbrella-with-rain-drops","sci-chibanian-geomagnetic":"compass","sci-nakaya-artificial-snow":"snowflake","sci-carat-mass":"ring","sci-nautical-mile":"anchor","sci-fahrenheit-boiling":"thermometer","sci-rutherford-nucleus":"atom-symbol","sci-bluetooth-name-origin":"headphone","sci-computer-bug-moth":"desktop-computer","sci-flight-recorder-color":"airplane","sci-nict-standard-time":"mantelpiece-clock","sci-fluorescent-lamp-uv":"light-bulb","fod-worcestershire-england":"squeeze-bottle","fod-mocha-yemen-port":"hot-beverage","fod-earl-grey-bergamot":"teacup-without-handle","fod-garum-roman-fish-sauce":"amphora","fod-tempeh-rhizopus":"beans","fod-tequila-agave":"tumbler-glass","fod-paella-pan":"cooked-rice","fod-kansui-chinese-noodles":"steaming-bowl","fod-yuzukosho-chili":"tangerine","fod-ganmodoki-wild-goose":"oden","fod-anpan-sakadane":"bread","fod-katakuriko-potato":"bowl-with-spoon","fod-awamori-black-koji":"sake","fod-oyatsu-yatsudoki":"roasted-sweet-potato","fod-tatami-kyoma-largest":"house","fod-kashiwamochi-leaf":"carp-streamer","fod-velcro-burdock":"dog","fod-noshi-abalone":"wrapped-gift","fod-japan-lacquerware":"books","fod-cravat-croatia":"necktie","fod-denim-nimes":"jeans","fod-kuzumochi-wheat-starch":"dango","cul-ok-oll-korrect":"newspaper","cul-ragusa-quarantine-30":"sailboat","cul-shampoo-hindi":"lotion-bottle","cul-soccer-association":"soccer-ball","cul-orgel-dutch":"musical-notes","cul-kabuki-juhachiban":"performing-arts","cul-mottainai-maathai":"recycling-symbol","cul-ichigo-ichie-naosuke":"teacup-without-handle","cul-emoji-moma":"mobile-phone","cul-ampersand-latin-et":"input-symbols","cul-at-sign-danish-trunk":"e-mail","cul-letter-a-aleph-ox":"input-latin-uppercase","cul-greek-question-mark":"classical-building","cul-papua-new-guinea-languages":"world-map","cul-zamenhof-oculist":"speech-balloon","cul-dante-virgil-guide":"scroll","cul-frankenstein-scientist":"open-book","cul-world-book-day-1616":"books","cul-dali-persistence-memory":"mantelpiece-clock","cul-chojugiga-kozanji":"frog","cul-kintsugi-urushi":"bowl-with-spoon","cul-jack-o-lantern-turnip":"ghost","cul-hat-trick-cricket":"top-hat","cul-wednesday-woden":"calendar","cul-amenouzume-iwato":"sun","bdy-hyoid-floating-bone":"bone","bdy-sartorius-longest-muscle":"leg","bdy-hand-27-bones":"raised-hand","bdy-thumb-two-phalanges":"hand-with-fingers-splayed","bdy-atlas-first-vertebra":"classical-building","bdy-muscle-little-mouse":"flexed-biceps","bdy-pupil-little-doll":"eye","bdy-height-morning-tallest":"straight-ruler","bdy-goosebumps-arrector-pili":"cold-face","bdy-hair-growth-phase-years":"person-getting-haircut","bdy-scalp-hair-count":"magnifying-glass-tilted-left","bdy-identical-twin-fingerprints":"fingerprint","bdy-blind-spot-optic-nerve":"eye","bdy-squid-eye-no-blind-spot":"eyes","bdy-cornea-tears-oxygen":"droplet","bdy-ishihara-color-plates":"artist-palette","bdy-broca-area-speech":"brain","bdy-earwax-type-gene":"ear","bdy-heartbeats-per-day":"beating-heart","bdy-saliva-daily-volume":"face-savoring-food","bdy-sinoatrial-node-pacemaker":"stopwatch","bdy-red-blood-cell-lifespan":"calendar","bdy-funny-bone-ulnar-nerve":"collision","bdy-hippocrates-father-of-medicine":"scroll"};
