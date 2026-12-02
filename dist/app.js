@@ -1,14 +1,16 @@
 (function () {
   'use strict';
 
-  const QUESTIONS = Array.isArray(window.QUIZ_QUESTIONS) ? window.QUIZ_QUESTIONS : [];
-  const QUESTION_MAP = new Map(QUESTIONS.map((q) => [q.id, q]));
+  const ALL_QUESTIONS = Array.isArray(window.QUIZ_QUESTIONS) ? window.QUIZ_QUESTIONS : [];
+  const QUESTION_MAP = new Map(ALL_QUESTIONS.map((q) => [q.id, q]));
   // Per-question illustration names (materials/question-images.json → dist/art/q/<name>.svg)
   const QUESTION_IMAGES =
     window.QUIZ_QUESTION_IMAGES && typeof window.QUIZ_QUESTION_IMAGES === 'object' ? window.QUIZ_QUESTION_IMAGES : {};
-  const QUESTION_INDEX_MAP = new Map(QUESTIONS.map((q, idx) => [q.id, idx + 1]));
-  const CATEGORIES = Array.from(new Set(QUESTIONS.map((q) => q.category)));
-  const TOTAL_QUESTIONS = QUESTIONS.length;
+  const QUESTION_INDEX_MAP = new Map(ALL_QUESTIONS.map((q, idx) => [q.id, idx + 1]));
+  const GLOBAL_QUESTIONS = ALL_QUESTIONS.filter((q) => !q.jaOnly);
+  const ALL_CATEGORIES = Array.from(new Set(ALL_QUESTIONS.map((q) => q.category)));
+  const GLOBAL_CATEGORIES = Array.from(new Set(GLOBAL_QUESTIONS.map((q) => q.category)));
+  const MAX_TOTAL_QUESTIONS = ALL_QUESTIONS.length;
   const ROUND_SIZE = 5;
   const MAX_HISTORY = 20;
   const CATALOG_PAGE_SIZE = 50;
@@ -61,6 +63,35 @@
   const catLabel = i18n.categoryLabel;
   const qt = i18n.questionText;
 
+  // Questions flagged with jaOnly: true appear only when the display language is Japanese.
+  function isQuestionAvailable(q, lang) {
+    if (!q) return false;
+    if (!q.jaOnly) return true;
+    return (lang || i18n.getLanguage()) === i18n.SOURCE_LANG;
+  }
+
+  function getActiveQuestions(lang) {
+    return (lang || i18n.getLanguage()) === i18n.SOURCE_LANG ? ALL_QUESTIONS : GLOBAL_QUESTIONS;
+  }
+
+  function getActiveCategories(lang) {
+    return (lang || i18n.getLanguage()) === i18n.SOURCE_LANG ? ALL_CATEGORIES : GLOBAL_CATEGORIES;
+  }
+
+  function getTotalQuestions(lang) {
+    return getActiveQuestions(lang).length;
+  }
+
+  function countActiveAnswers(answers, lang) {
+    if (!answers) return 0;
+    let count = 0;
+    for (const id of Object.keys(answers)) {
+      const q = QUESTION_MAP.get(id);
+      if (q && isQuestionAvailable(q, lang)) count += 1;
+    }
+    return count;
+  }
+
   // Lowercase + strip accents/full-width digits so "cancion" finds "canción" and "４２" finds "42"
   function foldSearchText(raw) {
     let s = String(raw || '').replace(/[０-９]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0xfee0));
@@ -78,8 +109,9 @@
     const lang = i18n.getLanguage();
     const cacheKey = lang + (i18n.hasQuestionPack(lang) ? ':full' : ':ja');
     if (searchIndexCache[cacheKey]) return searchIndexCache[cacheKey];
-    const index = QUESTIONS.map((q, idx) => {
-      const num = idx + 1;
+    const index = getActiveQuestions(lang).map((q) => {
+      const num = QUESTION_INDEX_MAP.get(q.id) || 0;
+      const idx = num - 1;
       const numPadded = String(num).padStart(3, '0');
       const tr = qt(q);
       const parts = [
@@ -367,15 +399,59 @@
   }
 
   function getPoolByCategory(categoryFilter) {
-    if (!categoryFilter || categoryFilter === 'all' || !CATEGORIES.includes(categoryFilter)) {
-      return QUESTIONS;
+    const active = getActiveQuestions();
+    const cats = getActiveCategories();
+    if (!categoryFilter || categoryFilter === 'all' || !cats.includes(categoryFilter)) {
+      return active;
     }
-    return QUESTIONS.filter((q) => q.category === categoryFilter);
+    return active.filter((q) => q.category === categoryFilter);
   }
 
   function getUnansweredQuestions(answers, categoryFilter) {
     const pool = getPoolByCategory(categoryFilter);
     return pool.filter((q) => !Object.prototype.hasOwnProperty.call(answers, q.id));
+  }
+
+  function roundHasUnavailableQuestion(round) {
+    if (!round || !Array.isArray(round.items)) return false;
+    return round.items.some((item) => !isQuestionAvailable(QUESTION_MAP.get(item.id)));
+  }
+
+  // Keep active rounds and filters consistent with the display language without
+  // dropping any saved answers from state.answers. Returns true if state changed.
+  function ensureStateMatchesLanguage() {
+    let changed = false;
+    const cats = getActiveCategories();
+    if (catalogState.category !== 'all' && !cats.includes(catalogState.category)) {
+      catalogState.category = 'all';
+      catalogState.page = 1;
+    }
+    if (reviewCategoryFilter !== 'all' && !cats.includes(reviewCategoryFilter)) {
+      reviewCategoryFilter = 'all';
+    }
+    if (refsFilter.category !== 'all' && !cats.includes(refsFilter.category)) {
+      refsFilter.category = 'all';
+    }
+    if (contactContextQuestion && !isQuestionAvailable(contactContextQuestion)) {
+      contactContextQuestion = null;
+    }
+    if (!state) return false;
+
+    if (state.practice && roundHasUnavailableQuestion(state.practice)) {
+      state.practice = null;
+      practiceOrigin = null;
+      changed = true;
+    }
+    if (state.round && roundHasUnavailableQuestion(state.round)) {
+      state.round = buildNormalRound(state.answers, state.excludeAnswered, [], state.categoryFilter);
+      changed = true;
+    } else if (!state.round) {
+      if (!state.excludeAnswered || getUnansweredQuestions(state.answers, state.categoryFilter).length > 0) {
+        state.round = buildNormalRound(state.answers, state.excludeAnswered, [], state.categoryFilter);
+        if (state.round) changed = true;
+      }
+    }
+    return changed;
   }
 
   function buildNormalRound(answers, excludeAnswered, previousRoundIds, categoryFilter) {
@@ -451,7 +527,8 @@
     const validIds = [];
     const seen = new Set();
     for (const id of ids) {
-      if (typeof id === 'string' && QUESTION_MAP.has(id) && !seen.has(id)) {
+      const q = typeof id === 'string' ? QUESTION_MAP.get(id) : null;
+      if (q && isQuestionAvailable(q) && !seen.has(id)) {
         seen.add(id);
         validIds.push(id);
       }
@@ -470,7 +547,7 @@
     if (!Array.isArray(rawRound.items)) return null;
 
     const len = rawRound.items.length;
-    if (isPractice ? len < 1 || len > TOTAL_QUESTIONS : len < 1 || len > ROUND_SIZE) return null;
+    if (isPractice ? len < 1 || len > MAX_TOTAL_QUESTIONS : len < 1 || len > ROUND_SIZE) return null;
 
     const seenIds = new Set();
     const cleanItems = [];
@@ -568,7 +645,7 @@
         if (typeof date !== 'number' || !Number.isFinite(date) || date <= 0) continue;
         const total =
           entry.total === undefined || entry.total === null ? ROUND_SIZE : entry.total;
-        if (!Number.isInteger(total) || total < 1 || total > Math.min(ROUND_SIZE, TOTAL_QUESTIONS)) {
+        if (!Number.isInteger(total) || total < 1 || total > Math.min(ROUND_SIZE, MAX_TOTAL_QUESTIONS)) {
           continue;
         }
         const score = entry.score;
@@ -589,7 +666,7 @@
       }
     } else {
       round = sanitizeRound(raw.round, false);
-      if (!round) {
+      if (!round || roundHasUnavailableQuestion(round)) {
         if (Object.keys(answers).length === 0 && history.length === 0 && categoryFilter === 'all') {
           round = createInitialRound();
         } else {
@@ -598,7 +675,10 @@
       }
     }
 
-    const practice = raw.practice ? sanitizeRound(raw.practice, true) : null;
+    let practice = raw.practice ? sanitizeRound(raw.practice, true) : null;
+    if (practice && roundHasUnavailableQuestion(practice)) {
+      practice = null;
+    }
 
     return {
       round: round,
@@ -648,6 +728,7 @@
 
     const parsed = parseAndNormalizeState(res.value);
     state = parsed.state;
+    practiceOrigin = (state.practice && state.practice.origin) || null;
     lastSyncedRaw = res.value;
     renderAll();
     return true;
@@ -676,7 +757,7 @@
     for (let i = keys.length - 1; i >= 0; i--) {
       const id = keys[i];
       const q = QUESTION_MAP.get(id);
-      if (q && state.answers[id] !== q.answer) {
+      if (q && isQuestionAvailable(q) && state.answers[id] !== q.answer) {
         wrong.push(id);
       }
     }
@@ -902,15 +983,19 @@
     }
 
     if (isCatalog) {
+      const totalQuestions = getTotalQuestions();
       dom.heroEyebrowText.textContent = 'QUESTION CATALOG';
       dom.heroTitle.textContent = t('hero.catalogTitle');
-      dom.heroSubtitle.textContent = t('hero.catalogSubtitle', { total: TOTAL_QUESTIONS, cats: CATEGORIES.length });
+      dom.heroSubtitle.textContent = t('hero.catalogSubtitle', {
+        total: totalQuestions,
+        cats: getActiveCategories().length,
+      });
       setPracticeBackButtonLabel(t('common.backToQuiz'));
       dom.practiceBackBtn.hidden = false;
       dom.scoreCard.hidden = false;
       dom.scoreLabel.textContent = t('score.answered');
-      dom.scoreValue.textContent = String(Object.keys(state.answers).length);
-      dom.scoreTotal.textContent = '/ ' + String(TOTAL_QUESTIONS);
+      dom.scoreValue.textContent = String(countActiveAnswers(state.answers));
+      dom.scoreTotal.textContent = '/ ' + String(totalQuestions);
       return;
     }
 
@@ -939,7 +1024,7 @@
           ? t('hero.filterSuffix', { cat: catLabel(state.categoryFilter) })
           : '';
       dom.heroSubtitle.textContent =
-        t('hero.quizSubtitle', { total: TOTAL_QUESTIONS, round: ROUND_SIZE }) + filterSuffix;
+        t('hero.quizSubtitle', { total: getTotalQuestions(), round: ROUND_SIZE }) + filterSuffix;
       dom.practiceBackBtn.hidden = true;
       dom.scoreLabel.textContent = t('score.label');
     }
@@ -1268,14 +1353,14 @@
 
   function getScopeLabel() {
     return state.categoryFilter === 'all'
-      ? t('result.scopeAll', { total: TOTAL_QUESTIONS })
+      ? t('result.scopeAll', { total: getTotalQuestions() })
       : t('result.scopeCat', { cat: catLabel(state.categoryFilter) });
   }
 
   function renderCompleteView() {
-    const answeredCount = Object.keys(state.answers).length;
+    const answeredCount = countActiveAnswers(state.answers);
     dom.completeHeading.textContent = t('complete.heading', { scope: getScopeLabel() });
-    dom.completeDesc.textContent = t('complete.desc', { answered: answeredCount, total: TOTAL_QUESTIONS });
+    dom.completeDesc.textContent = t('complete.desc', { answered: answeredCount, total: getTotalQuestions() });
   }
 
   function getFilteredReviewWrongIds() {
@@ -1312,7 +1397,7 @@
         allOpt.value = 'all';
         allOpt.textContent = t('review.filterAll', { n: allWrongIds.length });
         dom.reviewCategorySelect.appendChild(allOpt);
-        for (const cat of CATEGORIES) {
+        for (const cat of getActiveCategories()) {
           const cnt = catCounts.get(cat);
           if (!cnt) continue;
           const opt = document.createElement('option');
@@ -1564,7 +1649,7 @@
     const body = dom.accountDialogBody;
     body.innerHTML = '';
 
-    const answeredCount = Object.keys(state.answers).length;
+    const answeredCount = countActiveAnswers(state.answers);
     const wrongCount = getWrongQuestionIds().length;
 
     // Summary of what is stored on this device
@@ -1574,7 +1659,7 @@
     metaP.className = 'account-status-name';
     metaP.textContent = t('settings.meta', {
       answered: answeredCount,
-      total: TOTAL_QUESTIONS,
+      total: getTotalQuestions(),
       wrong: wrongCount,
       history: state.history.length,
     });
@@ -1967,7 +2052,7 @@
         if (afterMsg) {
           afterMsg.className = 'auth-message is-success';
           afterMsg.textContent = t(mode === 'replace' ? 'transfer.restored' : 'transfer.merged', {
-            n: Object.keys(state.answers).length,
+            n: countActiveAnswers(state.answers),
           });
           afterMsg.hidden = false;
         }
@@ -2074,7 +2159,7 @@
           label.className = 'legacy-name';
           label.textContent = t('transfer.legacyItem', {
             name: profile.name,
-            n: incoming ? Object.keys(incoming.answers).length : 0,
+            n: incoming ? countActiveAnswers(incoming.answers) : 0,
           });
           const mergeLegacyBtn = document.createElement('button');
           mergeLegacyBtn.type = 'button';
@@ -2091,7 +2176,7 @@
               afterMsg.className = 'auth-message is-success';
               afterMsg.textContent = t('transfer.legacyMerged', {
                 name: profile.name,
-                n: Object.keys(state.answers).length,
+                n: countActiveAnswers(state.answers),
               });
               afterMsg.hidden = false;
             }
@@ -2174,13 +2259,20 @@
       dom.catalogRevealAll.checked = catalogState.revealAll;
     }
 
+    const activeCategories = getActiveCategories();
+    const totalQuestions = getTotalQuestions();
+    if (catalogState.category !== 'all' && !activeCategories.includes(catalogState.category)) {
+      catalogState.category = 'all';
+      catalogState.page = 1;
+    }
+
     const tokens = normalizeSearchText(catalogState.query)
       .split(/[\s\u3000]+/)
       .filter(Boolean);
 
     const baseMatched = [];
     const categoryCounts = new Map();
-    for (const cat of CATEGORIES) {
+    for (const cat of activeCategories) {
       categoryCounts.set(cat, 0);
     }
 
@@ -2227,7 +2319,7 @@
       });
       chipsFrag.appendChild(allChip);
 
-      for (const cat of CATEGORIES) {
+      for (const cat of activeCategories) {
         const chip = document.createElement('button');
         chip.type = 'button';
         const isActive = catalogState.category === cat;
@@ -2261,7 +2353,7 @@
 
     // Sort
     if (catalogState.sort === 'category') {
-      const catRank = new Map(CATEGORIES.map((c, idx) => [c, idx]));
+      const catRank = new Map(activeCategories.map((c, idx) => [c, idx]));
       filtered.sort(
         (a, b) =>
           (catRank.get(a.entry.question.category) || 0) -
@@ -2289,13 +2381,13 @@
 
     if (dom.catalogCount) {
       if (totalMatched === 0) {
-        dom.catalogCount.textContent = t('catalog.countNone', { total: TOTAL_QUESTIONS });
+        dom.catalogCount.textContent = t('catalog.countNone', { total: totalQuestions });
       } else {
         dom.catalogCount.textContent = t('catalog.count', {
           matched: totalMatched,
           start: startIdx + 1,
           end: endIdx,
-          total: TOTAL_QUESTIONS,
+          total: totalQuestions,
           n: totalMatched,
         });
       }
@@ -2561,8 +2653,8 @@
     if (refsIndexCache && refsIndexCache.key === key) return refsIndexCache;
     const byUrl = new Map();
     const entries = [];
-    QUESTIONS.forEach((q, idx) => {
-      const num = idx + 1;
+    getActiveQuestions(lang).forEach((q) => {
+      const num = QUESTION_INDEX_MAP.get(q.id) || 0;
       const add = (item, isVideo) => {
         let entry = byUrl.get(item.url);
         if (!entry) {
@@ -2612,17 +2704,18 @@
   function renderReferencesDialog() {
     if (!dom.refsList) return;
     const index = buildReferencesIndex();
+    const activeCategories = getActiveCategories();
 
     if (dom.refsLead) {
       dom.refsLead.textContent = t('refs.lead', {
-        total: TOTAL_QUESTIONS,
+        total: getTotalQuestions(),
         refs: index.refCount,
         videos: index.videoCount,
         sites: index.hosts.length,
       });
     }
 
-    if (refsFilter.category !== 'all' && !CATEGORIES.includes(refsFilter.category)) refsFilter.category = 'all';
+    if (refsFilter.category !== 'all' && !activeCategories.includes(refsFilter.category)) refsFilter.category = 'all';
     if (dom.refsCategory) {
       const perCategory = new Map();
       for (const entry of index.entries) perCategory.set(entry.category, (perCategory.get(entry.category) || 0) + 1);
@@ -2631,7 +2724,7 @@
       allOpt.value = 'all';
       allOpt.textContent = t('refs.allGenres', { n: index.entries.length });
       dom.refsCategory.appendChild(allOpt);
-      for (const cat of CATEGORIES) {
+      for (const cat of activeCategories) {
         const opt = document.createElement('option');
         opt.value = cat;
         opt.textContent = t('refs.genreOption', { cat: catLabel(cat), n: perCategory.get(cat) || 0 });
@@ -2658,7 +2751,7 @@
       empty.textContent = t('refs.empty');
       frag.appendChild(empty);
     }
-    for (const cat of CATEGORIES) {
+    for (const cat of activeCategories) {
       const group = shown.filter((entry) => entry.category === cat);
       if (group.length === 0) continue;
       const section = document.createElement('section');
@@ -3993,6 +4086,9 @@
   }
 
   function handleLanguageChanged() {
+    if (ensureStateMatchesLanguage()) {
+      saveState();
+    }
     populateLanguageSelects();
     renderVisitorCount();
     applyLicenseUi();
@@ -4036,7 +4132,14 @@
   }
 
   function init() {
-    i18n.setStaticParams({ total: TOTAL_QUESTIONS, round: ROUND_SIZE, min: CONTACT_MESSAGE_MIN });
+    i18n.setStaticParams(function (lang) {
+      return {
+        total: getTotalQuestions(lang),
+        cats: getActiveCategories(lang).length,
+        round: ROUND_SIZE,
+        min: CONTACT_MESSAGE_MIN,
+      };
+    });
     i18n.applyStatic();
     populateLanguageSelects();
 
@@ -4052,6 +4155,7 @@
 
     // Login was removed: keep the logged-in account's progress by merging it in (once)
     const migratedName = migrateActiveLegacyProfile();
+    if (ensureStateMatchesLanguage()) saveState();
 
     // Every visit starts on a random question (not the same saved first question each time)
     if (refreshSavedRoundOnOpen()) saveState();

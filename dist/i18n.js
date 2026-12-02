@@ -30,6 +30,11 @@
     食と生活: 'food',
     言葉と文化: 'culture',
     からだ: 'body',
+    アニメ: 'anime',
+    ドラマ: 'drama',
+    有名曲: 'songs',
+    声優: 'seiyuu',
+    映画: 'movies',
   });
 
   const questionPacks = (window.TRIVIA_QUESTION_I18N = window.TRIVIA_QUESTION_I18N || {});
@@ -143,7 +148,7 @@
   //   data-i18n-attr="attr:key;…" → attributes (aria-label, placeholder, title, …)
   function applyStatic(root) {
     const scope = root || document;
-    const params = staticParams;
+    const params = resolveStaticParams();
     scope.querySelectorAll('[data-i18n]').forEach(function (el) {
       el.textContent = t(el.getAttribute('data-i18n'), params);
     });
@@ -189,8 +194,16 @@
   }
 
   let staticParams = {};
+  let staticParamsProvider = null;
   function setStaticParams(params) {
-    staticParams = Object.assign({}, staticParams, params || {});
+    if (typeof params === 'function') {
+      staticParamsProvider = params;
+    } else {
+      staticParams = Object.assign({}, staticParams, params || {});
+    }
+  }
+  function resolveStaticParams() {
+    return staticParamsProvider ? Object.assign({}, staticParams, staticParamsProvider(currentLang)) : staticParams;
   }
 
   function hasQuestionPack(lang) {
