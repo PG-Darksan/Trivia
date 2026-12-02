@@ -581,10 +581,12 @@ button {
   display: block;
 }
 
-/* Question-specific illustrations (Noto Emoji) are square, so they get a slightly smaller box */
+/* Question-specific illustrations (Noto Emoji) are square, so they get a slightly smaller box.
+   They are shown in black, white and gray so they don't pull attention away from the question. */
 .question-art.is-subject-art {
   width: min(180px, 46%);
   max-height: 180px;
+  filter: grayscale(1);
 }
 
 /* Right Answer Card */
@@ -3417,6 +3419,10 @@ kbd {
   font-weight: 900;
   line-height: 1.4;
   color: #FFFFFF;
+  /* Wrap only between phrases (spaces, or the zero-width space in the CJK headlines), never
+     inside a word like 「ワークスペース」; overflow-wrap is the fallback on very narrow screens */
+  word-break: keep-all;
+  overflow-wrap: anywhere;
 }
 
 .ad-body {
