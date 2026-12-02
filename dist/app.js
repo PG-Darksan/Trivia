@@ -2785,8 +2785,8 @@
   }
 
   // Google search for the choices (offered once a question has been answered) -------------
-  // Each choice is searched together with the question, so a bare answer such as "3つ"
-  // still finds pages about this question. Opens in a new tab.
+  // Only the words of the choice itself are searched (the question text is left out, since a
+  // long question buried the choice and gave odd results). Opens in a new tab.
   const GOOGLE_SEARCH_URL = 'https://www.google.com/search?q=';
   const SVG_NS = 'http://www.w3.org/2000/svg';
 
@@ -2811,9 +2811,8 @@
     return svg;
   }
 
-  function googleSearchUrl(q, choiceText) {
-    const prompt = qt(q).prompt.replace(/\s*\n+\s*/g, '');
-    return GOOGLE_SEARCH_URL + encodeURIComponent(prompt + ' ' + choiceText);
+  function googleSearchUrl(choiceText) {
+    return GOOGLE_SEARCH_URL + encodeURIComponent(String(choiceText).replace(/\s+/g, ' ').trim());
   }
 
   // order: the display order of the choices on that screen (defaults to A–D as stored)
@@ -2845,7 +2844,7 @@
       if (!choice) return;
       const link = document.createElement('a');
       link.className = 'search-chip' + (origIdx === q.answer ? ' is-correct' : '');
-      link.href = googleSearchUrl(q, choice);
+      link.href = googleSearchUrl(choice);
       link.target = '_blank';
       link.rel = 'noopener noreferrer';
       link.setAttribute('aria-label', t('search.choiceAria', { choice: choice }));

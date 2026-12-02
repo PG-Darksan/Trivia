@@ -301,7 +301,7 @@
   "quiz.otherChoices": "Sobre las otras opciones",
   "quiz.yourPick": "Tu respuesta",
   "search.title": "Buscar en Google",
-  "search.hint": "pregunta + opción, en una pestaña nueva",
+  "search.hint": "busca la opción, en una pestaña nueva",
   "search.choiceAria": "Buscar «{choice}» en Google (se abre en una pestaña nueva)",
   "reset.title": "Restablecer el progreso",
   "reset.desc": "Borra todas las respuestas, puntuaciones, la lista de repaso y la ronda en curso para empezar de nuevo. El idioma y la configuración sin anuncios se mantienen.",

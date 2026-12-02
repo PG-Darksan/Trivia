@@ -301,7 +301,7 @@
   "quiz.otherChoices": "About the other choices",
   "quiz.yourPick": "Your answer",
   "search.title": "Search on Google",
-  "search.hint": "question + choice, opens in a new tab",
+  "search.hint": "searches the choice, opens in a new tab",
   "search.choiceAria": "Search Google for “{choice}” (opens in a new tab)",
   "reset.title": "Reset progress",
   "reset.desc": "Clear all answers, scores, the Review list and the current round, and start over. Your language and ad-free settings stay as they are.",

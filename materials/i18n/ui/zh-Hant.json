@@ -292,7 +292,7 @@
   "quiz.otherChoices": "其他選項的解析",
   "quiz.yourPick": "你的回答",
   "search.title": "用 Google 搜尋",
-  "search.hint": "用題目和選項搜尋（新標籤頁）",
+  "search.hint": "用選項的詞語搜尋（新標籤頁）",
   "search.choiceAria": "用 Google 搜尋「{choice}」（在新標籤頁中開啟）",
   "reset.title": "重置進度",
   "reset.desc": "清除所有答題記錄、成績、複習列表和當前輪次，從頭開始。語言和去除廣告的設定會保留。",

@@ -292,7 +292,7 @@
   "quiz.otherChoices": "다른 보기 해설",
   "quiz.yourPick": "내 답",
   "search.title": "Google에서 검색",
-  "search.hint": "문제와 보기로 검색 (새 탭)",
+  "search.hint": "보기 단어로 검색 (새 탭)",
   "search.choiceAria": "“{choice}” Google에서 검색 (새 탭에서 열림)",
   "reset.title": "진행 상황 초기화",
   "reset.desc": "풀이 기록, 성적, 복습 목록, 진행 중인 라운드를 모두 지우고 처음부터 다시 시작해요. 언어와 광고 제거 설정은 그대로 유지돼요.",
