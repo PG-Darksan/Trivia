@@ -293,6 +293,8 @@
   "quiz.yourPick": "你的回答",
   "search.title": "用 Google 搜索",
   "search.hint": "用选项的词语搜索（新标签页）",
+  "search.hintWithTerms": "用选项或相关词语搜索（新标签页）",
+  "search.related": "相关词语",
   "search.choiceAria": "用 Google 搜索“{choice}”（在新标签页中打开）",
   "reset.title": "重置进度",
   "reset.desc": "清除所有答题记录、成绩、复习列表和当前轮次，从头开始。语言和去除广告的设置会保留。",

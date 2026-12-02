@@ -3946,6 +3946,37 @@ kbd {
   overflow-wrap: anywhere;
 }
 
+.search-row-terms {
+  margin-top: 9px;
+}
+
+.search-row-subhead {
+  margin: 0 0 6px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--ink-muted);
+}
+
+.search-chip.is-term {
+  background-color: var(--surface-soft);
+}
+
+.search-chip.is-term:hover {
+  background-color: var(--accent-soft);
+}
+
+.search-chip-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background-color: var(--surface-muted);
+  color: var(--ink-muted);
+}
+
 .catalog-details-body .search-row,
 .wrong-details-body .search-row {
   margin: 12px 0 2px;

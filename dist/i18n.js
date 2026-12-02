@@ -244,6 +244,16 @@
         const local = tr && Array.isArray(tr.n) ? tr.n[i] : null;
         return pick(local, base);
       }),
+      // Related search terms (offered alongside choices in "Search on Google").
+      // The Japanese source decides which/how many terms exist (0 or more); translations supply
+      // the localized wording at matching indices.
+      searchTerms: (Array.isArray(q.searchTerms) ? q.searchTerms : [])
+        .map((base, i) => {
+          if (typeof base !== 'string' || !base.trim()) return null;
+          const local = tr && Array.isArray(tr.s) ? tr.s[i] : null;
+          return pick(local, base);
+        })
+        .filter(Boolean),
       refTitles: refs.map((r, i) => (tr && Array.isArray(tr.r) ? pick(tr.r[i], r && r.title) : r && r.title)),
       videoTitles: (Array.isArray(q.videos) ? q.videos : []).map((v, i) =>
         tr && Array.isArray(tr.v) ? pick(tr.v[i], v && v.title) : v && v.title

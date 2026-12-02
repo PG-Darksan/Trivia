@@ -302,6 +302,8 @@
   "quiz.yourPick": "Your answer",
   "search.title": "Search on Google",
   "search.hint": "searches the choice, opens in a new tab",
+  "search.hintWithTerms": "searches the choice or related term, opens in a new tab",
+  "search.related": "Related terms",
   "search.choiceAria": "Search Google for “{choice}” (opens in a new tab)",
   "reset.title": "Reset progress",
   "reset.desc": "Clear all answers, scores, the Review list and the current round, and start over. Your language and ad-free settings stay as they are.",

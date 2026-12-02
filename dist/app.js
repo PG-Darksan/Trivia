@@ -2784,9 +2784,9 @@
     return wrap;
   }
 
-  // Google search for the choices (offered once a question has been answered) -------------
-  // Only the words of the choice itself are searched (the question text is left out, since a
-  // long question buried the choice and gave odd results). Opens in a new tab.
+  // Google search for the choices and related terms (offered once a question has been answered)
+  // Only the words of the choice or related term itself are searched (the question text is left
+  // out, since a long question buried the choice and gave odd results). Opens in a new tab.
   const GOOGLE_SEARCH_URL = 'https://www.google.com/search?q=';
   const SVG_NS = 'http://www.w3.org/2000/svg';
 
@@ -2811,8 +2811,8 @@
     return svg;
   }
 
-  function googleSearchUrl(choiceText) {
-    return GOOGLE_SEARCH_URL + encodeURIComponent(String(choiceText).replace(/\s+/g, ' ').trim());
+  function googleSearchUrl(queryText) {
+    return GOOGLE_SEARCH_URL + encodeURIComponent(String(queryText).replace(/\s+/g, ' ').trim());
   }
 
   // order: the display order of the choices on that screen (defaults to A–D as stored)
@@ -2821,6 +2821,21 @@
     const count = tq.choices.length;
     const displayOrder =
       Array.isArray(order) && order.length === count ? order : tq.choices.map(function (_, i) { return i; });
+    const rawTerms = Array.isArray(tq.searchTerms) ? tq.searchTerms : [];
+    const choiceSet = new Set(
+      tq.choices
+        .filter(Boolean)
+        .map(function (c) { return String(c).replace(/\s+/g, ' ').trim().toLowerCase(); })
+    );
+    const seenTerms = new Set();
+    const relatedTerms = rawTerms.filter(function (term) {
+      if (typeof term !== 'string') return false;
+      const cleaned = term.replace(/\s+/g, ' ').trim();
+      const key = cleaned.toLowerCase();
+      if (!cleaned || choiceSet.has(key) || seenTerms.has(key)) return false;
+      seenTerms.add(key);
+      return true;
+    });
 
     const wrap = document.createElement('div');
     wrap.className = 'search-row';
@@ -2833,7 +2848,7 @@
     title.appendChild(document.createTextNode(t('search.title')));
     const hint = document.createElement('span');
     hint.className = 'search-row-hint';
-    hint.textContent = t('search.hint');
+    hint.textContent = relatedTerms.length > 0 ? t('search.hintWithTerms') : t('search.hint');
     head.appendChild(title);
     head.appendChild(hint);
 
@@ -2862,6 +2877,38 @@
 
     wrap.appendChild(head);
     wrap.appendChild(links);
+
+    if (relatedTerms.length > 0) {
+      const termsBlock = document.createElement('div');
+      termsBlock.className = 'search-row-terms';
+      const subhead = document.createElement('p');
+      subhead.className = 'search-row-subhead';
+      subhead.textContent = t('search.related');
+      const termLinks = document.createElement('div');
+      termLinks.className = 'search-row-links';
+      relatedTerms.forEach(function (term) {
+        const link = document.createElement('a');
+        link.className = 'search-chip is-term';
+        link.href = googleSearchUrl(term);
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        link.setAttribute('aria-label', t('search.choiceAria', { choice: term }));
+        const icon = document.createElement('span');
+        icon.className = 'search-chip-icon';
+        icon.setAttribute('aria-hidden', 'true');
+        icon.appendChild(makeSearchIcon(12));
+        const text = document.createElement('span');
+        text.className = 'search-chip-text';
+        text.textContent = term;
+        link.appendChild(icon);
+        link.appendChild(text);
+        termLinks.appendChild(link);
+      });
+      termsBlock.appendChild(subhead);
+      termsBlock.appendChild(termLinks);
+      wrap.appendChild(termsBlock);
+    }
+
     return wrap;
   }
 

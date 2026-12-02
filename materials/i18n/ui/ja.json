@@ -293,6 +293,8 @@
   "quiz.yourPick": "あなたの回答",
   "search.title": "Googleで調べる",
   "search.hint": "選択肢のワードで検索（新しいタブ）",
+  "search.hintWithTerms": "選択肢や関連用語で検索（新しいタブ）",
+  "search.related": "関連用語",
   "search.choiceAria": "「{choice}」をGoogleで検索（新しいタブで開きます）",
   "reset.title": "進行状況のリセット",
   "reset.desc": "回答記録・成績・復習リスト・途中のラウンドを全て消して、最初からやり直します。言語や広告非表示の設定はそのままです。",
