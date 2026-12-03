@@ -146,7 +146,7 @@
             <span id="hero-eyebrow-text">TRIVIA QUIZ</span>
           </p>
           <h1 class="hero-title" id="hero-title">雑学チャレンジ</h1>
-          <p class="hero-subtitle" id="hero-subtitle">全2600問から、1回最大5問の腕試し。</p>
+          <p class="hero-subtitle" id="hero-subtitle" hidden></p>
         </div>
 
         <div class="hero-right">
@@ -182,9 +182,14 @@
       <section id="view-start" class="view-start" data-i18n-attr="aria-label:setup.aria" aria-label="出題設定" hidden>
         <div class="start-setup-card">
           <div class="start-setup-head">
-            <p class="result-eyebrow">QUIZ SETUP</p>
-            <h2 class="start-setup-heading" id="start-heading" tabindex="-1" data-i18n="setup.startHeading">出題設定を選んでスタート</h2>
-            <p class="start-setup-lead" data-i18n="setup.startLead">採点モードや1セットの問題数・ジャンルを選んで始められます。途中でも右上の「設定」からいつでも変更できます。</p>
+            <div class="start-setup-head-row">
+              <div class="start-setup-head-main">
+                <p class="result-eyebrow">QUIZ SETUP</p>
+                <h2 class="start-setup-heading" id="start-heading" tabindex="-1" data-i18n="setup.startHeading">出題設定を選んでスタート</h2>
+              </div>
+              <span class="result-setup-summary start-setup-summary" id="start-setup-summary"></span>
+            </div>
+            <p class="start-setup-lead" data-i18n="setup.startLead">途中でも右上の「設定」からいつでも変更できます。</p>
           </div>
 
           <div class="setup-panel-mount" id="start-setup-panel"></div>
@@ -192,7 +197,13 @@
           <p class="setup-empty-notice" id="start-empty-notice" role="status" hidden></p>
 
           <div class="start-actions">
-            <button type="button" class="btn btn-primary start-quiz-btn" id="start-quiz-btn" data-i18n="setup.startBtn">この設定でクイズを始める</button>
+            <button type="button" class="btn btn-primary start-quiz-btn" id="start-quiz-btn">
+              <span data-i18n="setup.startBtn">この設定でクイズを始める</span>
+              <svg class="start-quiz-arrow" viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4.5 10h11"/>
+                <path d="m10.5 5 5 5-5 5"/>
+              </svg>
+            </button>
             <button type="button" class="btn btn-primary start-quiz-btn" id="start-include-all-btn" data-i18n="result.includeAll" hidden>回答済みも含めて挑戦する</button>
           </div>
 

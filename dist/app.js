@@ -185,6 +185,7 @@
 
     viewStart: document.getElementById('view-start'),
     startHeading: document.getElementById('start-heading'),
+    startSetupSummary: document.getElementById('start-setup-summary'),
     startSetupPanel: document.getElementById('start-setup-panel'),
     startEmptyNotice: document.getElementById('start-empty-notice'),
     startQuizBtn: document.getElementById('start-quiz-btn'),
@@ -1680,15 +1681,11 @@
     return !activeRound.finished && isRoundUnstarted(activeRound);
   }
 
-  function updateHeroQuizSubtitle() {
+  function setHeroSubtitle(text) {
     if (!dom.heroSubtitle) return;
-    const hasCatFilter = state.categoryFilter && state.categoryFilter !== 'all';
-    const filterSuffix = hasCatFilter
-      ? t('hero.filterSuffix', { cat: getCategoryFilterLabel(state.categoryFilter) })
-      : '';
-    const poolTotal = hasCatFilter ? getPoolByCategory(state.categoryFilter).length : getTotalQuestions();
-    dom.heroSubtitle.textContent =
-      t('hero.quizSubtitle', { total: poolTotal, round: getRoundSize() }) + filterSuffix;
+    const content = text ? String(text) : '';
+    dom.heroSubtitle.textContent = content;
+    dom.heroSubtitle.hidden = !content;
   }
 
   function renderHeaderAndHero(isPractice, activeRound, isStartScreen) {
@@ -1708,7 +1705,7 @@
     if (currentMainView === 'review') {
       dom.heroEyebrowText.textContent = 'REVIEW';
       dom.heroTitle.textContent = t('review.title');
-      dom.heroSubtitle.textContent = t('review.lead');
+      setHeroSubtitle(t('review.lead'));
       setPracticeBackButtonLabel(t('common.backToQuiz'));
       dom.practiceBackBtn.hidden = false;
       dom.scoreCard.hidden = true;
@@ -1718,7 +1715,7 @@
     if (currentMainView === 'contact') {
       dom.heroEyebrowText.textContent = 'CONTACT';
       dom.heroTitle.textContent = t('contact.title');
-      dom.heroSubtitle.textContent = htmlToText(t('contact.noteHtml'));
+      setHeroSubtitle(htmlToText(t('contact.noteHtml')));
       setPracticeBackButtonLabel(contactBackLabel());
       dom.practiceBackBtn.hidden = false;
       dom.scoreCard.hidden = true;
@@ -1730,10 +1727,12 @@
       const totalQuestions = getTotalQuestions();
       dom.heroEyebrowText.textContent = 'QUESTION CATALOG';
       dom.heroTitle.textContent = t('hero.catalogTitle');
-      dom.heroSubtitle.textContent = t('hero.catalogSubtitle', {
-        total: totalQuestions,
-        cats: getActiveCategories().length,
-      });
+      setHeroSubtitle(
+        t('hero.catalogSubtitle', {
+          total: totalQuestions,
+          cats: getActiveCategories().length,
+        })
+      );
       setPracticeBackButtonLabel(t('common.backToQuiz'));
       dom.practiceBackBtn.hidden = false;
       dom.scoreCard.hidden = false;
@@ -1747,15 +1746,16 @@
       if (practiceOrigin === 'catalog') {
         dom.heroEyebrowText.textContent = 'SINGLE QUESTION';
         dom.heroTitle.textContent = t('hero.pickupTitle');
-        dom.heroSubtitle.textContent = t('hero.pickupSubtitle');
+        setHeroSubtitle(t('hero.pickupSubtitle'));
         setPracticeBackButtonLabel(t('common.backToCatalog'));
         dom.scoreLabel.textContent = t('score.pickup');
       } else {
         const count = activeRound ? activeRound.items.length : 1;
         dom.heroEyebrowText.textContent = 'REVIEW MODE';
         dom.heroTitle.textContent = t('hero.reviewTitle');
-        dom.heroSubtitle.textContent =
-          count > 1 ? t('hero.reviewSubtitleMany', { n: count }) : t('hero.reviewSubtitleOne');
+        setHeroSubtitle(
+          count > 1 ? t('hero.reviewSubtitleMany', { n: count }) : t('hero.reviewSubtitleOne')
+        );
         setPracticeBackButtonLabel(t('common.backToQuiz'));
         dom.scoreLabel.textContent = t('score.review');
       }
@@ -1763,7 +1763,7 @@
     } else {
       dom.heroEyebrowText.textContent = 'TRIVIA QUIZ';
       dom.heroTitle.textContent = t('hero.quizTitle');
-      updateHeroQuizSubtitle();
+      setHeroSubtitle('');
       dom.practiceBackBtn.hidden = true;
       dom.scoreLabel.textContent = t('score.label');
     }
@@ -1806,9 +1806,6 @@
       );
     }
     saveState();
-    if (currentMainView === 'quiz' && !state.practice) {
-      updateHeroQuizSubtitle();
-    }
   }
 
   // Shared quiz setup panel rendered on:
@@ -1860,15 +1857,26 @@
         btn.dataset.gradingMode = opt.value;
         btn.setAttribute('aria-pressed', active ? 'true' : 'false');
 
+        const headRow = document.createElement('span');
+        headRow.className = 'setup-mode-card-head';
+
         const titleSpan = document.createElement('span');
         titleSpan.className = 'setup-mode-card-title';
         titleSpan.textContent = opt.title;
+
+        const checkSpan = document.createElement('span');
+        checkSpan.className = 'setup-mode-card-check';
+        checkSpan.setAttribute('aria-hidden', 'true');
+        checkSpan.textContent = active ? '✓' : '';
+
+        headRow.appendChild(titleSpan);
+        headRow.appendChild(checkSpan);
 
         const descSpan = document.createElement('span');
         descSpan.className = 'setup-mode-card-desc';
         descSpan.textContent = opt.desc;
 
-        btn.appendChild(titleSpan);
+        btn.appendChild(headRow);
         btn.appendChild(descSpan);
         btn.addEventListener('click', function () {
           handleUpdateQuizSetup({ gradingMode: opt.value });
@@ -2082,9 +2090,17 @@
 
   function renderStartView() {
     if (!dom.viewStart) return;
+    if (dom.startSetupSummary) {
+      dom.startSetupSummary.textContent = formatSetupSummary();
+    }
     renderQuizSetupPanel(dom.startSetupPanel, {
       idPrefix: 'start',
       variant: 'full',
+      onLiveChange: function () {
+        if (dom.startSetupSummary) {
+          dom.startSetupSummary.textContent = formatSetupSummary();
+        }
+      },
     });
 
     const remain = getUnansweredQuestions(state.answers, state.categoryFilter).length;
