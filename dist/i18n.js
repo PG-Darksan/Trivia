@@ -35,6 +35,7 @@
     有名曲: 'songs',
     声優: 'seiyuu',
     映画: 'movies',
+    '企業・人物': 'biz',
   });
 
   const questionPacks = (window.TRIVIA_QUESTION_I18N = window.TRIVIA_QUESTION_I18N || {});
