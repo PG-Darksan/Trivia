@@ -58,7 +58,7 @@
               <select class="lang-select" data-lang-select data-i18n-attr="aria-label:lang.label" aria-label="表示言語"></select>
             </label>
 
-            <button type="button" class="account-btn account-btn-mobile" id="nav-account-mobile" data-dialog-open="account" data-i18n-attr="aria-label:nav.settingsAria" aria-label="設定（広告非表示・引き継ぎ）">
+            <button type="button" class="account-btn account-btn-mobile" id="nav-account-mobile" data-dialog-open="account" data-i18n-attr="aria-label:nav.settingsAria" aria-label="設定（出題設定・成績・広告非表示・引き継ぎ）">
               <svg class="nav-icon" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <circle cx="10" cy="10" r="2.6"/>
                 <path d="M10 2.6v2M10 15.4v2M2.6 10h2M15.4 10h2M4.8 4.8l1.4 1.4M13.8 13.8l1.4 1.4M4.8 15.2l1.4-1.4M13.8 6.2l1.4-1.4"/>
@@ -117,7 +117,7 @@
             </svg>
             <select class="lang-select" data-lang-select data-i18n-attr="aria-label:lang.label" aria-label="表示言語"></select>
           </label>
-          <button type="button" class="account-btn account-btn-desktop" id="nav-account" data-dialog-open="account" data-i18n-attr="aria-label:nav.settingsAria" aria-label="設定（広告非表示・引き継ぎ）">
+          <button type="button" class="account-btn account-btn-desktop" id="nav-account" data-dialog-open="account" data-i18n-attr="aria-label:nav.settingsAria" aria-label="設定（出題設定・成績・広告非表示・引き継ぎ）">
             <svg class="nav-icon" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="10" cy="10" r="2.6"/>
               <path d="M10 2.6v2M10 15.4v2M2.6 10h2M15.4 10h2M4.8 4.8l1.4 1.4M13.8 13.8l1.4 1.4M4.8 15.2l1.4-1.4M13.8 6.2l1.4-1.4"/>
@@ -178,73 +178,25 @@
         </div>
       </section>
 
-      <!-- Quiz Setup Bar (出題設定：採点モード・1セット問数・ジャンル・詳細) -->
-      <section class="quiz-setup-bar" id="quiz-setup-bar" data-i18n-attr="aria-label:setup.aria" aria-label="出題設定">
-        <button type="button" class="quiz-setup-mobile-toggle" id="setup-mobile-toggle" aria-expanded="false" aria-controls="quiz-setup-controls">
-          <span class="quiz-setup-mobile-left">
-            <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M3 6h9M15 6h2M3 10h4M10 10h7M3 14h11M17 14h0"/>
-              <circle cx="13.5" cy="6" r="1.5"/>
-              <circle cx="8.5" cy="10" r="1.5"/>
-              <circle cx="15.5" cy="14" r="1.5"/>
-            </svg>
-            <span class="quiz-setup-mobile-summary" id="setup-mobile-summary">即時採点 ・ 5問 ・ 全てのジャンル</span>
-          </span>
-          <span class="quiz-setup-mobile-action">
-            <span data-i18n="setup.toggleMobile">出題設定</span>
-            <svg class="setup-chevron" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="m4 6 4 4 4-4"/>
-            </svg>
-          </span>
-        </button>
-
-        <div class="quiz-setup-controls" id="quiz-setup-controls">
-          <div class="quiz-setup-group">
-            <div class="mode-segment" role="group" data-i18n-attr="aria-label:setup.modeLabel" aria-label="採点モード">
-              <button type="button" class="mode-seg-btn is-active" id="setup-mode-instant" data-grading-mode="instant" aria-pressed="true" data-i18n="setup.modeInstant">即時採点</button>
-              <button type="button" class="mode-seg-btn" id="setup-mode-batch" data-grading-mode="batch" aria-pressed="false" data-i18n="setup.modeBatch">まとめて採点</button>
-            </div>
+      <!-- Initial Start / Quiz Setup View (最初に開いた時に表示) -->
+      <section id="view-start" class="view-start" data-i18n-attr="aria-label:setup.aria" aria-label="出題設定" hidden>
+        <div class="start-setup-card">
+          <div class="start-setup-head">
+            <p class="result-eyebrow">QUIZ SETUP</p>
+            <h2 class="start-setup-heading" id="start-heading" tabindex="-1" data-i18n="setup.startHeading">出題設定を選んでスタート</h2>
+            <p class="start-setup-lead" data-i18n="setup.startLead">採点モードや1セットの問題数・ジャンルを選んで始められます。途中でも右上の「設定」からいつでも変更できます。</p>
           </div>
 
-          <div class="quiz-setup-group quiz-setup-selects">
-            <select id="setup-round-size" class="quiz-setup-select" data-i18n-attr="aria-label:setup.countLabel" aria-label="1セットの問題数"></select>
-            <select id="setup-category" class="quiz-setup-select quiz-setup-select-cat" data-i18n-attr="aria-label:setup.categoryLabel" aria-label="出題ジャンル"></select>
-            <button type="button" class="quiz-setup-more-btn" id="setup-more-toggle" aria-expanded="false" aria-controls="quiz-setup-extra">
-              <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M3 6h9M15 6h2M3 10h4M10 10h7M3 14h11M17 14h0"/>
-                <circle cx="13.5" cy="6" r="1.5"/>
-                <circle cx="8.5" cy="10" r="1.5"/>
-                <circle cx="15.5" cy="14" r="1.5"/>
-              </svg>
-              <span data-i18n="setup.more">詳細</span>
-            </button>
+          <div class="setup-panel-mount" id="start-setup-panel"></div>
+
+          <p class="setup-empty-notice" id="start-empty-notice" role="status" hidden></p>
+
+          <div class="start-actions">
+            <button type="button" class="btn btn-primary start-quiz-btn" id="start-quiz-btn" data-i18n="setup.startBtn">この設定でクイズを始める</button>
+            <button type="button" class="btn btn-primary start-quiz-btn" id="start-include-all-btn" data-i18n="result.includeAll" hidden>回答済みも含めて挑戦する</button>
           </div>
-        </div>
 
-        <div class="quiz-setup-extra" id="quiz-setup-extra" hidden>
-          <div class="quiz-setup-extra-row">
-            <form class="setup-custom-count" id="setup-custom-size-form">
-              <label class="setup-extra-label" for="setup-custom-size" data-i18n="setup.countCustomLabel">問題数を自由入力（1〜100問）</label>
-              <div class="setup-custom-count-controls">
-                <input type="number" id="setup-custom-size" class="setup-number-input" min="1" max="100" step="1" value="5" inputmode="numeric">
-                <button type="submit" class="btn btn-secondary btn-sm" id="setup-custom-size-btn" data-i18n="setup.countApply">適用</button>
-              </div>
-            </form>
-
-            <label class="setup-checkbox-label" for="setup-exclude-answered">
-              <input type="checkbox" id="setup-exclude-answered" checked>
-              <span data-i18n="setup.excludeAnswered">回答済みの問題を除外する</span>
-              <span class="setup-unanswered-pill" id="setup-unanswered-count"></span>
-            </label>
-
-            <button type="button" class="btn btn-secondary btn-sm setup-reshuffle-btn" id="setup-reshuffle-btn" data-i18n="setup.reshuffle">問題を入れ替える</button>
-          </div>
           <p class="setup-shortcuts-hint" data-i18n="setup.shortcuts">キー操作：1〜4 / A〜D 選択 ・ Enter / → 次へ ・ ← 前へ ・ H ヒント</p>
-        </div>
-
-        <div class="quiz-setup-pending" id="quiz-setup-pending" role="status" hidden>
-          <span class="quiz-setup-pending-text" id="quiz-setup-pending-text"></span>
-          <button type="button" class="btn btn-primary btn-sm" id="setup-apply-now-btn" data-i18n="setup.applyNow">今すぐ新設定で開始</button>
         </div>
       </section>
 
@@ -380,6 +332,17 @@
             <button type="button" class="btn btn-primary" id="result-include-all-btn" data-i18n="result.includeAll">回答済みも含めて挑戦する</button>
           </div>
 
+          <div class="result-setup-section" id="result-setup-section" hidden>
+            <div class="result-setup-head">
+              <div class="result-setup-head-text">
+                <h3 class="result-setup-title" data-i18n="setup.nextSetTitle">次のセットの出題設定</h3>
+                <p class="result-setup-hint" data-i18n="setup.nextSetHint">変更内容は「次に進む」から反映されます</p>
+              </div>
+              <span class="result-setup-summary" id="result-setup-summary"></span>
+            </div>
+            <div class="setup-panel-mount" id="result-setup-panel"></div>
+          </div>
+
           <div class="result-actions">
             <button type="button" class="btn btn-primary" id="retry-btn" data-i18n="result.retry">次に進む</button>
             <button type="button" class="btn btn-primary" id="result-back-quiz-btn" hidden>通常クイズに戻る</button>
@@ -411,7 +374,17 @@
           </span>
           <h2 class="result-heading" id="complete-heading" tabindex="-1">全問回答完了！</h2>
           <p class="complete-desc" id="complete-desc"></p>
+
+          <div class="result-setup-section complete-setup-section" id="complete-setup-section">
+            <div class="result-setup-head">
+              <h3 class="result-setup-title" data-i18n="setup.completeTitle">出題設定を変更して続ける</h3>
+              <span class="result-setup-summary" id="complete-setup-summary"></span>
+            </div>
+            <div class="setup-panel-mount" id="complete-setup-panel"></div>
+          </div>
+
           <div class="result-actions">
+            <button type="button" class="btn btn-primary" id="complete-start-btn" data-i18n="setup.startBtn" hidden>この設定でクイズを始める</button>
             <button type="button" class="btn btn-primary" id="complete-include-all-btn" data-i18n="result.includeAll">回答済みも含めて挑戦する</button>
           </div>
         </div>
