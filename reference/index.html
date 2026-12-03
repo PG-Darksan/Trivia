@@ -196,7 +196,7 @@
             <button type="button" class="btn btn-primary start-quiz-btn" id="start-include-all-btn" data-i18n="result.includeAll" hidden>回答済みも含めて挑戦する</button>
           </div>
 
-          <p class="setup-shortcuts-hint" data-i18n="setup.shortcuts">キー操作：1〜4 / A〜D 選択 ・ Enter / → 次へ ・ ← 前へ ・ H ヒント</p>
+          <p class="setup-shortcuts-hint" data-i18n="setup.shortcuts">キー操作：1〜4 / A〜D 選択 ・ Enter / → 次へ ・ ← 前へ ・ H ヒント ・ R 読み上げ</p>
         </div>
       </section>
 
@@ -230,8 +230,27 @@
               </svg>
             </div>
 
-            <div class="question-art-wrap">
-              <img class="question-art" id="question-art" src="./art/octopus.png" alt="" decoding="async">
+            <div class="question-bottom-row">
+              <div class="question-speech-bar" id="question-speech-bar" hidden>
+                <button type="button" class="speech-btn" id="question-read-btn" aria-pressed="false" aria-label="問題文を読み上げる">
+                  <svg class="speech-icon speech-icon-play" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3.5 8v4h3.2L11 15.2V4.8L6.7 8H3.5Z"/>
+                    <path d="M13.8 7.6a3.5 3.5 0 0 1 0 4.8"/>
+                    <path d="M16 5.5a6.3 6.3 0 0 1 0 9"/>
+                  </svg>
+                  <svg class="speech-icon speech-icon-stop" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <rect x="5" y="5" width="10" height="10" rx="2" fill="currentColor" stroke="none"/>
+                  </svg>
+                  <span class="speech-btn-label" id="question-read-label" data-i18n="speech.read">読み上げ</span>
+                </button>
+                <button type="button" class="speech-auto-btn" id="question-auto-read-btn" aria-pressed="false" aria-label="自動読み上げ：オフ（クリックしてオンにする）">
+                  <span class="speech-auto-dot" aria-hidden="true"></span>
+                  <span class="speech-auto-label" data-i18n="speech.autoShort">自動</span>
+                </button>
+              </div>
+              <div class="question-art-wrap">
+                <img class="question-art" id="question-art" src="./art/octopus.png" alt="" decoding="async">
+              </div>
             </div>
           </article>
 
@@ -266,6 +285,17 @@
               <div class="feedback-header">
                 <span class="feedback-badge" id="feedback-badge"></span>
                 <span class="feedback-answer-line" id="feedback-answer-line"></span>
+                <button type="button" class="speech-btn speech-btn-sm feedback-read-btn" id="feedback-read-btn" aria-pressed="false" aria-label="正解と解説を読み上げる" hidden>
+                  <svg class="speech-icon speech-icon-play" viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3.5 8v4h3.2L11 15.2V4.8L6.7 8H3.5Z"/>
+                    <path d="M13.8 7.6a3.5 3.5 0 0 1 0 4.8"/>
+                    <path d="M16 5.5a6.3 6.3 0 0 1 0 9"/>
+                  </svg>
+                  <svg class="speech-icon speech-icon-stop" viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <rect x="5" y="5" width="10" height="10" rx="2" fill="currentColor" stroke="none"/>
+                  </svg>
+                  <span class="speech-btn-label" id="feedback-read-label" data-i18n="speech.readExplanation">解説を読み上げ</span>
+                </button>
               </div>
               <p class="feedback-explanation" id="feedback-explanation"></p>
               <div class="choice-notes" id="feedback-choice-notes" hidden></div>
