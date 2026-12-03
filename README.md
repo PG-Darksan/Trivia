@@ -44,9 +44,9 @@
   - 直近30分に広告を表示していなければ、ページを開いて約5秒後に表示。以降は**表示した時刻から30分ごと**に表示（複数タブでも重複しないよう共有スケジュールで管理）
   - 他のダイアログを操作中はそのダイアログを閉じた直後に表示。タブが非表示の間は表示を待ち、戻ったときに表示
 - **広告非表示（HisatorNotebook の利用者 ID）**:
-  - 「設定」→「広告非表示」に HisatorNotebook の利用者 ID (UID) を入力すると、HisatorNotebook のサーバー（`GET https://api.hisator-notebook.com/adfree?uid=…` → `{ adFree, plan }`）に問い合わせ、**Pro 以上（Pro / Max）** ならフッター広告・画面中央の広告を非表示
-  - 結果はブラウザに保存し（オフラインでも有効）、12時間ごとにバックグラウンドで再確認。解約などで Pro 以上でなくなると広告表示に戻る。確認できない状態が14日続いた場合も広告表示に戻り、接続時に自動で再確認
-  - `/adfree` は HisatorNotebook-app リポジトリの Cloudflare Worker（`worker/billing-worker.js`）で提供。返すのは Pro 以上かどうかとプラン名のみ（IP ごとに 1 分 20 回まで）
+  - 「設定」→「広告非表示」に HisatorNotebook の利用者 ID (UID) を入力すると、HisatorNotebook のサーバー（`GET https://api.hisator-notebook.com/adfree?uid=…` → `{ adFree, plan }`）に問い合わせ、**Pro 以上、または Free でもログイン済みのアカウント** ならフッター広告・画面中央の広告を非表示
+  - 結果はブラウザに保存し（オフラインでも有効）、12時間ごとにバックグラウンドで再確認。アカウントの削除などで確認できなくなると広告表示に戻る。確認できない状態が14日続いた場合も広告表示に戻り、接続時に自動で再確認
+  - `/adfree` は HisatorNotebook-app リポジトリの Cloudflare Worker（`worker/billing-worker.js`）で提供。返すのは広告非表示にできるかとプラン名のみ（IP ごとに 1 分 20 回まで）
 
 ## 翻訳データの編集
 
