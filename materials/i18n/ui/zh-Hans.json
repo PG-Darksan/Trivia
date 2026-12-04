@@ -1,7 +1,7 @@
 {
   "app.name": "冷知识实验室",
   "app.title": "冷知识实验室 — {total} 道免费冷知识选择题（附解析）",
-  "app.description": "免费冷知识问答：涵盖生物、天文、地理、植物、音乐、历史、科学、饮食与生活、语言与文化、人体等 10 个类别，共 {total} 道四选一题目。无需注册，每轮 {round} 题，均附解析。支持 6 种语言。",
+  "app.description": "免费冷知识问答：涵盖生物、天文、地理、植物、音乐、历史、科学、饮食与生活、语言与文化、人体、体育与奥运等 11 个类别，共 {total} 道四选一题目。无需注册，每轮 {round} 题，均附解析。支持 6 种语言。",
   "brand.homeAria": "冷知识实验室首页",
   "lang.label": "语言",
   "lang.loading": "正在加载翻译…",
@@ -315,8 +315,8 @@
   "setup.countApply": "应用",
   "setup.categoryLabel": "题目类别",
   "setup.catAll": "全部类别",
-  "setup.catEnt": "日语限定6类",
-  "setup.catGeneral": "通识10类",
+  "setup.catEnt": "日语限定题目",
+  "setup.catGeneral": "全球通用11类",
   "setup.more": "更多",
   "setup.toggleMobile": "出题设置",
   "setup.excludeAnswered": "排除已答过的题目",
@@ -392,5 +392,7 @@
   "speech.choiceSpeak": "{letter}，{text}",
   "speech.blankWord": "空白",
   "speech.answerCorrectPrefix": "回答正确。答案是，{answer}。",
-  "speech.answerWrongPrefix": "回答错误。正确答案是，{answer}。"
+  "speech.answerWrongPrefix": "回答错误。正确答案是，{answer}。",
+  "cat.sports": "体育与奥运",
+  "cat.comedy": "搞笑与奖项"
 }

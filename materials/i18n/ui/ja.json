@@ -1,7 +1,7 @@
 {
   "app.name": "トリビアラボ",
   "app.title": "トリビアラボ — 全{total}問の無料雑学クイズ（4択・解説付き）",
-  "app.description": "生き物・天文・地理・植物・音楽・歴史・科学・食と生活・言葉と文化・体に加え、日本語版限定のアニメ・ドラマ・有名曲・声優・映画・企業・人物の計{cats}ジャンル、全{total}問の4択雑学クイズ。登録不要・無料で、即時採点・まとめて採点や1セット問数指定で遊べます。日本語・英語・中国語・韓国語・スペイン語に対応。",
+  "app.description": "生き物・天文・地理・植物・音楽・歴史・科学・食と生活・言葉と文化・体・スポーツ・五輪に加え、日本語版限定のアニメ・ドラマ・有名曲・声優・映画・企業・人物・お笑い・賞レースの計{cats}ジャンル、全{total}問の4択雑学クイズ。登録不要・無料で、即時採点・まとめて採点や1セット問数指定で遊べます。日本語・英語・中国語・韓国語・スペイン語に対応。",
   "brand.homeAria": "トリビアラボ トップ",
   "lang.label": "表示言語",
   "lang.loading": "翻訳を読み込み中…",
@@ -315,8 +315,8 @@
   "setup.countApply": "適用",
   "setup.categoryLabel": "出題ジャンル",
   "setup.catAll": "全てのジャンル",
-  "setup.catEnt": "日本語限定6種（エンタメ・企業・人物）",
-  "setup.catGeneral": "教養10種（生き物〜体）",
+  "setup.catEnt": "日本語限定の問題（エンタメ・お笑い・日本スポーツ等）",
+  "setup.catGeneral": "世界共通11ジャンル（生き物〜スポーツ・五輪）",
   "setup.more": "詳細",
   "setup.toggleMobile": "出題設定",
   "setup.excludeAnswered": "回答済みの問題を除外する",
@@ -392,5 +392,7 @@
   "speech.choiceSpeak": "{letter}、{text}",
   "speech.blankWord": "まるまる",
   "speech.answerCorrectPrefix": "正解。答えは、{answer}。",
-  "speech.answerWrongPrefix": "不正解。正解は、{answer}。"
+  "speech.answerWrongPrefix": "不正解。正解は、{answer}。",
+  "cat.sports": "スポーツ・五輪",
+  "cat.comedy": "お笑い・賞レース"
 }

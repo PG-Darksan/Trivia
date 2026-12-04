@@ -7,7 +7,7 @@
   const QUESTION_IMAGES =
     window.QUIZ_QUESTION_IMAGES && typeof window.QUIZ_QUESTION_IMAGES === 'object' ? window.QUIZ_QUESTION_IMAGES : {};
   const QUESTION_INDEX_MAP = new Map(ALL_QUESTIONS.map((q, idx) => [q.id, idx + 1]));
-  const GLOBAL_QUESTIONS = ALL_QUESTIONS.filter((q) => !q.jaOnly);
+  const GLOBAL_QUESTIONS = ALL_QUESTIONS.filter((q) => !q.jaOnly && (!Array.isArray(q.langs) || q.langs.length === 0));
   const ALL_CATEGORIES = Array.from(new Set(ALL_QUESTIONS.map((q) => q.category)));
   const GLOBAL_CATEGORIES = Array.from(new Set(GLOBAL_QUESTIONS.map((q) => q.category)));
   const MAX_TOTAL_QUESTIONS = ALL_QUESTIONS.length;
@@ -79,19 +79,36 @@
   const catLabel = i18n.categoryLabel;
   const qt = i18n.questionText;
 
-  // Questions flagged with jaOnly: true appear only when the display language is Japanese.
+  // Questions flagged with jaOnly: true (or restricted via langs: ['ja', ...]) appear only
+  // when the display language matches, hiding country-/region-specific questions in other languages.
   function isQuestionAvailable(q, lang) {
     if (!q) return false;
-    if (!q.jaOnly) return true;
-    return (lang || i18n.getLanguage()) === i18n.SOURCE_LANG;
+    const current = lang || i18n.getLanguage();
+    if (Array.isArray(q.langs) && q.langs.length > 0) {
+      return q.langs.includes(current);
+    }
+    if (q.jaOnly) {
+      return current === i18n.SOURCE_LANG;
+    }
+    return true;
   }
 
+  const activeQuestionsCache = Object.create(null);
   function getActiveQuestions(lang) {
-    return (lang || i18n.getLanguage()) === i18n.SOURCE_LANG ? ALL_QUESTIONS : GLOBAL_QUESTIONS;
+    const current = lang || i18n.getLanguage();
+    if (!activeQuestionsCache[current]) {
+      activeQuestionsCache[current] = ALL_QUESTIONS.filter((q) => isQuestionAvailable(q, current));
+    }
+    return activeQuestionsCache[current];
   }
 
+  const activeCategoriesCache = Object.create(null);
   function getActiveCategories(lang) {
-    return (lang || i18n.getLanguage()) === i18n.SOURCE_LANG ? ALL_CATEGORIES : GLOBAL_CATEGORIES;
+    const current = lang || i18n.getLanguage();
+    if (!activeCategoriesCache[current]) {
+      activeCategoriesCache[current] = Array.from(new Set(getActiveQuestions(current).map((q) => q.category)));
+    }
+    return activeCategoriesCache[current];
   }
 
   function getTotalQuestions(lang) {

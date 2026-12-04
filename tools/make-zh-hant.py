@@ -28,7 +28,7 @@ BING = re.compile(r'(?<![合吞兼])併(?![入購發])')
 
 
 def fix_bing(text):
-    return BING.sub('並', text.replace('併合並', '並合併'))
+    return BING.sub('並', text.replace('併合並', '並合併')).replace('裡約', '里約')
 
 
 def convert(text):

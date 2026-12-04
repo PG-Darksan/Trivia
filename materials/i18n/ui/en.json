@@ -1,7 +1,7 @@
 {
   "app.name": "Trivia Lab",
   "app.title": "Trivia Lab — {total} free multiple-choice trivia questions with explanations",
-  "app.description": "A free trivia quiz with {total} multiple-choice questions in 10 genres: animals, astronomy, geography, plants, music, history, science, food, language & culture, and the human body. No sign-up, {round} questions per round, each with an explanation. Available in 6 languages.",
+  "app.description": "A free trivia quiz with {total} multiple-choice questions in 11 genres: animals, astronomy, geography, plants, music, history, science, food, language & culture, the human body, and sports & Olympics. No sign-up, {round} questions per round, each with an explanation. Available in 6 languages.",
   "brand.homeAria": "Trivia Lab home",
   "lang.label": "Language",
   "lang.loading": "Loading translation…",
@@ -324,8 +324,8 @@
   "setup.countApply": "Apply",
   "setup.categoryLabel": "Genre",
   "setup.catAll": "All genres",
-  "setup.catEnt": "Japanese-only (6 genres)",
-  "setup.catGeneral": "General (10 genres)",
+  "setup.catEnt": "Japanese-only questions",
+  "setup.catGeneral": "Global (11 genres)",
   "setup.more": "More",
   "setup.toggleMobile": "Quiz settings",
   "setup.excludeAnswered": "Exclude already answered questions",
@@ -401,5 +401,7 @@
   "speech.choiceSpeak": "{letter}. {text}",
   "speech.blankWord": "blank",
   "speech.answerCorrectPrefix": "Correct. The answer is {answer}.",
-  "speech.answerWrongPrefix": "Incorrect. The correct answer is {answer}."
+  "speech.answerWrongPrefix": "Incorrect. The correct answer is {answer}.",
+  "cat.sports": "Sports & Olympics",
+  "cat.comedy": "Comedy & Awards"
 }

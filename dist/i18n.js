@@ -36,6 +36,8 @@
     声優: 'seiyuu',
     映画: 'movies',
     '企業・人物': 'biz',
+    'スポーツ・五輪': 'sports',
+    'お笑い・賞レース': 'comedy',
   });
 
   const questionPacks = (window.TRIVIA_QUESTION_I18N = window.TRIVIA_QUESTION_I18N || {});

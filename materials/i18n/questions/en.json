@@ -48397,5 +48397,2407 @@
   "s": [
    "Placebo effect"
   ]
+ },
+ "spg-oly-1936-owens": {
+  "p": "Which American sprinter won four gold medals at the 1936 Berlin Olympics in the 100m, 200m, long jump, and 4×100m relay?",
+  "c": [
+   "Jesse Owens",
+   "Carl Lewis",
+   "Jim Thorpe",
+   "Bob Hayes"
+  ],
+  "e": "African American track star Jesse Owens won four gold medals at the 1936 Berlin Olympics under the Nazi regime, becoming an enduring Olympic symbol who disproved notions of racial supremacy through athletic excellence.",
+  "h": "He remained the only athlete to win four track-and-field golds in a single Olympics for 48 years until Carl Lewis in 1984.",
+  "r": [
+   "Wikipedia: \"Jesse Owens\""
+  ],
+  "n": [
+   null,
+   "Matched Owens's four track-and-field gold medals 48 years later at the 1984 Los Angeles Olympics.",
+   "American all-around athlete who won the pentathlon and decathlon at the 1912 Stockholm Olympics.",
+   "Won gold in the men's 100m and 4×100m relay at the 1964 Tokyo Olympics."
+  ],
+  "s": [
+   "1936 Summer Olympics",
+   "Track and field"
+  ]
+ },
+ "spg-oly-1952-zatopek": {
+  "p": "Which Czechoslovak runner nicknamed the \"Human Locomotive\" achieved a long-distance triple at the 1952 Helsinki Olympics by winning the 5,000m, 10,000m, and his first-ever marathon?",
+  "c": [
+   "Paavo Nurmi",
+   "Emil Zátopek",
+   "Lasse Virén",
+   "Abebe Bikila"
+  ],
+  "e": "Czechoslovakia's Emil Zátopek won both the 5,000m and 10,000m in Olympic record times at the 1952 Helsinki Games, then entered the marathon for the first time in his life and won gold in that event as well—an unmatched long-distance triple.",
+  "h": "He earned the nickname \"Human Locomotive\" from his labored, head-rolling running style.",
+  "r": [
+   "Wikipedia: \"Emil Zátopek\""
+  ],
+  "n": [
+   "Known as the \"Flying Finn,\" he won nine Olympic gold medals in the 1920s.",
+   null,
+   "Won both the 5,000m and 10,000m at back-to-back Olympics in 1972 Munich and 1976 Montreal.",
+   "Ethiopian runner who won the 1960 Rome Olympic marathon barefoot."
+  ],
+  "s": [
+   "1952 Summer Olympics",
+   "Long-distance running"
+  ]
+ },
+ "spg-oly-1960-abebe": {
+  "p": "Which Ethiopian runner won the 1960 Rome Olympic men's marathon barefoot on cobblestone streets, becoming the first Black African Olympic gold medalist?",
+  "c": [
+   "Mamo Wolde",
+   "Haile Gebrselassie",
+   "Abebe Bikila",
+   "Eliud Kipchoge"
+  ],
+  "e": "An Imperial Guard soldier of Ethiopia, Abebe Bikila ran the 1960 Rome Olympic marathon barefoot to become the first Black African gold medalist, and four years later wore shoes to become the first person to win back-to-back Olympic marathons in Tokyo.",
+  "h": "Four years later at the 1964 Tokyo Olympics, he wore shoes and successfully defended his title.",
+  "r": [
+   "Wikipedia: \"Abebe Bikila\""
+  ],
+  "n": [
+   "Ethiopian runner who won gold in the men's marathon at the 1968 Mexico City Olympics.",
+   "Ethiopian hero who won consecutive Olympic 10,000m gold medals in 1996 and 2000.",
+   null,
+   "Kenyan runner who won consecutive Olympic marathon gold medals in 2016 Rio and 2020 Tokyo."
+  ],
+  "s": [
+   "1960 Summer Olympics",
+   "Marathon"
+  ]
+ },
+ "spg-oly-1968-fosbury": {
+  "p": "Which American high jumper revolutionized the sport by winning gold at the 1968 Mexico City Olympics with his innovative back-first clearing technique?",
+  "c": [
+   "Bob Beamon",
+   "Javier Sotomayor",
+   "Valeriy Brumel",
+   "Dick Fosbury"
+  ],
+  "e": "Breaking away from the traditional straddle technique, Dick Fosbury jumped head- and back-first over the bar (the \"Fosbury Flop\") to win the 1968 Mexico City Olympics with an Olympic record of 2.24m, forever transforming high jumping.",
+  "h": "The back-first high jump technique is named the \"Fosbury Flop\" after him.",
+  "r": [
+   "Wikipedia: \"Dick Fosbury\""
+  ],
+  "n": [
+   "Set an astonishing 8.90m long jump world record at the same 1968 Mexico City Olympics.",
+   "1992 Barcelona Olympic champion and holder of the men's high jump world record (2.45m).",
+   "Soviet jumper who won 1964 Tokyo Olympic high jump gold using the straddle technique.",
+   null
+  ],
+  "s": [
+   "1968 Summer Olympics",
+   "Fosbury Flop"
+  ]
+ },
+ "spg-oly-1968-beamon": {
+  "p": "Which American long jumper shattered the world record by 55 cm with an 8.90m leap to win gold at the 1968 Mexico City Olympics?",
+  "c": [
+   "Bob Beamon",
+   "Mike Powell",
+   "Carl Lewis",
+   "Iván Pedroso"
+  ],
+  "e": "Aided by Mexico City's high-altitude thin air, Bob Beamon's 8.90m leap exceeded the range of the optical measuring device—requiring officials to fetch a tape measure—and stood as the world record for 23 years.",
+  "h": "His record lasted 23 years until Mike Powell jumped 8.95m in Tokyo in 1991.",
+  "r": [
+   "Wikipedia: \"Bob Beamon\""
+  ],
+  "n": [
+   null,
+   "Broke Beamon's world record with an 8.95m jump at the 1991 Tokyo World Championships.",
+   "Won an unprecedented four consecutive Olympic men's long jump golds from 1984 to 1996.",
+   "Cuban jumper who won men's long jump gold at the 2000 Sydney Olympics."
+  ],
+  "s": [
+   "1968 Summer Olympics",
+   "Long jump"
+  ]
+ },
+ "spg-oly-1984-carl-lewis": {
+  "p": "Which American track-and-field legend won four gold medals at the 1984 Los Angeles Olympics and nine Olympic golds overall, including four straight in the long jump?",
+  "c": [
+   "Ben Johnson",
+   "Carl Lewis",
+   "Leroy Burrell",
+   "Maurice Greene"
+  ],
+  "e": "Carl Lewis matched Jesse Owens's feat at the 1984 Los Angeles Games by sweeping the 100m, 200m, long jump, and 4×100m relay, going on to collect nine Olympic gold medals including four consecutive long jump titles through 1996.",
+  "h": "He won four straight Olympic men's long jump gold medals from 1984 to 1996.",
+  "r": [
+   "Wikipedia: \"Carl Lewis\""
+  ],
+  "n": [
+   "Crossed the finish line first in the 1988 Seoul 100m but was stripped of gold for doping.",
+   null,
+   "Former 100m world record holder and 1992 Barcelona 4×100m relay gold medalist.",
+   "American sprinter who won men's 100m gold at the 2000 Sydney Olympics."
+  ],
+  "s": [
+   "1984 Summer Olympics",
+   "Long jump"
+  ]
+ },
+ "spg-oly-1988-flojo": {
+  "p": "Which American sprinter, famous for her long painted fingernails, won three gold medals (100m, 200m, and 4×100m relay) at the 1988 Seoul Olympics?",
+  "c": [
+   "Jackie Joyner-Kersee",
+   "Marion Jones",
+   "Florence Griffith Joyner",
+   "Shelly-Ann Fraser-Pryce"
+  ],
+  "e": "Nicknamed \"Flo-Jo,\" Florence Griffith Joyner set astounding women's world records of 10.49 seconds in the 100m (at the 1988 U.S. Trials) and 21.34 seconds in the 200m (at the Seoul Olympics), both of which still stand today.",
+  "h": "Her 1988 world records in the women's 100m (10.49s) and 200m (21.34s) remain unbroken.",
+  "r": [
+   "Wikipedia: \"Florence Griffith Joyner\""
+  ],
+  "n": [
+   "Her sister-in-law, who won three Olympic golds in the heptathlon and long jump.",
+   "Competed at the 2000 Sydney Olympics but was later stripped of all her medals for doping.",
+   null,
+   "Jamaican sprinter who won consecutive Olympic women's 100m golds in 2008 and 2012."
+  ],
+  "s": [
+   "1988 Summer Olympics",
+   "Sprinting"
+  ]
+ },
+ "spg-oly-1996-michael-johnson": {
+  "p": "Wearing golden spikes, which American sprinter became the first man to win both the 200m and 400m gold medals at the same Olympics in Atlanta in 1996?",
+  "c": [
+   "Donovan Bailey",
+   "Jeremy Wariner",
+   "Wayde van Niekerk",
+   "Michael Johnson"
+  ],
+  "e": "Famous for his upright running posture and short strides, Michael Johnson captured both the 200m (in a then-world-record 19.32s) and 400m at the 1996 Atlanta Games, then successfully defended his 400m title in Sydney in 2000.",
+  "h": "His upright sprinting form and metallic gold running shoes were his trademarks.",
+  "r": [
+   "Wikipedia: \"Michael Johnson (sprinter)\""
+  ],
+  "n": [
+   "Canadian sprinter who won the men's 100m in a world record at the same 1996 Atlanta Olympics.",
+   "American runner who won men's 400m gold at the 2004 Athens Olympics.",
+   "South African runner who broke Johnson's 400m world record at the 2016 Rio Olympics.",
+   null
+  ],
+  "s": [
+   "1996 Summer Olympics",
+   "400 metres"
+  ]
+ },
+ "spg-oly-2000-cathy-freeman": {
+  "p": "Which Indigenous Australian sprinter lit the Olympic cauldron at the 2000 Sydney Opening Ceremony and went on to win gold in the women's 400m?",
+  "c": [
+   "Cathy Freeman",
+   "Marie-José Pérec",
+   "Sally Pearson",
+   "Allyson Felix"
+  ],
+  "e": "Of Aboriginal Australian heritage, Cathy Freeman was given the honor of lighting the cauldron at her home Sydney Olympics before winning the women's 400m in a full-body hooded swift suit, becoming a unifying national symbol.",
+  "h": "She also lit the Olympic flame at the Opening Ceremony of the 2000 Sydney Games.",
+  "r": [
+   "Wikipedia: \"Cathy Freeman\""
+  ],
+  "n": [
+   null,
+   "French sprinter who won back-to-back Olympic women's 400m golds in 1992 and 1996.",
+   "Australian hurdler who won women's 100m hurdles gold at the 2012 London Olympics.",
+   "Won a record 11 Olympic track-and-field medals for women, including 2012 London 200m gold."
+  ],
+  "s": [
+   "2000 Summer Olympics",
+   "Aboriginal Australians"
+  ]
+ },
+ "spg-oly-2004-isinbayeva": {
+  "p": "Which Russian pole vaulter won consecutive Olympic gold medals in 2004 Athens and 2008 Beijing and became the first woman to clear 5 meters?",
+  "c": [
+   "Sergey Bubka",
+   "Yelena Isinbayeva",
+   "Jenn Suhr",
+   "Anzhelika Sidorova"
+  ],
+  "e": "Russia's Yelena Isinbayeva became the first woman to clear 5.00m in 2005, broke the world record 28 times overall, won Olympic gold in 2004 and 2008 plus bronze in 2012, and still holds the outdoor world record of 5.06m.",
+  "h": "She still holds the women's outdoor pole vault world record of 5.06m.",
+  "r": [
+   "Wikipedia: \"Yelena Isinbayeva\""
+  ],
+  "n": [
+   "1988 Seoul men's pole vault gold medalist who broke the world record 35 times.",
+   null,
+   "American pole vaulter who won women's Olympic gold at the 2012 London Games.",
+   "Won women's pole vault silver at the 2020 Tokyo Olympics."
+  ],
+  "s": [
+   "2008 Summer Olympics",
+   "Pole vault"
+  ]
+ },
+ "spg-oly-2008-bolt": {
+  "p": "Nicknamed \"Lightning Bolt,\" which Jamaican sprinter achieved an unprecedented \"triple-double\" by winning both the men's 100m and 200m at the 2008, 2012, and 2016 Olympics?",
+  "c": [
+   "Yohan Blake",
+   "Asafa Powell",
+   "Usain Bolt",
+   "Justin Gatlin"
+  ],
+  "e": "Jamaica's Usain Bolt dominated three consecutive Olympics in the men's 100m and 200m, and his world records of 9.58s (100m) and 19.19s (200m) set at the 2009 Berlin World Championships remain the fastest times in human history.",
+  "h": "He became famous worldwide for his signature \"To Di World\" archer-like celebration pose.",
+  "r": [
+   "Wikipedia: \"Usain Bolt\""
+  ],
+  "n": [
+   "Jamaican sprinter who won silver behind Bolt in both the 100m and 200m at London 2012.",
+   "Jamaican sprinter who held the men's 100m world record (9.74s) before Bolt.",
+   null,
+   "2004 Athens 100m gold medalist who finished with silver behind Bolt at Rio 2016."
+  ],
+  "s": [
+   "2008 Summer Olympics",
+   "100 metres"
+  ]
+ },
+ "spg-oly-2012-rudisha": {
+  "p": "Which Kenyan runner led from start to finish without pacemakers to win men's 800m gold at the 2012 London Olympics in a world record 1:40.91?",
+  "c": [
+   "Kipchoge Keino",
+   "Wilson Kipketer",
+   "Emmanuel Korir",
+   "David Rudisha"
+  ],
+  "e": "Kenya's David Rudisha ran from the front in the 2012 London Olympic 800m final to become the first human under 1:41 (1:40.91), a world record that still stands, and defended his title at the 2016 Rio Olympics.",
+  "h": "He also successfully defended his Olympic 800m gold medal at Rio 2016.",
+  "r": [
+   "Wikipedia: \"David Rudisha\""
+  ],
+  "n": [
+   "Kenyan pioneer who won 1,500m gold in 1968 and 3,000m steeplechase gold in 1972.",
+   "Danish runner who held the men's 800m world record from 1997 to 2010.",
+   "Kenyan runner who won men's 800m gold at the 2020 Tokyo Olympics.",
+   null
+  ],
+  "s": [
+   "2012 Summer Olympics",
+   "800 metres"
+  ]
+ },
+ "spg-oly-2012-mo-farah": {
+  "p": "Famous for his \"Mobot\" celebration, which British distance runner won both the men's 5,000m and 10,000m at the 2012 London and 2016 Rio Olympics?",
+  "c": [
+   "Mo Farah",
+   "Kenenisa Bekele",
+   "Joshua Cheptegei",
+   "Sebastian Coe"
+  ],
+  "e": "Born in Somalia and raised in the UK, Sir Mo Farah thrilled home crowds on London's \"Super Saturday\" in 2012 by winning the 10,000m and 5,000m, then repeated the distance double at the 2016 Rio Games.",
+  "h": "His trademark celebration forms the letter M with both hands on top of his head.",
+  "r": [
+   "Wikipedia: \"Mo Farah\""
+  ],
+  "n": [
+   null,
+   "Ethiopian runner who won the 5,000m and 10,000m double at the 2008 Beijing Olympics.",
+   "Ugandan runner who won 5,000m gold in Tokyo 2020 and 10,000m gold in Paris 2024.",
+   "Won consecutive Olympic men's 1,500m golds in 1980 and 1984 and later led World Athletics."
+  ],
+  "s": [
+   "2012 Summer Olympics",
+   "5000 metres"
+  ]
+ },
+ "spg-oly-2016-vanniekerk": {
+  "p": "Running blind from the outermost lane 8, which South African sprinter won men's 400m gold at the 2016 Rio Olympics in a world record 43.03 seconds?",
+  "c": [
+   "Kirani James",
+   "Wayde van Niekerk",
+   "Steven Gardiner",
+   "Quincy Hall"
+  ],
+  "e": "Despite drawing the disadvantageous outside lane 8 with no rivals in sight, South Africa's Wayde van Niekerk ran 43.03 seconds in the 2016 Rio final to shatter Michael Johnson's 17-year-old 400m world record.",
+  "h": "He was the first sprinter in history to run sub-10s (100m), sub-20s (200m), and sub-44s (400m).",
+  "r": [
+   "Wikipedia: \"Wayde van Niekerk\""
+  ],
+  "n": [
+   "Won Grenada's first-ever Olympic gold medal in the men's 400m at London 2012.",
+   null,
+   "Bahamian runner who won men's 400m gold at the 2020 Tokyo Olympics.",
+   "American sprinter who won men's 400m gold at the 2024 Paris Olympics."
+  ],
+  "s": [
+   "2016 Summer Olympics",
+   "400 metres"
+  ]
+ },
+ "spg-oly-2016-kipchoge": {
+  "p": "Which Kenyan marathon legend became only the third runner in history to win consecutive Olympic men's marathon gold medals in 2016 Rio and 2020 Tokyo?",
+  "c": [
+   "Tamirat Tola",
+   "Kelvin Kiptum",
+   "Eliud Kipchoge",
+   "Samuel Wanjiru"
+  ],
+  "e": "Kenya's Eliud Kipchoge joined Abebe Bikila (1960, 1964) and Waldemar Cierpinski (1976, 1980) as back-to-back Olympic men's marathon champions, and also became the first person to run the marathon distance under two hours in an unofficial time trial.",
+  "h": "He also became the first human to run 42.195 km in under two hours (1:59:40) in an unofficial event.",
+  "r": [
+   "Wikipedia: \"Eliud Kipchoge\""
+  ],
+  "n": [
+   "Ethiopian runner who won the 2024 Paris Olympic men's marathon in an Olympic record.",
+   "Kenyan runner who set the official marathon world record of 2:00:35 in Chicago in 2023.",
+   null,
+   "Won Kenya's first Olympic men's marathon gold at the 2008 Beijing Games."
+  ],
+  "s": [
+   "2020 Summer Olympics",
+   "Marathon"
+  ]
+ },
+ "spg-oly-2016-thompson-herah": {
+  "p": "Which Jamaican sprinter became the first woman in Olympic history to win consecutive 100m and 200m doubles at the 2016 Rio and 2020 Tokyo Games?",
+  "c": [
+   "Shelly-Ann Fraser-Pryce",
+   "Veronica Campbell-Brown",
+   "Sha'Carri Richardson",
+   "Elaine Thompson-Herah"
+  ],
+  "e": "Jamaica's Elaine Thompson-Herah swept the women's 100m and 200m at Rio 2016, then defended both titles at Tokyo 2020—breaking Florence Griffith Joyner's Olympic 100m record with 10.61s—and added 4×100m relay gold.",
+  "h": "Like Usain Bolt, she represents Jamaica, and also added relay gold in Tokyo for three titles.",
+  "r": [
+   "Wikipedia: \"Elaine Thompson-Herah\""
+  ],
+  "n": [
+   "Jamaican sprinter who won consecutive Olympic women's 100m titles in 2008 and 2012.",
+   "Jamaican sprinter who won consecutive Olympic women's 200m titles in 2004 and 2008.",
+   "American sprinter who won 2023 World 100m gold and 2024 Paris 100m silver and relay gold.",
+   null
+  ],
+  "s": [
+   "2020 Summer Olympics",
+   "Sprinting"
+  ]
+ },
+ "spg-oly-2020-barshim-tamberi": {
+  "p": "After finishing completely tied in the 2020 Tokyo Olympic men's high jump final, Qatar's Mutaz Essa Barshim and which Italian friend agreed to share the gold medal?",
+  "c": [
+   "Gianmarco Tamberi",
+   "Marcell Jacobs",
+   "Hamish Kerr",
+   "Derek Drouin"
+  ],
+  "e": "After both cleared 2.37m with identical clean cards, Mutaz Essa Barshim asked the official, \"Can we have two golds?\" Upon hearing yes, he and close friend Gianmarco Tamberi embraced in one of the most memorable sportsmanship moments in Olympic history.",
+  "h": "He later served as Italy's flag bearer at the 2024 Paris Olympics Opening Ceremony.",
+  "r": [
+   "Wikipedia: \"Gianmarco Tamberi\""
+  ],
+  "n": [
+   null,
+   "Italian sprinter who won men's 100m gold at the same 2020 Tokyo Olympics.",
+   "New Zealand jumper who won men's high jump gold via a jump-off at Paris 2024.",
+   "Canadian jumper who won men's high jump gold at the 2016 Rio Olympics."
+  ],
+  "s": [
+   "2020 Summer Olympics",
+   "Mutaz Essa Barshim",
+   "High jump"
+  ]
+ },
+ "spg-oly-2020-duplantis": {
+  "p": "Nicknamed \"Mondo,\" which Swedish pole vaulter won consecutive Olympic gold medals in 2020 Tokyo and 2024 Paris, clearing a world record 6.25m in the Paris final?",
+  "c": [
+   "Renaud Lavillenie",
+   "Armand Duplantis",
+   "Thiago Braz",
+   "Sam Kendricks"
+  ],
+  "e": "Born in the United States and competing for his mother's native Sweden, Armand \"Mondo\" Duplantis has broken the men's pole vault world record one centimeter at a time since 2020, thrilling the Paris 2024 crowd with a 6.25m world record after securing gold.",
+  "h": "He repeatedly raises his own pole vault world record by 1 cm at a time.",
+  "r": [
+   "Wikipedia: \"Armand Duplantis\""
+  ],
+  "n": [
+   "2012 London gold medalist who held the 6.16m pole vault world record before Duplantis.",
+   null,
+   "Brazilian jumper who won men's pole vault gold at his home 2016 Rio Olympics.",
+   "American pole vaulter who won silver at the 2024 Paris Olympics."
+  ],
+  "s": [
+   "2024 Summer Olympics",
+   "Pole vault"
+  ]
+ },
+ "spg-oly-2020-mclaughlin": {
+  "p": "Which American hurdler won consecutive Olympic gold medals in the women's 400m hurdles at 2020 Tokyo and 2024 Paris, setting a new world record in both finals?",
+  "c": [
+   "Femke Bol",
+   "Dalilah Muhammad",
+   "Sydney McLaughlin-Levrone",
+   "Gabby Thomas"
+  ],
+  "e": "Sydney McLaughlin-Levrone broke the women's 400m hurdles world record on the biggest stage twice in a row, clocking 51.46s to win Tokyo 2020 and lowering the mark to 50.37s to defend her title at Paris 2024.",
+  "h": "She became the first woman to break both 52 and 51 seconds in the 400m hurdles.",
+  "r": [
+   "Wikipedia: \"Sydney McLaughlin-Levrone\""
+  ],
+  "n": [
+   "Dutch star who won 400m hurdles bronze and mixed 4×400m relay gold at Paris 2024.",
+   "American hurdler who won 2016 Rio gold and 2020 Tokyo silver in the 400m hurdles.",
+   null,
+   "American sprinter who won women's 200m gold at the 2024 Paris Olympics."
+  ],
+  "s": [
+   "2024 Summer Olympics",
+   "400 metres hurdles"
+  ]
+ },
+ "spg-oly-2024-noah-lyles": {
+  "p": "Which American sprinter edged out Jamaica's Kishane Thompson by just five thousandths of a second (0.005s) in a photo finish to win men's 100m gold at the 2024 Paris Olympics?",
+  "c": [
+   "Fred Kerley",
+   "Christian Coleman",
+   "Kenny Bednarek",
+   "Noah Lyles"
+  ],
+  "e": "In one of the tightest 100m finals ever, Noah Lyles and Kishane Thompson both clocked 9.79 seconds, with Lyles winning by 0.005s (9.784 to 9.789) to give the United States its first Olympic men's 100m gold in 20 years.",
+  "h": "He is also known for his love of Japanese anime and trading card games.",
+  "r": [
+   "Wikipedia: \"Noah Lyles\""
+  ],
+  "n": [
+   "American sprinter who won 100m silver at Tokyo 2020 and 100m bronze at Paris 2024.",
+   "2019 World 100m champion and indoor 60m world record holder.",
+   "American sprinter who won back-to-back Olympic men's 200m silver medals in 2020 and 2024.",
+   null
+  ],
+  "s": [
+   "2024 Summer Olympics",
+   "100 metres"
+  ]
+ },
+ "spg-oly-2024-tebogo": {
+  "p": "Which sprinter won the men's 200m at the 2024 Paris Olympics, claiming both Africa's first gold in the event and Botswana's first-ever Olympic gold medal?",
+  "c": [
+   "Letsile Tebogo",
+   "Frankie Fredericks",
+   "Ferdinand Omanyala",
+   "Akani Simbine"
+  ],
+  "e": "At age 21, Letsile Tebogo ran an African record of 19.46 seconds in the Paris 2024 men's 200m final to win Botswana's first Olympic gold medal, prompting the country to declare a national holiday the following afternoon.",
+  "h": "Botswana declared a national holiday to celebrate his historic 200m victory.",
+  "r": [
+   "Wikipedia: \"Letsile Tebogo\""
+  ],
+  "n": [
+   null,
+   "Namibian legend who won four Olympic silver medals in the 100m and 200m in 1992 and 1996.",
+   "Kenyan sprinter who holds the African men's 100m record of 9.77 seconds.",
+   "South African sprinter who won men's 4×100m relay silver at Paris 2024."
+  ],
+  "s": [
+   "2024 Summer Olympics",
+   "Botswana"
+  ]
+ },
+ "spg-oly-2024-julien-alfred": {
+  "p": "Which sprinter won the women's 100m at the 2024 Paris Olympics to capture the Caribbean island nation of Saint Lucia's first-ever Olympic medal?",
+  "c": [
+   "Thea LaFond",
+   "Julien Alfred",
+   "Marileidy Paulino",
+   "Shaunae Miller-Uibo"
+  ],
+  "e": "Representing Saint Lucia, a Caribbean island nation of about 180,000 people, Julien Alfred stormed to women's 100m gold in 10.72 seconds at Paris 2024 and followed up with silver in the 200m.",
+  "h": "She also won silver in the 200m, bringing home Saint Lucia's first two Olympic medals.",
+  "r": [
+   "Wikipedia: \"Julien Alfred\""
+  ],
+  "n": [
+   "Won Dominica's first-ever Olympic medal (gold) in the women's triple jump at Paris 2024.",
+   null,
+   "Won the Dominican Republic's first women's Olympic gold in the 400m at Paris 2024.",
+   "Bahamian sprinter who won consecutive Olympic women's 400m golds in 2016 and 2020."
+  ],
+  "s": [
+   "2024 Summer Olympics",
+   "Saint Lucia"
+  ]
+ },
+ "spg-oly-2024-kipyegon": {
+  "p": "Which Kenyan runner became the first athlete—male or female—to win three consecutive Olympic 1,500m gold medals (2016 Rio, 2020 Tokyo, and 2024 Paris)?",
+  "c": [
+   "Beatrice Chebet",
+   "Genzebe Dibaba",
+   "Faith Kipyegon",
+   "Laura Muir"
+  ],
+  "e": "Growing even stronger after giving birth in 2018, Kenya's Faith Kipyegon clocked an Olympic record 3:51.29 at Paris 2024 to complete an unprecedented 1,500m three-peat, and also earned silver in the 5,000m.",
+  "h": "She also holds the women's 1,500m world record and won 5,000m silver in Paris.",
+  "r": [
+   "Wikipedia: \"Faith Kipyegon\""
+  ],
+  "n": [
+   "Kenyan runner who won both the women's 5,000m and 10,000m golds at Paris 2024.",
+   "Ethiopian runner who won 2016 Rio 1,500m silver and previously held the world record.",
+   null,
+   "British runner who won women's 1,500m silver at the 2020 Tokyo Olympics."
+  ],
+  "s": [
+   "2024 Summer Olympics",
+   "1500 metres"
+  ]
+ },
+ "spg-oly-2024-sifan-hassan": {
+  "p": "Which Dutch runner achieved an extraordinary endurance feat at the 2024 Paris Olympics by winning bronze in both the 5,000m and 10,000m before capturing gold in the marathon?",
+  "c": [
+   "Tigst Assefa",
+   "Hellen Obiri",
+   "Peres Jepchirchir",
+   "Sifan Hassan"
+  ],
+  "e": "After winning 5,000m gold, 10,000m gold, and 1,500m bronze at Tokyo 2020, Ethiopian-born Dutch runner Sifan Hassan raced over 62 km in a single week at Paris 2024 to win bronze in the 5,000m and 10,000m plus Olympic-record gold in the marathon.",
+  "h": "She won medals in three track events in Tokyo, then added marathon gold in Paris.",
+  "r": [
+   "Wikipedia: \"Sifan Hassan\""
+  ],
+  "n": [
+   "Ethiopian runner who took silver after a thrilling sprint battle with Hassan in the Paris marathon.",
+   "Kenyan runner who won women's marathon bronze at the 2024 Paris Olympics.",
+   "Kenyan runner who won women's marathon gold at the 2020 Tokyo Olympics.",
+   null
+  ],
+  "s": [
+   "2024 Summer Olympics",
+   "Women's marathon"
+  ]
+ },
+ "spg-oly-1924-nurmi": {
+  "p": "Known as the \"Flying Finn,\" which distance runner famously ran carrying a stopwatch and won nine Olympic gold medals between 1920 and 1928?",
+  "c": [
+   "Paavo Nurmi",
+   "Hannes Kolehmainen",
+   "Ville Ritola",
+   "Alfred Shrubb"
+  ],
+  "e": "Finland's Paavo Nurmi won five gold medals at the 1924 Paris Olympics—including both the 1,500m and 5,000m roughly an hour apart on the same day—finishing with nine Olympic golds and three silvers before lighting the cauldron in Helsinki in 1952.",
+  "h": "At the 1924 Paris Games, he won the 1,500m and 5,000m gold medals on the same day.",
+  "r": [
+   "Wikipedia: \"Paavo Nurmi\""
+  ],
+  "n": [
+   null,
+   "The original \"Flying Finn,\" who won three distance golds at the 1912 Stockholm Olympics.",
+   "Finnish rival of Nurmi who won five Olympic gold medals in 1924 and 1928.",
+   "Early 20th-century British runner who set numerous long-distance world records."
+  ],
+  "s": [
+   "1924 Summer Olympics",
+   "Flying Finn"
+  ]
+ },
+ "spg-oly-2008-fraser-pryce": {
+  "p": "Nicknamed the \"Pocket Rocket\" for her small stature and explosive starts, which Jamaican sprinter won consecutive Olympic women's 100m golds in 2008 Beijing and 2012 London?",
+  "c": [
+   "Merlene Ottey",
+   "Shelly-Ann Fraser-Pryce",
+   "Shericka Jackson",
+   "Allyson Felix"
+  ],
+  "e": "Standing about 152 cm tall, Shelly-Ann Fraser-Pryce paired blistering starts with remarkable longevity, winning back-to-back Olympic 100m titles in 2008 and 2012 plus a record five World Championship 100m golds.",
+  "h": "She is also famous for her colorful wigs and five World Championship 100m titles.",
+  "r": [
+   "Wikipedia: \"Shelly-Ann Fraser-Pryce\""
+  ],
+  "n": [
+   "Jamaican sprinter who competed in seven Olympics and won nine medals (3 silver, 6 bronze).",
+   null,
+   "Jamaican sprinter who won back-to-back World women's 200m titles in 2022 and 2023.",
+   "American sprinter who collected 11 Olympic medals, including seven golds."
+  ],
+  "s": [
+   "2012 Summer Olympics",
+   "Sprinting"
+  ]
+ },
+ "spg-oly-2012-allyson-felix": {
+  "p": "Which American sprinter won medals at five consecutive Olympics from 2004 to 2020, finishing with a record 11 Olympic track-and-field medals (7 gold, 3 silver, 1 bronze) for a woman?",
+  "c": [
+   "Jackie Joyner-Kersee",
+   "Gail Devers",
+   "Allyson Felix",
+   "Sanya Richards-Ross"
+  ],
+  "e": "A fixture in the 200m, 400m, and relays for nearly two decades, Allyson Felix captured her 11th Olympic medal with 4×400m relay gold at Tokyo 2020, surpassing Carl Lewis's 10 medals as the most decorated U.S. track-and-field Olympian.",
+  "h": "Her 11 Olympic medals surpassed Carl Lewis as the most by any U.S. track-and-field athlete.",
+  "r": [
+   "Wikipedia: \"Allyson Felix\""
+  ],
+  "n": [
+   "American legend who won six Olympic medals across the heptathlon and long jump.",
+   "American sprinter who won consecutive Olympic women's 100m golds in 1992 and 1996.",
+   null,
+   "American runner who won four Olympic gold medals, including the 2012 women's 400m."
+  ],
+  "s": [
+   "2012 Summer Olympics",
+   "Track and field"
+  ]
+ },
+ "spg-oly-2024-crouser": {
+  "p": "Which American shot putter became the first man in Olympic history to win three consecutive shot put gold medals (2016 Rio, 2020 Tokyo, and 2024 Paris)?",
+  "c": [
+   "Joe Kovacs",
+   "Tomas Walsh",
+   "Randy Barnes",
+   "Ryan Crouser"
+  ],
+  "e": "Standing 201 cm tall, Ryan Crouser broke Randy Barnes's 31-year-old shot put world record in 2021 (later pushing it to 23.56m in 2023) before achieving an unprecedented men's shot put Olympic three-peat at Paris 2024.",
+  "h": "He also holds the men's shot put world record of 23.56 meters.",
+  "r": [
+   "Wikipedia: \"Ryan Crouser\""
+  ],
+  "n": [
+   "American shot putter who won silver behind Crouser at Rio 2016, Tokyo 2020, and Paris 2024.",
+   "New Zealand shot putter who won back-to-back Olympic bronze medals in 2016 and 2020.",
+   "1996 Atlanta gold medalist whose world record stood for 31 years until Crouser broke it.",
+   null
+  ],
+  "s": [
+   "2024 Summer Olympics",
+   "Shot put"
+  ]
+ },
+ "spg-oly-1972-spitz": {
+  "p": "Which American swimmer won all seven events he entered at the 1972 Munich Olympics, setting a new world record in every single one?",
+  "c": [
+   "Mark Spitz",
+   "Michael Phelps",
+   "Johnny Weissmuller",
+   "Matt Biondi"
+  ],
+  "e": "Sporting his trademark mustache, Mark Spitz won four individual and three relay gold medals—all in world record time—at the 1972 Munich Games, holding the single-Olympics gold medal record for 36 years until Michael Phelps won eight in 2008.",
+  "h": "His record of seven golds in one Games stood for 36 years until Michael Phelps won eight in 2008.",
+  "r": [
+   "Wikipedia: \"Mark Spitz\""
+  ],
+  "n": [
+   null,
+   "Surpassed Spitz's single-Games mark by winning eight gold medals at Beijing 2008.",
+   "Won five Olympic swimming golds in 1924 and 1928 before starring as Tarzan in Hollywood.",
+   "American swimmer who won seven medals (five gold) at the 1988 Seoul Olympics."
+  ],
+  "s": [
+   "1972 Summer Olympics",
+   "Swimming"
+  ]
+ },
+ "spg-oly-2000-thorpe": {
+  "p": "Nicknamed \"Thorpedo,\" which 17-year-old Australian swimmer won three gold medals at his home 2000 Sydney Olympics in a full-body black swimsuit?",
+  "c": [
+   "Grant Hackett",
+   "Ian Thorpe",
+   "Pieter van den Hoogenband",
+   "Alexander Popov"
+  ],
+  "e": "Powered by size-17 feet and a sleek black full-body suit, Ian Thorpe won three gold medals at Sydney 2000 and added two more (200m and 400m freestyle) at Athens 2004 for a career total of five Olympic golds.",
+  "h": "His giant feet and black full-body swimsuit became iconic images of the 2000 Sydney Games.",
+  "r": [
+   "Wikipedia: \"Ian Thorpe\""
+  ],
+  "n": [
+   "Australian swimmer who won consecutive Olympic men's 1,500m freestyle golds in 2000 and 2004.",
+   null,
+   "Dutch swimmer who won consecutive Olympic men's 100m freestyle golds in 2000 and 2004.",
+   "Russian sprinter who won consecutive Olympic 50m and 100m freestyle golds in 1992 and 1996."
+  ],
+  "s": [
+   "2000 Summer Olympics",
+   "Swimming"
+  ]
+ },
+ "spg-oly-2008-phelps": {
+  "p": "Which American swimmer won a record eight gold medals at the 2008 Beijing Olympics and holds the all-time Olympic record with 23 gold medals (28 medals total)?",
+  "c": [
+   "Ryan Lochte",
+   "Caeleb Dressel",
+   "Michael Phelps",
+   "Mark Spitz"
+  ],
+  "e": "Nicknamed the \"Baltimore Bullet,\" Michael Phelps competed across four Olympics from 2004 to 2016, amassing 23 gold, 3 silver, and 2 bronze medals—both his eight golds at Beijing 2008 and 23 career golds are all-time Olympic records across all sports.",
+  "h": "Both his 8 golds in a single Games and 23 career Olympic golds are all-time records across all sports.",
+  "r": [
+   "Wikipedia: \"Michael Phelps\""
+  ],
+  "n": [
+   "American rival and teammate who won 12 Olympic medals, including six golds.",
+   "American sprint ace who won five gold medals at the 2020 Tokyo Olympics.",
+   null,
+   "American legend who won seven gold medals at the 1972 Munich Olympics."
+  ],
+  "s": [
+   "2008 Summer Olympics",
+   "Swimming"
+  ]
+ },
+ "spg-oly-2012-ledecky": {
+  "p": "Starting with a 15-year-old victory in London 2012, which American swimmer won four consecutive Olympic women's 800m freestyle titles through Paris 2024 and nine Olympic golds overall?",
+  "c": [
+   "Ariarne Titmus",
+   "Emma McKeon",
+   "Summer McIntosh",
+   "Katie Ledecky"
+  ],
+  "e": "Distance freestyle queen Katie Ledecky won the women's 800m freestyle at four straight Olympics from 2012 to 2024 and finished Paris with 14 Olympic medals (9 gold, 4 silver, 1 bronze), the most ever by a female swimmer.",
+  "h": "She holds the women's 800m and 1,500m freestyle world records and nine Olympic gold medals.",
+  "r": [
+   "Wikipedia: \"Katie Ledecky\""
+  ],
+  "n": [
+   "Australian swimmer who won consecutive Olympic women's 400m freestyle golds in 2020 and 2024.",
+   "Won seven medals at Tokyo 2020 and holds Australia's all-time record with 14 Olympic medals.",
+   "Canadian teenage star who won three individual gold medals at the 2024 Paris Olympics.",
+   null
+  ],
+  "s": [
+   "2024 Summer Olympics",
+   "Freestyle swimming"
+  ]
+ },
+ "spg-oly-2024-marchand": {
+  "p": "Which French swimmer electrified home crowds at the 2024 Paris Olympics by winning four individual gold medals, including the 200m butterfly and 200m breaststroke on the same night?",
+  "c": [
+   "Léon Marchand",
+   "Florent Manaudou",
+   "Alain Bernard",
+   "Kristóf Milák"
+  ],
+  "e": "Coached by Bob Bowman (Michael Phelps's former coach), Léon Marchand swept the 400m individual medley, 200m butterfly, 200m breaststroke, and 200m individual medley—all in Olympic record times—at his home Paris 2024 Games.",
+  "h": "Trained by Michael Phelps's former coach, he won four individual golds at his home Paris Games.",
+  "r": [
+   "Wikipedia: \"Léon Marchand\""
+  ],
+  "n": [
+   null,
+   "French sprinter who won 50m freestyle gold in 2012 and medaled at four straight Olympics.",
+   "Won France's first Olympic men's 100m freestyle gold at the 2008 Beijing Games.",
+   "Hungarian swimmer who won 200m butterfly gold in Tokyo 2020 and 100m butterfly gold in Paris 2024."
+  ],
+  "s": [
+   "2024 Summer Olympics",
+   "Individual medley"
+  ]
+ },
+ "spg-oly-2024-pan-zhanle": {
+  "p": "Which Chinese swimmer won the men's 100m freestyle at the 2024 Paris Olympics by over a full second in a stunning world record of 46.40 seconds?",
+  "c": [
+   "Sun Yang",
+   "Pan Zhanle",
+   "Kyle Chalmers",
+   "David Popovici"
+  ],
+  "e": "At age 19, China's Pan Zhanle lowered his own 100m freestyle world record by 0.40 seconds to 46.40s in Paris, then anchored China's men's 4×100m medley relay team to end the United States's historic winning streak in the event.",
+  "h": "He smashed his own 100m freestyle world record with a 46.40-second swim in Paris.",
+  "r": [
+   "Wikipedia: \"Pan Zhanle\""
+  ],
+  "n": [
+   "Chinese swimmer who won three Olympic freestyle gold medals across 2012 London and 2016 Rio.",
+   null,
+   "Australian sprinter who won 100m freestyle gold in Rio 2016 and silver in Tokyo and Paris.",
+   "Romanian swimmer who won men's 200m freestyle gold at the 2024 Paris Olympics."
+  ],
+  "s": [
+   "2024 Summer Olympics",
+   "100m freestyle"
+  ]
+ },
+ "spg-oly-2024-mcintosh": {
+  "p": "Which 17-year-old Canadian swimmer won three individual gold medals (200m butterfly, 200m IM, and 400m IM) at the 2024 Paris Olympics?",
+  "c": [
+   "Penny Oleksiak",
+   "Kaylee McKeown",
+   "Summer McIntosh",
+   "Sarah Sjöström"
+  ],
+  "e": "At just 17, Summer McIntosh won three individual gold medals and a 400m freestyle silver at Paris 2024, becoming the first Canadian athlete ever to win three gold medals at a single Olympic Games.",
+  "h": "Her first name is a season of the year, and she became Canada's first triple gold medalist at one Games.",
+  "r": [
+   "Wikipedia: \"Summer McIntosh\""
+  ],
+  "n": [
+   "Canadian swimmer who won women's 100m freestyle gold at age 16 at Rio 2016.",
+   "Australian swimmer who swept the women's 100m and 200m backstroke at both Tokyo 2020 and Paris 2024.",
+   null,
+   "Swedish sprinter who won both the women's 50m and 100m freestyle golds at Paris 2024."
+  ],
+  "s": [
+   "2024 Summer Olympics",
+   "Canada"
+  ]
+ },
+ "spg-oly-1956-latynina": {
+  "p": "Which Soviet gymnast won 18 Olympic medals (9 gold, 5 silver, 4 bronze) from 1956 to 1964, holding the all-time Olympic record for 48 years until Michael Phelps surpassed her?",
+  "c": [
+   "Věra Čáslavská",
+   "Olga Korbut",
+   "Nadia Comăneci",
+   "Larisa Latynina"
+  ],
+  "e": "Competing for the Soviet Union, Ukrainian-born Larisa Latynina collected 18 Olympic medals across Melbourne, Rome, and Tokyo—a mark that stood as the overall Olympic record for 48 years and remains the highest total ever for a female Olympian.",
+  "h": "She still holds the record for the most career Olympic medals by a female athlete (18).",
+  "r": [
+   "Wikipedia: \"Larisa Latynina\""
+  ],
+  "n": [
+   "Czechoslovak gymnast who won consecutive Olympic all-around golds in 1964 and 1968.",
+   "Soviet gymnast nicknamed the \"Sparrow from Minsk\" who dazzled crowds at Munich 1972.",
+   "Romanian gymnast who scored the first-ever Olympic perfect 10 at Montreal 1976.",
+   null
+  ],
+  "s": [
+   "Artistic gymnastics",
+   "1964 Summer Olympics"
+  ]
+ },
+ "spg-oly-1976-comaneci": {
+  "p": "At age 14 at the 1976 Montreal Olympics, which Romanian gymnast scored the first-ever perfect 10.0 in Olympic gymnastics history—and repeated it six more times?",
+  "c": [
+   "Nadia Comăneci",
+   "Nellie Kim",
+   "Mary Lou Retton",
+   "Svetlana Khorkina"
+  ],
+  "e": "When 14-year-old Nadia Comăneci delivered a flawless uneven bars routine in Montreal, the scoreboard was not even programmed to display 10.00 and flashed \"1.00\" instead. She earned seven perfect 10s and three gold medals at the Games.",
+  "h": "The Olympic scoreboard wasn't designed for four digits and famously displayed \"1.00\" instead of 10.00.",
+  "r": [
+   "Wikipedia: \"Nadia Comăneci\""
+  ],
+  "n": [
+   null,
+   "Soviet gymnast who also scored perfect 10s later at the same 1976 Montreal Olympics.",
+   "Became the first American woman to win the Olympic gymnastics all-around in 1984.",
+   "Russian gymnast who won consecutive Olympic uneven bars golds in 1996 and 2000."
+  ],
+  "s": [
+   "1976 Summer Olympics",
+   "Perfect 10 (gymnastics)"
+  ]
+ },
+ "spg-oly-2012-uchimura": {
+  "p": "Known worldwide as \"King Kohei,\" which Japanese gymnast won consecutive Olympic men's all-around gold medals in 2012 London and 2016 Rio alongside six straight World titles?",
+  "c": [
+   "Sawao Kato",
+   "Kohei Uchimura",
+   "Vitaly Scherbo",
+   "Yang Wei"
+  ],
+  "e": "Kohei Uchimura remained unbeaten in the men's all-around across eight consecutive major global championships from 2009 to 2016 (six World Championships and two Olympics), and also led Japan to team gold in Rio 2016.",
+  "h": "He won eight consecutive major global all-around titles between 2009 and 2016.",
+  "r": [
+   "Wikipedia: \"Kōhei Uchimura\""
+  ],
+  "n": [
+   "Japanese legend who won consecutive Olympic men's all-around golds in 1968 and 1972.",
+   null,
+   "Belarusian gymnast who won a record six gold medals at the 1992 Barcelona Olympics.",
+   "Chinese gymnast who won men's all-around gold at his home 2008 Beijing Olympics."
+  ],
+  "s": [
+   "2016 Summer Olympics",
+   "Artistic gymnastics"
+  ]
+ },
+ "spg-oly-2016-biles": {
+  "p": "Which American gymnastics superstar won four gold medals at Rio 2016 and three more (including the all-around) at Paris 2024 to become the most decorated gymnast in history?",
+  "c": [
+   "Rebeca Andrade",
+   "Suni Lee",
+   "Simone Biles",
+   "Gabby Douglas"
+  ],
+  "e": "Renowned for her unmatched power and five original skills named after her, Simone Biles returned from her mental health break at Tokyo 2020 to shine at Paris 2024, bringing her career Olympic total to 11 medals (7 gold).",
+  "h": "Multiple ultra-difficult gymnastics skills bear her last name.",
+  "r": [
+   "Wikipedia: \"Simone Biles\""
+  ],
+  "n": [
+   "Brazilian gymnast who won floor gold and all-around silver at the 2024 Paris Olympics.",
+   "American gymnast who won women's all-around gold at the 2020 Tokyo Olympics.",
+   null,
+   "Became the first Black woman to win Olympic gymnastics all-around gold at London 2012."
+  ],
+  "s": [
+   "2024 Summer Olympics",
+   "Artistic gymnastics"
+  ]
+ },
+ "spg-oly-2024-carlos-yulo": {
+  "p": "Which Filipino gymnast won gold medals in both the men's floor exercise and vault at the 2024 Paris Olympics, becoming the first male Olympic champion from the Philippines?",
+  "c": [
+   "Hidilyn Diaz",
+   "Zhang Boheng",
+   "Max Whitlock",
+   "Carlos Yulo"
+  ],
+  "e": "Having honed his craft for years in Japan under coach Munehiro Kugimiya, Carlos Yulo captured back-to-back gold medals in floor and vault at Paris 2024, becoming a national hero as the Philippines's first double Olympic champion.",
+  "h": "He trained in Japan for years before winning both floor and vault gold for the Philippines in Paris.",
+  "r": [
+   "Wikipedia: \"Carlos Yulo\""
+  ],
+  "n": [
+   "Weightlifter who won the Philippines's first-ever Olympic gold medal at Tokyo 2020.",
+   "Chinese gymnast who won men's all-around silver at the 2024 Paris Olympics.",
+   "British gymnast who won consecutive Olympic pommel horse golds in 2016 and 2020.",
+   null
+  ],
+  "s": [
+   "2024 Summer Olympics",
+   "Philippines"
+  ]
+ },
+ "spg-oly-2024-mijain-lopez": {
+  "p": "Which Cuban Greco-Roman wrestler made Olympic history at the 2024 Paris Games by becoming the first athlete in any sport to win five consecutive gold medals in the same individual event?",
+  "c": [
+   "Mijaín López",
+   "Aleksandr Karelin",
+   "Bruce Baumgartner",
+   "Abdulrashid Sadulaev"
+  ],
+  "e": "Dominating the super-heavyweight (130 kg) Greco-Roman division from Beijing 2008 through Paris 2024, 41-year-old Mijaín López achieved an unprecedented five-peat in a single individual Olympic event before leaving his wrestling shoes at the center of the mat in retirement.",
+  "h": "After winning his fifth straight gold at age 41 in Paris, he left his wrestling shoes on the mat to retire.",
+  "r": [
+   "Wikipedia: \"Mijaín López\""
+  ],
+  "n": [
+   null,
+   "Russian wrestling giant who won three straight Olympic golds (1988–1996) with an 887–2 career record.",
+   "American freestyle heavyweight who medaled at four consecutive Olympics from 1984 to 1996.",
+   "Russian freestyle wrestler who won consecutive Olympic golds in 2016 and 2020."
+  ],
+  "s": [
+   "2024 Summer Olympics",
+   "Wrestling"
+  ]
+ },
+ "spg-oly-2024-djokovic": {
+  "p": "Which Serbian tennis star defeated Carlos Alcaraz on the clay of Roland-Garros at the 2024 Paris Olympics to complete the Career Golden Slam?",
+  "c": [
+   "Rafael Nadal",
+   "Novak Djokovic",
+   "Andy Murray",
+   "Roger Federer"
+  ],
+  "e": "Already holding the men's record of 24 Grand Slam singles titles, 37-year-old Novak Djokovic captured the one major prize missing from his resume in his fifth Olympics at Paris 2024, becoming the fifth singles player to achieve the Career Golden Slam.",
+  "h": "He holds the all-time men's record with 24 Grand Slam singles championships.",
+  "r": [
+   "Wikipedia: \"Novak Djokovic\""
+  ],
+  "n": [
+   "Completed his Career Golden Slam after winning men's singles gold at Beijing 2008.",
+   null,
+   "Became the only singles player to win back-to-back Olympic tennis golds in 2012 and 2016.",
+   "Won men's doubles gold in Beijing 2008 and singles silver in London 2012."
+  ],
+  "s": [
+   "2024 Summer Olympics",
+   "Golden Slam"
+  ]
+ },
+ "spg-oly-1988-steffi-graf": {
+  "p": "Which German tennis player achieved the only calendar-year \"Golden Slam\" in history in 1988 by winning all four Grand Slam singles titles and Seoul Olympic gold in the same year?",
+  "c": [
+   "Serena Williams",
+   "Martina Navratilova",
+   "Steffi Graf",
+   "Chris Evert"
+  ],
+  "e": "At just 19 years old in 1988, West Germany's Steffi Graf swept the Australian Open, French Open, Wimbledon, US Open, and the Seoul Olympic gold medal—remaining the only player, male or female, to complete a calendar-year Golden Slam.",
+  "h": "Her husband, Andre Agassi, also achieved a Career Golden Slam with 1996 Atlanta Olympic gold.",
+  "r": [
+   "Wikipedia: \"Steffi Graf\""
+  ],
+  "n": [
+   "Completed a Career Golden Slam by winning singles gold at the 2012 London Olympics.",
+   "Tennis legend who won a record nine Wimbledon women's singles titles.",
+   null,
+   "American star who won a record seven French Open women's singles titles."
+  ],
+  "s": [
+   "1988 Summer Olympics",
+   "Golden Slam"
+  ]
+ },
+ "spg-oly-1992-dream-team": {
+  "p": "Featuring Michael Jordan, Magic Johnson, and Larry Bird, what nickname was given to the 1992 Barcelona Olympic U.S. men's basketball squad—the first with active NBA superstars?",
+  "c": [
+   "The Redeem Team",
+   "The Fab Five",
+   "The Splash Brothers",
+   "The Dream Team"
+  ],
+  "e": "The 1992 U.S. men's Olympic basketball team won all eight games in Barcelona by an average margin of 43.8 points, with coach Chuck Daly famously never calling a single timeout throughout the entire tournament.",
+  "h": "It literally means a fantasy all-star squad and entered everyday sports vocabulary worldwide.",
+  "r": [
+   "Wikipedia: \"1992 United States men's Olympic basketball team\""
+  ],
+  "n": [
+   "Nickname of the 2008 Beijing U.S. squad that reclaimed gold after winning bronze in 2004.",
+   "Famous nickname of the 1991 University of Michigan all-freshman basketball starters.",
+   "Nickname of NBA shooting duo Stephen Curry and Klay Thompson.",
+   null
+  ],
+  "s": [
+   "1992 Summer Olympics",
+   "Michael Jordan"
+  ]
+ },
+ "spg-oly-2012-teddy-riner": {
+  "p": "Which towering French heavyweight judoka has won five Olympic gold medals (three individual in 2012, 2016, and 2024, plus two mixed team) and co-lit the 2024 Paris Olympic cauldron?",
+  "c": [
+   "Teddy Riner",
+   "David Douillet",
+   "Lukáš Krpálek",
+   "Ilia Sulamanidze"
+  ],
+  "e": "Standing 204 cm tall, France's Teddy Riner co-lit the cauldron alongside Marie-José Pérec at the Paris 2024 Opening Ceremony before capturing both individual +100 kg and mixed team gold to set the all-time judo record of five Olympic golds.",
+  "h": "He co-lit the Olympic cauldron at the 2024 Paris Opening Ceremony before winning two golds.",
+  "r": [
+   "Wikipedia: \"Teddy Riner\""
+  ],
+  "n": [
+   null,
+   "French judo legend who won consecutive Olympic heavyweight golds in 1996 and 2000.",
+   "Czech judoka who won Olympic gold in two weight classes (100 kg in 2016 and +100 kg in 2020).",
+   "Georgian judoka who won men's 100 kg silver at the 2024 Paris Olympics."
+  ],
+  "s": [
+   "2024 Summer Olympics",
+   "Judo"
+  ]
+ },
+ "spg-oly-2008-lin-dan": {
+  "p": "Nicknamed \"Super Dan,\" which left-handed Chinese badminton star became the first men's singles player to win consecutive Olympic gold medals (2008 Beijing and 2012 London)?",
+  "c": [
+   "Lee Chong Wei",
+   "Lin Dan",
+   "Chen Long",
+   "Viktor Axelsen"
+  ],
+  "e": "China's Lin Dan defeated archrival Lee Chong Wei in back-to-back Olympic finals in 2008 and 2012 to become the first repeat Olympic men's singles champion, and also won five World Championships.",
+  "h": "His epic finals against Malaysia's Lee Chong Wei defined an era of badminton.",
+  "r": [
+   "Wikipedia: \"Lin Dan\""
+  ],
+  "n": [
+   "Malaysian rival who won three straight Olympic men's singles silvers (2008, 2012, 2016).",
+   null,
+   "Chinese player who won men's singles badminton gold at the 2016 Rio Olympics.",
+   "Danish star who won consecutive men's singles badminton golds in 2020 and 2024."
+  ],
+  "s": [
+   "2012 Summer Olympics",
+   "Badminton"
+  ]
+ },
+ "spg-oly-2020-axelsen": {
+  "p": "Which tall Danish badminton player became the first European to win back-to-back Olympic men's singles gold medals (2020 Tokyo and 2024 Paris)?",
+  "c": [
+   "Anders Antonsen",
+   "Kunlavut Vitidsarn",
+   "Viktor Axelsen",
+   "Peter Gade"
+  ],
+  "e": "Using his 194 cm frame to deliver steep smashes, Denmark's Viktor Axelsen defended his Tokyo 2020 title at Paris 2024 to match Lin Dan as the only two-time Olympic men's singles champions.",
+  "h": "Standing 194 cm tall, he speaks fluent Mandarin and is also known in China as An Sailong.",
+  "r": [
+   "Wikipedia: \"Viktor Axelsen\""
+  ],
+  "n": [
+   "Fellow Danish top-ranked men's singles badminton player.",
+   "Won Thailand's first-ever Olympic badminton medal (silver) at Paris 2024.",
+   null,
+   "Danish badminton legend who reached world No. 1 in the late 1990s and 2000s."
+  ],
+  "s": [
+   "2024 Summer Olympics",
+   "Badminton"
+  ]
+ },
+ "spg-oly-2016-ma-long": {
+  "p": "Nicknamed \"The Dragon,\" which Chinese table tennis legend won consecutive men's singles golds (2016, 2020) and became China's all-time leader with six Olympic gold medals at Paris 2024?",
+  "c": [
+   "Zhang Jike",
+   "Fan Zhendong",
+   "Jan-Ove Waldner",
+   "Ma Long"
+  ],
+  "e": "China's Ma Long won four consecutive Olympic team golds (2012–2024) and two singles golds (2016, 2020), becoming the first male \"Double Grand Slam\" winner and China's most decorated Olympic gold medalist with six.",
+  "h": "He served as China's flag bearer at Paris 2024 and is the first male Double Grand Slam winner.",
+  "r": [
+   "Wikipedia: \"Ma Long\""
+  ],
+  "n": [
+   "Chinese star who won London 2012 men's singles gold and completed the fastest Grand Slam.",
+   "Chinese star who won Paris 2024 men's singles gold to complete his career Grand Slam.",
+   "Swedish legend nicknamed the \"Mozart of Table Tennis\" who won 1992 Barcelona gold.",
+   null
+  ],
+  "s": [
+   "2020 Summer Olympics",
+   "Table tennis"
+  ]
+ },
+ "spg-oly-1960-muhammad-ali": {
+  "p": "Which boxing legend won light-heavyweight gold at the 1960 Rome Olympics under his birth name Cassius Clay before becoming a three-time world heavyweight champion?",
+  "c": [
+   "Muhammad Ali",
+   "George Foreman",
+   "Joe Frazier",
+   "Sugar Ray Leonard"
+  ],
+  "e": "Eighteen-year-old Cassius Clay won boxing gold in Rome 1960, later converted to Islam and took the name Muhammad Ali, floated \"like a butterfly\" to three heavyweight titles, and memorably lit the Olympic cauldron in Atlanta in 1996.",
+  "h": "Famous for \"float like a butterfly, sting like a bee,\" he lit the 1996 Atlanta Olympic cauldron.",
+  "r": [
+   "Wikipedia: \"Muhammad Ali\""
+  ],
+  "n": [
+   null,
+   "Won Olympic heavyweight boxing gold at the 1968 Mexico City Games.",
+   "Won Olympic heavyweight gold in Tokyo 1964 and fought three epic bouts against Ali.",
+   "Won light-welterweight boxing gold at the 1976 Montreal Olympics."
+  ],
+  "s": [
+   "1960 Summer Olympics",
+   "Boxing"
+  ]
+ },
+ "spg-oly-2008-messi-gold": {
+  "p": "Which football superstar won Olympic men's football gold with Argentina at the 2008 Beijing Games before capturing the FIFA World Cup 14 years later in 2022?",
+  "c": [
+   "Neymar",
+   "Lionel Messi",
+   "Cristiano Ronaldo",
+   "Kylian Mbappé"
+  ],
+  "e": "Lionel Messi assisted Ángel Di María's decisive goal to win 2008 Beijing Olympic gold for Argentina, and by lifting the 2022 World Cup joined a tiny elite possessing Olympic gold, a World Cup, and the Ballon d'Or.",
+  "h": "He has won a record eight Ballon d'Or awards and captained Argentina to the 2022 World Cup.",
+  "r": [
+   "Wikipedia: \"Lionel Messi\""
+  ],
+  "n": [
+   "Scored the winning penalty to give Brazil its first Olympic football gold at Rio 2016.",
+   null,
+   "Played for Portugal at the 2004 Athens Olympics but never won an Olympic medal.",
+   "Won the 2018 FIFA World Cup with France but has not played in Olympic football."
+  ],
+  "s": [
+   "2008 Summer Olympics",
+   "Argentina national football team"
+  ]
+ },
+ "spg-oly-2016-neymar-brazil": {
+  "p": "Who scored both a free-kick opener and the decisive penalty kick in the 2016 Rio Olympic men's football final against Germany to give Brazil its first-ever Olympic gold medal?",
+  "c": [
+   "Pelé",
+   "Ronaldo",
+   "Neymar",
+   "Ronaldinho"
+  ],
+  "e": "Despite holding a record five FIFA World Cup trophies, Olympic gold had always eluded Brazil until captain Neymar converted the final penalty at Rio's Maracanã Stadium in 2016 to defeat Germany.",
+  "h": "He wore Brazil's iconic No. 10 jersey at the Maracanã Stadium during the home Rio Olympics.",
+  "r": [
+   "Wikipedia: \"Football at the 2016 Summer Olympics\""
+  ],
+  "n": [
+   "Won a record three FIFA World Cups with Brazil but never played in the Olympics as a pro.",
+   "Won Olympic bronze in 1996 and led Brazil to the 2002 FIFA World Cup title.",
+   null,
+   "Played as an overage player at the 2008 Beijing Olympics, winning bronze."
+  ],
+  "s": [
+   "2016 Summer Olympics",
+   "Maracanã Stadium"
+  ]
+ },
+ "spg-oly-1980-birgit-fischer": {
+  "p": "Which German canoeist won gold medals at six different Olympics from 1980 Moscow to 2004 Athens, collecting 12 Olympic medals (8 gold, 4 silver) over 24 years?",
+  "c": [
+   "Lisa Carrington",
+   "Isabell Werth",
+   "Jenny Thompson",
+   "Birgit Fischer"
+  ],
+  "e": "Competing for East Germany and later unified Germany, Birgit Fischer became the youngest Olympic canoe champion at age 18 in 1980 and the oldest at age 42 in 2004, winning gold at every Games she entered across 24 years.",
+  "h": "She was both the youngest (18) and oldest (42) Olympic canoeing gold medalist across six Games.",
+  "r": [
+   "Wikipedia: \"Birgit Fischer\""
+  ],
+  "n": [
+   "New Zealand sprint canoeist who tied Fischer's mark with her eighth Olympic gold at Paris 2024.",
+   "German equestrian who has won 14 Olympic medals, including eight golds.",
+   "American swimmer who won 12 Olympic medals, including eight golds.",
+   null
+  ],
+  "s": [
+   "Canoeing",
+   "2004 Summer Olympics"
+  ]
+ },
+ "spg-oly-2008-williams-sisters": {
+  "p": "Which pair of American sisters won an unmatched three Olympic women's doubles tennis gold medals together (2000 Sydney, 2008 Beijing, and 2012 London)?",
+  "c": [
+   "Venus & Serena Williams",
+   "Barbora Krejčíková & Kateřina Siniaková",
+   "Sara Errani & Jasmine Paolini",
+   "Martina Hingis & Timea Bacsinszky"
+  ],
+  "e": "Besides winning three Olympic doubles titles together without losing a match, Venus (2000) and Serena (2012) each captured Olympic singles gold, giving each sister a tennis-record four Olympic gold medals.",
+  "h": "Each sister also won an Olympic singles gold medal (Venus in 2000, Serena in 2012).",
+  "r": [
+   "Wikipedia: \"Serena Williams\""
+  ],
+  "n": [
+   null,
+   "Czech duo who won Olympic women's doubles gold at Tokyo 2020.",
+   "Italian duo who won Italy's first Olympic tennis gold in women's doubles at Paris 2024.",
+   "Swiss duo who won Olympic women's doubles silver at Rio 2016."
+  ],
+  "s": [
+   "2012 Summer Olympics",
+   "Tennis"
+  ]
+ },
+ "spg-oly-2016-peaty": {
+  "p": "Which British swimmer won consecutive Olympic men's 100m breaststroke gold medals (2016 Rio and 2020 Tokyo) and became the first human to swim the event in under 57 seconds (56.88s)?",
+  "c": [
+   "Nicolò Martinenghi",
+   "Adam Peaty",
+   "Cameron van der Burgh",
+   "Qin Haiyang"
+  ],
+  "e": "Great Britain's Adam Peaty ended a 28-year British men's Olympic swimming gold drought in world record time at Rio 2016, lowered the mark to an astonishing 56.88s in 2019, and defended his title at Tokyo 2020.",
+  "h": "His 2019 world record of 56.88 seconds revolutionized the men's 100m breaststroke.",
+  "r": [
+   "Wikipedia: \"Adam Peaty\""
+  ],
+  "n": [
+   "Italian swimmer who won men's 100m breaststroke gold at the 2024 Paris Olympics.",
+   null,
+   "South African swimmer who won men's 100m breaststroke gold at London 2012.",
+   "Chinese swimmer who swept the 50m, 100m, and 200m breaststroke at the 2023 World Championships."
+  ],
+  "s": [
+   "2016 Summer Olympics",
+   "Breaststroke"
+  ]
+ },
+ "spg-oly-1928-sonja-henie": {
+  "p": "Which Norwegian figure skater remains the only woman to win three consecutive Olympic singles gold medals (1928, 1932, and 1936) before becoming a Hollywood movie star?",
+  "c": [
+   "Katarina Witt",
+   "Peggy Fleming",
+   "Sonja Henie",
+   "Dorothy Hamill"
+  ],
+  "e": "Norway's Sonja Henie popularized white skates and short skirts in figure skating while winning three straight Olympic golds and ten straight World titles, then starred in blockbuster Hollywood ice musicals.",
+  "h": "She popularized short skating dresses and white boots before becoming one of Hollywood's top box-office stars.",
+  "r": [
+   "Wikipedia: \"Sonja Henie\""
+  ],
+  "n": [
+   "East German skater who won back-to-back Olympic women's singles golds in 1984 and 1988.",
+   "American skater who won women's figure skating gold at the 1968 Grenoble Olympics.",
+   null,
+   "1976 Innsbruck Olympic champion who popularized the \"Hamill wedge\" haircut."
+  ],
+  "s": [
+   "Figure skating",
+   "1936 Winter Olympics"
+  ]
+ },
+ "spg-oly-1968-killy": {
+  "p": "Which French alpine skier swept all three men's events (downhill, giant slalom, and slalom) at his home 1968 Grenoble Winter Olympics?",
+  "c": [
+   "Toni Sailer",
+   "Ingemar Stenmark",
+   "Alberto Tomba",
+   "Jean-Claude Killy"
+  ],
+  "e": "Competing on home snow in Grenoble in 1968, Jean-Claude Killy became only the second skier after Austria's Toni Sailer (1956) to sweep all three Olympic alpine events, later co-chairing the 1992 Albertville Winter Games.",
+  "h": "He became a French national hero by sweeping all three alpine skiing golds in Grenoble.",
+  "r": [
+   "Wikipedia: \"Jean-Claude Killy\""
+  ],
+  "n": [
+   "Austrian hero who became the first to sweep all three alpine skiing golds in 1956.",
+   "Swedish legend with 86 World Cup wins and two gold medals at the 1980 Winter Olympics.",
+   "Italian star who won two golds in 1988 Calgary and defended giant slalom in 1992.",
+   null
+  ],
+  "s": [
+   "1968 Winter Olympics",
+   "Alpine skiing"
+  ]
+ },
+ "spg-oly-1980-heiden": {
+  "p": "Which American speed skater achieved an unmatched Winter Olympic feat at Lake Placid in 1980 by winning all five men's events (500m to 10,000m) in Olympic record time?",
+  "c": [
+   "Eric Heiden",
+   "Johann Olav Koss",
+   "Sven Kramer",
+   "Nils van der Poel"
+  ],
+  "e": "Dominating sprints and distance races alike, Eric Heiden swept the 500m, 1,000m, 1,500m, 5,000m, and 10,000m (in a world record) at the 1980 Lake Placid Games—still the most individual golds won at a single Winter Olympics—before becoming a pro cyclist and orthopedic surgeon.",
+  "h": "He swept every distance from 500m to 10,000m and later became an orthopedic surgeon.",
+  "r": [
+   "Wikipedia: \"Eric Heiden\""
+  ],
+  "n": [
+   null,
+   "Norwegian skater who won three golds, all in world record time, at Lillehammer 1994.",
+   "Dutch skater who won an unprecedented three straight Olympic 5,000m golds (2010–2018).",
+   "Swedish skater who won 5,000m and world-record 10,000m gold at Beijing 2022."
+  ],
+  "s": [
+   "1980 Winter Olympics",
+   "Speed skating"
+  ]
+ },
+ "spg-oly-1984-witt": {
+  "p": "Which East German figure skater won consecutive Olympic women's singles gold medals in 1984 Sarajevo and 1988 Calgary, winning the famous \"Battle of the Carmens\"?",
+  "c": [
+   "Debi Thomas",
+   "Katarina Witt",
+   "Elizabeth Manley",
+   "Kristi Yamaguchi"
+  ],
+  "e": "East Germany's Katarina Witt became the first woman since Sonja Henie 52 years earlier to defend an Olympic figure skating title, captivating audiences with her 1988 Calgary free skate to Bizet's \"Carmen.\"",
+  "h": "She prevailed in the 1988 Calgary \"Battle of the Carmens\" to repeat as Olympic champion.",
+  "r": [
+   "Wikipedia: \"Katarina Witt\""
+  ],
+  "n": [
+   "Skated to Carmen against Witt in 1988 and became the first Black Winter Olympic medalist (bronze).",
+   null,
+   "Canadian skater who delighted home crowds by winning silver at Calgary 1988.",
+   "American skater who won women's figure skating gold at the 1992 Albertville Olympics."
+  ],
+  "s": [
+   "1988 Winter Olympics",
+   "Figure skating"
+  ]
+ },
+ "spg-oly-1998-daehlie": {
+  "p": "Which Norwegian cross-country skier won 12 Olympic medals (including 8 golds) from 1992 to 1998 and famously waited at the Nagano finish line to embrace Kenya's first Winter Olympian?",
+  "c": [
+   "Ole Einar Bjørndalen",
+   "Petter Northug",
+   "Bjørn Dæhlie",
+   "Dario Cologna"
+  ],
+  "e": "Norway's Bjørn Dæhlie dominated three straight Winter Games (1992, 1994, 1998) to collect 8 golds and 4 silvers, and won hearts worldwide at Nagano 1998 by waiting 20 minutes after finishing to greet Kenyan skier Philip Boit.",
+  "h": "At the 1998 Nagano Games, he waited at the finish line to hug Kenya's Philip Boit.",
+  "r": [
+   "Wikipedia: \"Bjørn Dæhlie\""
+  ],
+  "n": [
+   "Norwegian \"King of Biathlon\" who won 13 Winter Olympic medals (8 gold).",
+   "Norwegian cross-country star who won four medals (2 gold) at Vancouver 2010.",
+   null,
+   "Swiss cross-country skier who won four Olympic gold medals from 2010 to 2018."
+  ],
+  "s": [
+   "1998 Winter Olympics",
+   "Cross-country skiing"
+  ]
+ },
+ "spg-oly-2002-bjorndalen": {
+  "p": "Known as the \"King of Biathlon,\" which Norwegian athlete swept all four men's biathlon events at Salt Lake City 2002 and won 13 Winter Olympic medals (8 gold) across six Games?",
+  "c": [
+   "Martin Fourcade",
+   "Johannes Thingnes Bø",
+   "Quentin Fillon Maillet",
+   "Ole Einar Bjørndalen"
+  ],
+  "e": "Combining cross-country skiing with rifle marksmanship, Ole Einar Bjørndalen swept every biathlon gold in Salt Lake City 2002 and added two more golds at age 40 in Sochi 2014, alongside 20 World Championship titles.",
+  "h": "He swept all four men's biathlon golds at the 2002 Salt Lake City Winter Games.",
+  "r": [
+   "Wikipedia: \"Ole Einar Bjørndalen\""
+  ],
+  "n": [
+   "French biathlete who won five Olympic gold medals across 2014 Sochi and 2018 PyeongChang.",
+   "Norwegian biathlon star who won four gold medals at the 2022 Beijing Olympics.",
+   "French biathlete who won five medals (2 gold, 3 silver) at Beijing 2022.",
+   null
+  ],
+  "s": [
+   "2002 Winter Olympics",
+   "Biathlon"
+  ]
+ },
+ "spg-oly-2018-bjorgen": {
+  "p": "Which Norwegian cross-country skier holds the all-time Winter Olympic record for most career medals—15 total (8 gold, 4 silver, 3 bronze)—across five Games from 2002 to 2018?",
+  "c": [
+   "Marit Bjørgen",
+   "Therese Johaug",
+   "Ireen Wüst",
+   "Arianna Fontana"
+  ],
+  "e": "Returning after giving birth to her son, Norway's Marit Bjørgen won five medals at the 2018 PyeongChang Games to reach 15 career Winter Olympic medals, surpassing Ole Einar Bjørndalen's 13 as the all-time Winter leader.",
+  "h": "She has won more Winter Olympic medals (15) than any other athlete, male or female.",
+  "r": [
+   "Wikipedia: \"Marit Bjørgen\""
+  ],
+  "n": [
+   null,
+   "Norwegian cross-country skier who won three individual gold medals at Beijing 2022.",
+   "Dutch speed skater who won 13 Olympic medals, including gold at five straight Games.",
+   "Italian short-track star and Italy's most decorated Olympian with over 11 medals."
+  ],
+  "s": [
+   "2018 Winter Olympics",
+   "Cross-country skiing"
+  ]
+ },
+ "spg-oly-2006-shaun-white": {
+  "p": "Nicknamed the \"Flying Tomato,\" which American snowboarder won a record three Olympic men's halfpipe gold medals (2006 Turin, 2010 Vancouver, and 2018 PyeongChang)?",
+  "c": [
+   "Scotty James",
+   "Shaun White",
+   "Iouri Podladtchikov",
+   "Mark McMorris"
+  ],
+  "e": "Famous for his red hair and dual career as a pro skateboarder, Shaun White dominated Olympic halfpipe across three Games, sealing his dramatic third gold on the final run at PyeongChang 2018 ahead of Ayumu Hirano.",
+  "h": "He was famous for his red hair and also starred as a professional skateboarder.",
+  "r": [
+   "Wikipedia: \"Shaun White\""
+  ],
+  "n": [
+   "Australian snowboarder who won halfpipe bronze in 2018 and silver in 2022.",
+   null,
+   "Swiss snowboarder who won men's halfpipe gold at the 2014 Sochi Olympics.",
+   "Canadian snowboarder who won three straight Olympic slopestyle bronze medals."
+  ],
+  "s": [
+   "2018 Winter Olympics",
+   "Snowboarding"
+  ]
+ },
+ "spg-oly-2010-kim-yuna": {
+  "p": "Which South Korean figure skater shattered the world record score (228.56) to win her country's first Olympic figure skating gold at Vancouver 2010?",
+  "c": [
+   "Adelina Sotnikova",
+   "Joannie Rochette",
+   "Yuna Kim",
+   "Carolina Kostner"
+  ],
+  "e": "Dubbed \"Queen Yuna,\" South Korea's Yuna Kim delivered flawless James Bond and Gershwin programs at Vancouver 2010 for a record-shattering gold, added silver at Sochi 2014, and lit the Olympic cauldron at PyeongChang 2018.",
+  "h": "Known as \"Queen Yuna,\" she later lit the cauldron at the 2018 PyeongChang Opening Ceremony.",
+  "r": [
+   "Wikipedia: \"Yuna Kim\""
+  ],
+  "n": [
+   "Russian skater who won women's figure skating gold on home ice at Sochi 2014.",
+   "Canadian skater who bravely won bronze at Vancouver 2010 days after her mother died.",
+   null,
+   "Italian figure skating star who won women's singles bronze at Sochi 2014."
+  ],
+  "s": [
+   "2010 Winter Olympics",
+   "Figure skating"
+  ]
+ },
+ "spg-oly-2014-hanyu": {
+  "p": "Which Japanese figure skater became the first man in 66 years to win back-to-back Olympic singles gold medals (2014 Sochi and 2018 PyeongChang)?",
+  "c": [
+   "Dick Button",
+   "Evgeni Plushenko",
+   "Javier Fernández",
+   "Yuzuru Hanyu"
+  ],
+  "e": "Sendai native Yuzuru Hanyu became the first Asian man to win Olympic figure skating gold at Sochi 2014, then returned from a severe ankle injury to win PyeongChang 2018 with his iconic \"Seimei\" free skate—the first repeat since Dick Button in 1952.",
+  "h": "His \"Seimei\" free skate in PyeongChang secured the first men's repeat since 1952.",
+  "r": [
+   "Wikipedia: \"Yuzuru Hanyu\""
+  ],
+  "n": [
+   "American pioneer who previously won back-to-back men's singles golds in 1948 and 1952.",
+   "Russian skater who won four Olympic medals, including 2006 individual and 2014 team gold.",
+   "Won Spain's first Olympic figure skating medal (bronze) at PyeongChang 2018.",
+   null
+  ],
+  "s": [
+   "2018 Winter Olympics",
+   "Figure skating"
+  ]
+ },
+ "spg-oly-2018-ledecka": {
+  "p": "Which Czech athlete stunned the sports world at the 2018 PyeongChang Winter Olympics by becoming the first woman to win gold in two different sports—alpine skiing and snowboarding—at the same Games?",
+  "c": [
+   "Ester Ledecká",
+   "Mikaela Shiffrin",
+   "Lindsey Vonn",
+   "Lara Gut-Behrami"
+  ],
+  "e": "Primarily a snowboarder, Ester Ledecká raced the women's super-G on borrowed skis in PyeongChang and won by 0.01 seconds—staring in disbelief at the scoreboard—before claiming snowboarding parallel giant slalom gold a week later.",
+  "h": "She raced on borrowed skis to win the super-G by 0.01 seconds before taking snowboarding gold.",
+  "r": [
+   "Wikipedia: \"Ester Ledecká\""
+  ],
+  "n": [
+   null,
+   "American alpine skiing superstar with the all-time World Cup wins record and two Olympic golds.",
+   "American speed specialist who won Olympic downhill gold at Vancouver 2010.",
+   "Swiss skier who won women's super-G gold at the 2022 Beijing Olympics."
+  ],
+  "s": [
+   "2018 Winter Olympics",
+   "Alpine skiing",
+   "Snowboarding"
+  ]
+ },
+ "spg-oly-2018-chloe-kim": {
+  "p": "Which American snowboarder won women's halfpipe gold at age 17 in PyeongChang 2018 and became the first woman to repeat in the event at Beijing 2022?",
+  "c": [
+   "Kelly Clark",
+   "Chloe Kim",
+   "Jamie Anderson",
+   "Anna Gasser"
+  ],
+  "e": "Landing back-to-back 1080 spins, Korean American prodigy Chloe Kim captured PyeongChang 2018 halfpipe gold at just 17 and comfortably defended her title with a dominant opening run at Beijing 2022.",
+  "h": "She landed back-to-back 1080s to win gold at age 17 in PyeongChang and repeated in Beijing.",
+  "r": [
+   "Wikipedia: \"Chloe Kim\""
+  ],
+  "n": [
+   "American halfpipe pioneer who won gold in 2002 and bronze in 2010 and 2014.",
+   null,
+   "American snowboarder who won consecutive women's slopestyle golds in 2014 and 2018.",
+   "Austrian snowboarder who won consecutive women's big air golds in 2018 and 2022."
+  ],
+  "s": [
+   "2022 Winter Olympics",
+   "Snowboarding"
+  ]
+ },
+ "spg-oly-2022-nathan-chen": {
+  "p": "Known as the \"Quad King,\" which American figure skater landed five quadruple jumps in his free skate to win men's singles gold at the 2022 Beijing Winter Olympics?",
+  "c": [
+   "Ilia Malinin",
+   "Jason Brown",
+   "Nathan Chen",
+   "Patrick Chan"
+  ],
+  "e": "Balancing Yale University studies with elite skating, Nathan Chen bounced back from his 2018 PyeongChang short program setback to set a world-record short program and land five quads in his \"Rocketman\" free skate for gold at Beijing 2022.",
+  "h": "A Yale student, he skated his golden Beijing free program to Elton John's \"Rocketman.\"",
+  "r": [
+   "Wikipedia: \"Nathan Chen\""
+  ],
+  "n": [
+   "American skater who became the first person to land a quadruple Axel in competition.",
+   "Artistic American skater who won 2014 team bronze and placed 6th at Beijing 2022.",
+   null,
+   "Three-time World champion from Canada who won Olympic silver at Sochi 2014."
+  ],
+  "s": [
+   "2022 Winter Olympics",
+   "Figure skating"
+  ]
+ },
+ "spg-oly-2022-eileen-gu": {
+  "p": "Representing China at the 2022 Beijing Winter Olympics, which 18-year-old freestyle skier became the first action-sports athlete to win three medals (big air gold, halfpipe gold, slopestyle silver) at a single Games?",
+  "c": [
+   "Mathilde Gremaud",
+   "Tess Ledeux",
+   "Cassie Sharpe",
+   "Eileen Gu"
+  ],
+  "e": "Born in San Francisco and competing for her mother's homeland of China, 18-year-old Eileen Gu won gold in big air and halfpipe plus silver in slopestyle at Beijing 2022 while also pursuing fashion modeling and Stanford University studies.",
+  "h": "She combines freestyle skiing with fashion modeling and studies at Stanford University.",
+  "r": [
+   "Wikipedia: \"Eileen Gu\""
+  ],
+  "n": [
+   "Swiss freestyle skier who edged Gu for women's slopestyle gold at Beijing 2022.",
+   "French freestyle skier who won women's big air silver at Beijing 2022.",
+   "Canadian skier who won halfpipe gold in 2018 and silver in 2022.",
+   null
+  ],
+  "s": [
+   "2022 Winter Olympics",
+   "Freestyle skiing"
+  ]
+ },
+ "spg-oly-2022-wust": {
+  "p": "Which Dutch speed skater became the first athlete in Summer or Winter Olympic history to win an individual gold medal at five consecutive Games (2006 Turin through 2022 Beijing)?",
+  "c": [
+   "Ireen Wüst",
+   "Claudia Pechstein",
+   "Bonnie Blair",
+   "Irene Schouten"
+  ],
+  "e": "Winning the 3,000m at age 19 in Turin 2006 and continuing through 2010, 2014, 2018, and the 1,500m at age 35 in Beijing 2022, Dutch star Ireen Wüst became the first Olympian ever—Summer or Winter—to claim individual gold at five straight Games.",
+  "h": "From age 19 in 2006 to age 35 in 2022, she won an individual speed skating gold at five consecutive Games.",
+  "r": [
+   "Wikipedia: \"Ireen Wüst\""
+  ],
+  "n": [
+   null,
+   "German skater who competed in a women's record eight Winter Olympics, winning five golds.",
+   "American sprinter who won five Olympic golds, including three straight in the 500m (1988–1994).",
+   "Dutch skater who won three golds (3,000m, 5,000m, mass start) at Beijing 2022."
+  ],
+  "s": [
+   "2022 Winter Olympics",
+   "Speed skating"
+  ]
+ },
+ "spg-oly-1994-koss": {
+  "p": "Which Norwegian speed skater won three gold medals (1,500m, 5,000m, and 10,000m)—all in world record times—at his home 1994 Lillehammer Olympics before donating his bonus to charity?",
+  "c": [
+   "Shani Davis",
+   "Johann Olav Koss",
+   "Dan Jansen",
+   "Tomas Gustafson"
+  ],
+  "e": "Cheered on by home fans in 1994, Johann Olav Koss broke the world record in all three of his golden races at Lillehammer, then donated his prize money to humanitarian relief and later founded the international NGO Right To Play.",
+  "h": "He later became a physician and founded the global children's charity Right To Play.",
+  "r": [
+   "Wikipedia: \"Johann Olav Koss\""
+  ],
+  "n": [
+   "American skater who won consecutive Olympic 1,000m golds in 2006 and 2010.",
+   null,
+   "American sprinter who set a world record to win emotional 1,000m gold at Lillehammer 1994.",
+   "Swedish skater who won 5,000m and 10,000m golds at the 1988 Calgary Olympics."
+  ],
+  "s": [
+   "1994 Winter Olympics",
+   "Speed skating"
+  ]
+ },
+ "spg-oly-2010-vonn": {
+  "p": "Which American speed specialist became the first U.S. woman to win Olympic downhill gold at the 2010 Vancouver Winter Games?",
+  "c": [
+   "Mikaela Shiffrin",
+   "Tina Maze",
+   "Lindsey Vonn",
+   "Annika Sörenstam"
+  ],
+  "e": "Known for dominating high-speed downhill courses, Lindsey Vonn overcame a bruised shin to win America's first women's Olympic downhill gold (plus super-G bronze) at Vancouver 2010 and amassed 82 World Cup wins.",
+  "h": "A downhill specialist, she racked up 82 Alpine Skiing World Cup victories.",
+  "r": [
+   "Wikipedia: \"Lindsey Vonn\""
+  ],
+  "n": [
+   "Fellow American technical specialist who surpassed Vonn's 82 World Cup victories.",
+   "Slovenian skier who won both downhill and giant slalom gold at Sochi 2014.",
+   null,
+   "Swedish golf legend, not an alpine skier."
+  ],
+  "s": [
+   "2010 Winter Olympics",
+   "Alpine skiing"
+  ]
+ },
+ "spg-oly-2014-shiffrin": {
+  "p": "Which American alpine skier won Olympic slalom gold at age 18 in Sochi 2014, added giant slalom gold in 2018, and broke Ingemar Stenmark's record for the most Alpine World Cup wins ever?",
+  "c": [
+   "Petra Vlhová",
+   "Sara Hector",
+   "Sofia Goggia",
+   "Mikaela Shiffrin"
+  ],
+  "e": "Becoming the youngest Olympic slalom champion in history at Sochi 2014, Mikaela Shiffrin went on in 2023 to surpass Ingemar Stenmark's long-standing mark of 86 victories to hold the all-time Alpine Skiing World Cup wins record for men or women.",
+  "h": "In 2023, she broke Ingemar Stenmark's mark of 86 wins to become the all-time World Cup leader.",
+  "r": [
+   "Wikipedia: \"Mikaela Shiffrin\""
+  ],
+  "n": [
+   "Won Slovakia's first Olympic alpine skiing gold in the women's slalom at Beijing 2022.",
+   "Swedish skier who won women's giant slalom gold at the 2022 Beijing Olympics.",
+   "Italian speed specialist who won women's downhill gold at PyeongChang 2018.",
+   null
+  ],
+  "s": [
+   "2014 Winter Olympics",
+   "Alpine skiing"
+  ]
+ },
+ "spg-oly-1998-hermann-maier": {
+  "p": "Nicknamed the \"Herminator,\" which Austrian skier walked away from a terrifying downhill crash at the 1998 Nagano Olympics and came back days later to win super-G and giant slalom gold?",
+  "c": [
+   "Hermann Maier",
+   "Marcel Hirscher",
+   "Bode Miller",
+   "Aksel Lund Svindal"
+  ],
+  "e": "A former bricklayer, Austria's Hermann Maier flew through two safety fences in a dramatic Nagano downhill crash, escaped serious injury, and roared back just three days later to win gold in both the super-G and giant slalom.",
+  "h": "His nickname combines his first name with the movie \"The Terminator\" after his comeback from a crash.",
+  "r": [
+   "Wikipedia: \"Hermann Maier\""
+  ],
+  "n": [
+   null,
+   "Austrian technical giant who won eight straight overall World Cups and two golds in 2018.",
+   "American star who won super combined gold at the 2010 Vancouver Winter Olympics.",
+   "Norwegian speed specialist who won Olympic golds in 2010 and 2018."
+  ],
+  "s": [
+   "1998 Winter Olympics",
+   "Alpine skiing"
+  ]
+ },
+ "spg-oly-2006-shani-davis": {
+  "p": "Which American speed skater became the first Black athlete to win an individual Winter Olympic gold medal when he won the men's 1,000m at Turin 2006—and defended it in 2010?",
+  "c": [
+   "Chad Hedrick",
+   "Shani Davis",
+   "Apolo Anton Ohno",
+   "Erin Jackson"
+  ],
+  "e": "Born in Chicago, Shani Davis transitioned from short track to long track speed skating, capturing historic men's 1,000m gold at Turin 2006 and repeating in Vancouver 2010 (alongside two 1,500m silvers).",
+  "h": "He won consecutive men's 1,000m speed skating golds at the 2006 and 2010 Winter Games.",
+  "r": [
+   "Wikipedia: \"Shani Davis\""
+  ],
+  "n": [
+   "Former inline skater who won men's 5,000m gold for the U.S. at Turin 2006.",
+   null,
+   "Short-track star who won a U.S. Winter Olympic record eight medals.",
+   "Became the first Black woman to win individual Winter Olympic gold in the 500m at Beijing 2022."
+  ],
+  "s": [
+   "2006 Winter Olympics",
+   "Speed skating"
+  ]
+ },
+ "spg-oly-2018-klaebo": {
+  "p": "Which Norwegian cross-country skier won three gold medals at age 21 in PyeongChang 2018, two more in Beijing 2022, and is famed for his uphill running \"Klæbo stride\"?",
+  "c": [
+   "Alexander Bolshunov",
+   "Martin Johnsrud Sundby",
+   "Johannes Høsflot Klæbo",
+   "Iivo Niskanen"
+  ],
+  "e": "Norway's Johannes Høsflot Klæbo became the youngest male Olympic cross-country skiing champion at PyeongChang 2018 with three golds and revolutionized uphill sprinting with his explosive running stride.",
+  "h": "He is famed for literally running up steep ski hills with a technique named after him.",
+  "r": [
+   "Wikipedia: \"Johannes Høsflot Klæbo\""
+  ],
+  "n": [
+   "Won five medals (3 gold) in cross-country skiing at the 2022 Beijing Olympics.",
+   "Norwegian skier who won relay and team sprint gold at PyeongChang 2018.",
+   null,
+   "Finnish skier who won three Olympic cross-country gold medals from 2014 to 2022."
+  ],
+  "s": [
+   "2018 Winter Olympics",
+   "Cross-country skiing"
+  ]
+ },
+ "spg-wc-pele-3titles": {
+  "p": "Known as the \"King of Football,\" which Brazilian legend remains the only player in history to win three FIFA World Cups (1958, 1962, and 1970)?",
+  "c": [
+   "Diego Maradona",
+   "Franz Beckenbauer",
+   "Johan Cruyff",
+   "Pelé"
+  ],
+  "e": "Bursting onto the global stage by scoring twice in the 1958 final at age 17, Pelé helped Brazil win three World Cups (1958, 1962, and 1970) and turned the No. 10 jersey into football's most iconic number.",
+  "h": "He debuted in the 1958 World Cup at age 17 and made Brazil's No. 10 shirt legendary.",
+  "r": [
+   "Wikipedia: \"Pelé\""
+  ],
+  "n": [
+   "Argentine genius who captained Argentina to victory at the 1986 Mexico World Cup.",
+   "German \"Kaiser\" who won the World Cup both as a player (1974) and as a manager (1990).",
+   "Dutch icon of \"Total Football\" who won the Golden Ball at the 1974 World Cup.",
+   null
+  ],
+  "s": [
+   "FIFA World Cup",
+   "Brazil national football team"
+  ]
+ },
+ "spg-wc-2022-argentina": {
+  "p": "Which nation defeated France in a dramatic 3–3 penalty shootout at the 2022 FIFA World Cup final in Qatar to win its third title after a 36-year wait?",
+  "c": [
+   "Argentina",
+   "France",
+   "Croatia",
+   "Morocco"
+  ],
+  "e": "In one of the greatest finals ever played, Lionel Messi scored twice and Kylian Mbappé netted a hat-trick before goalkeeper Emiliano Martínez shone in the shootout to give Argentina its first World Cup since 1986.",
+  "h": "Captain Lionel Messi lifted the trophy 36 years after Diego Maradona did in 1986.",
+  "r": [
+   "Wikipedia: \"2022 FIFA World Cup\""
+  ],
+  "n": [
+   null,
+   "Finished runner-up despite Kylian Mbappé scoring a hat-trick in the final.",
+   "Followed up its 2018 runner-up finish by taking third place in Qatar 2022.",
+   "Made history as the first African nation to reach the FIFA World Cup semifinals."
+  ],
+  "s": [
+   "FIFA World Cup",
+   "Qatar"
+  ]
+ },
+ "spg-wc-2018-france": {
+  "p": "Led by 19-year-old Kylian Mbappé and manager Didier Deschamps, which nation won its second FIFA World Cup in Russia in 2018?",
+  "c": [
+   "Croatia",
+   "France",
+   "Belgium",
+   "Germany"
+  ],
+  "e": "Defeating Croatia 4–2 in Moscow, France captured its second World Cup 20 years after 1998, while Didier Deschamps joined Mário Zagallo and Franz Beckenbauer as the only people to win the tournament as both player and manager.",
+  "h": "Twenty years after their 1998 triumph, Didier Deschamps won again—this time as head coach.",
+  "r": [
+   "Wikipedia: \"2018 FIFA World Cup\""
+  ],
+  "n": [
+   "Reached its first World Cup final, with Luka Modrić winning the Golden Ball.",
+   null,
+   "Achieved its best-ever World Cup finish by taking third place in 2018.",
+   "Entered as defending 2014 champions but was eliminated in the group stage."
+  ],
+  "s": [
+   "FIFA World Cup",
+   "Kylian Mbappé"
+  ]
+ },
+ "spg-wc-klose-16goals": {
+  "p": "Which German striker scored 16 goals across four FIFA World Cups (2002–2014) to surpass Brazil's Ronaldo as the tournament's all-time top scorer?",
+  "c": [
+   "Gerd Müller",
+   "Ronaldo",
+   "Miroslav Klose",
+   "Just Fontaine"
+  ],
+  "e": "Polish-born German forward Miroslav Klose netted his record-breaking 16th World Cup goal during Germany's 7–1 semifinal win over Brazil in 2014 before lifting the trophy in the final.",
+  "h": "He was famous for his front-flip goal celebration and broke the record during the 2014 Brazil tournament.",
+  "r": [
+   "Wikipedia: \"Miroslav Klose\""
+  ],
+  "n": [
+   "West German \"Bomber\" who scored 14 goals across the 1970 and 1974 World Cups.",
+   "Brazilian striker who scored 15 World Cup goals (1998–2006) before Klose passed him.",
+   null,
+   "French striker who set an unbroken single-tournament record of 13 goals in 1958."
+  ],
+  "s": [
+   "FIFA World Cup",
+   "2014 FIFA World Cup"
+  ]
+ },
+ "spg-wc-2023-women-spain": {
+  "p": "Which nation defeated England 1–0 in Sydney to win its first-ever FIFA Women's World Cup in 2023, becoming only the second country after Germany to win both the men's and women's tournaments?",
+  "c": [
+   "United States",
+   "England",
+   "Sweden",
+   "Spain"
+  ],
+  "e": "Powered by Golden Ball winner Aitana Bonmatí and captain Olga Carmona's decisive final strike, Spain lifted the 2023 Women's World Cup co-hosted by Australia and New Zealand to match Germany as dual men's and women's champions.",
+  "h": "Aitana Bonmatí won the Golden Ball, and Olga Carmona scored the winning goal in the final.",
+  "r": [
+   "Wikipedia: \"2023 FIFA Women's World Cup\""
+  ],
+  "n": [
+   "Record four-time champions, eliminated by Sweden in the 2023 Round of 16.",
+   "European champions who reached the final but lost 1–0 to Spain.",
+   "Defeated co-host Australia to finish third at the 2023 Women's World Cup.",
+   null
+  ],
+  "s": [
+   "FIFA Women's World Cup",
+   "Aitana Bonmatí"
+  ]
+ },
+ "spg-tennis-nadal-14rg": {
+  "p": "Nicknamed the \"King of Clay,\" which Spanish tennis legend won an astonishing 14 men's singles titles at the French Open (Roland-Garros)?",
+  "c": [
+   "Rafael Nadal",
+   "Björn Borg",
+   "Roger Federer",
+   "Carlos Alcaraz"
+  ],
+  "e": "Wielding ferocious left-handed topspin, Rafael Nadal compiled a staggering 112–4 match record at Roland-Garros between 2005 and 2022, setting the all-time record for the most titles at any single Grand Slam event.",
+  "h": "A left-handed Mallorcan, he compiled a 112–4 career record on the clay of Roland-Garros.",
+  "r": [
+   "Wikipedia: \"Rafael Nadal\""
+  ],
+  "n": [
+   null,
+   "Swedish legend who won six French Open titles and five straight Wimbledons.",
+   "Swiss \"King of Grass\" who won a men's record eight Wimbledon singles titles.",
+   "Young Spanish star who won both the French Open and Wimbledon in 2024."
+  ],
+  "s": [
+   "French Open",
+   "Grand Slam (tennis)"
+  ]
+ },
+ "spg-tennis-federer-8wimbledon": {
+  "p": "Which Swiss tennis icon won a men's record eight Wimbledon singles championships and 20 Grand Slam titles overall?",
+  "c": [
+   "Pete Sampras",
+   "Roger Federer",
+   "Novak Djokovic",
+   "Boris Becker"
+  ],
+  "e": "Switzerland's Roger Federer won five straight Wimbledon titles from 2003 to 2007 and captured a men's record eighth in 2017 without dropping a single set, defining an era alongside Nadal and Djokovic.",
+  "h": "Part of tennis's \"Big Three,\" he won five straight Wimbledons and eight in total.",
+  "r": [
+   "Wikipedia: \"Roger Federer\""
+  ],
+  "n": [
+   "American great who won seven Wimbledon singles titles in the 1990s.",
+   null,
+   "Serbian star with a record 24 Grand Slams, including 10 Australian Opens and 7 Wimbledons.",
+   "German star who won Wimbledon in 1985 at age 17 as the youngest men's champion."
+  ],
+  "s": [
+   "Wimbledon Championships",
+   "Grand Slam (tennis)"
+  ]
+ },
+ "spg-tennis-serena-23": {
+  "p": "Which American star won an Open Era record 23 Grand Slam women's singles titles, clinching her 23rd at the 2017 Australian Open while pregnant?",
+  "c": [
+   "Margaret Court",
+   "Steffi Graf",
+   "Serena Williams",
+   "Maria Sharapova"
+  ],
+  "e": "Dominating women's tennis for more than two decades with her booming serve and power, Serena Williams surpassed Steffi Graf's 22 Open Era titles at Melbourne Park in January 2017.",
+  "h": "Her 2017 Australian Open victory moved her past Steffi Graf's 22 Open Era titles.",
+  "r": [
+   "Wikipedia: \"Serena Williams\""
+  ],
+  "n": [
+   "Australian great who won 24 singles majors across the amateur and Open eras.",
+   "German legend who holds the second-highest Open Era women's mark with 22 majors.",
+   null,
+   "Russian star who achieved a career Grand Slam with five major singles titles."
+  ],
+  "s": [
+   "Grand Slam (tennis)",
+   "Australian Open"
+  ]
+ },
+ "spg-nba-jordan-6rings": {
+  "p": "Wearing No. 23 for the Chicago Bulls, which basketball icon led two \"three-peats\" (six NBA championships) and won Finals MVP in all six series?",
+  "c": [
+   "Kobe Bryant",
+   "Bill Russell",
+   "Kareem Abdul-Jabbar",
+   "Michael Jordan"
+  ],
+  "e": "Known as \"Air Jordan,\" Michael Jordan won consecutive NBA championships from 1991 to 1993 and again from 1996 to 1998 after a brief baseball stint, retiring with a record 10 scoring titles and a flawless 6–0 NBA Finals mark.",
+  "h": "His airborne dunks inspired the global \"Air Jordan\" sneaker brand.",
+  "r": [
+   "Wikipedia: \"Michael Jordan\""
+  ],
+  "n": [
+   "Los Angeles Lakers legend nicknamed \"Black Mamba\" who won five NBA championships.",
+   "Boston Celtics center who won an all-time player record 11 NBA championships.",
+   "Hall of Fame center with six NBA titles and a record six regular-season MVPs.",
+   null
+  ],
+  "s": [
+   "NBA",
+   "Chicago Bulls"
+  ]
+ },
+ "spg-nba-lebron-40000": {
+  "p": "Nicknamed \"King James,\" which NBA superstar became the league's all-time leading scorer in 2023 and the first player to surpass 40,000 career points in 2024?",
+  "c": [
+   "LeBron James",
+   "Stephen Curry",
+   "Kevin Durant",
+   "Nikola Jokić"
+  ],
+  "e": "Drafted first overall straight out of high school in 2003, LeBron James won NBA championships and Finals MVPs with three different franchises (Heat, Cavaliers, Lakers), crossed 40,000 points in March 2024, and won Paris 2024 Olympic MVP.",
+  "h": "He won NBA Finals MVPs with three different teams and also earned MVP at the 2024 Paris Olympics.",
+  "r": [
+   "Wikipedia: \"LeBron James\""
+  ],
+  "n": [
+   null,
+   "NBA's all-time leader in three-point field goals made and four-time champion.",
+   "Scored his way to a U.S. men's record four Olympic basketball gold medals.",
+   "Serbian Denver Nuggets center who has won three NBA regular-season MVP awards."
+  ],
+  "s": [
+   "NBA",
+   "2024 Summer Olympics"
+  ]
+ },
+ "spg-mlb-ohtani-5050": {
+  "p": "Which Los Angeles Dodgers superstar became the first player in Major League Baseball history to hit 50 home runs and steal 50 bases (\"50–50\") in a single season in 2024?",
+  "c": [
+   "Aaron Judge",
+   "Shohei Ohtani",
+   "Ronald Acuña Jr.",
+   "Babe Ruth"
+  ],
+  "e": "Focusing solely on hitting while rehabbing his pitching elbow in 2024, two-way phenom Shohei Ohtani posted 54 home runs and 59 stolen bases, helped the Dodgers win the World Series, and became the first full-time DH to win unanimous MVP.",
+  "h": "He clinched the milestone on September 19, 2024 with a historic 6-for-6, 3-homer, 10-RBI game.",
+  "r": [
+   "Wikipedia: \"Shohei Ohtani\""
+  ],
+  "n": [
+   "New York Yankees slugger who hit an American League record 62 home runs in 2022.",
+   null,
+   "Became the first MLB player to record 40 home runs and 70 stolen bases in 2023.",
+   "Legendary two-way pioneer of a century ago who transformed baseball's home run era."
+  ],
+  "s": [
+   "Major League Baseball",
+   "50–50 club"
+  ]
+ },
+ "spg-mlb-babe-ruth": {
+  "p": "Which American baseball icon began his career as a star pitcher for the Red Sox before moving to the Yankees, revolutionizing the game with 714 career home runs?",
+  "c": [
+   "Lou Gehrig",
+   "Hank Aaron",
+   "Babe Ruth",
+   "Jackie Robinson"
+  ],
+  "e": "Nicknamed \"The Bambino,\" Babe Ruth ended baseball's low-scoring dead-ball era with 60 home runs in 1927 and 714 overall—after having already starred as an elite two-way player who won 13 games on the mound and led the league in homers in 1918.",
+  "h": "Nicknamed \"The Bambino,\" he wore No. 3 for the New York Yankees.",
+  "r": [
+   "Wikipedia: \"Babe Ruth\""
+  ],
+  "n": [
+   "Ruth's Yankees teammate nicknamed the \"Iron Horse\" who played 2,130 consecutive games.",
+   "Broke Babe Ruth's career home run record in 1974 and finished with 755 homers.",
+   null,
+   "Broke MLB's color barrier in 1947; his No. 42 is retired across all teams."
+  ],
+  "s": [
+   "Major League Baseball",
+   "New York Yankees"
+  ]
+ },
+ "spg-f1-schumacher-hamilton": {
+  "p": "Which two Formula 1 drivers share the all-time record of seven Drivers' World Championships?",
+  "c": [
+   "Ayrton Senna and Alain Prost",
+   "Juan Manuel Fangio and Sebastian Vettel",
+   "Niki Lauda and Max Verstappen",
+   "Michael Schumacher and Lewis Hamilton"
+  ],
+  "e": "Germany's Michael Schumacher (five straight with Ferrari among his seven) and Britain's Lewis Hamilton (who also became the first F1 driver to surpass 100 Grand Prix victories) sit jointly atop Formula 1 history with seven world titles each.",
+  "h": "One dominated with Ferrari in the early 2000s, and the other holds the all-time record for Grand Prix wins.",
+  "r": [
+   "Wikipedia: \"History of Formula One\""
+  ],
+  "n": [
+   "Iconic rivals who won three and four F1 World Championships, respectively.",
+   "Won five and four F1 World Championships, respectively.",
+   "Lauda won three championships; Verstappen won four straight from 2021 to 2024.",
+   null
+  ],
+  "s": [
+   "Formula One",
+   "Formula One World Drivers' Champion"
+  ]
+ },
+ "spg-f1-senna": {
+  "p": "Revered as a master of wet-weather racing, which Brazilian Formula 1 legend won three World Championships (1988, 1990, 1991) with McLaren-Honda?",
+  "c": [
+   "Ayrton Senna",
+   "Alain Prost",
+   "Nelson Piquet",
+   "Nigel Mansell"
+  ],
+  "e": "Brazil's Ayrton Senna won three World Championships with McLaren-Honda and a record six Monaco Grands Prix before his tragic death at age 34 during the 1994 San Marino Grand Prix.",
+  "h": "He holds the record of six victories at the Monaco Grand Prix.",
+  "r": [
+   "Wikipedia: \"Ayrton Senna\""
+  ],
+  "n": [
+   null,
+   "French rival nicknamed \"The Professor\" who won four F1 titles.",
+   "Fellow Brazilian driver who won three F1 titles in 1981, 1983, and 1987.",
+   "British racer who won the 1992 F1 World Championship with Williams."
+  ],
+  "s": [
+   "Formula One",
+   "Monaco Grand Prix"
+  ]
+ },
+ "spg-cycling-merckx": {
+  "p": "Nicknamed \"The Cannibal\" for his insatiable appetite for winning, which Belgian cyclist won five Tours de France, five Giros d'Italia, and over 500 races?",
+  "c": [
+   "Bernard Hinault",
+   "Eddy Merckx",
+   "Miguel Induráin",
+   "Tadej Pogačar"
+  ],
+  "e": "Widely considered the greatest road cyclist of all time, Belgium's Eddy Merckx won 11 Grand Tours (5 Tour, 5 Giro, 1 Vuelta), 3 World Championships, and 19 Monument classics.",
+  "h": "He won both the Tour de France and the Giro d'Italia five times each.",
+  "r": [
+   "Wikipedia: \"Eddy Merckx\""
+  ],
+  "n": [
+   "French five-time Tour de France winner nicknamed \"The Badger.\"",
+   null,
+   "Spanish cyclist who became the first to win five consecutive Tours de France (1991–1995).",
+   "Slovenian star who completed cycling's Triple Crown in 2024."
+  ],
+  "s": [
+   "Tour de France",
+   "Road bicycle racing"
+  ]
+ },
+ "spg-cycling-pogacar-2024": {
+  "p": "Which Slovenian cyclist became only the third man in history—after Eddy Merckx and Stephen Roche—to win cycling's \"Triple Crown\" (Giro d'Italia, Tour de France, and World Championship road race) in 2024?",
+  "c": [
+   "Jonas Vingegaard",
+   "Primož Roglič",
+   "Tadej Pogačar",
+   "Remco Evenepoel"
+  ],
+  "e": "Adding a dominant Giro d'Italia victory, his third Tour de France title, and a solo World Championship triumph in Zurich in 2024, Slovenia's Tadej Pogačar completed cycling's first men's Triple Crown in 37 years.",
+  "h": "He first won the Tour de France at age 21 and won his third title in 2024.",
+  "r": [
+   "Wikipedia: \"Tadej Pogačar\""
+  ],
+  "n": [
+   "Danish rival who won consecutive Tours de France in 2022 and 2023.",
+   "Fellow Slovenian who won Tokyo Olympic time trial gold and four Vueltas a España.",
+   null,
+   "Belgian star who swept Olympic road race and time trial gold at Paris 2024."
+  ],
+  "s": [
+   "Tour de France",
+   "Triple Crown of Cycling"
+  ]
+ },
+ "spg-boxing-pacquiao-8divisions": {
+  "p": "Nicknamed \"PacMan,\" which Filipino boxer is the only fighter in history to win world championships across eight weight divisions before serving as a senator in the Philippines?",
+  "c": [
+   "Floyd Mayweather Jr.",
+   "Oscar De La Hoya",
+   "Mike Tyson",
+   "Manny Pacquiao"
+  ],
+  "e": "Rising from flyweight to light middleweight, Manny Pacquiao combined blinding hand speed and punching power to capture world titles in an unmatched eight weight classes, later serving as a Philippine senator and running for president in 2022.",
+  "h": "He rose from flyweight to light middleweight and later served in the Philippine Senate.",
+  "r": [
+   "Wikipedia: \"Manny Pacquiao\""
+  ],
+  "n": [
+   "Retired 50–0 across five weight classes and defeated Pacquiao in 2015.",
+   "1992 Olympic gold medalist who won pro titles in six weight divisions.",
+   "Became the youngest heavyweight world champion in boxing history at age 20.",
+   null
+  ],
+  "s": [
+   "Professional boxing",
+   "Philippines"
+  ]
+ },
+ "spg-golf-woods-15majors": {
+  "p": "Which American golfer won 15 major championships and achieved the unique \"Tiger Slam\" by holding all four men's major trophies simultaneously across 2000–2001?",
+  "c": [
+   "Tiger Woods",
+   "Jack Nicklaus",
+   "Arnold Palmer",
+   "Rory McIlroy"
+  ],
+  "e": "After winning the 1997 Masters by 12 strokes at age 21, Tiger Woods held all four major titles at once in 2000–2001 and produced an unforgettable comeback to win his fifth Masters and 15th major in 2019.",
+  "h": "Famous for wearing a red shirt on Sundays, he made a triumphant comeback at the 2019 Masters.",
+  "r": [
+   "Wikipedia: \"Tiger Woods\""
+  ],
+  "n": [
+   null,
+   "\"The Golden Bear,\" who holds the men's all-time record with 18 major championships.",
+   "\"The King,\" who won seven majors and popularized golf in the television era.",
+   "Northern Irish star with multiple major victories including the US Open and Open Championship."
+  ],
+  "s": [
+   "Masters Tournament",
+   "Golf"
+  ]
+ },
+ "spg-rugby-allblacks-haka": {
+  "p": "Three-time Rugby World Cup champions famous for performing the traditional Māori \"haka\" before matches—what is the nickname of New Zealand's national rugby union team?",
+  "c": [
+   "The Springboks",
+   "The All Blacks",
+   "The Wallabies",
+   "Les Bleus"
+  ],
+  "e": "Named for their jet-black kit with a silver fern emblem, New Zealand's All Blacks won the inaugural 1987 Rugby World Cup and became the first back-to-back champions in 2011 and 2015.",
+  "h": "Their name comes directly from the color of their uniform.",
+  "r": [
+   "Wikipedia: \"New Zealand national rugby union team\""
+  ],
+  "n": [
+   "Nickname of South Africa's national rugby team, record four-time World Cup winners.",
+   null,
+   "Nickname of Australia's national rugby team, two-time World Cup winners.",
+   "Nickname of France's national teams, referring to their blue jerseys."
+  ],
+  "s": [
+   "Rugby World Cup",
+   "Haka"
+  ]
+ },
+ "spg-rugby-springboks-4titles": {
+  "p": "Which nation has won a record four Rugby World Cup titles (1995, 2007, 2019, and 2023), including back-to-back triumphs in Japan and France?",
+  "c": [
+   "New Zealand",
+   "Australia",
+   "South Africa",
+   "England"
+  ],
+  "e": "Known as the Springboks, South Africa won its unforgettable first title on home soil in 1995—celebrated by Nelson Mandela—and edged New Zealand 12–11 in Paris in 2023 to become the first four-time Rugby World Cup champion.",
+  "h": "Their historic 1995 home triumph alongside Nelson Mandela inspired the film \"Invictus.\"",
+  "r": [
+   "Wikipedia: \"South Africa national rugby union team\""
+  ],
+  "n": [
+   "Three-time champions (1987, 2011, 2015) who lost the 2023 final by a single point.",
+   "Two-time Rugby World Cup champions (1991 and 1999).",
+   null,
+   "The only Northern Hemisphere nation to win the Rugby World Cup (2003)."
+  ],
+  "s": [
+   "Rugby World Cup",
+   "Springboks"
+  ]
+ },
+ "spg-nhl-gretzky-99": {
+  "p": "Nicknamed \"The Great One,\" which Canadian ice hockey legend holds the NHL all-time scoring record of 2,857 points and has his jersey number 99 retired league-wide?",
+  "c": [
+   "Mario Lemieux",
+   "Sidney Crosby",
+   "Alex Ovechkin",
+   "Wayne Gretzky"
+  ],
+  "e": "Winning nine NHL MVP awards and four Stanley Cups with the Edmonton Oilers, Wayne Gretzky piled up 894 goals and 1,963 assists—having more assists alone than any other player has total points—earning league-wide retirement of No. 99.",
+  "h": "His No. 99 jersey is retired by every team in the NHL.",
+  "r": [
+   "Wikipedia: \"Wayne Gretzky\""
+  ],
+  "n": [
+   "Pittsburgh Penguins legend who captained Canada to 2002 Olympic gold.",
+   "Scored the \"Golden Goal\" in overtime to give Canada 2010 Vancouver Olympic gold.",
+   "Russian Washington Capitals sniper who chased Gretzky's career NHL goal record.",
+   null
+  ],
+  "s": [
+   "NHL",
+   "Ice hockey"
+  ]
+ },
+ "spg-nfl-brady-7superbowls": {
+  "p": "Which American football quarterback won a record seven Super Bowl championships—more than any single NFL franchise—with the New England Patriots and Tampa Bay Buccaneers?",
+  "c": [
+   "Tom Brady",
+   "Joe Montana",
+   "Peyton Manning",
+   "Patrick Mahomes"
+  ],
+  "e": "Overlooked until the sixth round (199th overall) of the 2000 NFL Draft, Tom Brady captured six Super Bowls in New England and a seventh at age 43 with Tampa Bay, collecting five Super Bowl MVP awards along the way.",
+  "h": "Drafted 199th overall in the 6th round, he went on to win six titles in New England and one in Tampa Bay.",
+  "r": [
+   "Wikipedia: \"Tom Brady\""
+  ],
+  "n": [
+   null,
+   "San Francisco 49ers legend who went a perfect 4–0 in Super Bowls.",
+   "Five-time NFL MVP who won Super Bowls with both the Colts and Broncos.",
+   "Kansas City Chiefs superstar quarterback with multiple Super Bowl titles."
+  ],
+  "s": [
+   "NFL",
+   "Super Bowl"
+  ]
+ },
+ "spg-cricket-tendulkar-100": {
+  "p": "Revered as the \"God of Cricket,\" which Indian batting legend is the all-time leading run-scorer in both Tests and ODIs and the only player with 100 international centuries?",
+  "c": [
+   "Virat Kohli",
+   "Sachin Tendulkar",
+   "Donald Bradman",
+   "Shane Warne"
+  ],
+  "e": "Making his international debut for India at age 16, Sachin Tendulkar played for 24 years, won the 2011 Cricket World Cup, became the only batter to reach 100 international centuries, and was the first sportsperson awarded India's Bharat Ratna.",
+  "h": "He debuted for India at age 16 and became the first athlete to receive India's Bharat Ratna.",
+  "r": [
+   "Wikipedia: \"Sachin Tendulkar\""
+  ],
+  "n": [
+   "Modern Indian batting superstar who broke Tendulkar's record for ODI centuries.",
+   null,
+   "Australian legend who retired with an astonishing Test batting average of 99.94.",
+   "Australian \"King of Spin\" who took 708 Test wickets."
+  ],
+  "s": [
+   "Cricket",
+   "India"
+  ]
+ },
+ "spg-olympics-1896-athens": {
+  "p": "Championed by Baron Pierre de Coubertin of France, which city hosted the first modern Olympic Games in 1896?",
+  "c": [
+   "Paris",
+   "London",
+   "Athens",
+   "Rome"
+  ],
+  "e": "Opening in April 1896 in the birthplace of the ancient Games, the first modern Olympics in Athens brought together about 240 male athletes from 14 nations inside the newly restored marble Panathenaic Stadium.",
+  "h": "It is the capital of Greece, the birthplace of the ancient Olympics, and hosted again in 2004.",
+  "r": [
+   "Wikipedia: \"1896 Summer Olympics\""
+  ],
+  "n": [
+   "Coubertin's home city, which hosted the Summer Olympics in 1900, 1924, and 2024.",
+   "Became the first city to host three Summer Olympics (1908, 1948, and 2012).",
+   null,
+   "Italian capital that hosted the 1960 Summer Olympics."
+  ],
+  "s": [
+   "Pierre de Coubertin",
+   "Modern Olympics"
+  ]
+ },
+ "spg-olympics-1924-chamonix": {
+  "p": "Which French resort town at the foot of Mont Blanc hosted the 1924 \"International Winter Sports Week,\" later recognized as the first Winter Olympic Games?",
+  "c": [
+   "St. Moritz",
+   "Lake Placid",
+   "Cortina d'Ampezzo",
+   "Chamonix"
+  ],
+  "e": "Held in January 1924 beneath the peaks of Mont Blanc in eastern France, the Chamonix \"International Winter Sports Week\" proved such a triumph that the IOC retroactively designated it the inaugural Olympic Winter Games the following year.",
+  "h": "It sits in the French Alps directly beneath Mont Blanc.",
+  "r": [
+   "Wikipedia: \"1924 Winter Olympics\""
+  ],
+  "n": [
+   "Swiss resort that hosted the Winter Olympics in 1928 and 1948.",
+   "American village that hosted the Winter Olympics in 1932 and 1980.",
+   "Italian town that hosted the 1956 Winter Games and co-hosted Milano Cortina 2026.",
+   null
+  ],
+  "s": [
+   "Winter Olympic Games",
+   "Mont Blanc"
+  ]
  }
 }

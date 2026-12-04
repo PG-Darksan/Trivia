@@ -6,8 +6,12 @@ fs.mkdirSync('dist', { recursive: true });
 const json = fs.readFileSync(path.join('materials', 'questions.json'), 'utf8');
 const questions = JSON.parse(json);
 const questionIds = new Set(questions.map((q) => q.id));
-const translatableQuestions = questions.filter((q) => !q.jaOnly);
-const translatableIds = new Set(translatableQuestions.map((q) => q.id));
+const isLanguageAvailable = (q, lang) => {
+  if (Array.isArray(q.langs) && q.langs.length > 0) return q.langs.includes(lang);
+  if (q.jaOnly) return lang === 'ja';
+  return true;
+};
+const translatableQuestions = questions.filter((q) => !q.jaOnly && (!Array.isArray(q.langs) || q.langs.length === 0));
 const jaOnlyCount = questions.length - translatableQuestions.length;
 
 // Per-question illustrations (materials/question-images.json: id → Noto Emoji name or null).
@@ -55,9 +59,11 @@ for (const file of fs.readdirSync(qDir).filter((f) => f.endsWith('.json')).sort(
   const lang = path.basename(file, '.json');
   const pack = JSON.parse(fs.readFileSync(path.join(qDir, file), 'utf8'));
   const ids = Object.keys(pack);
-  const missing = translatableQuestions.filter((q) => !pack[q.id]).length;
-  const unknown = ids.filter((id) => !translatableIds.has(id)).length;
-  const termMismatch = translatableQuestions.filter((q) => {
+  const expectedForLang = questions.filter((q) => isLanguageAvailable(q, lang));
+  const expectedIdsForLang = new Set(expectedForLang.map((q) => q.id));
+  const missing = expectedForLang.filter((q) => !pack[q.id]).length;
+  const unknown = ids.filter((id) => !expectedIdsForLang.has(id)).length;
+  const termMismatch = expectedForLang.filter((q) => {
     const baseLen = Array.isArray(q.searchTerms) ? q.searchTerms.length : 0;
     const localLen = pack[q.id] && Array.isArray(pack[q.id].s) ? pack[q.id].s.length : 0;
     return baseLen !== localLen;

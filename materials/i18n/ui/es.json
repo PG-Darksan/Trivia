@@ -1,7 +1,7 @@
 {
   "app.name": "Trivia Lab",
   "app.title": "Trivia Lab — {total} preguntas de cultura general gratis, con explicaciones",
-  "app.description": "Juego de preguntas de cultura general gratis: {total} preguntas de opción múltiple en 10 categorías (animales, astronomía, geografía, plantas, música, historia, ciencia, comida, lengua y cultura, y cuerpo humano). Sin registro, {round} preguntas por ronda, cada una con su explicación. Disponible en 6 idiomas.",
+  "app.description": "Juego de preguntas de cultura general gratis: {total} preguntas de opción múltiple en 11 categorías (animales, astronomía, geografía, plantas, música, historia, ciencia, comida, lengua y cultura, cuerpo humano, y deportes y Olimpiadas). Sin registro, {round} preguntas por ronda, cada una con su explicación. Disponible en 6 idiomas.",
   "brand.homeAria": "Inicio de Trivia Lab",
   "lang.label": "Idioma",
   "lang.loading": "Cargando traducción…",
@@ -324,8 +324,8 @@
   "setup.countApply": "Aplicar",
   "setup.categoryLabel": "Categoría",
   "setup.catAll": "Todas las categorías",
-  "setup.catEnt": "Solo japonés (6)",
-  "setup.catGeneral": "General (10)",
+  "setup.catEnt": "Solo japonés",
+  "setup.catGeneral": "Global (11 categorías)",
   "setup.more": "Más",
   "setup.toggleMobile": "Ajustes del quiz",
   "setup.excludeAnswered": "Excluir preguntas ya respondidas",
@@ -401,5 +401,7 @@
   "speech.choiceSpeak": "{letter}. {text}",
   "speech.blankWord": "espacio en blanco",
   "speech.answerCorrectPrefix": "Correcto. La respuesta es {answer}.",
-  "speech.answerWrongPrefix": "Incorrecto. La respuesta correcta es {answer}."
+  "speech.answerWrongPrefix": "Incorrecto. La respuesta correcta es {answer}.",
+  "cat.sports": "Deportes y Olimpiadas",
+  "cat.comedy": "Comedia y premios"
 }

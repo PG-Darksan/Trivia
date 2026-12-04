@@ -1,7 +1,7 @@
 {
   "app.name": "트리비아 랩",
   "app.title": "트리비아 랩 — 해설이 있는 무료 사지선다 상식 퀴즈 {total}문제",
-  "app.description": "동물·천문·지리·식물·음악·역사·과학·음식과 생활·언어와 문화·인체 등 10개 장르, 총 {total}문제의 무료 사지선다 상식 퀴즈. 가입 없이 한 번에 {round}문제씩 해설과 함께 즐길 수 있습니다. 6개 언어 지원.",
+  "app.description": "동물·천문·지리·식물·음악·역사·과학·음식과 생활·언어와 문화·인체·스포츠·올림픽 등 11개 장르, 총 {total}문제의 무료 사지선다 상식 퀴즈. 가입 없이 한 번에 {round}문제씩 해설과 함께 즐길 수 있습니다. 6개 언어 지원.",
   "brand.homeAria": "트리비아 랩 홈",
   "lang.label": "언어",
   "lang.loading": "번역을 불러오는 중…",
@@ -315,8 +315,8 @@
   "setup.countApply": "적용",
   "setup.categoryLabel": "출제 장르",
   "setup.catAll": "모든 장르",
-  "setup.catEnt": "일본어 한정 6종",
-  "setup.catGeneral": "교양 10종",
+  "setup.catEnt": "일본어 한정 문제",
+  "setup.catGeneral": "글로벌 공통 11종",
   "setup.more": "상세",
   "setup.toggleMobile": "출제 설정",
   "setup.excludeAnswered": "이미 푼 문제 제외",
@@ -392,5 +392,7 @@
   "speech.choiceSpeak": "{letter}, {text}",
   "speech.blankWord": "빈칸",
   "speech.answerCorrectPrefix": "정답입니다. 답은 {answer}입니다.",
-  "speech.answerWrongPrefix": "오답입니다. 정답은 {answer}입니다."
+  "speech.answerWrongPrefix": "오답입니다. 정답은 {answer}입니다.",
+  "cat.sports": "스포츠·올림픽",
+  "cat.comedy": "개그·시상식"
 }
