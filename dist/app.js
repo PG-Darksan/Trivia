@@ -292,15 +292,12 @@
     viewContact: document.getElementById('view-contact'),
     contactCancelBtn: document.getElementById('contact-cancel-btn'),
     contactDoneBtn: document.getElementById('contact-done-btn'),
-    dialogAdPopup: document.getElementById('dialog-ad-popup'),
-    headerAdBtns: document.querySelectorAll('[data-open-ad]'),
+    adSlot: document.getElementById('ad-slot'),
     footerLicenseBtn: document.getElementById('footer-license-btn'),
     footerVisitors: document.getElementById('footer-visitors'),
     footerVisitorsCount: document.getElementById('footer-visitors-count'),
     footerCatalogBtn: document.getElementById('footer-catalog-btn'),
     footerContactBtn: document.getElementById('footer-contact-btn'),
-    adPopupLicenseBtn: document.getElementById('ad-popup-license-btn'),
-    adPopupDismissBtn: document.getElementById('ad-popup-dismiss-btn'),
 
     reviewWrongCount: document.getElementById('review-wrong-count'),
     reviewBatchActions: document.getElementById('review-batch-actions'),
@@ -346,7 +343,6 @@
   const DIALOGS = {
     account: dom.dialogAccount,
     references: dom.dialogReferences,
-    ad: dom.dialogAdPopup,
   };
 
   let storageAvailable = checkStorageAvailable();
@@ -355,8 +351,6 @@
   let activeDialogName = null;
   let dialogOpener = null;
   let accountActiveTab = 'setup';
-  let pendingAdPopup = false;
-  let currentAdIsPreview = false;
   let currentMainView = 'quiz';
   let practiceOrigin = null;
   let catalogReturnContext = null;
@@ -1636,9 +1630,7 @@
     const lic = getLicenseStatus();
     const adFree = Boolean(lic.isAdFree);
 
-    dom.headerAdBtns.forEach((btn) => {
-      btn.hidden = adFree;
-    });
+    if (dom.adSlot) dom.adSlot.hidden = adFree;
     if (dom.footerLicenseBtn) {
       dom.footerLicenseBtn.textContent = adFree
         ? t('footer.adFreeActive', { plan: lic.plan.toUpperCase() })
@@ -1647,10 +1639,6 @@
 
     renderAccountNavBadges();
 
-    if (adFree && activeDialogName === 'ad') {
-      pendingAdPopup = false;
-      closeDialog({ restoreFocus: true });
-    }
     if (activeDialogName === 'account') {
       renderAccountDialog();
     }
@@ -3356,32 +3344,8 @@
         liChecked.textContent = t('adfree.lastChecked', { date: formatDateTime(lic.verifiedAt) });
         metaList.appendChild(liChecked);
       }
-      if (!lic.isAdFree && licenseApi) {
-        const nextAt = licenseApi.getNextAdAt();
-        if (nextAt) {
-          const mins = Math.max(0, Math.ceil((nextAt - Date.now()) / 60000));
-          const liNext = document.createElement('li');
-          liNext.id = 'license-next-ad-info';
-          liNext.textContent = mins === 0 ? t('adfree.nextAdSoon') : t('adfree.nextAdIn', { min: mins });
-          metaList.appendChild(liNext);
-        }
-      }
       if (metaList.children.length > 0) statusBox.appendChild(metaList);
 
-      if (!lic.isAdFree && licenseApi) {
-        const previewWrap = document.createElement('div');
-        previewWrap.style.marginTop = '10px';
-        const previewBtn = document.createElement('button');
-        previewBtn.type = 'button';
-        previewBtn.className = 'btn btn-secondary btn-sm';
-        previewBtn.id = 'ad-preview-btn';
-        previewBtn.textContent = t('adfree.preview');
-        previewBtn.addEventListener('click', function () {
-          licenseApi.triggerAdPreview();
-        });
-        previewWrap.appendChild(previewBtn);
-        statusBox.appendChild(previewWrap);
-      }
       tabPanel.appendChild(statusBox);
 
       if (!lic.isAdFree) {
@@ -5085,10 +5049,6 @@
       renderReferencesDialog();
     }
 
-    // The 30-minute ad waits while a message is being written on the contact screen
-    if (lastRenderedView === 'contact' && currentMainView !== 'contact') {
-      showPendingAdIfAny();
-    }
     lastRenderedView = currentMainView;
   }
 
@@ -5600,13 +5560,6 @@
         }
         currentOverlay.hidden = true;
       }
-      if (prevName === 'ad') {
-        const wasPreview = currentAdIsPreview;
-        currentAdIsPreview = false;
-        if (!wasPreview && licenseApi) {
-          licenseApi.recordAdDismissed();
-        }
-      }
     }
 
     syncFromStorageIfChanged();
@@ -5641,67 +5594,10 @@
     activeDialogName = null;
     dialogOpener = null;
 
-    if (closingName === 'ad') {
-      const wasPreview = currentAdIsPreview;
-      currentAdIsPreview = false;
-      if (!wasPreview && licenseApi) {
-        licenseApi.recordAdDismissed();
-      }
-    }
-
     if (restoreFocus && opener && document.contains(opener) && opener.offsetParent !== null) {
       focusElement(opener);
     }
 
-    if (closingName !== 'ad' && pendingAdPopup && !opts.suppressPendingAd) {
-      pendingAdPopup = false;
-      if (!getLicenseStatus().isAdFree) {
-        showAdPopupDialog({ preview: false });
-      }
-    }
-  }
-
-  // options.preview: settings preview (doesn't count as shown)
-  // options.manual: opened from the header ad button (counts as shown; opens over other dialogs)
-  function showAdPopupDialog(options) {
-    const preview = Boolean(options && options.preview);
-    const manual = Boolean(options && options.manual);
-    if (!preview && !manual && getLicenseStatus().isAdFree) return;
-
-    // Don't interrupt writing a message: show it right after leaving the contact screen
-    if (!preview && !manual && currentMainView === 'contact') {
-      pendingAdPopup = true;
-      return;
-    }
-    if (activeDialogName && activeDialogName !== 'ad') {
-      if (preview || manual) {
-        closeDialog({ restoreFocus: false, suppressPendingAd: true });
-      } else {
-        pendingAdPopup = true;
-        return;
-      }
-    }
-    if (activeDialogName === 'ad') return;
-
-    currentAdIsPreview = preview;
-    if (dom.adPopupDismissBtn) {
-      dom.adPopupDismissBtn.textContent = preview ? t('ad.dismissPreview') : t('ad.dismiss');
-    }
-    openDialog('ad', (options && options.openerEl) || document.activeElement);
-    // The 30-minute schedule counts from the moment the ad is actually on screen
-    if (!preview && licenseApi && typeof licenseApi.recordAdShown === 'function') {
-      licenseApi.recordAdShown();
-    }
-  }
-
-  function showPendingAdIfAny() {
-    if (!pendingAdPopup || activeDialogName) return;
-    pendingAdPopup = false;
-    if (!getLicenseStatus().isAdFree) {
-      window.setTimeout(function () {
-        showAdPopupDialog({ preview: false });
-      }, 0);
-    }
   }
 
   function isEditableElement(target) {
@@ -5865,20 +5761,6 @@
         openDialog('account', btn);
       });
     });
-
-    dom.headerAdBtns.forEach((btn) => {
-      btn.addEventListener('click', function () {
-        showAdPopupDialog({ manual: true, openerEl: btn });
-      });
-    });
-
-    if (dom.adPopupLicenseBtn) {
-      dom.adPopupLicenseBtn.addEventListener('click', function () {
-        closeDialog({ restoreFocus: false, suppressPendingAd: true });
-        accountActiveTab = 'license';
-        openDialog('account', dom.navAccount || dom.navAccountMobile);
-      });
-    }
 
     Object.values(DIALOGS).forEach((overlay) => {
       if (!overlay) return;
@@ -6203,9 +6085,6 @@
       renderContactQuestionBanner();
     }
     updateContactCharCount();
-    if (dom.adPopupDismissBtn) {
-      dom.adPopupDismissBtn.textContent = currentAdIsPreview ? t('ad.dismissPreview') : t('ad.dismiss');
-    }
     refreshLanguageNotice();
   }
 
@@ -6273,9 +6152,6 @@
     );
 
     if (licenseApi) {
-      licenseApi.setAdTriggerHandler(function (opts) {
-        showAdPopupDialog(opts);
-      });
       licenseApi.onChange(function () {
         applyLicenseUi();
       });

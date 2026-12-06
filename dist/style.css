@@ -5493,3 +5493,64 @@ kbd {
   }
 }
 
+
+/* Single ad slot (just above the footer) */
+.ad-slot {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 720px;
+  margin: 24px auto 16px;
+  padding: 10px 14px;
+  border: 1px solid #E6E1D3;
+  border-radius: 12px;
+  background-color: var(--surface-soft);
+}
+
+.ad-slot[hidden] {
+  display: none;
+}
+
+.ad-slot-label {
+  flex-shrink: 0;
+  font-size: 0.7rem;
+  font-weight: 800;
+  color: var(--ink-muted);
+}
+
+.ad-slot-logo {
+  flex-shrink: 0;
+  border-radius: 8px;
+}
+
+.ad-slot-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.ad-slot-name,
+.ad-slot-desc {
+  margin: 0;
+}
+
+.ad-slot-name {
+  font-weight: 800;
+  font-size: 0.9rem;
+}
+
+.ad-slot-desc {
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.ad-slot-link {
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+@media (max-width: 520px) {
+  .ad-slot {
+    flex-wrap: wrap;
+    margin-inline: 12px;
+  }
+}
