@@ -379,5 +379,13 @@
   "speech.answerWrongPrefix": "不正解。正解は、{answer}。",
   "cat.sports": "スポーツ・五輪",
   "cat.comedy": "お笑い・賞レース",
-  "ad.desc": "マインドマップ・ノート・PDF・AI を 1 つのアプリに"
+  "ad.desc": "マインドマップ・ノート・PDF・AI を 1 つのアプリに",
+  "video.badge": "雑学ショート解説",
+  "video.catalogBadge": "動画解説",
+  "video.metaAudio": "音声・字幕あり",
+  "video.watch": "解説動画を見る",
+  "video.close": "動画を閉じる",
+  "video.playAria": "解説動画「{title}」を再生",
+  "video.langNote": "",
+  "video.captionsLabel": "日本語"
 }

@@ -26,13 +26,54 @@ if (fs.existsSync(imagesPath)) {
     else if (name) images[id] = name;
   }
 }
+// Per-question original explainer videos (materials/explainer-videos.json).
+// The MP4/JPG/VTT assets in dist/videos/ are built by tools/generate-videos.py.
+const explainerPath = path.join('materials', 'explainer-videos.json');
+const explainerVideos = {};
+if (fs.existsSync(explainerPath)) {
+  const rawVideos = JSON.parse(fs.readFileSync(explainerPath, 'utf8'));
+  for (const item of rawVideos) {
+    const id = item && item.id;
+    if (!id || !questionIds.has(id)) {
+      console.warn(`[explainer-videos] unknown question id: ${id}`);
+      continue;
+    }
+    const mp4Rel = `./videos/${id}.mp4`;
+    const mp4Abs = path.join('dist', 'videos', `${id}.mp4`);
+    if (!fs.existsSync(mp4Abs)) {
+      console.warn(`[explainer-videos] missing dist/videos/${id}.mp4 (run python3 tools/generate-videos.py --id ${id})`);
+      continue;
+    }
+    const posterAbs = path.join('dist', 'videos', `${id}.jpg`);
+    const vttAbs = path.join('dist', 'videos', `${id}.vtt`);
+    explainerVideos[id] = {
+      src: mp4Rel,
+      poster: fs.existsSync(posterAbs) ? `./videos/${id}.jpg` : null,
+      vtt: fs.existsSync(vttAbs) ? `./videos/${id}.vtt` : null,
+      title: item.title || '',
+      summary: item.summary || '',
+      topics: Array.isArray(item.topics) ? item.topics : [],
+      duration: typeof item.duration === 'number' ? item.duration : null,
+      lang: 'ja',
+    };
+  }
+}
+
 fs.writeFileSync(
   path.join('dist', 'questions.js'),
-  'window.QUIZ_QUESTIONS = ' + json.trimEnd() + ';\nwindow.QUIZ_QUESTION_IMAGES = ' + JSON.stringify(images) + ';\n'
+  'window.QUIZ_QUESTIONS = ' +
+    json.trimEnd() +
+    ';\nwindow.QUIZ_QUESTION_IMAGES = ' +
+    JSON.stringify(images) +
+    ';\nwindow.QUIZ_EXPLAINER_VIDEOS = ' +
+    JSON.stringify(explainerVideos) +
+    ';\n'
 );
 const withTerms = questions.filter((q) => Array.isArray(q.searchTerms) && q.searchTerms.length > 0).length;
 const totalTerms = questions.reduce((sum, q) => sum + (Array.isArray(q.searchTerms) ? q.searchTerms.length : 0), 0);
-console.log(`questions.js: ${questions.length} questions (${jaOnlyCount} ja-only), ${Object.keys(images).length} with their own illustration, ${withTerms} with related search terms (${totalTerms} terms)`);
+console.log(
+  `questions.js: ${questions.length} questions (${jaOnlyCount} ja-only), ${Object.keys(images).length} with their own illustration, ${Object.keys(explainerVideos).length} with explainer video, ${withTerms} with related search terms (${totalTerms} terms)`
+);
 
 // 2) UI dictionaries (materials/i18n/ui/<lang>.json) → dist/i18n-strings.js
 const uiDir = path.join('materials', 'i18n', 'ui');

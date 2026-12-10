@@ -388,5 +388,13 @@
   "speech.answerWrongPrefix": "Incorrecto. La respuesta correcta es {answer}.",
   "cat.sports": "Deportes y Olimpiadas",
   "cat.comedy": "Comedia y premios",
-  "ad.desc": "Mapas mentales, notas, PDF e IA en una sola app"
+  "ad.desc": "Mapas mentales, notas, PDF e IA en una sola app",
+  "video.badge": "Short explicativo",
+  "video.catalogBadge": "Video",
+  "video.metaAudio": "Audio y subtítulos",
+  "video.watch": "Ver video explicativo",
+  "video.close": "Ocultar video",
+  "video.playAria": "Reproducir video explicativo: {title}",
+  "video.langNote": "Audio en japonés",
+  "video.captionsLabel": "Japonés"
 }

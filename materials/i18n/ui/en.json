@@ -388,5 +388,13 @@
   "speech.answerWrongPrefix": "Incorrect. The correct answer is {answer}.",
   "cat.sports": "Sports & Olympics",
   "cat.comedy": "Comedy & Awards",
-  "ad.desc": "Mind maps, notes, PDF and AI in one app"
+  "ad.desc": "Mind maps, notes, PDF and AI in one app",
+  "video.badge": "Trivia Short",
+  "video.catalogBadge": "Video",
+  "video.metaAudio": "Audio & captions",
+  "video.watch": "Watch explainer video",
+  "video.close": "Hide video",
+  "video.playAria": "Play explainer video: {title}",
+  "video.langNote": "Japanese audio",
+  "video.captionsLabel": "Japanese"
 }

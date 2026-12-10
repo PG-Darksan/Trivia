@@ -379,5 +379,13 @@
   "speech.answerWrongPrefix": "오답입니다. 정답은 {answer}입니다.",
   "cat.sports": "스포츠·올림픽",
   "cat.comedy": "개그·시상식",
-  "ad.desc": "마인드맵·노트·PDF·AI를 하나의 앱에"
+  "ad.desc": "마인드맵·노트·PDF·AI를 하나의 앱에",
+  "video.badge": "잡학 숏 해설",
+  "video.catalogBadge": "영상 해설",
+  "video.metaAudio": "음성·자막 포함",
+  "video.watch": "해설 영상 보기",
+  "video.close": "영상 닫기",
+  "video.playAria": "해설 영상「{title}」재생",
+  "video.langNote": "일본어 음성",
+  "video.captionsLabel": "일본어"
 }

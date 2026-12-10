@@ -1,0 +1,1781 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<style>
+  :root {
+    --bg1: #0A1E2E;
+    --bg2: #13364F;
+    --accent: #FFDA4D;
+    --secondary: #2DD4BF;
+    --highlight: #38BDF8;
+    --coral: #FB7185;
+    --ink: #24231F;
+    --paper: #FFFDF7;
+    --correct: #1E8E5A;
+    --correct-bg: #ECFDF3;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 540px;
+    height: 960px;
+    overflow: hidden;
+    background: var(--bg1);
+    font-family: "Noto Sans CJK JP", "Hiragino Sans", sans-serif;
+    color: #FFFFFF;
+    -webkit-font-smoothing: antialiased;
+  }
+  /* Logical 720x1280 stage scaled cleanly to 540x960 (0.75x) */
+  .stage {
+    position: relative;
+    width: 720px;
+    height: 1280px;
+    transform: scale(0.75);
+    transform-origin: 0 0;
+    background: radial-gradient(circle at 50% 24%, var(--bg2) 0%, var(--bg1) 76%);
+    overflow: hidden;
+  }
+  .bg-canvas {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+  .vignette {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 50% 45%, transparent 45%, rgba(0,0,0,0.42) 100%);
+    pointer-events: none;
+  }
+  .progress-rail {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 8px;
+    background: rgba(255,255,255,0.14);
+    z-index: 30;
+  }
+  .progress-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, var(--accent), #FFF3A8);
+    box-shadow: 0 0 12px rgba(255,218,77,0.7);
+  }
+  .hud {
+    position: absolute;
+    top: 28px;
+    left: 34px;
+    right: 34px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 25;
+  }
+  .brand-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255,253,247,0.96);
+    color: var(--ink);
+    border: 3px solid var(--ink);
+    box-shadow: 4px 4px 0 rgba(0,0,0,0.35);
+    border-radius: 999px;
+    padding: 8px 18px 8px 12px;
+    font-weight: 900;
+    font-size: 20px;
+    letter-spacing: 0.02em;
+  }
+  .brand-flask {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: var(--accent);
+    border: 2px solid var(--ink);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .hud-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .genre-pill {
+    background: rgba(255,255,255,0.14);
+    border: 2px solid rgba(255,255,255,0.28);
+    color: #FFFFFF;
+    border-radius: 999px;
+    padding: 7px 16px;
+    font-size: 18px;
+    font-weight: 700;
+  }
+  .step-pill {
+    background: var(--accent);
+    color: var(--ink);
+    border: 3px solid var(--ink);
+    box-shadow: 3px 3px 0 rgba(0,0,0,0.35);
+    border-radius: 999px;
+    padding: 7px 18px;
+    font-size: 18px;
+    font-weight: 900;
+    letter-spacing: 0.04em;
+  }
+
+  .scene-layer {
+    position: absolute;
+    top: 106px;
+    left: 36px;
+    right: 36px;
+    bottom: 266px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 15;
+  }
+  .scene-layer.is-full-height {
+    inset: 0;
+  }
+
+  .caption-wrap {
+    position: absolute;
+    left: 32px;
+    right: 32px;
+    bottom: 84px;
+    min-height: 144px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    z-index: 25;
+  }
+  .caption-box {
+    width: 100%;
+    background: rgba(15, 16, 18, 0.90);
+    border: 3px solid rgba(255, 255, 255, 0.22);
+    border-top: 5px solid var(--accent);
+    border-radius: 22px;
+    padding: 18px 24px;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.45);
+    text-align: center;
+    font-size: 27px;
+    font-weight: 800;
+    line-height: 1.5;
+    color: #FFFFFF;
+    letter-spacing: 0.01em;
+    line-break: strict;
+    word-break: normal;
+    overflow-wrap: break-word;
+    text-wrap: balance;
+    white-space: pre-line;
+  }
+  .caption-box .hl {
+    color: var(--accent);
+    text-shadow: 0 2px 10px rgba(255,218,77,0.32);
+  }
+
+  .kicker-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--accent);
+    color: var(--ink);
+    border: 3px solid var(--ink);
+    box-shadow: 4px 4px 0 rgba(0,0,0,0.35);
+    border-radius: 999px;
+    padding: 8px 22px;
+    font-size: 21px;
+    font-weight: 900;
+    margin-bottom: 16px;
+  }
+  .big-headline {
+    text-align: center;
+    font-size: 46px;
+    font-weight: 900;
+    line-height: 1.24;
+    letter-spacing: 0.01em;
+    text-shadow: 0 6px 20px rgba(0,0,0,0.42);
+    white-space: pre-line;
+    line-break: strict;
+    text-wrap: balance;
+  }
+  .insight-headline {
+    text-align: center;
+    font-size: 38px;
+    font-weight: 900;
+    line-height: 1.26;
+    text-shadow: 0 4px 16px rgba(0,0,0,0.4);
+    white-space: pre-line;
+    line-break: strict;
+    text-wrap: balance;
+    margin-bottom: 16px;
+  }
+  .visual-card {
+    width: 100%;
+    background: rgba(255,255,255,0.08);
+    border: 3px solid rgba(255,255,255,0.18);
+    border-radius: 26px;
+    padding: 16px;
+    box-shadow: 0 14px 36px rgba(0,0,0,0.34);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .intro-answer-pill {
+    margin-top: 18px;
+    width: 100%;
+    background: linear-gradient(135deg, #1E8E5A, #157347);
+    border: 3.5px solid #FFFFFF;
+    box-shadow: 0 10px 26px rgba(0,0,0,0.42);
+    border-radius: 22px;
+    padding: 16px 24px;
+    text-align: center;
+  }
+  .intro-answer-main {
+    font-size: 35px;
+    font-weight: 900;
+    color: #FFFFFF;
+    line-height: 1.25;
+  }
+  .intro-answer-sub {
+    margin-top: 5px;
+    font-size: 21px;
+    font-weight: 800;
+    color: #FFDA4D;
+    line-break: strict;
+  }
+
+  /* Generic Emoji Hero Card */
+  .emoji-hero-wrap {
+    width: 100%;
+    height: 360px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+  .emoji-hero-ring {
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255,218,77,0.28) 0%, rgba(255,255,255,0.08) 65%, transparent 100%);
+    border: 4px solid rgba(255,218,77,0.55);
+    box-shadow: 0 0 42px rgba(255,218,77,0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .emoji-hero-ring svg {
+    width: 158px;
+    height: 158px;
+    filter: drop-shadow(0 8px 14px rgba(0,0,0,0.35));
+  }
+  .emoji-hero-tags {
+    margin-top: 22px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+  }
+  .emoji-hero-tag {
+    background: rgba(15, 23, 42, 0.72);
+    border: 2.5px solid var(--accent);
+    color: #FFFFFF;
+    border-radius: 999px;
+    padding: 7px 18px;
+    font-size: 20px;
+    font-weight: 800;
+  }
+
+  /* Data-driven HTML infographic components */
+  .ig-box {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .ig-compare {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    width: 100%;
+    position: relative;
+  }
+  .ig-col {
+    border-radius: 22px;
+    padding: 22px 16px;
+    border: 3.5px solid var(--secondary);
+    background: rgba(255,255,255,0.09);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+  }
+  .ig-col.is-right {
+    border-color: var(--accent);
+    background: rgba(255,218,77,0.12);
+  }
+  .ig-col-badge {
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 18px;
+    font-weight: 900;
+    background: var(--secondary);
+    color: #0F172A;
+  }
+  .ig-col.is-right .ig-col-badge {
+    background: var(--accent);
+  }
+  .ig-col-title {
+    font-size: 27px;
+    font-weight: 900;
+    color: #FFFFFF;
+    line-height: 1.25;
+  }
+  .ig-col-big {
+    font-size: 34px;
+    font-weight: 900;
+    color: var(--accent);
+    line-height: 1.2;
+  }
+  .ig-col-desc {
+    font-size: 19px;
+    font-weight: 700;
+    color: #E2E8F0;
+    line-height: 1.45;
+    line-break: strict;
+  }
+  .ig-vs {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: var(--accent);
+    border: 4px solid var(--ink);
+    color: var(--ink);
+    font-size: 20px;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.4);
+  }
+  .ig-foot-banner {
+    background: rgba(15, 23, 42, 0.78);
+    border: 2.5px solid var(--accent);
+    border-radius: 16px;
+    padding: 12px 18px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 900;
+    color: var(--accent);
+  }
+
+  .ig-stat-card {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: var(--paper);
+    color: var(--ink);
+    border: 3.5px solid var(--ink);
+    box-shadow: 5px 5px 0 rgba(0,0,0,0.32);
+    border-radius: 22px;
+    padding: 16px 18px;
+  }
+  .ig-stat-num {
+    min-width: 124px;
+    max-width: 146px;
+    padding: 14px 10px;
+    border-radius: 16px;
+    background: #FFF7D6;
+    border: 3px solid var(--ink);
+    text-align: center;
+    flex-shrink: 0;
+  }
+  .ig-stat-num.is-alt {
+    background: #E0F2FE;
+    border-color: #0284C7;
+  }
+  .ig-stat-val {
+    font-size: 30px;
+    font-weight: 900;
+    color: var(--ink);
+    line-height: 1.15;
+  }
+  .ig-stat-unit {
+    margin-top: 4px;
+    font-size: 16px;
+    font-weight: 800;
+    color: #57534E;
+  }
+  .ig-stat-body {
+    flex: 1;
+    min-width: 0;
+  }
+  .ig-stat-eyebrow {
+    font-size: 18px;
+    font-weight: 900;
+    color: #B45309;
+    margin-bottom: 3px;
+  }
+  .ig-stat-title {
+    font-size: 24px;
+    font-weight: 900;
+    color: var(--ink);
+    line-height: 1.3;
+  }
+  .ig-stat-desc {
+    margin-top: 4px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #57534E;
+    line-height: 1.4;
+  }
+
+  .ig-timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    position: relative;
+    padding-left: 46px;
+    width: 100%;
+  }
+  .ig-timeline::before {
+    content: "";
+    position: absolute;
+    left: 19px;
+    top: 26px;
+    bottom: 26px;
+    width: 6px;
+    background: repeating-linear-gradient(180deg, var(--accent) 0 12px, transparent 12px 20px);
+    border-radius: 4px;
+  }
+  .ig-tl-item {
+    position: relative;
+    background: var(--paper);
+    color: var(--ink);
+    border: 3.5px solid var(--ink);
+    border-radius: 20px;
+    padding: 14px 18px;
+  }
+  .ig-tl-item.is-highlight {
+    background: #FFDA4D;
+  }
+  .ig-tl-dot {
+    position: absolute;
+    left: -42px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: var(--accent);
+    border: 4px solid var(--ink);
+  }
+  .ig-tl-year {
+    font-size: 21px;
+    font-weight: 900;
+    color: #B45309;
+  }
+  .ig-tl-item.is-highlight .ig-tl-year {
+    color: #7C2D12;
+  }
+  .ig-tl-text {
+    margin-top: 3px;
+    font-size: 21px;
+    font-weight: 800;
+    color: var(--ink);
+    line-height: 1.38;
+  }
+
+  .ig-formula-top {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+  }
+  .ig-formula-card {
+    background: rgba(255,255,255,0.11);
+    border: 3px solid var(--secondary);
+    border-radius: 20px;
+    padding: 18px 14px;
+    text-align: center;
+  }
+  .ig-formula-card.is-b {
+    border-color: var(--highlight);
+  }
+  .ig-formula-k {
+    font-size: 18px;
+    font-weight: 800;
+    color: var(--accent);
+  }
+  .ig-formula-v {
+    margin-top: 6px;
+    font-size: 26px;
+    font-weight: 900;
+    color: #FFFFFF;
+    line-height: 1.25;
+  }
+  .ig-formula-sub {
+    margin-top: 5px;
+    font-size: 17px;
+    font-weight: 700;
+    color: #CBD5E1;
+  }
+  .ig-formula-op {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: var(--accent);
+    border: 3.5px solid var(--ink);
+    color: var(--ink);
+    font-size: 32px;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .ig-formula-res {
+    margin-top: 6px;
+    background: var(--accent);
+    color: var(--ink);
+    border: 4px solid var(--ink);
+    box-shadow: 6px 6px 0 rgba(0,0,0,0.34);
+    border-radius: 22px;
+    padding: 18px 20px;
+    text-align: center;
+  }
+  .ig-formula-res-k {
+    font-size: 20px;
+    font-weight: 900;
+    color: #9A3412;
+  }
+  .ig-formula-res-v {
+    margin-top: 4px;
+    font-size: 31px;
+    font-weight: 900;
+    color: var(--ink);
+    line-height: 1.25;
+  }
+  .ig-formula-res-sub {
+    margin-top: 4px;
+    font-size: 19px;
+    font-weight: 800;
+    color: #44403C;
+  }
+
+  .ig-spotlight {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    width: 100%;
+  }
+  .ig-spot-orb {
+    background: linear-gradient(135deg, var(--accent), #F5C525);
+    color: var(--ink);
+    border: 4px solid var(--ink);
+    box-shadow: 0 10px 30px rgba(255,218,77,0.3);
+    border-radius: 28px;
+    padding: 20px 32px;
+    text-align: center;
+    width: 100%;
+  }
+  .ig-spot-label {
+    font-size: 20px;
+    font-weight: 900;
+    color: #7C2D12;
+  }
+  .ig-spot-main {
+    margin-top: 4px;
+    font-size: 40px;
+    font-weight: 900;
+    color: var(--ink);
+    line-height: 1.2;
+  }
+  .ig-spot-pills {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+  .ig-spot-pill {
+    background: rgba(255,255,255,0.12);
+    border: 2.5px solid rgba(255,255,255,0.28);
+    border-radius: 16px;
+    padding: 13px 18px;
+    font-size: 22px;
+    font-weight: 800;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .ig-spot-dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: var(--accent);
+    flex-shrink: 0;
+  }
+
+  /* Outro card */
+  .outro-card {
+    width: 100%;
+    background: var(--paper);
+    color: var(--ink);
+    border: 4px solid var(--ink);
+    box-shadow: 8px 8px 0 rgba(0,0,0,0.4);
+    border-radius: 28px;
+    padding: 30px 26px;
+  }
+  .outro-title {
+    font-size: 35px;
+    font-weight: 900;
+    color: var(--ink);
+    text-align: center;
+    margin-bottom: 22px;
+  }
+  .outro-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .outro-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    background: #FFF7D6;
+    border: 3px solid var(--ink);
+    border-radius: 18px;
+    padding: 15px 18px;
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1.4;
+    color: var(--ink);
+  }
+  .outro-num {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: var(--accent);
+    border: 2.5px solid var(--ink);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+    font-weight: 900;
+  }
+  .outro-brand-foot {
+    margin-top: 22px;
+    text-align: center;
+    font-size: 21px;
+    font-weight: 900;
+    color: #555249;
+    padding-top: 16px;
+    border-top: 2px dashed #CFC9B8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+  }
+
+  /* HisatorNotebook Silent Ad End-Card */
+  .ad-stage {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 50% 22%, #1E324B 0%, #0C1624 78%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 64px 40px 76px;
+    z-index: 35;
+  }
+  .ad-eyebrow {
+    background: rgba(255, 218, 77, 0.16);
+    border: 2px solid rgba(255, 218, 77, 0.55);
+    color: #FFDA4D;
+    border-radius: 999px;
+    padding: 8px 22px;
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    margin-bottom: 24px;
+  }
+  .ad-brand-row {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 22px;
+  }
+  .ad-logo {
+    width: 104px;
+    height: 104px;
+    border-radius: 50%;
+    border: 3px solid #E8C468;
+    box-shadow: 0 10px 28px rgba(0,0,0,0.48);
+    object-fit: cover;
+  }
+  .ad-app-name {
+    font-size: 46px;
+    font-weight: 900;
+    color: #FFFFFF;
+    letter-spacing: 0.01em;
+    text-shadow: 0 4px 16px rgba(0,0,0,0.45);
+  }
+  .ad-tagline {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 900;
+    line-height: 1.38;
+    color: #FFDA4D;
+    margin-bottom: 26px;
+    text-wrap: balance;
+    line-break: strict;
+  }
+  .ad-shot-frame {
+    width: 100%;
+    border-radius: 22px;
+    overflow: hidden;
+    border: 3.5px solid #E8C468;
+    box-shadow: 0 16px 40px rgba(0,0,0,0.55);
+    background: #101826;
+    margin-bottom: 26px;
+  }
+  .ad-shot-img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .ad-features-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    width: 100%;
+    margin-bottom: 28px;
+  }
+  .ad-feat-pill {
+    background: rgba(255,255,255,0.10);
+    border: 2px solid rgba(232,196,104,0.42);
+    border-radius: 16px;
+    padding: 13px 16px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: 800;
+    color: #FFFFFF;
+  }
+  .ad-url-cta {
+    background: linear-gradient(135deg, #FFDA4D, #F5C32E);
+    color: #24231F;
+    border: 4px solid #24231F;
+    box-shadow: 5px 5px 0 rgba(0,0,0,0.45);
+    border-radius: 999px;
+    padding: 15px 38px;
+    font-size: 28px;
+    font-weight: 900;
+    letter-spacing: 0.02em;
+  }
+  .ad-sub-note {
+    margin-top: 16px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #CBD5E1;
+    text-align: center;
+  }
+
+  /* Poster mode */
+  .poster-layer {
+    position: absolute;
+    inset: 0;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 58px 42px 64px;
+    z-index: 40;
+  }
+  .poster-top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+  .poster-badge {
+    background: var(--accent);
+    color: var(--ink);
+    border: 4px solid var(--ink);
+    box-shadow: 5px 5px 0 rgba(0,0,0,0.4);
+    border-radius: 999px;
+    padding: 10px 28px;
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: 0.04em;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .poster-headline {
+    text-align: center;
+    font-size: 58px;
+    font-weight: 900;
+    line-height: 1.22;
+    color: #FFFFFF;
+    text-shadow: 0 8px 24px rgba(0,0,0,0.52);
+    white-space: pre-line;
+    line-break: strict;
+    text-wrap: balance;
+  }
+  .poster-visual {
+    width: 100%;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px 0;
+  }
+  .poster-layer .emoji-hero-tags {
+    display: none;
+  }
+  .poster-layer .emoji-hero-wrap {
+    height: 330px;
+  }
+  .poster-layer .emoji-hero-ring {
+    width: 276px;
+    height: 276px;
+  }
+  .poster-layer .emoji-hero-ring svg {
+    width: 184px;
+    height: 184px;
+  }
+  .poster-sub-card {
+    width: 100%;
+    background: rgba(15, 16, 18, 0.88);
+    border: 3px solid var(--accent);
+    border-radius: 24px;
+    padding: 22px 26px;
+    text-align: center;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+  }
+  .poster-sub-text {
+    font-size: 25px;
+    font-weight: 900;
+    color: var(--accent);
+    line-height: 1.42;
+    line-break: strict;
+    text-wrap: balance;
+  }
+  .poster-topics {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 14px;
+  }
+  .poster-topic-chip {
+    background: rgba(255,255,255,0.14);
+    border: 2px solid rgba(255,255,255,0.28);
+    color: #FFFFFF;
+    border-radius: 999px;
+    padding: 6px 16px;
+    font-size: 20px;
+    font-weight: 700;
+  }
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+  <canvas class="bg-canvas" id="bg-canvas" width="720" height="1280"></canvas>
+  <div class="vignette"></div>
+
+  <div class="progress-rail" id="progress-rail">
+    <div class="progress-fill" id="progress-fill"></div>
+  </div>
+
+  <div class="hud" id="hud">
+    <div class="brand-pill">
+      <span class="brand-flask">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#24231F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 3h6"/><path d="M10 3v6.2L4.9 17.9A2 2 0 0 0 6.6 21h10.8a2 2 0 0 0 1.7-3.1L14 9.2V3"/><path d="M7.3 15h9.4"/>
+        </svg>
+      </span>
+      <span>トリビアラボ</span>
+    </div>
+    <div class="hud-right">
+      <span class="genre-pill" id="hud-genre"></span>
+      <span class="step-pill" id="hud-step">解説</span>
+    </div>
+  </div>
+
+  <div class="scene-layer" id="scene-layer"></div>
+
+  <div class="caption-wrap" id="caption-wrap">
+    <div class="caption-box" id="caption-box" style="opacity:0"></div>
+  </div>
+
+  <div class="poster-layer" id="poster-layer"></div>
+</div>
+
+<script>
+(function () {
+  let SPEC = null;
+  const bgCanvas = document.getElementById('bg-canvas');
+  const bgCtx = bgCanvas.getContext('2d');
+  const progressFill = document.getElementById('progress-fill');
+  const hudGenre = document.getElementById('hud-genre');
+  const hudStep = document.getElementById('hud-step');
+  const sceneLayer = document.getElementById('scene-layer');
+  const captionBox = document.getElementById('caption-box');
+  const posterLayer = document.getElementById('poster-layer');
+  const hud = document.getElementById('hud');
+  const progressRail = document.getElementById('progress-rail');
+  const captionWrap = document.getElementById('caption-wrap');
+
+  const FLASK_SVG = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#24231F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6"/><path d="M10 3v6.2L4.9 17.9A2 2 0 0 0 6.6 21h10.8a2 2 0 0 0 1.7-3.1L14 9.2V3"/><path d="M7.3 15h9.4"/></svg>';
+
+  function clamp(v, a, b) { return Math.max(a, Math.min(b, v)); }
+  function easeOutCubic(x) { const t = clamp(x, 0, 1); return 1 - Math.pow(1 - t, 3); }
+  function easeOutBack(x) {
+    const t = clamp(x, 0, 1);
+    const c1 = 1.70158, c3 = c1 + 1;
+    return 1 + c3 * Math.pow(t - 1, 3) + c1 * Math.pow(t - 1, 2);
+  }
+  function escapeHtml(s) {
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  }
+  function formatCaptionHtml(s) {
+    return escapeHtml(s)
+      .replace(/&lt;hl&gt;/g, '<span class="hl">')
+      .replace(/&lt;\/hl&gt;/g, '</span>');
+  }
+
+  // Calm, compression-friendly deterministic background patterns
+  function drawBackground(t, theme) {
+    const W = 720, H = 1280;
+    bgCtx.clearRect(0, 0, W, H);
+    const pat = (theme && theme.pattern) || 'bubbles';
+    bgCtx.save();
+
+    if (pat === 'bubbles') {
+      for (let i = 0; i < 16; i++) {
+        const seed = i * 97.3;
+        const x = ((seed * 31) % W) + Math.sin(t * 0.6 + i) * 12;
+        const speed = 16 + (i % 4) * 7;
+        const y = H - (((seed * 17 + t * speed) % (H + 140)) - 70);
+        const r = 10 + (i % 5) * 7;
+        bgCtx.beginPath();
+        bgCtx.arc(x, y, r, 0, Math.PI * 2);
+        bgCtx.strokeStyle = i % 3 === 0 ? 'rgba(45,212,191,0.16)' : 'rgba(255,255,255,0.09)';
+        bgCtx.lineWidth = 2;
+        bgCtx.stroke();
+      }
+    } else if (pat === 'stars') {
+      for (let i = 0; i < 48; i++) {
+        const x = (i * 137.5) % W;
+        const y = (i * 213.7) % H;
+        const tw = 0.35 + 0.65 * (0.5 + 0.5 * Math.sin(t * (1.2 + (i % 3) * 0.4) + i));
+        const r = i % 7 === 0 ? 3.0 : 1.8;
+        bgCtx.beginPath();
+        bgCtx.arc(x, y, r, 0, Math.PI * 2);
+        bgCtx.fillStyle = i % 5 === 0
+          ? `rgba(255,218,77,${(tw * 0.48).toFixed(2)})`
+          : `rgba(255,255,255,${(tw * 0.38).toFixed(2)})`;
+        bgCtx.fill();
+      }
+      bgCtx.strokeStyle = 'rgba(129,140,248,0.08)';
+      bgCtx.lineWidth = 2;
+      bgCtx.beginPath(); bgCtx.arc(360, 560, 290, 0, Math.PI * 2); bgCtx.stroke();
+      bgCtx.beginPath(); bgCtx.arc(360, 560, 420, 0, Math.PI * 2); bgCtx.stroke();
+    } else if (pat === 'leaves') {
+      for (let i = 0; i < 14; i++) {
+        const x = ((i * 119.1) % W) + Math.sin(t * 0.5 + i) * 14;
+        const y = ((i * 173.3 + t * 10) % (H + 100)) - 50;
+        bgCtx.save();
+        bgCtx.translate(x, y);
+        bgCtx.rotate(t * 0.2 + i);
+        bgCtx.fillStyle = i % 2 === 0 ? 'rgba(52,211,153,0.08)' : 'rgba(255,218,77,0.07)';
+        bgCtx.beginPath();
+        bgCtx.ellipse(0, 0, 24, 11, 0, 0, Math.PI * 2);
+        bgCtx.fill();
+        bgCtx.restore();
+      }
+    } else if (pat === 'hex') {
+      // Static crisp hex lattice with subtle ambient floating dots (keeps MP4 super clean & compact!)
+      const s = 54;
+      const dx = s * 1.5;
+      const dy = s * Math.sqrt(3);
+      bgCtx.strokeStyle = 'rgba(56,189,248,0.065)';
+      bgCtx.lineWidth = 1.5;
+      for (let col = 0; col < 10; col++) {
+        for (let row = 0; row < 15; row++) {
+          const cx = col * dx;
+          const cy = row * dy + (col % 2 ? dy / 2 : 0);
+          bgCtx.beginPath();
+          for (let k = 0; k < 6; k++) {
+            const a = Math.PI / 3 * k;
+            const px = cx + s * 0.86 * Math.cos(a);
+            const py = cy + s * 0.86 * Math.sin(a);
+            if (k === 0) bgCtx.moveTo(px, py); else bgCtx.lineTo(px, py);
+          }
+          bgCtx.closePath();
+          bgCtx.stroke();
+        }
+      }
+      for (let i = 0; i < 10; i++) {
+        const x = (i * 149) % W;
+        const y = H - (((i * 211 + t * 16) % (H + 80)) - 40);
+        bgCtx.beginPath();
+        bgCtx.arc(x, y, 4, 0, Math.PI * 2);
+        bgCtx.fillStyle = 'rgba(255,218,77,0.22)';
+        bgCtx.fill();
+      }
+    } else if (pat === 'waves') {
+      bgCtx.strokeStyle = 'rgba(255,218,77,0.075)';
+      bgCtx.lineWidth = 2;
+      for (let i = 0; i < 7; i++) {
+        const yBase = 180 + i * 165;
+        bgCtx.beginPath();
+        for (let x = 0; x <= W; x += 36) {
+          const y = yBase + Math.sin(x * 0.014 + t * 0.8 + i) * 12;
+          if (x === 0) bgCtx.moveTo(x, y); else bgCtx.lineTo(x, y);
+        }
+        bgCtx.stroke();
+      }
+    } else {
+      // Subtle floating bokeh dots (great for history/entertainment/culture/sports)
+      for (let i = 0; i < 18; i++) {
+        const x = ((i * 131.7) % W) + Math.sin(t * 0.55 + i) * 10;
+        const y = H - (((i * 193.3 + t * 14) % (H + 120)) - 60);
+        const r = 6 + (i % 5) * 6;
+        bgCtx.beginPath();
+        bgCtx.arc(x, y, r, 0, Math.PI * 2);
+        bgCtx.fillStyle = i % 3 === 0 ? 'rgba(255,218,77,0.09)' : 'rgba(255,255,255,0.05)';
+        bgCtx.fill();
+      }
+    }
+    bgCtx.restore();
+  }
+
+  // ==================== BESPOKE SVG VISUALS (ORIGINALS) ====================
+  function renderCustomSvg(name, lt) {
+    const slowBob = Math.sin(lt * 2.4) * 6;
+
+    if (name === 'octopus_hero') {
+      const beat1 = 1 + 0.14 * Math.pow(Math.max(0, Math.sin(lt * 6.2)), 4);
+      const beat2 = 1 + 0.14 * Math.pow(Math.max(0, Math.sin(lt * 6.2 + 0.8)), 4);
+      return `<svg viewBox="0 0 600 370" width="600" height="370">
+        <defs><radialGradient id="ocGlow" cx="50%" cy="46%" r="50%"><stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.34"/><stop offset="100%" stop-color="#2DD4BF" stop-opacity="0"/></radialGradient></defs>
+        <circle cx="300" cy="185" r="180" fill="url(#ocGlow)"/>
+        <g transform="translate(0, ${(slowBob - 18).toFixed(1)})">
+          <path d="M210 175 C200 85, 240 42, 300 42 C360 42, 400 85, 390 175 C386 208, 370 226, 354 236 C392 252, 434 276, 444 316 C450 340, 422 355, 404 334 C394 322, 396 296, 366 278 C374 314, 384 358, 358 378 C338 392, 316 372, 324 344 C328 326, 326 296, 312 278 C306 312, 306 364, 286 382 C266 396, 244 374, 256 344 C264 324, 272 296, 272 276 C244 294, 224 326, 206 344 C184 362, 158 340, 174 312 C188 286, 222 258, 248 236 C230 226, 214 208, 210 175 Z" fill="#F43F5E" stroke="#24231F" stroke-width="6" stroke-linejoin="round"/>
+          <circle cx="266" cy="202" r="15" fill="#FFFDF7" stroke="#24231F" stroke-width="4"/><circle cx="270" cy="202" r="7" fill="#24231F"/>
+          <circle cx="334" cy="202" r="15" fill="#FFFDF7" stroke="#24231F" stroke-width="4"/><circle cx="330" cy="202" r="7" fill="#24231F"/>
+          <g transform="translate(300,110) scale(${beat1.toFixed(3)})"><path d="M0 24 C-22 8,-34 -10,-20 -24 C-10 -34,0 -22,0 -14 C0 -22,10 -34,20 -24 C34 -10,22 8,0 24Z" fill="#FFDA4D" stroke="#24231F" stroke-width="4"/></g>
+          <g transform="translate(248,154) scale(${beat2.toFixed(3)})"><path d="M0 19 C-17 6,-26 -8,-15 -19 C-8 -26,0 -17,0 -11 C0 -17,8 -26,15 -19 C26 -8,17 6,0 19Z" fill="#38BDF8" stroke="#24231F" stroke-width="4"/></g>
+          <g transform="translate(352,154) scale(${beat2.toFixed(3)})"><path d="M0 19 C-17 6,-26 -8,-15 -19 C-8 -26,0 -17,0 -11 C0 -17,8 -26,15 -19 C26 -8,17 6,0 19Z" fill="#38BDF8" stroke="#24231F" stroke-width="4"/></g>
+        </g>
+        <rect x="28" y="64" width="154" height="50" rx="14" fill="#FFFDF7" stroke="#24231F" stroke-width="4"/>
+        <text x="105" y="97" text-anchor="middle" fill="#24231F" font-size="22" font-weight="900">心臓 × 3！？</text>
+        <rect x="422" y="114" width="148" height="50" rx="14" fill="#38BDF8" stroke="#24231F" stroke-width="4"/>
+        <text x="496" y="147" text-anchor="middle" fill="#0A1E2E" font-size="22" font-weight="900">血は青色！</text>
+      </svg>`;
+    }
+
+    if (name === 'octopus_hearts') {
+      const dashOff = -(lt * 44) % 32;
+      const bMain = 1 + 0.12 * Math.pow(Math.max(0, Math.sin(lt * 6)), 4);
+      const bGill = 1 + 0.14 * Math.pow(Math.max(0, Math.sin(lt * 6 + 1.0)), 4);
+      return `<svg viewBox="0 0 600 410" width="600" height="410">
+        <path d="M192 94 C132 104, 114 148, 128 206" fill="none" stroke="#38BDF8" stroke-width="7" stroke-dasharray="12 9" stroke-dashoffset="${dashOff.toFixed(1)}" stroke-linecap="round"/>
+        <path d="M408 94 C468 104, 486 148, 472 206" fill="none" stroke="#38BDF8" stroke-width="7" stroke-dasharray="12 9" stroke-dashoffset="${dashOff.toFixed(1)}" stroke-linecap="round"/>
+        <path d="M258 282 L342 282" fill="none" stroke="#2DD4BF" stroke-width="7" stroke-dasharray="10 8" stroke-dashoffset="${(-dashOff).toFixed(1)}" stroke-linecap="round"/>
+        <rect x="190" y="20" width="220" height="126" rx="22" fill="#173345" stroke="#FFDA4D" stroke-width="3.5"/>
+        <g transform="translate(300,70) scale(${bMain.toFixed(3)})"><path d="M0 24 C-22 8,-34 -10,-20 -24 C-10 -34,0 -22,0 -14 C0 -22,10 -34,20 -24 C34 -10,22 8,0 24Z" fill="#FB7185" stroke="#FFF" stroke-width="3.5"/></g>
+        <text x="300" y="128" text-anchor="middle" fill="#FFDA4D" font-size="22" font-weight="900">① 体心臓（全身へ）</text>
+        <rect x="24" y="206" width="234" height="132" rx="22" fill="#143248" stroke="#38BDF8" stroke-width="3.5"/>
+        <g transform="translate(141,254) scale(${bGill.toFixed(3)})"><path d="M0 21 C-19 7,-30 -9,-17 -21 C-8 -30,0 -19,0 -12 C0 -19,8 -30,17 -21 C30 -9,19 7,0 21Z" fill="#38BDF8" stroke="#FFF" stroke-width="3.5"/></g>
+        <text x="141" y="308" text-anchor="middle" fill="#FFFFFF" font-size="21" font-weight="900">② 左エラ心臓</text>
+        <text x="141" y="329" text-anchor="middle" fill="#7DD3FC" font-size="16" font-weight="700">左エラへ高圧送血</text>
+        <rect x="342" y="206" width="234" height="132" rx="22" fill="#143248" stroke="#38BDF8" stroke-width="3.5"/>
+        <g transform="translate(459,254) scale(${bGill.toFixed(3)})"><path d="M0 21 C-19 7,-30 -9,-17 -21 C-8 -30,0 -19,0 -12 C0 -19,8 -30,17 -21 C30 -9,19 7,0 21Z" fill="#38BDF8" stroke="#FFF" stroke-width="3.5"/></g>
+        <text x="459" y="308" text-anchor="middle" fill="#FFFFFF" font-size="21" font-weight="900">③ 右エラ心臓</text>
+        <text x="459" y="329" text-anchor="middle" fill="#7DD3FC" font-size="16" font-weight="700">右エラへ高圧送血</text>
+        <rect x="196" y="358" width="208" height="38" rx="19" fill="#FFDA4D" stroke="#24231F" stroke-width="3"/>
+        <text x="300" y="384" text-anchor="middle" fill="#24231F" font-size="19" font-weight="900">青い血（銅）を循環</text>
+      </svg>`;
+    }
+
+    if (name === 'octopus_blood_compare') {
+      const p1 = easeOutBack(lt * 2.0), p2 = easeOutBack((lt - 0.35) * 2.0);
+      return `<svg viewBox="0 0 600 400" width="600" height="400">
+        <g transform="translate(150,200) scale(${(0.85 + 0.15 * p1).toFixed(3)}) translate(-150,-200)">
+          <rect x="20" y="24" width="258" height="352" rx="26" fill="rgba(251,113,133,0.14)" stroke="#FB7185" stroke-width="4"/>
+          <text x="149" y="72" text-anchor="middle" fill="#FDA4AF" font-size="24" font-weight="900">人間の血液</text>
+          <path d="M149 98 C149 98, 108 148, 108 176 A41 41 0 1 0 190 176 C190 148, 149 98, 149 98Z" fill="#EF4444" stroke="#FFF" stroke-width="4"/>
+          <text x="149" y="182" text-anchor="middle" fill="#FFF" font-size="28" font-weight="900">Fe</text>
+          <text x="149" y="256" text-anchor="middle" fill="#FFF" font-size="25" font-weight="900">鉄（ヘモグロビン）</text>
+          <rect x="52" y="280" width="194" height="42" rx="12" fill="rgba(255,255,255,0.14)"/>
+          <text x="149" y="308" text-anchor="middle" fill="#FFE4E6" font-size="20" font-weight="800">酸素運搬：高効率</text>
+          <text x="149" y="352" text-anchor="middle" fill="#FCA5A5" font-size="21" font-weight="800">心臓 1つで十分</text>
+        </g>
+        <circle cx="300" cy="200" r="28" fill="#FFDA4D" stroke="#24231F" stroke-width="4"/>
+        <text x="300" y="208" text-anchor="middle" fill="#24231F" font-size="22" font-weight="900">VS</text>
+        <g transform="translate(450,200) scale(${(0.85 + 0.15 * p2).toFixed(3)}) translate(-450,-200)">
+          <rect x="322" y="24" width="258" height="352" rx="26" fill="rgba(56,189,248,0.18)" stroke="#38BDF8" stroke-width="4"/>
+          <text x="451" y="72" text-anchor="middle" fill="#7DD3FC" font-size="24" font-weight="900">タコの血液</text>
+          <path d="M451 98 C451 98, 410 148, 410 176 A41 41 0 1 0 492 176 C492 148, 451 98, 451 98Z" fill="#0EA5E9" stroke="#FFF" stroke-width="4"/>
+          <text x="451" y="182" text-anchor="middle" fill="#FFF" font-size="28" font-weight="900">Cu</text>
+          <text x="451" y="256" text-anchor="middle" fill="#FFF" font-size="24" font-weight="900">銅（ヘモシアニン）</text>
+          <rect x="348" y="280" width="206" height="42" rx="12" fill="rgba(56,189,248,0.28)"/>
+          <text x="451" y="308" text-anchor="middle" fill="#E0F2FE" font-size="20" font-weight="800">冷たい海に強い！</text>
+          <text x="451" y="352" text-anchor="middle" fill="#FFDA4D" font-size="21" font-weight="900">心臓 3つで高圧送血</text>
+        </g>
+      </svg>`;
+    }
+
+    if (name === 'moon_hero') {
+      const ang = lt * 0.9;
+      const mx = 300 + Math.cos(ang) * 145, my = 185 + Math.sin(ang) * 105;
+      return `<svg viewBox="0 0 600 370" width="600" height="370">
+        <defs><radialGradient id="moonGlow" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#FFDA4D" stop-opacity="0.45"/><stop offset="100%" stop-color="#FFDA4D" stop-opacity="0"/></radialGradient></defs>
+        <ellipse cx="300" cy="185" rx="145" ry="105" fill="none" stroke="rgba(129,140,248,0.45)" stroke-width="3" stroke-dasharray="10 8"/>
+        <circle cx="300" cy="185" r="135" fill="url(#moonGlow)"/>
+        <g transform="translate(0,${slowBob.toFixed(1)})">
+          <circle cx="300" cy="185" r="90" fill="#FFDA4D" stroke="#24231F" stroke-width="5"/>
+          <circle cx="270" cy="160" r="20" fill="#F2C230"/><circle cx="330" cy="172" r="15" fill="#F2C230"/>
+          <circle cx="290" cy="218" r="24" fill="#F2C230"/><circle cx="336" cy="222" r="10" fill="#E5B01F"/>
+        </g>
+        <circle cx="${mx.toFixed(1)}" cy="${my.toFixed(1)}" r="19" fill="#38BDF8" stroke="#FFFFFF" stroke-width="3"/>
+        <rect x="28" y="30" width="194" height="54" rx="16" fill="rgba(129,140,248,0.28)" stroke="#818CF8" stroke-width="3"/>
+        <text x="125" y="65" text-anchor="middle" fill="#FFFFFF" font-size="22" font-weight="900">公転 27.3日</text>
+        <rect x="378" y="286" width="198" height="54" rx="16" fill="#FFDA4D" stroke="#24231F" stroke-width="4"/>
+        <text x="477" y="321" text-anchor="middle" fill="#24231F" font-size="23" font-weight="900">満月 29.5日！</text>
+      </svg>`;
+    }
+
+    if (name === 'moon_orbit') {
+      const phase = clamp(lt / 7.2, 0, 1);
+      const p1 = clamp(phase / 0.58, 0, 1), p2 = clamp((phase - 0.58) / 0.42, 0, 1);
+      const e1x = 205, e1y = 260, e2x = 410, e2y = 165;
+      const ex = e1x + (e2x - e1x) * easeOutCubic(p1), ey = e1y + (e2y - e1y) * easeOutCubic(p1);
+      const rMoon = 78;
+      const baseAngle = Math.atan2(e1y - 345, e1x - 65), targetAngle = Math.atan2(e2y - 345, e2x - 65);
+      const moonAngle = baseAngle + p1 * Math.PI * 2 + easeOutCubic(p2) * (targetAngle - baseAngle + 0.48);
+      const mx = ex + Math.cos(moonAngle) * rMoon, my = ey + Math.sin(moonAngle) * rMoon;
+      return `<svg viewBox="0 0 600 410" width="600" height="410">
+        <circle cx="66" cy="342" r="56" fill="#FB923C" stroke="#FFDA4D" stroke-width="5"/>
+        <text x="66" y="349" text-anchor="middle" fill="#24231F" font-size="22" font-weight="900">太陽</text>
+        <line x1="112" y1="312" x2="275" y2="215" stroke="rgba(255,218,77,0.3)" stroke-width="3" stroke-dasharray="8 8"/>
+        <line x1="115" y1="322" x2="500" y2="122" stroke="rgba(255,218,77,0.5)" stroke-width="3" stroke-dasharray="8 8"/>
+        <path d="M180 280 Q290 205 460 148" fill="none" stroke="#38BDF8" stroke-width="4" stroke-dasharray="10 7"/>
+        <circle cx="${e1x}" cy="${e1y}" r="20" fill="rgba(56,189,248,0.28)" stroke="#38BDF8" stroke-width="2" stroke-dasharray="4 4"/>
+        <text x="${e1x}" y="${e1y+44}" text-anchor="middle" fill="#93C5FD" font-size="18" font-weight="800">0日目（満月）</text>
+        <circle cx="${ex.toFixed(1)}" cy="${ey.toFixed(1)}" r="${rMoon}" fill="none" stroke="rgba(255,255,255,0.32)" stroke-width="2.5"/>
+        <circle cx="${ex.toFixed(1)}" cy="${ey.toFixed(1)}" r="24" fill="#38BDF8" stroke="#FFFFFF" stroke-width="3"/>
+        <text x="${ex.toFixed(1)}" y="${(ey+6).toFixed(1)}" text-anchor="middle" fill="#0A1E2E" font-size="17" font-weight="900">地球</text>
+        <circle cx="${mx.toFixed(1)}" cy="${my.toFixed(1)}" r="16" fill="#FFDA4D" stroke="#24231F" stroke-width="3"/>
+        <rect x="24" y="20" width="256" height="66" rx="16" fill="rgba(129,140,248,0.24)" stroke="#818CF8" stroke-width="3"/>
+        <text x="152" y="50" text-anchor="middle" fill="#C7D2FE" font-size="18" font-weight="800">地球1周（恒星月）</text>
+        <text x="152" y="76" text-anchor="middle" fill="#FFFFFF" font-size="24" font-weight="900">約 27.3 日</text>
+        <rect x="304" y="20" width="274" height="66" rx="16" fill="${p2 > 0.15 ? '#FFDA4D' : 'rgba(255,218,77,0.2)'}" stroke="#FFDA4D" stroke-width="3"/>
+        <text x="441" y="50" text-anchor="middle" fill="${p2 > 0.15 ? '#24231F' : '#FFDA4D'}" font-size="18" font-weight="800">地球を追いかけて ＋2.2日</text>
+        <text x="441" y="76" text-anchor="middle" fill="${p2 > 0.15 ? '#24231F' : '#FFFFFF'}" font-size="24" font-weight="900">満月まで 約 29.5 日！</text>
+      </svg>`;
+    }
+
+    if (name === 'moon_calendar') {
+      const a1 = easeOutCubic(lt * 2.0), a2 = easeOutCubic((lt - 2.4) * 2.0);
+      return `<svg viewBox="0 0 600 400" width="600" height="400">
+        <rect x="20" y="14" width="560" height="104" rx="22" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.2)" stroke-width="2.5"/>
+        <circle cx="90" cy="58" r="24" fill="#1E293B" stroke="#94A3B8" stroke-width="3"/><text x="90" y="104" text-anchor="middle" fill="#CBD5E1" font-size="17" font-weight="800">新月</text>
+        <circle cx="230" cy="58" r="24" fill="#1E293B" stroke="#FFDA4D" stroke-width="3"/><path d="M230 34 A24 24 0 0 1 230 82 Z" fill="#FFDA4D"/><text x="230" y="104" text-anchor="middle" fill="#CBD5E1" font-size="17" font-weight="800">上弦</text>
+        <circle cx="370" cy="58" r="26" fill="#FFDA4D" stroke="#FFFFFF" stroke-width="3"/><text x="370" y="104" text-anchor="middle" fill="#FFDA4D" font-size="18" font-weight="900">満月</text>
+        <circle cx="510" cy="58" r="24" fill="#1E293B" stroke="#FFDA4D" stroke-width="3"/><path d="M510 34 A24 24 0 0 0 510 82 Z" fill="#FFDA4D"/><text x="510" y="104" text-anchor="middle" fill="#CBD5E1" font-size="17" font-weight="800">下弦</text>
+        <g opacity="${a1.toFixed(3)}">
+          <rect x="20" y="138" width="560" height="118" rx="22" fill="#FFFDF7" stroke="#24231F" stroke-width="4"/>
+          <rect x="38" y="156" width="136" height="82" rx="14" fill="#FFDA4D" stroke="#24231F" stroke-width="3"/>
+          <text x="106" y="194" text-anchor="middle" fill="#24231F" font-size="24" font-weight="900">29 / 30</text>
+          <text x="106" y="222" text-anchor="middle" fill="#24231F" font-size="17" font-weight="800">小の月・大の月</text>
+          <text x="194" y="188" fill="#24231F" font-size="24" font-weight="900">旧暦は29日と30日を交互に！</text>
+          <text x="194" y="224" fill="#57534E" font-size="19" font-weight="700">12か月≒354日→数年ごとに閏月で調整</text>
+        </g>
+        <g opacity="${a2.toFixed(3)}">
+          <rect x="20" y="274" width="560" height="110" rx="22" fill="rgba(129,140,248,0.22)" stroke="#818CF8" stroke-width="3.5"/>
+          <text x="300" y="324" text-anchor="middle" fill="#FFDA4D" font-size="38" font-weight="900">MOON  ➔  MONTH</text>
+          <text x="300" y="362" text-anchor="middle" fill="#FFFFFF" font-size="22" font-weight="800">英語の「月（Month）」も月（Moon）が語源！</text>
+        </g>
+      </svg>`;
+    }
+
+    if (name === 'moon_variation') {
+      const wave = 0.5 + 0.5 * Math.sin(lt * 2.2);
+      const val = (29.3 + wave * 0.5).toFixed(1), markerX = 95 + wave * 410;
+      return `<svg viewBox="0 0 600 390" width="600" height="390">
+        <ellipse cx="300" cy="116" rx="215" ry="74" fill="none" stroke="rgba(255,218,77,0.45)" stroke-width="4" stroke-dasharray="10 8"/>
+        <circle cx="242" cy="116" r="24" fill="#38BDF8" stroke="#FFFFFF" stroke-width="3"/>
+        <text x="242" y="122" text-anchor="middle" fill="#0D1226" font-size="16" font-weight="900">地球</text>
+        <circle cx="${(300 + Math.cos(lt*2.2)*215).toFixed(1)}" cy="${(116 + Math.sin(lt*2.2)*74).toFixed(1)}" r="17" fill="#FFDA4D" stroke="#24231F" stroke-width="3"/>
+        <text x="300" y="30" text-anchor="middle" fill="#C7D2FE" font-size="21" font-weight="800">楕円軌道で公転スピードが微妙に変化</text>
+        <rect x="44" y="220" width="512" height="148" rx="24" fill="#FFFDF7" stroke="#24231F" stroke-width="4"/>
+        <text x="300" y="264" text-anchor="middle" fill="#24231F" font-size="27" font-weight="900">満月の間隔は <tspan fill="#D97706">${val}日</tspan>（平均 29.53日）</text>
+        <rect x="95" y="294" width="410" height="22" rx="11" fill="#E5E7EB" stroke="#24231F" stroke-width="2.5"/>
+        <rect x="95" y="294" width="${(markerX - 95).toFixed(1)}" height="22" rx="11" fill="#FFDA4D"/>
+        <circle cx="${markerX.toFixed(1)}" cy="305" r="16" fill="#24231F" stroke="#FFDA4D" stroke-width="4"/>
+        <text x="95" y="346" text-anchor="middle" fill="#57534E" font-size="20" font-weight="900">約29.3日</text>
+        <text x="300" y="346" text-anchor="middle" fill="#D97706" font-size="20" font-weight="900">平均 29.5日</text>
+        <text x="505" y="346" text-anchor="middle" fill="#57534E" font-size="20" font-weight="900">約29.8日</text>
+      </svg>`;
+    }
+
+    if (name === 'potato_hero') {
+      return `<svg viewBox="0 0 600 370" width="600" height="370">
+        <rect x="24" y="168" width="552" height="180" rx="24" fill="#5C3A21" stroke="#24231F" stroke-width="4"/>
+        <rect x="24" y="168" width="552" height="24" fill="#34D399" stroke="#24231F" stroke-width="3"/>
+        <path d="M300 168 L300 62" stroke="#10B981" stroke-width="10" stroke-linecap="round"/>
+        <ellipse cx="255" cy="98" rx="44" ry="20" transform="rotate(-24 255 98)" fill="#34D399" stroke="#24231F" stroke-width="3.5"/>
+        <ellipse cx="346" cy="86" rx="44" ry="20" transform="rotate(24 346 86)" fill="#34D399" stroke="#24231F" stroke-width="3.5"/>
+        <path d="M300 168 C300 228, 240 232, 210 264" fill="none" stroke="#FDE68A" stroke-width="8" stroke-linecap="round"/>
+        <path d="M300 168 C300 228, 360 232, 392 268" fill="none" stroke="#FDE68A" stroke-width="8" stroke-linecap="round"/>
+        <g transform="translate(0,${(slowBob*0.4).toFixed(1)})">
+          <ellipse cx="204" cy="278" rx="74" ry="48" fill="#D9A05B" stroke="#24231F" stroke-width="5"/>
+          <circle cx="176" cy="268" r="6" fill="#78350F"/><circle cx="218" cy="260" r="5" fill="#78350F"/><circle cx="232" cy="292" r="6" fill="#78350F"/>
+          <ellipse cx="394" cy="282" rx="82" ry="50" fill="#E3AE68" stroke="#24231F" stroke-width="5"/>
+          <circle cx="366" cy="272" r="6" fill="#78350F"/><circle cx="412" cy="266" r="6" fill="#78350F"/><circle cx="430" cy="298" r="5" fill="#78350F"/>
+        </g>
+        <rect x="44" y="34" width="166" height="50" rx="14" fill="#FFFDF7" stroke="#24231F" stroke-width="4"/>
+        <text x="127" y="67" text-anchor="middle" fill="#24231F" font-size="22" font-weight="900">根じゃない！？</text>
+        <rect x="392" y="34" width="166" height="50" rx="14" fill="#FFDA4D" stroke="#24231F" stroke-width="4"/>
+        <text x="475" y="67" text-anchor="middle" fill="#24231F" font-size="22" font-weight="900">正体は「茎」</text>
+      </svg>`;
+    }
+
+    if (name === 'potato_compare') {
+      const s1 = easeOutBack(lt * 2.0), s2 = easeOutBack((lt - 0.35) * 2.0);
+      return `<svg viewBox="0 0 600 400" width="600" height="400">
+        <g transform="translate(150,200) scale(${(0.86 + 0.14 * s1).toFixed(3)}) translate(-150,-200)">
+          <rect x="18" y="18" width="262" height="364" rx="24" fill="rgba(52,211,153,0.16)" stroke="#34D399" stroke-width="4"/>
+          <text x="149" y="64" text-anchor="middle" fill="#FFFFFF" font-size="27" font-weight="900">ジャガイモ</text>
+          <rect x="85" y="80" width="128" height="40" rx="20" fill="#FFDA4D" stroke="#24231F" stroke-width="3"/>
+          <text x="149" y="108" text-anchor="middle" fill="#24231F" font-size="22" font-weight="900">茎（塊茎）</text>
+          <ellipse cx="149" cy="204" rx="84" ry="54" fill="#DFA760" stroke="#24231F" stroke-width="4"/>
+          <circle cx="112" cy="190" r="6" fill="#78350F"/><path d="M112 190 q-10 -18 4 -26" fill="none" stroke="#34D399" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="176" cy="182" r="6" fill="#78350F"/><path d="M176 182 q10 -18 22 -14" fill="none" stroke="#34D399" stroke-width="5" stroke-linecap="round"/>
+          <text x="149" y="294" text-anchor="middle" fill="#FFDA4D" font-size="21" font-weight="900">くぼみ＝茎の「節」</text>
+          <text x="149" y="330" text-anchor="middle" fill="#E2E8F0" font-size="19" font-weight="700">節から芽が出るのが</text>
+          <text x="149" y="356" text-anchor="middle" fill="#E2E8F0" font-size="19" font-weight="700">「茎」の決定的証拠！</text>
+        </g>
+        <g transform="translate(450,200) scale(${(0.86 + 0.14 * s2).toFixed(3)}) translate(-450,-200)">
+          <rect x="320" y="18" width="262" height="364" rx="24" fill="rgba(244,114,182,0.14)" stroke="#F472B6" stroke-width="4"/>
+          <text x="451" y="64" text-anchor="middle" fill="#FFFFFF" font-size="27" font-weight="900">サツマイモ</text>
+          <rect x="387" y="80" width="128" height="40" rx="20" fill="#F472B6" stroke="#24231F" stroke-width="3"/>
+          <text x="451" y="108" text-anchor="middle" fill="#24231F" font-size="22" font-weight="900">根（塊根）</text>
+          <path d="M366 204 C390 156, 512 156, 536 204 C512 252, 390 252, 366 204 Z" fill="#BE185D" stroke="#24231F" stroke-width="4"/>
+          <path d="M366 204 L344 214 M536 204 L558 194" stroke="#FBCFE8" stroke-width="4" stroke-linecap="round"/>
+          <text x="451" y="294" text-anchor="middle" fill="#FBCFE8" font-size="21" font-weight="900">根が肥大したもの</text>
+          <text x="451" y="330" text-anchor="middle" fill="#E2E8F0" font-size="19" font-weight="700">同じ土の中のイモでも</text>
+          <text x="451" y="356" text-anchor="middle" fill="#E2E8F0" font-size="19" font-weight="700">植物の器官が別モノ！</text>
+        </g>
+      </svg>`;
+    }
+
+    if (name === 'potato_solanine') {
+      const glow = 0.6 + 0.4 * Math.sin(lt * 5);
+      return `<svg viewBox="0 0 600 400" width="600" height="400">
+        <circle cx="96" cy="72" r="40" fill="#FFDA4D"/>
+        <line x1="138" y1="98" x2="215" y2="146" stroke="#FFDA4D" stroke-width="6" stroke-dasharray="10 8" opacity="${glow.toFixed(2)}"/>
+        <line x1="118" y1="120" x2="188" y2="176" stroke="#FFDA4D" stroke-width="6" stroke-dasharray="10 8" opacity="${glow.toFixed(2)}"/>
+        <ellipse cx="290" cy="182" rx="110" ry="68" fill="#D9A05B" stroke="#24231F" stroke-width="5"/>
+        <path d="M188 164 C205 112, 322 104, 355 138 C320 158, 240 164, 188 164 Z" fill="#4ADE80" opacity="0.88"/>
+        <path d="M235 128 q-12 -24 6 -34" fill="none" stroke="#22C55E" stroke-width="7" stroke-linecap="round"/>
+        <rect x="398" y="90" width="186" height="98" rx="18" fill="#DC2626" stroke="#FFFFFF" stroke-width="3.5"/>
+        <text x="491" y="130" text-anchor="middle" fill="#FFDA4D" font-size="21" font-weight="900">⚠ 天然毒素</text>
+        <text x="491" y="164" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="900">ソラニン・チャコニン</text>
+        <rect x="24" y="274" width="552" height="110" rx="22" fill="#FFFDF7" stroke="#24231F" stroke-width="4"/>
+        <text x="300" y="316" text-anchor="middle" fill="#DC2626" font-size="24" font-weight="900">加熱しても分解されにくい！</text>
+        <text x="300" y="356" text-anchor="middle" fill="#24231F" font-size="23" font-weight="800">✓ 暗い場所で保存　✓ 芽と緑の皮は厚く除去</text>
+      </svg>`;
+    }
+
+    if (name === 'potato_origin') {
+      const p = easeOutCubic(clamp(lt / 3.8, 0, 1));
+      return `<svg viewBox="0 0 600 400" width="600" height="400">
+        <path d="M115 156 Q135 230 198 230" fill="none" stroke="#FFDA4D" stroke-width="6" stroke-dasharray="10 8" stroke-linecap="round"/>
+        <path d="M408 230 Q475 230 493 154" fill="none" stroke="#FFDA4D" stroke-width="6" stroke-dasharray="10 8" stroke-linecap="round"/>
+        <rect x="20" y="48" width="196" height="108" rx="20" fill="#1A3628" stroke="#34D399" stroke-width="3.5"/>
+        <text x="118" y="90" text-anchor="middle" fill="#34D399" font-size="20" font-weight="900">① 原産地</text>
+        <text x="118" y="128" text-anchor="middle" fill="#FFFFFF" font-size="25" font-weight="900">南米アンデス</text>
+        <rect x="192" y="176" width="218" height="110" rx="20" fill="#FFDA4D" stroke="#24231F" stroke-width="4"/>
+        <text x="301" y="216" text-anchor="middle" fill="#92400E" font-size="20" font-weight="900">② 江戸時代の経由地</text>
+        <text x="301" y="250" text-anchor="middle" fill="#24231F" font-size="28" font-weight="900">ジャガタラ</text>
+        <text x="301" y="274" text-anchor="middle" fill="#57534E" font-size="17" font-weight="800">（現・ジャカルタ）</text>
+        <rect x="398" y="48" width="184" height="108" rx="20" fill="#FFFDF7" stroke="#24231F" stroke-width="4" opacity="${clamp(p * 1.4, 0.35, 1).toFixed(2)}"/>
+        <text x="490" y="90" text-anchor="middle" fill="#D97706" font-size="20" font-weight="900">③ 日本へ伝来</text>
+        <text x="490" y="126" text-anchor="middle" fill="#24231F" font-size="24" font-weight="900">オランダ船</text>
+        <rect x="34" y="314" width="532" height="68" rx="18" fill="rgba(15,23,42,0.85)" stroke="#FFDA4D" stroke-width="3"/>
+        <text x="300" y="357" text-anchor="middle" fill="#FFDA4D" font-size="27" font-weight="900">ジャガタライモ ➔ ジャガイモ！</text>
+      </svg>`;
+    }
+
+    if (name === 'carbon_hero') {
+      const shimmer = 0.55 + 0.45 * Math.sin(lt * 5.5);
+      return `<svg viewBox="0 0 600 370" width="600" height="370">
+        <g transform="translate(0,${(slowBob-14).toFixed(1)})">
+          <polygon points="155,88 235,88 268,142 195,248 122,142" fill="#38BDF8" stroke="#FFFFFF" stroke-width="4.5" stroke-linejoin="round"/>
+          <polyline points="122,142 268,142" stroke="#E0F2FE" stroke-width="3"/>
+          <polyline points="155,88 170,142 195,248 220,142 235,88" fill="none" stroke="#E0F2FE" stroke-width="3"/>
+          <circle cx="152" cy="78" r="10" fill="#FFDA4D" opacity="${shimmer.toFixed(2)}"/>
+          <text x="195" y="290" text-anchor="middle" fill="#7DD3FC" font-size="25" font-weight="900">ダイヤモンド</text>
+        </g>
+        <circle cx="300" cy="162" r="32" fill="#FFDA4D" stroke="#24231F" stroke-width="4"/>
+        <text x="300" y="175" text-anchor="middle" fill="#24231F" font-size="38" font-weight="900">=</text>
+        <g transform="translate(0,${(-slowBob-14).toFixed(1)})">
+          <g transform="translate(415,162) rotate(-32)">
+            <rect x="-24" y="-88" width="48" height="140" rx="6" fill="#FFDA4D" stroke="#24231F" stroke-width="4"/>
+            <rect x="-24" y="-88" width="48" height="24" rx="4" fill="#F472B6" stroke="#24231F" stroke-width="4"/>
+            <polygon points="-24,52 24,52 0,100" fill="#FDE68A" stroke="#24231F" stroke-width="4"/>
+            <polygon points="-10,80 10,80 0,100" fill="#1F2937"/>
+          </g>
+          <text x="425" y="290" text-anchor="middle" fill="#CBD5E1" font-size="25" font-weight="900">鉛筆の芯（黒鉛）</text>
+        </g>
+        <rect x="72" y="308" width="456" height="50" rx="16" fill="#FFFDF7" stroke="#24231F" stroke-width="4"/>
+        <text x="300" y="341" text-anchor="middle" fill="#24231F" font-size="22" font-weight="900">成分はどちらも 100% 同じ炭素（C）！</text>
+      </svg>`;
+    }
+
+    if (name === 'carbon_structure') {
+      const slide = Math.sin(lt * 2.8) * 16;
+      return `<svg viewBox="0 0 600 400" width="600" height="400">
+        <rect x="16" y="16" width="272" height="368" rx="24" fill="rgba(56,189,248,0.14)" stroke="#38BDF8" stroke-width="3.5"/>
+        <text x="152" y="58" text-anchor="middle" fill="#7DD3FC" font-size="25" font-weight="900">ダイヤモンド</text>
+        <text x="152" y="86" text-anchor="middle" fill="#FFFFFF" font-size="18" font-weight="700">正四面体の3D立体結合</text>
+        <g stroke="#7DD3FC" stroke-width="4">
+          <line x1="152" y1="124" x2="104" y2="176"/><line x1="152" y1="124" x2="200" y2="176"/><line x1="152" y1="124" x2="152" y2="196"/>
+          <line x1="104" y1="176" x2="152" y2="196"/><line x1="200" y1="176" x2="152" y2="196"/><line x1="104" y1="176" x2="72" y2="236"/>
+          <line x1="104" y1="176" x2="132" y2="246"/><line x1="200" y1="176" x2="232" y2="236"/><line x1="200" y1="176" x2="172" y2="246"/>
+          <line x1="152" y1="196" x2="132" y2="246"/><line x1="152" y1="196" x2="172" y2="246"/><line x1="72" y1="236" x2="132" y2="246"/><line x1="172" y1="246" x2="232" y2="236"/>
+        </g>
+        <g fill="#38BDF8" stroke="#FFFFFF" stroke-width="3">
+          <circle cx="152" cy="124" r="11"/><circle cx="104" cy="176" r="11"/><circle cx="200" cy="176" r="11"/>
+          <circle cx="152" cy="196" r="12" fill="#FFDA4D"/><circle cx="72" cy="236" r="10"/><circle cx="132" cy="246" r="11"/><circle cx="172" cy="246" r="11"/><circle cx="232" cy="236" r="10"/>
+        </g>
+        <rect x="44" y="294" width="216" height="68" rx="14" fill="rgba(255,255,255,0.12)"/>
+        <text x="152" y="324" text-anchor="middle" fill="#FFDA4D" font-size="21" font-weight="900">全方向にガッチリ結合</text>
+        <text x="152" y="350" text-anchor="middle" fill="#FFFFFF" font-size="19" font-weight="700">→ 地球最高クラスの硬さ</text>
+        <rect x="312" y="16" width="272" height="368" rx="24" fill="rgba(167,139,250,0.14)" stroke="#A78BFA" stroke-width="3.5"/>
+        <text x="448" y="58" text-anchor="middle" fill="#DDD6FE" font-size="25" font-weight="900">黒鉛（グラファイト）</text>
+        <text x="448" y="86" text-anchor="middle" fill="#FFFFFF" font-size="18" font-weight="700">六角形シートの層状構造</text>
+        <g transform="translate(${slide.toFixed(1)},0)"><polygon points="364,142 406,126 488,126 530,142 488,158 406,158" fill="rgba(167,139,250,0.45)" stroke="#E9D5FF" stroke-width="3"/></g>
+        <line x1="418" y1="160" x2="418" y2="188" stroke="#94A3B8" stroke-width="2.5" stroke-dasharray="4 4"/>
+        <line x1="478" y1="160" x2="478" y2="188" stroke="#94A3B8" stroke-width="2.5" stroke-dasharray="4 4"/>
+        <g transform="translate(${(-slide*0.7).toFixed(1)},0)"><polygon points="364,200 406,184 488,184 530,200 488,216 406,216" fill="rgba(167,139,250,0.45)" stroke="#E9D5FF" stroke-width="3"/></g>
+        <line x1="418" y1="218" x2="418" y2="246" stroke="#94A3B8" stroke-width="2.5" stroke-dasharray="4 4"/>
+        <line x1="478" y1="218" x2="478" y2="246" stroke="#94A3B8" stroke-width="2.5" stroke-dasharray="4 4"/>
+        <g transform="translate(${(slide*0.5).toFixed(1)},0)"><polygon points="364,258 406,242 488,242 530,258 488,274 406,274" fill="rgba(167,139,250,0.45)" stroke="#E9D5FF" stroke-width="3"/></g>
+        <rect x="340" y="294" width="216" height="68" rx="14" fill="rgba(255,255,255,0.12)"/>
+        <text x="448" y="324" text-anchor="middle" fill="#FFDA4D" font-size="21" font-weight="900">層同士がズルッと滑る</text>
+        <text x="448" y="350" text-anchor="middle" fill="#FFFFFF" font-size="19" font-weight="700">→ 剥がれて紙に書ける！</text>
+      </svg>`;
+    }
+
+    if (name === 'carbon_mantle') {
+      const rise = easeOutCubic(clamp((lt - 0.6) / 3.8, 0, 1));
+      const dy = 310 - rise * 235;
+      return `<svg viewBox="0 0 600 400" width="600" height="400">
+        <rect x="20" y="22" width="560" height="72" rx="16" fill="#0EA5E9" stroke="#24231F" stroke-width="3"/>
+        <rect x="20" y="94" width="560" height="76" fill="#78350F" stroke="#24231F" stroke-width="3"/>
+        <rect x="20" y="170" width="560" height="208" rx="16" fill="url(#magmaGrad)" stroke="#24231F" stroke-width="3"/>
+        <defs><linearGradient id="magmaGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#B91C1C"/><stop offset="100%" stop-color="#7F1D1D"/></linearGradient></defs>
+        <path d="M322 362 L332 94 L356 94 L366 362 Z" fill="rgba(255,218,77,0.34)"/>
+        <text x="44" y="66" fill="#FFFFFF" font-size="22" font-weight="900">地表（私たちの世界）</text>
+        <text x="44" y="140" fill="#FDE68A" font-size="22" font-weight="900">地殻（地下 〜50km）</text>
+        <text x="44" y="226" fill="#FFDA4D" font-size="23" font-weight="900">マントル深部</text>
+        <text x="44" y="266" fill="#FFFFFF" font-size="26" font-weight="900">地下 150km 以上！</text>
+        <text x="44" y="304" fill="#FECACA" font-size="21" font-weight="800">約1000℃以上 × 超高圧</text>
+        <text x="44" y="344" fill="#FDE68A" font-size="18" font-weight="800">火山活動で一気に地表へ上昇</text>
+        <g transform="translate(344,${dy.toFixed(1)})"><polygon points="-16,-11 16,-11 25,4 0,28 -25,4" fill="#38BDF8" stroke="#FFFFFF" stroke-width="3.5"/></g>
+        <rect x="394" y="218" width="170" height="128" rx="18" fill="rgba(15,23,42,0.82)" stroke="#38BDF8" stroke-width="3"/>
+        <text x="479" y="260" text-anchor="middle" fill="#7DD3FC" font-size="21" font-weight="900">極限の圧縮</text>
+        <text x="479" y="296" text-anchor="middle" fill="#FFFFFF" font-size="19" font-weight="800">炭素原子が</text>
+        <text x="479" y="326" text-anchor="middle" fill="#FFDA4D" font-size="20" font-weight="900">ダイヤへ変身！</text>
+      </svg>`;
+    }
+
+    if (name === 'carbon_graphene') {
+      const lift = easeOutCubic(clamp(lt / 2.2, 0, 1));
+      const topY = 184 - lift * 76;
+      return `<svg viewBox="0 0 600 400" width="600" height="400">
+        <polygon points="105,248 185,220 355,220 435,248 355,276 185,276" fill="#334155" stroke="#94A3B8" stroke-width="3"/>
+        <polygon points="105,218 185,190 355,190 435,218 355,246 185,246" fill="#475569" stroke="#CBD5E1" stroke-width="3"/>
+        <g transform="translate(0,${(topY - 184).toFixed(1)})">
+          <polygon points="105,184 185,156 355,156 435,184 355,212 185,212" fill="rgba(56,189,248,0.45)" stroke="#38BDF8" stroke-width="4"/>
+          <rect x="64" y="98" width="412" height="46" rx="14" fill="#0F172A" stroke="#38BDF8" stroke-width="3"/>
+          <text x="270" y="129" text-anchor="middle" fill="#FFFFFF" font-size="22" font-weight="900">原子1個分のシート「グラフェン」</text>
+        </g>
+        <rect x="462" y="136" width="118" height="74" rx="16" fill="rgba(255,218,77,0.18)" stroke="#FFDA4D" stroke-width="3"/>
+        <text x="521" y="168" text-anchor="middle" fill="#FFDA4D" font-size="21" font-weight="900">1層だけ</text>
+        <text x="521" y="196" text-anchor="middle" fill="#FFDA4D" font-size="21" font-weight="900">剥がす！</text>
+        <rect x="24" y="294" width="552" height="90" rx="22" fill="#FFFDF7" stroke="#24231F" stroke-width="4"/>
+        <circle cx="82" cy="339" r="30" fill="#FFDA4D" stroke="#24231F" stroke-width="3.5"/>
+        <text x="82" y="348" text-anchor="middle" fill="#24231F" font-size="26" font-weight="900">★</text>
+        <text x="128" y="330" fill="#B45309" font-size="22" font-weight="900">2010年 ノーベル物理学賞</text>
+        <text x="128" y="364" fill="#24231F" font-size="22" font-weight="800">極めて丈夫で電気も通す夢の次世代素材</text>
+      </svg>`;
+    }
+
+    if (name === 'umami_hero') {
+      const steam = Math.sin(lt * 3.5) * 8;
+      return `<svg viewBox="0 0 600 370" width="600" height="370">
+        <path d="M235 148 Q${(220+steam).toFixed(1)} 104 242 60" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="7" stroke-linecap="round"/>
+        <path d="M300 138 Q${(316-steam).toFixed(1)} 90 295 44" fill="none" stroke="rgba(255,218,77,0.75)" stroke-width="8" stroke-linecap="round"/>
+        <path d="M365 148 Q${(350+steam).toFixed(1)} 104 372 60" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="7" stroke-linecap="round"/>
+        <path d="M135 180 L465 180 C455 282, 395 322, 300 322 C205 322, 145 282, 135 180 Z" fill="#B91C1C" stroke="#24231F" stroke-width="5"/>
+        <ellipse cx="300" cy="180" rx="165" ry="30" fill="#FDE68A" stroke="#24231F" stroke-width="5"/>
+        <rect x="242" y="156" width="62" height="34" rx="8" fill="#FFFDF7" stroke="#24231F" stroke-width="3.5"/>
+        <path d="M312 170 Q368 150 416 182 Q362 196 312 170 Z" fill="#15803D" stroke="#24231F" stroke-width="3"/>
+        <rect x="236" y="320" width="128" height="22" rx="8" fill="#7F1D1D" stroke="#24231F" stroke-width="4"/>
+        <rect x="172" y="232" width="256" height="56" rx="16" fill="#FFDA4D" stroke="#24231F" stroke-width="4"/>
+        <text x="300" y="269" text-anchor="middle" fill="#24231F" font-size="28" font-weight="900">UMAMI ＝ うま味</text>
+      </svg>`;
+    }
+
+    if (name === 'umami_five_tastes') {
+      const pop5 = easeOutBack(clamp((lt - 1.0) * 1.8, 0, 1));
+      const nodes = [
+        { x: 130, y: 112, label: '甘味', sub: 'Sweet', col: '#F472B6' },
+        { x: 470, y: 112, label: '塩味', sub: 'Salty', col: '#38BDF8' },
+        { x: 130, y: 292, label: '酸味', sub: 'Sour', col: '#A3E635' },
+        { x: 470, y: 292, label: '苦味', sub: 'Bitter', col: '#C084FC' }
+      ];
+      return `<svg viewBox="0 0 600 400" width="600" height="400">
+        <line x1="130" y1="112" x2="470" y2="112" stroke="rgba(255,255,255,0.22)" stroke-width="3"/>
+        <line x1="130" y1="292" x2="470" y2="292" stroke="rgba(255,255,255,0.22)" stroke-width="3"/>
+        <line x1="130" y1="112" x2="130" y2="292" stroke="rgba(255,255,255,0.22)" stroke-width="3"/>
+        <line x1="470" y1="112" x2="470" y2="292" stroke="rgba(255,255,255,0.22)" stroke-width="3"/>
+        ${nodes.map(n => `
+          <circle cx="${n.x}" cy="${n.y}" r="54" fill="rgba(255,255,255,0.12)" stroke="${n.col}" stroke-width="4"/>
+          <text x="${n.x}" y="${n.y + 4}" text-anchor="middle" fill="#FFFFFF" font-size="27" font-weight="900">${n.label}</text>
+          <text x="${n.x}" y="${n.y + 28}" text-anchor="middle" fill="${n.col}" font-size="16" font-weight="800">${n.sub}</text>
+        `).join('')}
+        <g transform="translate(300,202) scale(${(0.35 + 0.65 * pop5).toFixed(3)})">
+          <circle cx="0" cy="0" r="96" fill="rgba(255,218,77,0.22)"/>
+          <circle cx="0" cy="0" r="78" fill="#FFDA4D" stroke="#24231F" stroke-width="5"/>
+          <text x="0" y="-14" text-anchor="middle" fill="#92400E" font-size="18" font-weight="900">第5の基本味</text>
+          <text x="0" y="20" text-anchor="middle" fill="#24231F" font-size="34" font-weight="900">うま味</text>
+          <text x="0" y="46" text-anchor="middle" fill="#24231F" font-size="19" font-weight="900">UMAMI</text>
+        </g>
+      </svg>`;
+    }
+
+    return null;
+  }
+
+  // ==================== GENERIC DATA-DRIVEN VISUAL ENGINE ====================
+  function renderVisualBlock(visual, lt) {
+    if (typeof visual === 'string') {
+      const custom = renderCustomSvg(visual, lt);
+      if (custom) return custom;
+    }
+    if (!visual || typeof visual !== 'object') {
+      return renderEmojiHero(lt);
+    }
+
+    const kind = visual.kind;
+    if (kind === 'compare') {
+      const p1 = easeOutBack(lt * 2.1), p2 = easeOutBack((lt - 0.3) * 2.1);
+      const L = visual.left || {}, R = visual.right || {};
+      return `<div class="ig-box">
+        <div class="ig-compare">
+          <div class="ig-col" style="transform:scale(${(0.88 + 0.12 * p1).toFixed(3)})">
+            ${L.badge ? `<span class="ig-col-badge">${escapeHtml(L.badge)}</span>` : ''}
+            <div class="ig-col-title">${escapeHtml(L.title || '')}</div>
+            ${L.big ? `<div class="ig-col-big">${escapeHtml(L.big)}</div>` : ''}
+            <div class="ig-col-desc">${escapeHtml(L.desc || '')}</div>
+          </div>
+          <div class="ig-col is-right" style="transform:scale(${(0.88 + 0.12 * p2).toFixed(3)})">
+            ${R.badge ? `<span class="ig-col-badge">${escapeHtml(R.badge)}</span>` : ''}
+            <div class="ig-col-title">${escapeHtml(R.title || '')}</div>
+            ${R.big ? `<div class="ig-col-big">${escapeHtml(R.big)}</div>` : ''}
+            <div class="ig-col-desc">${escapeHtml(R.desc || '')}</div>
+          </div>
+          <div class="ig-vs">${escapeHtml(visual.center || 'VS')}</div>
+        </div>
+        ${visual.footer ? `<div class="ig-foot-banner">${escapeHtml(visual.footer)}</div>` : ''}
+      </div>`;
+    }
+
+    if (kind === 'stats') {
+      const items = visual.items || [];
+      return `<div class="ig-box">${items.map((it, idx) => {
+        const s = easeOutCubic((lt - idx * 1.1) * 2.2);
+        return `<div class="ig-stat-card" style="opacity:${s.toFixed(3)};transform:translateY(${((1 - s) * 20).toFixed(1)}px)">
+          <div class="ig-stat-num ${idx % 2 === 1 ? 'is-alt' : ''}">
+            <div class="ig-stat-val">${escapeHtml(it.val || '')}</div>
+            ${it.unit ? `<div class="ig-stat-unit">${escapeHtml(it.unit)}</div>` : ''}
+          </div>
+          <div class="ig-stat-body">
+            ${it.eyebrow ? `<div class="ig-stat-eyebrow">${escapeHtml(it.eyebrow)}</div>` : ''}
+            <div class="ig-stat-title">${escapeHtml(it.title || '')}</div>
+            ${it.desc ? `<div class="ig-stat-desc">${escapeHtml(it.desc)}</div>` : ''}
+          </div>
+        </div>`;
+      }).join('')}</div>`;
+    }
+
+    if (kind === 'timeline') {
+      const items = visual.items || [];
+      return `<div class="ig-timeline">${items.map((it, idx) => {
+        const s = easeOutCubic((lt - idx * 1.1) * 2.2);
+        const isLast = idx === items.length - 1;
+        return `<div class="ig-tl-item ${isLast ? 'is-highlight' : ''}" style="opacity:${s.toFixed(3)};transform:translateX(${((1 - s) * 18).toFixed(1)}px)">
+          <span class="ig-tl-dot"></span>
+          <div class="ig-tl-year">${escapeHtml(it.year || '')}</div>
+          <div class="ig-tl-text">${escapeHtml(it.text || '')}</div>
+        </div>`;
+      }).join('')}</div>`;
+    }
+
+    if (kind === 'formula') {
+      const pop = easeOutBack(clamp((lt - 1.1) * 2.0, 0, 1));
+      const A = visual.a || {}, B = visual.b || {}, Res = visual.result || {};
+      return `<div class="ig-box">
+        <div class="ig-formula-top">
+          <div class="ig-formula-card">
+            ${A.k ? `<div class="ig-formula-k">${escapeHtml(A.k)}</div>` : ''}
+            <div class="ig-formula-v">${escapeHtml(A.v || '')}</div>
+            ${A.sub ? `<div class="ig-formula-sub">${escapeHtml(A.sub)}</div>` : ''}
+          </div>
+          <div class="ig-formula-op">${escapeHtml(visual.op || '+')}</div>
+          <div class="ig-formula-card is-b">
+            ${B.k ? `<div class="ig-formula-k">${escapeHtml(B.k)}</div>` : ''}
+            <div class="ig-formula-v">${escapeHtml(B.v || '')}</div>
+            ${B.sub ? `<div class="ig-formula-sub">${escapeHtml(B.sub)}</div>` : ''}
+          </div>
+        </div>
+        <div class="ig-formula-res" style="transform:scale(${(0.8 + 0.2 * pop).toFixed(3)})">
+          ${Res.k ? `<div class="ig-formula-res-k">✦ ${escapeHtml(Res.k)} ✦</div>` : ''}
+          <div class="ig-formula-res-v">${escapeHtml(Res.v || '')}</div>
+          ${Res.sub ? `<div class="ig-formula-res-sub">${escapeHtml(Res.sub)}</div>` : ''}
+        </div>
+      </div>`;
+    }
+
+    if (kind === 'spotlight') {
+      const pop = easeOutBack(lt * 2.0);
+      const bullets = visual.bullets || [];
+      return `<div class="ig-spotlight">
+        <div class="ig-spot-orb" style="transform:scale(${(0.85 + 0.15 * pop).toFixed(3)})">
+          ${visual.label ? `<div class="ig-spot-label">${escapeHtml(visual.label)}</div>` : ''}
+          <div class="ig-spot-main">${escapeHtml(visual.main || '')}</div>
+        </div>
+        <div class="ig-spot-pills">${bullets.map((b, i) => {
+          const s = easeOutCubic((lt - 0.35 - i * 0.55) * 2.2);
+          return `<div class="ig-spot-pill" style="opacity:${s.toFixed(3)};transform:translateY(${((1 - s) * 14).toFixed(1)}px)">
+            <span class="ig-spot-dot"></span><span>${escapeHtml(b)}</span>
+          </div>`;
+        }).join('')}</div>
+      </div>`;
+    }
+
+    return renderEmojiHero(lt);
+  }
+
+  function renderEmojiHero(lt) {
+    const bob = Math.sin(lt * 2.5) * 7;
+    const svgMarkup = SPEC.emojiSvg || FLASK_SVG;
+    const tags = (SPEC.topics || []).slice(0, 2);
+    return `<div class="emoji-hero-wrap">
+      <div class="emoji-hero-ring" style="transform:translateY(${bob.toFixed(1)}px)">${svgMarkup}</div>
+      <div class="emoji-hero-tags">${tags.map(tg => `<span class="emoji-hero-tag">#${escapeHtml(tg)}</span>`).join('')}</div>
+    </div>`;
+  }
+
+  // ==================== SCENE RENDERING ====================
+  function renderSceneContent(scene, lt) {
+    const enter = easeOutCubic(lt / 0.32);
+    const enterY = ((1 - enter) * 22).toFixed(1);
+
+    if (scene.type === 'intro') {
+      const intro = SPEC.intro;
+      const pop = easeOutBack(clamp((lt - 0.15) / 0.45, 0, 1));
+      const heroHtml = intro.visual && renderCustomSvg(intro.visual, lt)
+        ? renderCustomSvg(intro.visual, lt)
+        : renderEmojiHero(lt);
+      return `<div style="width:100%;display:flex;flex-direction:column;align-items:center;opacity:${enter.toFixed(3)};transform:translateY(${enterY}px)">
+        <div class="kicker-badge">✦ ${escapeHtml(intro.kicker)}</div>
+        <div class="big-headline">${escapeHtml(intro.headline)}</div>
+        <div class="visual-card" style="margin-top:18px;padding:12px;">${heroHtml}</div>
+        <div class="intro-answer-pill" style="transform:scale(${(0.86 + 0.14 * pop).toFixed(3)})">
+          <div class="intro-answer-main">${escapeHtml(intro.answerHeadline)}</div>
+          <div class="intro-answer-sub">${escapeHtml(intro.answerSub)}</div>
+        </div>
+      </div>`;
+    }
+
+    if (scene.type === 'insight') {
+      const ins = SPEC.insights[scene.insightIndex];
+      return `<div style="width:100%;display:flex;flex-direction:column;align-items:center;opacity:${enter.toFixed(3)};transform:translateY(${enterY}px)">
+        <div class="kicker-badge">${escapeHtml(ins.step)}</div>
+        <div class="insight-headline">${escapeHtml(ins.headline)}</div>
+        <div class="visual-card" style="padding:16px;">${renderVisualBlock(ins.visual, lt)}</div>
+      </div>`;
+    }
+
+    if (scene.type === 'outro') {
+      const o = SPEC.outro;
+      const itemsHtml = o.points.map((pt, i) => {
+        const e = easeOutCubic((lt - 0.18 - i * 0.22) / 0.3);
+        return `<div class="outro-item" style="opacity:${e.toFixed(3)};transform:translateY(${((1 - e) * 16).toFixed(1)}px)">
+          <span class="outro-num">${i + 1}</span>
+          <span>${escapeHtml(pt)}</span>
+        </div>`;
+      }).join('');
+      return `<div style="width:100%;opacity:${enter.toFixed(3)};transform:translateY(${enterY}px)">
+        <div class="outro-card">
+          <div class="outro-title">✦ ${escapeHtml(o.headline)} ✦</div>
+          <div class="outro-list">${itemsHtml}</div>
+          <div class="outro-brand-foot">
+            <span class="brand-flask" style="width:28px;height:28px;">${FLASK_SVG}</span>
+            <span>トリビアラボ — 全3,000問の雑学クイズ</span>
+          </div>
+        </div>
+      </div>`;
+    }
+
+    if (scene.type === 'ad') {
+      const ad = SPEC.adAssets || {};
+      const e1 = easeOutCubic(lt / 0.42);
+      const e2 = easeOutBack(clamp((lt - 0.18) / 0.48, 0, 1));
+      return `<div class="ad-stage" style="opacity:${e1.toFixed(3)}">
+        <div class="ad-eyebrow">SPONSORED ・ 開発者のアプリ</div>
+        <div class="ad-brand-row" style="transform:scale(${(0.88 + 0.12 * e2).toFixed(3)})">
+          ${ad.logo ? `<img class="ad-logo" src="${ad.logo}" alt="HisatorNotebook">` : ''}
+          <div class="ad-app-name">HisatorNotebook</div>
+        </div>
+        <div class="ad-tagline">知識を整理する<br>オールインワンAIワークスペース</div>
+        ${ad.shot ? `<div class="ad-shot-frame"><img class="ad-shot-img" src="${ad.shot}" alt=""></div>` : ''}
+        <div class="ad-features-grid">
+          <div class="ad-feat-pill">マインドマップ</div>
+          <div class="ad-feat-pill">ノート・PDF編集</div>
+          <div class="ad-feat-pill">動画メモ</div>
+          <div class="ad-feat-pill">AI連携</div>
+        </div>
+        <div class="ad-url-cta">hisator-notebook.com</div>
+        <div class="ad-sub-note">マインドマップ・ノート・PDF・AI を 1 つのアプリに</div>
+      </div>`;
+    }
+
+    return '';
+  }
+
+  let lastSceneHtml = null;
+  let lastCapHtml = null;
+
+  window.initVideo = function (spec) {
+    SPEC = spec;
+    lastSceneHtml = null;
+    lastCapHtml = null;
+    const th = spec.theme || {};
+    const root = document.documentElement.style;
+    if (th.bg1) root.setProperty('--bg1', th.bg1);
+    if (th.bg2) root.setProperty('--bg2', th.bg2);
+    if (th.accent) root.setProperty('--accent', th.accent);
+    if (th.secondary) root.setProperty('--secondary', th.secondary);
+    if (th.highlight) root.setProperty('--highlight', th.highlight);
+    if (th.coral) root.setProperty('--coral', th.coral);
+    hudGenre.textContent = spec.categoryLabel || '';
+  };
+
+  window.renderFrame = function (t) {
+    if (!SPEC) return;
+    posterLayer.style.display = 'none';
+    progressRail.style.display = 'block';
+    sceneLayer.style.display = 'flex';
+
+    let activeScene = SPEC.scenes[SPEC.scenes.length - 1];
+    for (const sc of SPEC.scenes) {
+      if (t >= sc.start && t < sc.end) { activeScene = sc; break; }
+    }
+
+    const isAd = activeScene.type === 'ad';
+    hud.style.display = isAd ? 'none' : 'flex';
+    captionWrap.style.display = isAd ? 'none' : 'flex';
+    sceneLayer.classList.toggle('is-full-height', isAd);
+
+    if (!isAd) drawBackground(t, SPEC.theme);
+    const total = Math.max(0.01, SPEC.totalDuration);
+    progressFill.style.width = (clamp(t / total, 0, 1) * 100).toFixed(2) + '%';
+
+    hudStep.textContent = activeScene.hudLabel;
+    const localT = Math.max(0, t - activeScene.start);
+    const nextSceneHtml = renderSceneContent(activeScene, localT);
+    if (nextSceneHtml !== lastSceneHtml) {
+      sceneLayer.innerHTML = nextSceneHtml;
+      lastSceneHtml = nextSceneHtml;
+    }
+
+    if (!isAd) {
+      let activeCap = null;
+      for (const cap of SPEC.captions) {
+        if (t >= cap.start - 0.05 && t <= cap.end + 0.14) { activeCap = cap; break; }
+      }
+      if (activeCap) {
+        const fadeIn = easeOutCubic((t - (activeCap.start - 0.05)) / 0.15);
+        const fadeOut = easeOutCubic(((activeCap.end + 0.14) - t) / 0.14);
+        const op = Math.min(fadeIn, fadeOut);
+        captionBox.style.opacity = op.toFixed(3);
+        captionBox.style.transform = `translateY(${((1 - fadeIn) * 8).toFixed(1)}px)`;
+        const nextCapHtml = formatCaptionHtml(activeCap.text);
+        if (nextCapHtml !== lastCapHtml) {
+          captionBox.innerHTML = nextCapHtml;
+          lastCapHtml = nextCapHtml;
+        }
+      } else {
+        captionBox.style.opacity = '0';
+      }
+    }
+  };
+
+  window.renderPoster = function () {
+    if (!SPEC) return;
+    hud.style.display = 'none';
+    progressRail.style.display = 'none';
+    sceneLayer.style.display = 'none';
+    captionWrap.style.display = 'none';
+    posterLayer.style.display = 'flex';
+
+    drawBackground(1.8, SPEC.theme);
+    const topicsHtml = (SPEC.topics || []).map(tp =>
+      `<span class="poster-topic-chip">#${escapeHtml(tp)}</span>`
+    ).join('');
+    const heroHtml = SPEC.intro.visual && renderCustomSvg(SPEC.intro.visual, 1.5)
+      ? renderCustomSvg(SPEC.intro.visual, 1.5)
+      : renderEmojiHero(1.5);
+
+    posterLayer.innerHTML = `
+      <div class="poster-top">
+        <div class="poster-badge">
+          ${FLASK_SVG}
+          <span>トリビアラボ 雑学解説 ・ ${escapeHtml(SPEC.categoryLabel)}</span>
+        </div>
+        <div class="poster-headline">${escapeHtml(SPEC.posterHeadline || SPEC.title)}</div>
+      </div>
+      <div class="poster-visual">
+        <div class="visual-card" style="padding:16px;background:rgba(255,255,255,0.09);border-width:4px;">${heroHtml}</div>
+      </div>
+      <div class="poster-sub-card">
+        <div class="poster-sub-text">${escapeHtml(SPEC.posterSub || SPEC.summary)}</div>
+        <div class="poster-topics">${topicsHtml}</div>
+      </div>
+    `;
+  };
+})();
+</script>
+</body>
+</html>

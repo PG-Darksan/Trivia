@@ -379,5 +379,13 @@
   "speech.answerWrongPrefix": "回答錯誤。正確答案是，{answer}。",
   "cat.sports": "體育與奧運",
   "cat.comedy": "搞笑與獎項",
-  "ad.desc": "心智圖、筆記、PDF 與 AI，集於一個應用程式"
+  "ad.desc": "心智圖、筆記、PDF 與 AI，集於一個應用程式",
+  "video.badge": "冷知識短影音",
+  "video.catalogBadge": "影片講解",
+  "video.metaAudio": "含配音與字幕",
+  "video.watch": "觀看講解影片",
+  "video.close": "收起影片",
+  "video.playAria": "播放講解影片：{title}",
+  "video.langNote": "日語配音",
+  "video.captionsLabel": "日語"
 }

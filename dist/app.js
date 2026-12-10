@@ -6,6 +6,11 @@
   // Per-question illustration names (materials/question-images.json → dist/art/q/<name>.svg)
   const QUESTION_IMAGES =
     window.QUIZ_QUESTION_IMAGES && typeof window.QUIZ_QUESTION_IMAGES === 'object' ? window.QUIZ_QUESTION_IMAGES : {};
+  // Per-question original explainer videos (materials/explainer-videos.json → dist/videos/<id>.mp4)
+  const QUESTION_EXPLAINER_VIDEOS =
+    window.QUIZ_EXPLAINER_VIDEOS && typeof window.QUIZ_EXPLAINER_VIDEOS === 'object'
+      ? window.QUIZ_EXPLAINER_VIDEOS
+      : {};
   const QUESTION_INDEX_MAP = new Map(ALL_QUESTIONS.map((q, idx) => [q.id, idx + 1]));
   const GLOBAL_QUESTIONS = ALL_QUESTIONS.filter((q) => !q.jaOnly && (!Array.isArray(q.langs) || q.langs.length === 0));
   const ALL_CATEGORIES = Array.from(new Set(ALL_QUESTIONS.map((q) => q.category)));
@@ -163,6 +168,10 @@
       if (tr.translated) {
         parts.push(tr.prompt, ...tr.choices, tr.explanation || '', tr.hint || '');
       }
+      const ev = QUESTION_EXPLAINER_VIDEOS[q.id];
+      if (ev && ev.src) {
+        parts.push('動画', '動画解説', 'video', t('video.catalogBadge'), ev.title || '', ...(Array.isArray(ev.topics) ? ev.topics : []));
+      }
       return { question: q, index: idx, number: num, searchText: foldSearchText(parts.join(' ')) };
     });
     searchIndexCache[cacheKey] = index;
@@ -232,6 +241,7 @@
     feedbackReadBtn: document.getElementById('feedback-read-btn'),
     feedbackReadLabel: document.getElementById('feedback-read-label'),
     feedbackExplanation: document.getElementById('feedback-explanation'),
+    feedbackExplainerVideo: document.getElementById('feedback-explainer-video'),
     feedbackReferenceRow: document.getElementById('feedback-reference-row'),
     feedbackReferenceLink: document.getElementById('feedback-reference-link'),
     feedbackReportBtn: document.getElementById('feedback-report-btn'),
@@ -708,6 +718,7 @@
 
   function speakQueue(kind, segments, appLang) {
     if (!isSpeechSupported()) return;
+    pauseAllExplainerVideos();
     const queue = Array.isArray(segments) ? segments.filter((s) => s && String(s.text || '').trim()) : [];
     speechState.token += 1;
     const myToken = speechState.token;
@@ -1613,6 +1624,273 @@
     return row;
   }
 
+  function getExplainerVideo(question) {
+    if (!question || !question.id) return null;
+    const item = QUESTION_EXPLAINER_VIDEOS[question.id];
+    if (!item || typeof item.src !== 'string' || !item.src) return null;
+    return item;
+  }
+
+  function formatVideoDuration(seconds) {
+    if (typeof seconds !== 'number' || !Number.isFinite(seconds) || seconds <= 0) return '';
+    const total = Math.round(seconds);
+    const m = Math.floor(total / 60);
+    const s = total % 60;
+    return `${m}:${String(s).padStart(2, '0')}`;
+  }
+
+  function pauseExplainerVideosIn(root, exceptEl) {
+    if (!root || typeof root.querySelectorAll !== 'function') return;
+    const videos = root.querySelectorAll('video.explainer-video-el');
+    for (const v of videos) {
+      if (exceptEl && v === exceptEl) continue;
+      if (!v.paused) {
+        try {
+          v.pause();
+        } catch (_) {
+          // ignore
+        }
+      }
+    }
+  }
+
+  function pauseAllExplainerVideos(exceptEl) {
+    pauseExplainerVideosIn(document, exceptEl);
+  }
+
+  function makePlayIconSvg(size) {
+    const ns = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(ns, 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24');
+    svg.setAttribute('width', String(size));
+    svg.setAttribute('height', String(size));
+    svg.setAttribute('fill', 'currentColor');
+    svg.setAttribute('aria-hidden', 'true');
+    const path = document.createElementNS(ns, 'path');
+    path.setAttribute('d', 'M8 5.5v13l10.5-6.5L8 5.5Z');
+    svg.appendChild(path);
+    return svg;
+  }
+
+  function createCatalogVideoBadge() {
+    const span = document.createElement('span');
+    span.className = 'catalog-video-badge';
+    span.appendChild(makePlayIconSvg(11));
+    const txt = document.createElement('span');
+    txt.textContent = t('video.catalogBadge');
+    span.appendChild(txt);
+    return span;
+  }
+
+  function createExplainerVideoCard(question) {
+    const video = getExplainerVideo(question);
+    if (!video) return null;
+
+    const card = document.createElement('div');
+    card.className = 'explainer-video-card';
+    card.dataset.videoId = question.id;
+
+    const preview = document.createElement('div');
+    preview.className = 'explainer-video-preview';
+
+    const durLabel = formatVideoDuration(video.duration);
+    const titleText = video.title || '';
+
+    const thumbBtn = document.createElement('button');
+    thumbBtn.type = 'button';
+    thumbBtn.className = 'explainer-video-thumb-btn';
+    thumbBtn.setAttribute('aria-label', t('video.playAria', { title: titleText }));
+
+    if (video.poster) {
+      const thumbImg = document.createElement('img');
+      thumbImg.className = 'explainer-video-thumb';
+      thumbImg.src = video.poster;
+      thumbImg.alt = '';
+      thumbImg.loading = 'lazy';
+      thumbImg.decoding = 'async';
+      thumbBtn.appendChild(thumbImg);
+    }
+
+    const playRing = document.createElement('span');
+    playRing.className = 'explainer-video-play-ring';
+    playRing.setAttribute('aria-hidden', 'true');
+    playRing.appendChild(makePlayIconSvg(20));
+    thumbBtn.appendChild(playRing);
+
+    if (durLabel) {
+      const durBadge = document.createElement('span');
+      durBadge.className = 'explainer-video-duration';
+      durBadge.textContent = durLabel;
+      thumbBtn.appendChild(durBadge);
+    }
+
+    const info = document.createElement('div');
+    info.className = 'explainer-video-info';
+
+    const meta = document.createElement('div');
+    meta.className = 'explainer-video-meta';
+
+    const badge = document.createElement('span');
+    badge.className = 'explainer-video-badge';
+    badge.appendChild(makePlayIconSvg(11));
+    const badgeLabel = document.createElement('span');
+    badgeLabel.textContent = t('video.badge');
+    badge.appendChild(badgeLabel);
+    meta.appendChild(badge);
+
+    const subMetaParts = [];
+    if (durLabel) subMetaParts.push(durLabel);
+    subMetaParts.push(t('video.metaAudio'));
+    const subMeta = document.createElement('span');
+    subMeta.className = 'explainer-video-submeta';
+    subMeta.textContent = subMetaParts.join(' ・ ');
+    meta.appendChild(subMeta);
+
+    const langNote = t('video.langNote');
+    if (langNote) {
+      const langPill = document.createElement('span');
+      langPill.className = 'explainer-video-lang';
+      langPill.textContent = langNote;
+      meta.appendChild(langPill);
+    }
+
+    info.appendChild(meta);
+
+    if (titleText) {
+      const titleEl = document.createElement('p');
+      titleEl.className = 'explainer-video-title';
+      titleEl.textContent = titleText;
+      info.appendChild(titleEl);
+    }
+
+    if (video.summary) {
+      const sumEl = document.createElement('p');
+      sumEl.className = 'explainer-video-summary';
+      sumEl.textContent = video.summary;
+      info.appendChild(sumEl);
+    }
+
+    if (Array.isArray(video.topics) && video.topics.length > 0) {
+      const topicsRow = document.createElement('div');
+      topicsRow.className = 'explainer-video-topics';
+      for (const topic of video.topics) {
+        const chip = document.createElement('span');
+        chip.className = 'explainer-video-topic';
+        chip.textContent = '#' + topic;
+        topicsRow.appendChild(chip);
+      }
+      info.appendChild(topicsRow);
+    }
+
+    const actions = document.createElement('div');
+    actions.className = 'explainer-video-actions';
+    const watchBtn = document.createElement('button');
+    watchBtn.type = 'button';
+    watchBtn.className = 'btn btn-primary btn-sm explainer-video-toggle-btn';
+    watchBtn.appendChild(makePlayIconSvg(14));
+    const watchLabel = document.createElement('span');
+    watchLabel.textContent = t('video.watch');
+    watchBtn.appendChild(watchLabel);
+    actions.appendChild(watchBtn);
+    info.appendChild(actions);
+
+    preview.appendChild(thumbBtn);
+    preview.appendChild(info);
+
+    const stage = document.createElement('div');
+    stage.className = 'explainer-video-stage';
+    stage.hidden = true;
+
+    const frame = document.createElement('div');
+    frame.className = 'explainer-video-frame';
+    stage.appendChild(frame);
+
+    const stageBar = document.createElement('div');
+    stageBar.className = 'explainer-video-stage-bar';
+    const stageTitle = document.createElement('span');
+    stageTitle.className = 'explainer-video-stage-title';
+    stageTitle.textContent = titleText;
+    const closeBtn = document.createElement('button');
+    closeBtn.type = 'button';
+    closeBtn.className = 'btn btn-secondary btn-sm explainer-video-close-btn';
+    closeBtn.textContent = t('video.close');
+    stageBar.appendChild(stageTitle);
+    stageBar.appendChild(closeBtn);
+    stage.appendChild(stageBar);
+
+    let videoEl = null;
+
+    function openAndPlay() {
+      stopSpeech();
+      if (!videoEl) {
+        videoEl = document.createElement('video');
+        videoEl.className = 'explainer-video-el';
+        videoEl.controls = true;
+        videoEl.playsInline = true;
+        videoEl.setAttribute('playsinline', '');
+        videoEl.preload = 'metadata';
+        if (video.poster) videoEl.poster = video.poster;
+
+        const source = document.createElement('source');
+        source.src = video.src;
+        source.type = 'video/mp4';
+        videoEl.appendChild(source);
+
+        if (video.vtt) {
+          const track = document.createElement('track');
+          track.kind = 'subtitles';
+          track.srclang = 'ja';
+          track.label = t('video.captionsLabel');
+          track.src = video.vtt;
+          videoEl.appendChild(track);
+        }
+
+        videoEl.addEventListener('play', function () {
+          stopSpeech();
+          pauseAllExplainerVideos(videoEl);
+        });
+        frame.appendChild(videoEl);
+      }
+
+      pauseAllExplainerVideos(videoEl);
+      preview.hidden = true;
+      stage.hidden = false;
+      card.classList.add('is-open');
+
+      try {
+        const playPromise = videoEl.play();
+        if (playPromise && typeof playPromise.catch === 'function') {
+          playPromise.catch(function () {
+            // Autoplay blocked; native controls let the user start playback.
+          });
+        }
+      } catch (_) {
+        // ignore
+      }
+    }
+
+    function closePlayer() {
+      if (videoEl && !videoEl.paused) {
+        try {
+          videoEl.pause();
+        } catch (_) {
+          // ignore
+        }
+      }
+      stage.hidden = true;
+      preview.hidden = false;
+      card.classList.remove('is-open');
+    }
+
+    thumbBtn.addEventListener('click', openAndPlay);
+    watchBtn.addEventListener('click', openAndPlay);
+    closeBtn.addEventListener('click', closePlayer);
+
+    card.appendChild(preview);
+    card.appendChild(stage);
+    return card;
+  }
+
   function updateStorageWarning() {
     if (dom.storageWarning) {
       dom.storageWarning.hidden = storageAvailable;
@@ -2214,6 +2492,13 @@
     if (isBatch) {
       dom.feedbackBox.hidden = true;
       dom.feedbackBox.classList.remove('is-correct', 'is-wrong');
+      if (dom.feedbackExplainerVideo) {
+        pauseExplainerVideosIn(dom.feedbackExplainerVideo);
+        dom.feedbackExplainerVideo.innerHTML = '';
+        dom.feedbackExplainerVideo.dataset.questionId = '';
+        dom.feedbackExplainerVideo.dataset.lang = '';
+        dom.feedbackExplainerVideo.hidden = true;
+      }
       dom.feedbackReferenceRow.innerHTML = '';
       dom.feedbackReferenceRow.hidden = true;
 
@@ -2285,6 +2570,26 @@
           }
         }
 
+        if (dom.feedbackExplainerVideo) {
+          const activeLang = i18n.getLanguage();
+          if (
+            dom.feedbackExplainerVideo.dataset.questionId !== q.id ||
+            dom.feedbackExplainerVideo.dataset.lang !== activeLang
+          ) {
+            pauseExplainerVideosIn(dom.feedbackExplainerVideo);
+            dom.feedbackExplainerVideo.innerHTML = '';
+            dom.feedbackExplainerVideo.dataset.questionId = q.id;
+            dom.feedbackExplainerVideo.dataset.lang = activeLang;
+            const videoCard = createExplainerVideoCard(q);
+            if (videoCard) {
+              dom.feedbackExplainerVideo.appendChild(videoCard);
+              dom.feedbackExplainerVideo.hidden = false;
+            } else {
+              dom.feedbackExplainerVideo.hidden = true;
+            }
+          }
+        }
+
         if (dom.feedbackSearch) {
           dom.feedbackSearch.innerHTML = '';
           dom.feedbackSearch.appendChild(makeChoiceSearchRow(q, item.order));
@@ -2301,6 +2606,13 @@
       } else {
         dom.feedbackBox.hidden = true;
         dom.feedbackBox.classList.remove('is-correct', 'is-wrong');
+        if (dom.feedbackExplainerVideo) {
+          pauseExplainerVideosIn(dom.feedbackExplainerVideo);
+          dom.feedbackExplainerVideo.innerHTML = '';
+          dom.feedbackExplainerVideo.dataset.questionId = '';
+          dom.feedbackExplainerVideo.dataset.lang = '';
+          dom.feedbackExplainerVideo.hidden = true;
+        }
         dom.feedbackReferenceRow.innerHTML = '';
         dom.feedbackReferenceRow.hidden = true;
       }
@@ -2594,6 +2906,9 @@
       const notes = buildChoiceNotes(q, { order: item.order, selected: item.selected });
       if (notes) li.appendChild(notes);
 
+      const videoCard = createExplainerVideoCard(q);
+      if (videoCard) li.appendChild(videoCard);
+
       const refRow = createReferenceRow(q);
       if (refRow) li.appendChild(refRow);
       li.appendChild(makeChoiceSearchRow(q, item.order));
@@ -2784,6 +3099,10 @@
       catSpan.textContent = catLabel(q.category);
       badges.appendChild(catSpan);
 
+      if (getExplainerVideo(q)) {
+        badges.appendChild(createCatalogVideoBadge());
+      }
+
       const retryPracticeBtn = document.createElement('button');
       retryPracticeBtn.type = 'button';
       retryPracticeBtn.className = 'btn btn-primary btn-sm';
@@ -2806,6 +3125,9 @@
 
       const details = document.createElement('details');
       details.className = 'wrong-details';
+      details.addEventListener('toggle', function () {
+        if (!details.open) pauseExplainerVideosIn(details);
+      });
 
       const summary = document.createElement('summary');
       summary.textContent = t('review.showDetails');
@@ -2824,6 +3146,9 @@
       body.appendChild(expLine);
       const reviewNotes = buildChoiceNotes(q, { selected: prevSelected });
       if (reviewNotes) body.appendChild(reviewNotes);
+
+      const reviewVideoCard = createExplainerVideoCard(q);
+      if (reviewVideoCard) body.appendChild(reviewVideoCard);
 
       const footer = document.createElement('div');
       footer.className = 'catalog-details-footer';
@@ -4144,6 +4469,9 @@
         badges.appendChild(numEl);
         badges.appendChild(catEl);
         badges.appendChild(statusEl);
+        if (getExplainerVideo(q)) {
+          badges.appendChild(createCatalogVideoBadge());
+        }
 
         const solveBtn = document.createElement('button');
         solveBtn.type = 'button';
@@ -4165,6 +4493,9 @@
         if (catalogState.revealAll) {
           details.open = true;
         }
+        details.addEventListener('toggle', function () {
+          if (!details.open) pauseExplainerVideosIn(details);
+        });
 
         const summary = document.createElement('summary');
         summary.textContent = t('catalog.showDetails');
@@ -4226,6 +4557,11 @@
         expP.className = 'catalog-explanation';
         expP.textContent = t('catalog.explanationLine', { text: tq.explanation });
         detailsBody.appendChild(expP);
+
+        const catalogVideoCard = createExplainerVideoCard(q);
+        if (catalogVideoCard) {
+          detailsBody.appendChild(catalogVideoCard);
+        }
 
         const footer = document.createElement('div');
         footer.className = 'catalog-details-footer';
@@ -5039,6 +5375,10 @@
       }
     }
 
+    [dom.viewQuiz, dom.viewResult, dom.viewReview, dom.viewCatalog].forEach((viewEl) => {
+      if (viewEl && viewEl.hidden) pauseExplainerVideosIn(viewEl);
+    });
+
     if (dom.viewQuiz && dom.viewQuiz.hidden && (speechState.activeKind === 'question' || speechState.activeKind === 'explanation')) {
       stopSpeech();
     }
@@ -5549,6 +5889,7 @@
     if (speechState.activeKind === 'question' || speechState.activeKind === 'explanation') {
       stopSpeech();
     }
+    pauseAllExplainerVideos();
 
     let inheritedOpener = null;
     if (activeDialogName && activeDialogName !== name) {

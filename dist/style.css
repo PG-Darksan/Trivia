@@ -5554,3 +5554,285 @@ kbd {
     margin-inline: 12px;
   }
 }
+
+/* Inline Explainer Short Video Card (9:16 vertical) */
+.explainer-video-slot {
+  margin-top: 12px;
+}
+
+.explainer-video-card {
+  margin-top: 12px;
+  background-color: var(--surface);
+  border: 1.5px solid var(--border-strong);
+  border-radius: var(--radius-md);
+  box-shadow: 2px 2px 0 var(--border-strong);
+  overflow: hidden;
+}
+
+.explainer-video-slot > .explainer-video-card {
+  margin-top: 0;
+}
+
+.explainer-video-preview {
+  display: flex;
+  align-items: stretch;
+  gap: 14px;
+  padding: 12px;
+}
+
+.explainer-video-thumb-btn {
+  position: relative;
+  flex-shrink: 0;
+  align-self: flex-start;
+  width: 88px;
+  aspect-ratio: 9 / 16;
+  padding: 0;
+  border: 1.5px solid var(--border-strong);
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #141824;
+  box-shadow: 2px 2px 0 var(--border-strong);
+  cursor: pointer;
+}
+
+.explainer-video-thumb {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.22s ease;
+}
+
+.explainer-video-thumb-btn:hover .explainer-video-thumb,
+.explainer-video-thumb-btn:focus-visible .explainer-video-thumb {
+  transform: scale(1.05);
+}
+
+.explainer-video-play-ring {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(255, 218, 77, 0.94);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.38);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.16s ease, background-color 0.16s ease;
+}
+
+.explainer-video-thumb-btn:hover .explainer-video-play-ring {
+  transform: scale(1.1);
+  background: #FFE46B;
+}
+
+.explainer-video-duration {
+  position: absolute;
+  right: 5px;
+  bottom: 5px;
+  padding: 1px 6px;
+  border-radius: 5px;
+  background: rgba(15, 16, 18, 0.84);
+  color: #FFFFFF;
+  font-size: 0.68rem;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+}
+
+.explainer-video-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+}
+
+.explainer-video-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+}
+
+.explainer-video-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background-color: var(--accent);
+  border: 1.25px solid var(--border-strong);
+  color: var(--ink);
+  font-size: 0.72rem;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.explainer-video-submeta {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--ink-muted);
+}
+
+.explainer-video-lang {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--ink-subtle);
+  padding: 1px 6px;
+  border-radius: 999px;
+  background-color: var(--surface-muted);
+}
+
+.explainer-video-title {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 800;
+  line-height: 1.4;
+  color: var(--ink);
+}
+
+.explainer-video-summary {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: var(--ink-muted);
+}
+
+.explainer-video-topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.explainer-video-topic {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background-color: var(--surface-soft);
+  border: 1px solid var(--border);
+  color: var(--ink);
+  font-size: 0.72rem;
+  font-weight: 700;
+}
+
+.explainer-video-actions {
+  margin-top: 2px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.explainer-video-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.explainer-video-stage {
+  background: linear-gradient(180deg, #171A21 0%, #101218 100%);
+  padding: 14px 14px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.explainer-video-frame {
+  width: 100%;
+  max-width: 300px;
+  aspect-ratio: 9 / 16;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #000000;
+  border: 2px solid rgba(255, 218, 77, 0.55);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.5);
+}
+
+.explainer-video-el {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #000000;
+}
+
+.explainer-video-stage-bar {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.explainer-video-stage-title {
+  flex: 1;
+  min-width: 160px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #F7F6F2;
+  line-height: 1.35;
+}
+
+.explainer-video-close-btn {
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #FFFFFF;
+  border-color: rgba(255, 255, 255, 0.35);
+  box-shadow: none;
+}
+
+.explainer-video-close-btn:hover {
+  background-color: rgba(255, 255, 255, 0.22);
+}
+
+/* Catalog header badge indicating explainer video availability */
+.catalog-video-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background-color: var(--accent-soft);
+  border: 1.25px solid var(--border-strong);
+  color: var(--ink);
+  font-size: 0.72rem;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+@media (max-width: 520px) {
+  .explainer-video-preview {
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .explainer-video-thumb-btn {
+    width: 74px;
+  }
+
+  .explainer-video-play-ring {
+    width: 32px;
+    height: 32px;
+  }
+
+  .explainer-video-title {
+    font-size: 0.86rem;
+  }
+
+  .explainer-video-summary {
+    font-size: 0.76rem;
+  }
+
+  .explainer-video-frame {
+    max-width: min(290px, 82vw);
+    max-height: 68vh;
+  }
+}
+

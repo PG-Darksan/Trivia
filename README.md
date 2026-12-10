@@ -78,13 +78,26 @@ npm install --no-save @iconify-json/noto @iconify/utils
 node tools/make-question-art.cjs && node prepare.cjs
 ```
 
+## 背景知識つき雑学ショート動画の作成・埋め込み
+
+- 全18ジャンル×各2本＝**計36本**（6言語共通11ジャンル22本＋日本語限定7ジャンル14本）の縦型ショート解説動画（9:16・540×960・MP4・自然な日本語ナレーション・BGM・効果音・字幕付き）を収録し、クイズ回答後の解説・結果の振り返り・復習・問題一覧にインライン埋め込みで再生できます。
+  - アプリで回答済みの解説欄から視聴する前提のため、動画内の出題・シンキングタイムは省き、冒頭からすぐ答えと背景知識の深掘り解説に入る構成です。動画末尾（約3.5秒）には音声読み上げなしの HisatorNotebook 案内カードを収録しています。
+  - 再生ボタンを押すまで動画本体は読み込まない遅延読み込み方式で、問題一覧では「動画解説」バッジ付き・`動画解説` キーワードで絞り込み検索ができます。
+- 台本とメタデータは `materials/explainer-videos.json`、動画レンダリング用テンプレートは `tools/video-template.html`、生成スクリプトは `tools/generate-videos.py` です。新しい問題を追加・更新した後は以下で MP4・サムネイル（`.jpg`）・WebVTT 字幕（`.vtt`）を書き出して `dist/` を再生成します:
+
+```bash
+pip install edge-tts numpy playwright
+python3 tools/generate-videos.py                 # 全本生成（--id octopus 等で単体指定、--skip-existing で未生成分のみ追加生成も可能）
+node prepare.cjs
+```
+
 ## ディレクトリ構成
 
-- `materials/`: 全3,000問の原本 (`questions.json`、日本語限定900問には `jaOnly: true` を付与)、問題ごとの挿絵の割り当て (`question-images.json`)、翻訳データ (`i18n/ui/`, `i18n/questions/`)、ジャンル挿絵18種 (`art/`)、`favicon.svg`
+- `materials/`: 全3,000問の原本 (`questions.json`、日本語限定900問には `jaOnly: true` を付与)、問題ごとの挿絵の割り当て (`question-images.json`)、雑学ショート動画の台本・設定 (`explainer-videos.json`)、翻訳データ (`i18n/ui/`, `i18n/questions/`)、ジャンル挿絵18種 (`art/`)、`favicon.svg`
 - `reference/`: 画面を構成する HTML / CSS の原本 (`index.html`, `style.css`)
 - `prepare.cjs`: `materials/` から `dist/questions.js`・`dist/i18n-strings.js`・`dist/i18n/questions.<言語>.js` を生成するスクリプト
-- `tools/`: 繁體中文生成スクリプト、問題ごとの挿絵の書き出しスクリプト (`make-question-art.cjs`)
-- `dist/`: 実行用静的ファイル一式 (`index.html`, `style.css`, `favicon.svg`, `og-image.png`, `robots.txt`, `sitemap.xml`, `art/`（`art/q/` は問題ごとの挿絵とそのライセンス）, `questions.js`, `i18n-strings.js`, `i18n.js`, `i18n/`, `players.js`, `license.js`, `app.js`)
+- `tools/`: 繁體中文生成スクリプト、問題ごとの挿絵の書き出しスクリプト (`make-question-art.cjs`)、雑学ショート動画生成スクリプト (`generate-videos.py`, `video-template.html`)
+- `dist/`: 実行用静的ファイル一式 (`index.html`, `style.css`, `favicon.svg`, `og-image.png`, `robots.txt`, `sitemap.xml`, `art/`（`art/q/` は問題ごとの挿絵とそのライセンス）, `videos/`（解説ショート動画 MP4・サムネイル・字幕）, `questions.js`, `i18n-strings.js`, `i18n.js`, `i18n/`, `players.js`, `license.js`, `app.js`)
 
 ## ローカル起動
 
