@@ -1611,7 +1611,7 @@
   }
 
   function renderEmojiHero(lt) {
-    const qlt = Math.floor(lt * 10) / 10;
+    const qlt = Math.floor(lt * 6) / 6;
     const bob = Math.sin(qlt * 2.5) * 7;
     const svgMarkup = SPEC.emojiSvg || FLASK_SVG;
     const tags = (SPEC.topics || []).slice(0, 2);
@@ -1745,7 +1745,7 @@
     const layoutKey = `${isAd ? 'ad' : 'main'}|${activeScene.hudLabel}`;
     if (layoutKey !== lastLayoutKey) {
       posterLayer.style.display = 'none';
-      progressRail.style.display = 'block';
+      progressRail.style.display = isAd ? 'none' : 'block';
       sceneLayer.style.display = 'flex';
       hud.style.display = isAd ? 'none' : 'flex';
       captionWrap.style.display = isAd ? 'none' : 'flex';
@@ -1756,13 +1756,6 @@
     }
 
     const total = Math.max(0.01, SPEC.totalDuration);
-    const progPx = Math.round((clamp(t / total, 0, 1) * 720) / 4) * 4;
-    if (progPx !== lastProgPx) {
-      progressFill.style.width = progPx + 'px';
-      lastProgPx = progPx;
-      dirty = true;
-    }
-
     const localT = Math.max(0, t - activeScene.start);
     const nextSceneHtml = renderSceneContent(activeScene, localT);
     if (nextSceneHtml !== lastSceneHtml) {
@@ -1772,6 +1765,13 @@
     }
 
     if (!isAd) {
+      const progPx = Math.round((clamp((Math.floor(t * 3) / 3) / total, 0, 1) * 720) / 4) * 4;
+      if (progPx !== lastProgPx) {
+        progressFill.style.width = progPx + 'px';
+        lastProgPx = progPx;
+        dirty = true;
+      }
+
       let activeCap = null;
       for (const cap of SPEC.captions) {
         if (t >= cap.start - 0.05 && t <= cap.end + 0.14) { activeCap = cap; break; }
@@ -1800,10 +1800,10 @@
         dirty = true;
       }
 
-      // Draw calm ambient background at 10Hz (foreground animations & fades still render at full 30fps)
-      const bgStep = Math.floor(t * 10);
+      // Draw calm ambient background at 3Hz (foreground animations & fades still render at full 30fps)
+      const bgStep = Math.floor(t * 3);
       if (bgStep !== lastBgStep) {
-        drawBackground(bgStep / 10, SPEC.theme);
+        drawBackground(bgStep / 3, SPEC.theme);
         lastBgStep = bgStep;
         dirty = true;
       }

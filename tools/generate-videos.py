@@ -52,6 +52,7 @@ HEIGHT = 1280
 DEFAULT_VOICE = "ja-JP-NanamiNeural"
 DEFAULT_RATE = "+7%"
 AD_DURATION_SEC = 3.5
+_AD_ENDCARD_CACHE: dict[float, dict[int, bytes]] = {}
 
 CATEGORY_DISPLAY = {
     "生きもの": "生き物",
@@ -549,7 +550,7 @@ def build_video(
 
             # Capture crisp cover poster
             pg.evaluate("() => window.renderPoster()")
-            poster_res = cdp_sess.send("Page.captureScreenshot", {"format": "jpeg", "quality": 90})
+            poster_res = cdp_sess.send("Page.captureScreenshot", {"format": "jpeg", "quality": 85})
             poster_path.write_bytes(base64.b64decode(poster_res["data"]))
 
             # Optional QA preview frames
@@ -559,7 +560,7 @@ def build_video(
                 for si, sc in enumerate(scenes, 1):
                     mid_t = sc["start"] + (sc["end"] - sc["start"]) * 0.72
                     pg.evaluate("(t) => window.renderFrame(t)", mid_t)
-                    r = cdp_sess.send("Page.captureScreenshot", {"format": "jpeg", "quality": 90})
+                    r = cdp_sess.send("Page.captureScreenshot", {"format": "jpeg", "quality": 88})
                     (preview_dir / f"{qid}_{si:02d}_{sc['type']}.jpg").write_bytes(base64.b64decode(r["data"]))
 
             # Stream all frames directly into ffmpeg (SNS-compatible H.264 Main L4.0 + AAC 128k 48kHz stereo)
@@ -568,7 +569,7 @@ def build_video(
                 "-f", "image2pipe", "-vcodec", "mjpeg", "-framerate", str(FPS), "-i", "pipe:0",
                 "-i", str(audio_wav),
                 "-c:v", "libx264", "-profile:v", "main", "-level", "4.0",
-                "-pix_fmt", "yuv420p", "-crf", "26", "-preset", "fast",
+                "-pix_fmt", "yuv420p", "-crf", "27", "-preset", "veryfast",
                 "-r", str(FPS),
                 "-c:a", "aac", "-b:a", "128k", "-ar", str(SR), "-ac", "2",
                 "-movflags", "+faststart",
@@ -580,16 +581,33 @@ def build_video(
             try:
                 last_frame_bytes = None
                 captured = 0
+                ad_cache = _AD_ENDCARD_CACHE.setdefault(scale, {})
                 for fi in range(total_frames):
                     t_sec = fi / float(FPS)
-                    changed = pg.evaluate("(t) => window.renderFrame(t)", t_sec)
-                    if changed is not False or last_frame_bytes is None:
-                        res = cdp_sess.send(
-                            "Page.captureScreenshot",
-                            {"format": "jpeg", "quality": 85, "optimizeForSpeed": True},
-                        )
-                        last_frame_bytes = base64.b64decode(res["data"])
-                        captured += 1
+                    if t_sec >= ad_start:
+                        ad_fi = int(round((t_sec - ad_start) * FPS))
+                        cached_bytes = ad_cache.get(ad_fi)
+                        if cached_bytes is not None:
+                            last_frame_bytes = cached_bytes
+                        else:
+                            changed = pg.evaluate("(t) => window.renderFrame(t)", t_sec)
+                            if changed is not False or last_frame_bytes is None:
+                                res = cdp_sess.send(
+                                    "Page.captureScreenshot",
+                                    {"format": "jpeg", "quality": 85, "optimizeForSpeed": True},
+                                )
+                                last_frame_bytes = base64.b64decode(res["data"])
+                                captured += 1
+                            ad_cache[ad_fi] = last_frame_bytes
+                    else:
+                        changed = pg.evaluate("(t) => window.renderFrame(t)", t_sec)
+                        if changed is not False or last_frame_bytes is None:
+                            res = cdp_sess.send(
+                                "Page.captureScreenshot",
+                                {"format": "jpeg", "quality": 85, "optimizeForSpeed": True},
+                            )
+                            last_frame_bytes = base64.b64decode(res["data"])
+                            captured += 1
                     proc.stdin.write(last_frame_bytes)
                     if (fi + 1) % 450 == 0 or fi + 1 == total_frames:
                         print(
