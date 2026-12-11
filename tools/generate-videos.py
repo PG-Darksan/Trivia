@@ -100,9 +100,6 @@ def load_ad_assets() -> dict:
     if AD_LOGO_PATH.exists():
         b64 = base64.b64encode(AD_LOGO_PATH.read_bytes()).decode("ascii")
         assets["logo"] = f"data:image/webp;base64,{b64}"
-    if AD_SHOT_PATH.exists():
-        b64 = base64.b64encode(AD_SHOT_PATH.read_bytes()).decode("ascii")
-        assets["shot"] = f"data:image/webp;base64,{b64}"
     return assets
 
 

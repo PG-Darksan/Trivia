@@ -696,86 +696,101 @@
     gap: 9px;
   }
 
-  /* HisatorNotebook Silent Ad End-Card (kept inside Shorts/TikTok/Reels safe zone) */
+  /* HisatorNotebook Silent Ad End-Card (icon + ad badge + copy only, kept inside Shorts/TikTok/Reels safe zone) */
   .ad-stage {
     position: absolute;
     inset: 0;
-    background: radial-gradient(circle at 50% 22%, #1E324B 0%, #0C1624 78%);
+    background: radial-gradient(circle at 50% 24%, #1E324B 0%, #0C1624 78%);
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    padding: 128px 84px 346px;
+    padding: 128px 88px 362px;
     z-index: 35;
   }
   .ad-eyebrow {
     background: rgba(255, 218, 77, 0.16);
-    border: 2px solid rgba(255, 218, 77, 0.55);
+    border: 2px solid rgba(255, 218, 77, 0.62);
     color: #FFDA4D;
     border-radius: 999px;
-    padding: 6px 18px;
-    font-size: 17px;
-    font-weight: 800;
+    padding: 7px 22px;
+    font-size: 18px;
+    font-weight: 900;
     letter-spacing: 0.08em;
-    margin-bottom: 16px;
+    margin-bottom: 22px;
   }
-  .ad-brand-row {
+  .ad-hero-stack {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+  .ad-logo-halo {
+    width: 174px;
+    height: 174px;
+    border-radius: 50%;
+    padding: 8px;
+    background: radial-gradient(circle, rgba(255, 218, 77, 0.24) 0%, rgba(232, 196, 104, 0.06) 72%);
+    box-shadow: 0 0 46px rgba(232, 196, 104, 0.28);
     display: flex;
     align-items: center;
-    gap: 16px;
-    margin-bottom: 14px;
+    justify-content: center;
   }
   .ad-logo {
-    width: 80px;
-    height: 80px;
+    width: 154px;
+    height: 154px;
     border-radius: 50%;
-    border: 3px solid #E8C468;
-    box-shadow: 0 10px 28px rgba(0,0,0,0.48);
+    border: 4px solid #E8C468;
+    box-shadow: 0 14px 36px rgba(0,0,0,0.52);
     object-fit: cover;
   }
   .ad-app-name {
-    font-size: 38px;
+    font-size: 44px;
     font-weight: 900;
     color: #FFFFFF;
     letter-spacing: 0.01em;
-    text-shadow: 0 4px 16px rgba(0,0,0,0.45);
+    text-shadow: 0 4px 18px rgba(0,0,0,0.48);
   }
   .ad-tagline {
     text-align: center;
-    font-size: 26px;
+    font-size: 27px;
     font-weight: 900;
-    line-height: 1.35;
+    line-height: 1.38;
     color: #FFDA4D;
     margin-bottom: 18px;
     text-wrap: balance;
     line-break: strict;
   }
-  .ad-shot-frame {
+  .ad-copy-card {
     width: 100%;
-    border-radius: 18px;
-    overflow: hidden;
-    border: 3px solid #E8C468;
-    box-shadow: 0 16px 40px rgba(0,0,0,0.55);
-    background: #101826;
-    margin-bottom: 18px;
+    background: rgba(255, 255, 255, 0.07);
+    border: 2px solid rgba(232, 196, 104, 0.36);
+    border-radius: 22px;
+    padding: 18px 20px;
+    margin-bottom: 22px;
+    text-align: center;
   }
-  .ad-shot-img {
-    display: block;
-    width: 100%;
-    height: auto;
+  .ad-copy-desc {
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 1.52;
+    color: #F1F5F9;
+    margin-bottom: 14px;
+    text-wrap: balance;
+    line-break: strict;
   }
   .ad-features-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 10px;
     width: 100%;
-    margin-bottom: 20px;
   }
   .ad-feat-pill {
     background: rgba(255,255,255,0.10);
-    border: 2px solid rgba(232,196,104,0.42);
+    border: 2px solid rgba(232,196,104,0.44);
     border-radius: 14px;
-    padding: 10px 12px;
+    padding: 9px 12px;
     text-align: center;
     font-size: 19px;
     font-weight: 800;
@@ -787,7 +802,7 @@
     border: 4px solid #24231F;
     box-shadow: 5px 5px 0 rgba(0,0,0,0.45);
     border-radius: 999px;
-    padding: 12px 32px;
+    padding: 13px 34px;
     font-size: 25px;
     font-weight: 900;
     letter-spacing: 0.02em;
@@ -1596,7 +1611,7 @@
   }
 
   function renderEmojiHero(lt) {
-    const qlt = Math.floor(lt * 15) / 15;
+    const qlt = Math.floor(lt * 10) / 10;
     const bob = Math.sin(qlt * 2.5) * 7;
     const svgMarkup = SPEC.emojiSvg || FLASK_SVG;
     const tags = (SPEC.topics || []).slice(0, 2);
@@ -1661,23 +1676,26 @@
     if (scene.type === 'ad') {
       const ad = SPEC.adAssets || {};
       const e1 = easeOutCubic(lt / 0.42);
-      const e2 = easeOutBack(clamp((lt - 0.18) / 0.48, 0, 1));
+      const e2 = easeOutBack(clamp((lt - 0.14) / 0.48, 0, 1));
+      const e3 = easeOutCubic(clamp((lt - 0.24) / 0.42, 0, 1));
       return `<div class="ad-stage" style="opacity:${e1.toFixed(3)}">
-        <div class="ad-eyebrow">SPONSORED ・ 開発者のアプリ</div>
-        <div class="ad-brand-row" style="transform:scale(${(0.88 + 0.12 * e2).toFixed(3)})">
-          ${ad.logo ? `<img class="ad-logo" src="${ad.logo}" alt="HisatorNotebook">` : ''}
+        <div class="ad-eyebrow">広告 ・ 開発者のアプリ</div>
+        <div class="ad-hero-stack" style="transform:scale(${(0.86 + 0.14 * e2).toFixed(3)})">
+          ${ad.logo ? `<div class="ad-logo-halo"><img class="ad-logo" src="${ad.logo}" alt="HisatorNotebook"></div>` : ''}
           <div class="ad-app-name">HisatorNotebook</div>
         </div>
-        <div class="ad-tagline">知識を整理する<br>オールインワンAIワークスペース</div>
-        ${ad.shot ? `<div class="ad-shot-frame"><img class="ad-shot-img" src="${ad.shot}" alt=""></div>` : ''}
-        <div class="ad-features-grid">
-          <div class="ad-feat-pill">マインドマップ</div>
-          <div class="ad-feat-pill">ノート・PDF編集</div>
-          <div class="ad-feat-pill">動画メモ</div>
-          <div class="ad-feat-pill">AI連携</div>
+        <div class="ad-tagline" style="opacity:${e3.toFixed(3)};transform:translateY(${((1 - e3) * 14).toFixed(1)}px)">知識を整理する<br>オールインワンAIワークスペース</div>
+        <div class="ad-copy-card" style="opacity:${e3.toFixed(3)};transform:translateY(${((1 - e3) * 16).toFixed(1)}px)">
+          <div class="ad-copy-desc">アイデア整理から学習・リサーチまで<br>ひとつのアプリでスマートに完結</div>
+          <div class="ad-features-grid">
+            <div class="ad-feat-pill">マインドマップ</div>
+            <div class="ad-feat-pill">ノート・PDF編集</div>
+            <div class="ad-feat-pill">動画メモ</div>
+            <div class="ad-feat-pill">AI連携</div>
+          </div>
         </div>
-        <div class="ad-url-cta">hisator-notebook.com</div>
-        <div class="ad-sub-note">マインドマップ・ノート・PDF・AI を 1 つのアプリに</div>
+        <div class="ad-url-cta" style="opacity:${e3.toFixed(3)}">hisator-notebook.com</div>
+        <div class="ad-sub-note" style="opacity:${e3.toFixed(3)}">公式サイトで詳細をチェック</div>
       </div>`;
     }
 
@@ -1738,7 +1756,7 @@
     }
 
     const total = Math.max(0.01, SPEC.totalDuration);
-    const progPx = Math.round((clamp(t / total, 0, 1) * 720) / 2) * 2;
+    const progPx = Math.round((clamp(t / total, 0, 1) * 720) / 4) * 4;
     if (progPx !== lastProgPx) {
       progressFill.style.width = progPx + 'px';
       lastProgPx = progPx;
@@ -1782,10 +1800,10 @@
         dirty = true;
       }
 
-      // Draw calm ambient background at 15Hz (or immediately whenever foreground animates at 30fps)
-      const bgStep = Math.floor(t * 15);
+      // Draw calm ambient background at 10Hz (foreground animations & fades still render at full 30fps)
+      const bgStep = Math.floor(t * 10);
       if (bgStep !== lastBgStep) {
-        drawBackground(bgStep / 15, SPEC.theme);
+        drawBackground(bgStep / 10, SPEC.theme);
         lastBgStep = bgStep;
         dirty = true;
       }
