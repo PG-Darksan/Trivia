@@ -5792,19 +5792,38 @@ kbd {
   background-color: rgba(255, 255, 255, 0.22);
 }
 
-/* Catalog header badge indicating explainer video availability */
+/* Catalog & review header button to open and play explainer video directly */
 .catalog-video-badge {
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  padding: 2px 8px;
+  padding: 2px 9px;
   border-radius: 999px;
   background-color: var(--accent-soft);
-  border: 1.25px solid var(--border-strong);
+  border: 1.5px solid var(--border-strong);
+  box-shadow: 1.5px 1.5px 0 var(--border-strong);
   color: var(--ink);
+  font-family: inherit;
   font-size: 0.72rem;
   font-weight: 800;
   line-height: 1.35;
+  cursor: pointer;
+  transition: background-color 0.14s ease, transform 0.1s ease, box-shadow 0.14s ease;
+}
+
+.catalog-video-badge:hover,
+.catalog-video-badge.is-active {
+  background-color: var(--accent);
+}
+
+.catalog-video-badge:active {
+  transform: translate(1px, 1px);
+  box-shadow: 0.5px 0.5px 0 var(--border-strong);
+}
+
+.catalog-video-badge:focus-visible {
+  outline: 2.5px solid #1E5EFF;
+  outline-offset: 2px;
 }
 
 @media (max-width: 520px) {

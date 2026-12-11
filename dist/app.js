@@ -1672,14 +1672,68 @@
     return svg;
   }
 
-  function createCatalogVideoBadge() {
-    const span = document.createElement('span');
-    span.className = 'catalog-video-badge';
-    span.appendChild(makePlayIconSvg(11));
+  function createCatalogVideoBadge(question, onClick) {
+    const video = getExplainerVideo(question);
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'catalog-video-badge';
+    btn.setAttribute('aria-expanded', 'false');
+    if (video) {
+      btn.setAttribute('aria-label', t('video.playAria', { title: video.title || '' }));
+    }
+    btn.title = t('video.watch');
+    btn.appendChild(makePlayIconSvg(11));
     const txt = document.createElement('span');
     txt.textContent = t('video.catalogBadge');
-    span.appendChild(txt);
-    return span;
+    btn.appendChild(txt);
+    if (typeof onClick === 'function') {
+      btn.addEventListener('click', onClick);
+    }
+    return btn;
+  }
+
+  function bindCatalogVideoTrigger(badgeBtn, detailsEl, videoCard) {
+    if (!badgeBtn || !detailsEl || !videoCard) return;
+
+    function syncState() {
+      const isOpen = Boolean(
+        detailsEl.open &&
+          typeof videoCard.isExplainerVideoOpen === 'function' &&
+          videoCard.isExplainerVideoOpen()
+      );
+      badgeBtn.classList.toggle('is-active', isOpen);
+      badgeBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    }
+
+    badgeBtn.addEventListener('click', function () {
+      const currentlyOpen = Boolean(
+        detailsEl.open &&
+          typeof videoCard.isExplainerVideoOpen === 'function' &&
+          videoCard.isExplainerVideoOpen()
+      );
+      if (currentlyOpen) {
+        if (typeof videoCard.closeExplainerVideo === 'function') {
+          videoCard.closeExplainerVideo();
+        }
+      } else {
+        if (!detailsEl.open) {
+          detailsEl.open = true;
+        }
+        if (typeof videoCard.openExplainerVideo === 'function') {
+          videoCard.openExplainerVideo();
+        }
+        try {
+          videoCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        } catch (_) {
+          // ignore
+        }
+      }
+      syncState();
+    });
+
+    detailsEl.addEventListener('toggle', syncState);
+    videoCard.addEventListener('explainervideochange', syncState);
+    syncState();
   }
 
   function createExplainerVideoCard(question) {
@@ -1820,6 +1874,14 @@
 
     let videoEl = null;
 
+    function notifyStateChange() {
+      try {
+        card.dispatchEvent(new CustomEvent('explainervideochange'));
+      } catch (_) {
+        // ignore
+      }
+    }
+
     function openAndPlay() {
       stopSpeech();
       if (!videoEl) {
@@ -1856,6 +1918,7 @@
       preview.hidden = true;
       stage.hidden = false;
       card.classList.add('is-open');
+      notifyStateChange();
 
       try {
         const playPromise = videoEl.play();
@@ -1880,7 +1943,14 @@
       stage.hidden = true;
       preview.hidden = false;
       card.classList.remove('is-open');
+      notifyStateChange();
     }
+
+    card.openExplainerVideo = openAndPlay;
+    card.closeExplainerVideo = closePlayer;
+    card.isExplainerVideoOpen = function () {
+      return !stage.hidden;
+    };
 
     thumbBtn.addEventListener('click', openAndPlay);
     watchBtn.addEventListener('click', openAndPlay);
@@ -3099,8 +3169,10 @@
       catSpan.textContent = catLabel(q.category);
       badges.appendChild(catSpan);
 
+      let reviewVideoBadgeBtn = null;
       if (getExplainerVideo(q)) {
-        badges.appendChild(createCatalogVideoBadge());
+        reviewVideoBadgeBtn = createCatalogVideoBadge(q);
+        badges.appendChild(reviewVideoBadgeBtn);
       }
 
       const retryPracticeBtn = document.createElement('button');
@@ -3148,7 +3220,10 @@
       if (reviewNotes) body.appendChild(reviewNotes);
 
       const reviewVideoCard = createExplainerVideoCard(q);
-      if (reviewVideoCard) body.appendChild(reviewVideoCard);
+      if (reviewVideoCard) {
+        body.appendChild(reviewVideoCard);
+        bindCatalogVideoTrigger(reviewVideoBadgeBtn, details, reviewVideoCard);
+      }
 
       const footer = document.createElement('div');
       footer.className = 'catalog-details-footer';
@@ -4469,8 +4544,10 @@
         badges.appendChild(numEl);
         badges.appendChild(catEl);
         badges.appendChild(statusEl);
+        let catalogVideoBadgeBtn = null;
         if (getExplainerVideo(q)) {
-          badges.appendChild(createCatalogVideoBadge());
+          catalogVideoBadgeBtn = createCatalogVideoBadge(q);
+          badges.appendChild(catalogVideoBadgeBtn);
         }
 
         const solveBtn = document.createElement('button');
@@ -4561,6 +4638,7 @@
         const catalogVideoCard = createExplainerVideoCard(q);
         if (catalogVideoCard) {
           detailsBody.appendChild(catalogVideoCard);
+          bindCatalogVideoTrigger(catalogVideoBadgeBtn, details, catalogVideoCard);
         }
 
         const footer = document.createElement('div');
