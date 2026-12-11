@@ -1,18 +1,20 @@
 #!/usr/bin/env python3
 """
-Generate vertical 9:16 (540x960 @ 24fps) trivia explainer MP4 videos, poster thumbnails,
-and WebVTT subtitles for Trivia Lab from materials/explainer-videos.json and materials/questions.json.
+Generate vertical 9:16 HD (720x1280 @ 30fps) trivia explainer MP4 videos, poster thumbnails,
+and WebVTT subtitles for Trivia Lab (also directly ready for YouTube Shorts, TikTok, and Instagram Reels)
+from materials/explainer-videos.json and materials/questions.json.
 
-Format (Phase 2 — explanation-only + silent HisatorNotebook ad end-card):
+Format (Phase 2 — explanation-only + silent HisatorNotebook ad end-card, SNS safe-zone layout):
   1. Intro (answer & core point right away — no quiz countdown)
   2. Background Knowledge Insights x 3 (animated SVG or data-driven infographics)
   3. Outro (key takeaways)
   4. Silent HisatorNotebook Ad End-Card (~3.5s, BGM + soft chime only, no voice narration)
 
 Usage:
-  python3 tools/generate-videos.py                           # Build all videos
+  python3 tools/generate-videos.py                           # Build all videos (720x1280 @ 30fps)
   python3 tools/generate-videos.py --id octopus,giraffe-neck # Build specific video(s)
   python3 tools/generate-videos.py --skip-existing           # Resume / build only missing videos
+  python3 tools/generate-videos.py --fhd                     # Export at 1080x1920 Full HD @ 30fps
   python3 tools/generate-videos.py --id octopus --preview-frames /tmp/qa
 """
 
@@ -43,10 +45,10 @@ AD_LOGO_PATH = ROOT / "materials" / "ad" / "hisator-logo.webp"
 AD_SHOT_PATH = ROOT / "materials" / "ad" / "hisator-shot.webp"
 OUT_DIR = ROOT / "dist" / "videos"
 
-FPS = 20
+FPS = 30
 SR = 48000
-WIDTH = 540
-HEIGHT = 960
+WIDTH = 720
+HEIGHT = 1280
 DEFAULT_VOICE = "ja-JP-NanamiNeural"
 DEFAULT_RATE = "+7%"
 AD_DURATION_SEC = 3.5
@@ -350,6 +352,9 @@ def build_video(
     q_images: dict,
     ad_assets: dict,
     preview_dir: Path | None = None,
+    scale: float = 1.0,
+    page=None,
+    cdp=None,
 ) -> float:
     qid = entry["id"]
     voice = entry.get("voice", DEFAULT_VOICE)
@@ -387,9 +392,19 @@ def build_video(
         insight_idxs = [add_lines(f"insight_{i}", ins["lines"]) for i, ins in enumerate(entry["insights"])]
         outro_idxs = add_lines("outro", entry["outro"]["lines"])
 
-        # 2) Synthesize all narration lines concurrently
+        # 2) Synthesize all narration lines concurrently (thread-safe when Playwright holds an active loop)
         print(f"  [1/4] Synthesizing {len(line_jobs)} Japanese TTS lines ({voice}, {rate})...", flush=True)
-        asyncio.run(generate_all_tts_lines(line_jobs, voice, rate))
+        try:
+            asyncio.get_running_loop()
+            loop_running = True
+        except RuntimeError:
+            loop_running = False
+        if loop_running:
+            from concurrent.futures import ThreadPoolExecutor
+            with ThreadPoolExecutor(max_workers=1) as tex:
+                tex.submit(asyncio.run, generate_all_tts_lines(line_jobs, voice, rate)).result()
+        else:
+            asyncio.run(generate_all_tts_lines(line_jobs, voice, rate))
         for job in line_jobs:
             job["dur"] = mp3_to_trimmed_wav(job["mp3"], job["wav"])
 
@@ -525,19 +540,19 @@ def build_video(
         }
 
         mp4_path = OUT_DIR / f"{qid}.mp4"
+        mp4_tmp_path = OUT_DIR / f".{qid}.tmp.mp4"
         poster_path = OUT_DIR / f"{qid}.jpg"
+        out_w = int(round(WIDTH * scale))
+        out_h = int(round(HEIGHT * scale))
 
-        print(f"  [3/4] Rendering poster & {total_frames} vertical frames ({WIDTH}x{HEIGHT} @ {FPS}fps)...", flush=True)
-        with sync_playwright() as p:
-            browser = p.chromium.launch()
-            page = browser.new_page(viewport={"width": WIDTH, "height": HEIGHT}, device_scale_factor=1)
-            page.goto(TEMPLATE_PATH.as_uri(), wait_until="load")
-            page.evaluate("(spec) => window.initVideo(spec)", spec)
-            cdp = page.context.new_cdp_session(page)
+        print(f"  [3/4] Rendering poster & {total_frames} vertical frames ({out_w}x{out_h} @ {FPS}fps)...", flush=True)
+
+        def _render_with_page(pg, cdp_sess):
+            pg.evaluate("(spec) => window.initVideo(spec)", spec)
 
             # Capture crisp cover poster
-            page.evaluate("() => window.renderPoster()")
-            poster_res = cdp.send("Page.captureScreenshot", {"format": "jpeg", "quality": 90})
+            pg.evaluate("() => window.renderPoster()")
+            poster_res = cdp_sess.send("Page.captureScreenshot", {"format": "jpeg", "quality": 90})
             poster_path.write_bytes(base64.b64decode(poster_res["data"]))
 
             # Optional QA preview frames
@@ -546,38 +561,64 @@ def build_video(
                 shutil.copy2(poster_path, preview_dir / f"{qid}_00_poster.jpg")
                 for si, sc in enumerate(scenes, 1):
                     mid_t = sc["start"] + (sc["end"] - sc["start"]) * 0.72
-                    page.evaluate("(t) => window.renderFrame(t)", mid_t)
-                    r = cdp.send("Page.captureScreenshot", {"format": "jpeg", "quality": 90})
+                    pg.evaluate("(t) => window.renderFrame(t)", mid_t)
+                    r = cdp_sess.send("Page.captureScreenshot", {"format": "jpeg", "quality": 90})
                     (preview_dir / f"{qid}_{si:02d}_{sc['type']}.jpg").write_bytes(base64.b64decode(r["data"]))
 
-            # Stream all frames directly into ffmpeg
+            # Stream all frames directly into ffmpeg (SNS-compatible H.264 Main L4.0 + AAC 128k 48kHz stereo)
             ff_cmd = [
                 "ffmpeg", "-y", "-v", "error",
                 "-f", "image2pipe", "-vcodec", "mjpeg", "-framerate", str(FPS), "-i", "pipe:0",
                 "-i", str(audio_wav),
-                "-c:v", "libx264", "-profile:v", "main", "-level", "3.1",
-                "-pix_fmt", "yuv420p", "-crf", "27", "-preset", "fast",
-                "-c:a", "aac", "-b:a", "112k", "-ar", str(SR),
+                "-c:v", "libx264", "-profile:v", "main", "-level", "4.0",
+                "-pix_fmt", "yuv420p", "-crf", "26", "-preset", "fast",
+                "-r", str(FPS),
+                "-c:a", "aac", "-b:a", "128k", "-ar", str(SR), "-ac", "2",
                 "-movflags", "+faststart",
                 "-shortest",
-                str(mp4_path),
+                str(mp4_tmp_path),
             ]
             proc = subprocess.Popen(ff_cmd, stdin=subprocess.PIPE)
             assert proc.stdin is not None
             try:
+                last_frame_bytes = None
+                captured = 0
                 for fi in range(total_frames):
                     t_sec = fi / float(FPS)
-                    page.evaluate("(t) => window.renderFrame(t)", t_sec)
-                    res = cdp.send("Page.captureScreenshot", {"format": "jpeg", "quality": 85})
-                    proc.stdin.write(base64.b64decode(res["data"]))
-                    if (fi + 1) % 300 == 0 or fi + 1 == total_frames:
-                        print(f"    [{qid}] frame {fi + 1}/{total_frames} ({(fi + 1) * 100 // total_frames}%)", flush=True)
+                    changed = pg.evaluate("(t) => window.renderFrame(t)", t_sec)
+                    if changed is not False or last_frame_bytes is None:
+                        res = cdp_sess.send(
+                            "Page.captureScreenshot",
+                            {"format": "jpeg", "quality": 85, "optimizeForSpeed": True},
+                        )
+                        last_frame_bytes = base64.b64decode(res["data"])
+                        captured += 1
+                    proc.stdin.write(last_frame_bytes)
+                    if (fi + 1) % 450 == 0 or fi + 1 == total_frames:
+                        print(
+                            f"    [{qid}] frame {fi + 1}/{total_frames} ({(fi + 1) * 100 // total_frames}%, {captured} rendered)",
+                            flush=True,
+                        )
             finally:
                 proc.stdin.close()
                 ret = proc.wait()
-                browser.close()
                 if ret != 0:
+                    mp4_tmp_path.unlink(missing_ok=True)
                     raise RuntimeError(f"ffmpeg failed with exit code {ret}")
+            mp4_tmp_path.replace(mp4_path)
+
+        if page is not None and cdp is not None:
+            _render_with_page(page, cdp)
+        else:
+            with sync_playwright() as p:
+                browser = p.chromium.launch()
+                try:
+                    pg = browser.new_page(viewport={"width": WIDTH, "height": HEIGHT}, device_scale_factor=scale)
+                    pg.goto(TEMPLATE_PATH.as_uri(), wait_until="load")
+                    cdp_sess = pg.context.new_cdp_session(pg)
+                    _render_with_page(pg, cdp_sess)
+                finally:
+                    browser.close()
 
         mb = mp4_path.stat().st_size / (1024 * 1024)
         kb_poster = poster_path.stat().st_size / 1024.0
@@ -588,11 +629,11 @@ def build_video(
         return total_dur
 
 
-def render_posters_only(targets: list, q_by_id: dict, q_images: dict, ad_assets: dict) -> None:
+def render_posters_only(targets: list, q_by_id: dict, q_images: dict, ad_assets: dict, scale: float = 1.0) -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as p:
         browser = p.chromium.launch()
-        page = browser.new_page(viewport={"width": WIDTH, "height": HEIGHT}, device_scale_factor=1)
+        page = browser.new_page(viewport={"width": WIDTH, "height": HEIGHT}, device_scale_factor=scale)
         page.goto(TEMPLATE_PATH.as_uri(), wait_until="load")
         cdp = page.context.new_cdp_session(page)
         for entry in targets:
@@ -625,22 +666,72 @@ def render_posters_only(targets: list, q_by_id: dict, q_images: dict, ad_assets:
         browser.close()
 
 
-def _worker_build(args_tuple):
-    entry, question, q_images, ad_assets, preview_dir_str = args_tuple
+def is_already_hd_sns(mp4_path: Path, min_w: int, min_h: int, min_fps: float = 29.0) -> bool:
+    if not mp4_path.exists():
+        return False
+    try:
+        out = subprocess.check_output(
+            [
+                "ffprobe", "-v", "error", "-select_streams", "v:0",
+                "-show_entries", "stream=width,height,r_frame_rate",
+                "-of", "csv=p=0", str(mp4_path),
+            ],
+            text=True,
+        ).strip()
+        parts = out.split(",")
+        if len(parts) < 3:
+            return False
+        w, h = int(parts[0]), int(parts[1])
+        num, den = (parts[2].split("/") + ["1"])[:2]
+        fps = float(num) / float(den)
+        return w >= min_w and h >= min_h and fps >= min_fps
+    except Exception:
+        return False
+
+
+def _worker_build_batch(args_tuple):
+    batch, q_images, ad_assets, preview_dir_str, scale = args_tuple
     pdir = Path(preview_dir_str) if preview_dir_str else None
-    return entry["id"], build_video(entry, question, q_images, ad_assets, preview_dir=pdir)
+    results = []
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        try:
+            page = browser.new_page(viewport={"width": WIDTH, "height": HEIGHT}, device_scale_factor=scale)
+            page.goto(TEMPLATE_PATH.as_uri(), wait_until="load")
+            cdp = page.context.new_cdp_session(page)
+            for entry, question in batch:
+                dur = build_video(
+                    entry,
+                    question,
+                    q_images,
+                    ad_assets,
+                    preview_dir=pdir,
+                    scale=scale,
+                    page=page,
+                    cdp=cdp,
+                )
+                results.append((entry["id"], dur))
+        finally:
+            browser.close()
+    return results
 
 
 def main() -> None:
     from concurrent.futures import ProcessPoolExecutor
 
-    parser = argparse.ArgumentParser(description="Generate Trivia Lab explainer videos")
+    parser = argparse.ArgumentParser(description="Generate Trivia Lab explainer videos (SNS-ready 9:16 HD @ 30fps)")
     parser.add_argument("--id", help="Generate specific question ID(s), comma-separated (e.g. octopus,giraffe-neck)")
     parser.add_argument("--preview-frames", help="Optional directory to save key QA scene screenshots")
     parser.add_argument("--posters-only", action="store_true", help="Only regenerate poster JPG thumbnails")
     parser.add_argument("--skip-existing", action="store_true", help="Skip IDs that already have .mp4, .jpg, and .vtt")
+    parser.add_argument("--skip-hd", action="store_true", help="Skip IDs whose .mp4 already matches target HD resolution and 30fps")
+    parser.add_argument("--fhd", action="store_true", help="Render at 1080x1920 Full HD instead of 720x1280 HD")
     parser.add_argument("--workers", type=int, default=2, help="Parallel worker processes (default: 2)")
     args = parser.parse_args()
+
+    scale = 1.5 if args.fhd else 1.0
+    target_w = int(round(WIDTH * scale))
+    target_h = int(round(HEIGHT * scale))
 
     questions = json.loads(QUESTIONS_PATH.read_text(encoding="utf-8"))
     q_by_id = {q["id"]: q for q in questions}
@@ -662,14 +753,16 @@ def main() -> None:
             sys.exit(f"Error: question id={entry['id']!r} not found in materials/questions.json")
 
     if args.posters_only:
-        render_posters_only(targets, q_by_id, q_images, ad_assets)
+        render_posters_only(targets, q_by_id, q_images, ad_assets, scale=scale)
         return
 
-    if args.skip_existing:
+    if args.skip_existing or args.skip_hd:
         filtered = []
         for e in targets:
             qid = e["id"]
-            if (OUT_DIR / f"{qid}.mp4").exists() and (OUT_DIR / f"{qid}.jpg").exists() and (OUT_DIR / f"{qid}.vtt").exists():
+            mp4_p = OUT_DIR / f"{qid}.mp4"
+            has_all = mp4_p.exists() and (OUT_DIR / f"{qid}.jpg").exists() and (OUT_DIR / f"{qid}.vtt").exists()
+            if has_all and (not args.skip_hd or is_already_hd_sns(mp4_p, target_w, target_h)):
                 print(f"Skipping existing video: {qid}")
             else:
                 filtered.append(e)
@@ -681,17 +774,23 @@ def main() -> None:
     durations = {}
     workers = max(1, min(args.workers, len(targets)))
     if workers == 1:
-        pdir = Path(args.preview_frames) if args.preview_frames else None
-        for entry in targets:
-            durations[entry["id"]] = build_video(entry, q_by_id[entry["id"]], q_images, ad_assets, preview_dir=pdir)
+        res = _worker_build_batch(([(e, q_by_id[e["id"]]) for e in targets], q_images, ad_assets, args.preview_frames, scale))
+        for qid, dur in res:
+            durations[qid] = dur
     else:
-        jobs = [(e, q_by_id[e["id"]], q_images, ad_assets, args.preview_frames) for e in targets]
-        with ProcessPoolExecutor(max_workers=workers) as ex:
-            for qid, dur in ex.map(_worker_build, jobs):
-                durations[qid] = dur
+        # Round-robin distribute across worker batches so each worker reuses one Chromium instance
+        buckets = [[] for _ in range(workers)]
+        for idx, e in enumerate(targets):
+            buckets[idx % workers].append((e, q_by_id[e["id"]]))
+        jobs = [(b, q_images, ad_assets, args.preview_frames, scale) for b in buckets if b]
+        with ProcessPoolExecutor(max_workers=len(jobs)) as ex:
+            for batch_res in ex.map(_worker_build_batch, jobs):
+                for qid, dur in batch_res:
+                    durations[qid] = dur
 
+    latest_entries = json.loads(SCRIPTS_PATH.read_text(encoding="utf-8"))
     updated = False
-    for entry in entries:
+    for entry in latest_entries:
         if entry["id"] in durations:
             new_dur = int(round(durations[entry["id"]]))
             if entry.get("duration") != new_dur:
@@ -699,7 +798,7 @@ def main() -> None:
                 updated = True
 
     if updated:
-        SCRIPTS_PATH.write_text(json.dumps(entries, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        SCRIPTS_PATH.write_text(json.dumps(latest_entries, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"\nUpdated duration metadata in {SCRIPTS_PATH.relative_to(ROOT)}")
 
 
