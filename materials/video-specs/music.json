@@ -1,0 +1,1345 @@
+{
+  "piano-hammer": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "piano",
+        "color": "#FFDA4D",
+        "secondary": "#F472B6",
+        "leftBadge": "鍵盤＋弦＋打楽器",
+        "rightBadge": "内部にハンマー！",
+        "stat": "弦を叩いて鳴らす"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "革命",
+          "left": {
+            "badge": "旧・チェンバロ",
+            "icon": "music",
+            "title": "弦をはじく",
+            "big": "強弱ほぼ不可",
+            "desc": "一定の音量しか出せない",
+            "color": "#38BDF8",
+            "meter": 0.24,
+            "beat": 0
+          },
+          "right": {
+            "badge": "新・ピアノ",
+            "icon": "piano",
+            "title": "ハンマーで叩く",
+            "big": "弱音も強音も",
+            "desc": "正式名は「弱・強」の意味",
+            "color": "#FFDA4D",
+            "meter": 0.96,
+            "beat": 1
+          },
+          "footer": "Piano(弱)＋Forte(強)＝ピアノフォルテ！"
+        }
+      },
+      {
+        "visual": "piano_hammer_action"
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "gauge",
+          "value": "約20トン",
+          "ratio": 0.88,
+          "minLabel": "0t",
+          "maxLabel": "大型バス2台分",
+          "label": "約230本の弦にかかる総張力",
+          "sub": "頑丈な鉄のフレームが巨大な力を支える",
+          "color": "#FB923C"
+        }
+      }
+    ]
+  },
+  "piano-keys": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "STANDARD PIANO KEYS",
+        "bigScore": "88 鍵",
+        "scoreSub": "7オクターブを超える広大な音域",
+        "color": "#FFDA4D",
+        "rows": [
+          {"k": "白鍵（ナチュラル）", "v": "52 鍵", "color": "#38BDF8", "beat": 0},
+          {"k": "黒鍵（半音キー）", "v": "36 鍵", "color": "#F472B6", "beat": 0},
+          {"k": "周波数レンジ", "v": "27.5 〜 4186 Hz", "color": "#34D399", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1700年頃", "icon": "piano", "title": "初期は54鍵", "sub": "現在の約6割の幅", "sub2": "初期ピアノの音域", "color": "#38BDF8", "beat": 0},
+            {"year": "19世紀", "icon": "music", "title": "作曲家の要望", "sub": "より壮大な曲へ", "sub2": "次々と鍵盤が増加", "color": "#F472B6", "beat": 1},
+            {"year": "1880年代", "icon": "star", "title": "88鍵が定着", "sub": "現代の標準が完成", "sub2": "世界共通の形に", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "約180年かけて54鍵から88鍵へと進化！"
+        }
+      },
+      {
+        "visual": "piano_88_keys_range"
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "初期ピアノ（1700年頃）", "val": "54鍵", "num": 54, "sub": "誕生当時の音域", "color": "#94A3B8", "beat": 0},
+            {"label": "現代の標準ピアノ", "val": "88鍵", "num": 88, "sub": "白52＋黒36の世界標準", "color": "#38BDF8", "beat": 0},
+            {"label": "ベーゼンドルファー", "val": "97鍵", "num": 97, "sub": "低音弦の共鳴で深い響き", "color": "#FFDA4D", "highlight": true, "beat": 1}
+          ],
+          "footer": "普段弾かない弦も共鳴させ豊かな音色を生む！"
+        }
+      }
+    ]
+  },
+  "mus-horn-tube-length": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "bgmKey": "F",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "music",
+        "color": "#FFDA4D",
+        "secondary": "#FB923C",
+        "leftBadge": "丸く巻かれた管",
+        "rightBadge": "身長の約2倍！",
+        "stat": "全長 約3.6m"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "大人の身長（目安）", "val": "約1.7m", "num": 1.7, "sub": "比較の基準", "color": "#94A3B8", "beat": 0},
+            {"label": "B♭管ホルン", "val": "約2.7m", "num": 2.7, "sub": "明るく軽やかな響き", "color": "#38BDF8", "beat": 0},
+            {"label": "標準 F管ホルン", "val": "約3.6m", "num": 3.6, "sub": "深く豊かな響き", "color": "#FFDA4D", "highlight": true, "beat": 0},
+            {"label": "フルダブルホルン", "val": "5m超!", "num": 5.2, "sub": "F管＋B♭管＋迂回管", "color": "#F472B6", "beat": 1}
+          ],
+          "footer": "管が長いほど深い響きが出るホルンの構造！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "ルーツ", "icon": "tree", "title": "森の狩猟用角笛", "sub": "仲間へ合図を送る連絡楽器", "color": "#34D399", "beat": 0},
+            {"badge": "課題", "icon": "warning", "title": "3m超の直管は邪魔", "sub": "馬の上では真っ直ぐ持てない", "color": "#FB923C", "beat": 1},
+            {"badge": "解決策", "icon": "compass", "title": "丸く巻いて肩掛け", "sub": "馬上でも運べる大きな輪の形へ", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "カタツムリ型は「馬上で携帯する」知恵！"
+        }
+      },
+      {
+        "visual": "horn_uncoiled_360"
+      }
+    ]
+  },
+  "mus-franklin-glass-armonica": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "bgmKey": "G",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "lightbulb",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "1761年の発明",
+        "rightBadge": "濡れた指で鳴らす",
+        "stat": "ガラス37個の楽器"
+      }
+    },
+    "insights": [
+      {
+        "visual": "music_glass_armonica_spin"
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "music",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "フランクリン最愛の発明",
+          "callouts": [
+            {"title": "ふちを音別に色分け", "sub": "音階に迷わず演奏可能", "color": "#38BDF8", "beat": 0},
+            {"title": "多才な建国の父", "sub": "避雷針・100ドル札で有名", "color": "#F472B6", "beat": 1},
+            {"title": "生涯イチの満足作", "sub": "一番気に入っていた発明", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1761年", "icon": "lightbulb", "title": "楽器を考案", "sub": "ワイングラス演奏", "sub2": "横軸構造へ進化", "color": "#38BDF8", "beat": 0},
+            {"year": "18世紀欧州", "icon": "spark", "title": "天使の声と評判", "sub": "不思議な響きが", "sub2": "ヨーロッパで大流行", "color": "#F472B6", "beat": 0},
+            {"year": "1791年", "icon": "music", "title": "モーツァルト作曲", "sub": "音色に魅了され", "sub2": "専用の名曲を残す", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "科学者の発明がクラシック音楽に名曲を生んだ！"
+        }
+      }
+    ]
+  },
+  "mus-motown-detroit": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [-83.05, 42.33],
+        "scale": 980,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [-83.05, 42.33],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "United States of America", "color": "#0369A1"},
+          {"name": "Canada", "color": "#1E3A5F"}
+        ],
+        "labels": [
+          {"lon": -92.0, "lat": 39.5, "text": "アメリカ", "color": "#BAE6FD", "size": 19},
+          {"lon": -84.0, "lat": 47.0, "text": "五大湖エリア", "color": "#94A3B8", "size": 15}
+        ],
+        "pins": [
+          {"lon": -83.046, "lat": 42.331, "label": "デトロイト", "sub": "ミシガン州・Motor Town", "color": "#FFDA4D", "dx": 74, "dy": 44}
+        ],
+        "chips": [
+          {"text": "1959年創業・ソウルの聖地", "color": "#FFDA4D"},
+          {"text": "自動車の街デトロイト発", "color": "#F472B6"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {"icon": "gear", "word": "Motor", "meaning": "自動車産業の都", "lang": "デトロイトの象徴", "color": "#38BDF8", "beat": 0},
+            {"icon": "building", "word": "Town", "meaning": "街・都市", "lang": "通称 Motor Town", "color": "#F472B6", "beat": 0}
+          ],
+          "resultTag": "1960年に命名された伝説の会社",
+          "result": "Motown（モータウン）",
+          "resultSub": "創業者ベリー・ゴーディが街の通称を縮めて命名"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "発想の源", "icon": "gear", "title": "自動車工場の流れ作業", "sub": "元作業員ゴーディが音楽へ応用", "color": "#38BDF8", "beat": 0},
+            {"badge": "専門分業", "icon": "music", "title": "作曲・演奏・振付を分業", "sub": "専属プロ集団がヒットを連発", "color": "#F472B6", "beat": 1},
+            {"badge": "品質管理", "icon": "check", "title": "毎週の品質会議で厳選", "sub": "基準を満たす極上の名曲のみ発売", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "工場式システムで世界的ヒット曲を量産！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "モータウン", "sub": "小さな一軒家スタジオ", "icon": "vinyl"},
+          "nodes": [
+            {"tag": "創業資金", "title": "わずか800ドル", "sub": "家族からの借金", "color": "#34D399", "beat": 0},
+            {"tag": "伝説の天才", "title": "S・ワンダー", "sub": "世界が誇る名アーティスト", "color": "#FFDA4D", "beat": 1},
+            {"tag": "世界的スター", "title": "ジャクソン5", "sub": "ポップ史を変える誕生", "color": "#F472B6", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "mus-happy-birthday-good-morning": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "1893年・原曲",
+          "icon": "sun",
+          "title": "朝の挨拶ソング",
+          "sub": "Good Morning to All",
+          "note": "幼稚園のおはようの歌",
+          "color": "#38BDF8"
+        },
+        "after": {
+          "badge": "現在の姿",
+          "icon": "star",
+          "title": "誕生日の定番曲",
+          "sub": "Happy Birthday to You",
+          "note": "世界一有名な祝い歌！",
+          "color": "#FFDA4D"
+        },
+        "footer": "メロディは同じ！歌詞が変わって世界へ広まった"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 0,
+          "fromTag": "1893年・米国の幼稚園",
+          "fromText": "おはよう",
+          "fromSub": "Good Morning to All",
+          "toTag": "歌詞が変化して定着",
+          "toText": "誕生日",
+          "toSub": "Happy Birthday to You",
+          "explainTitle": "親しみやすい旋律に誕生日の歌詞が合体！",
+          "explainSub": "朝の挨拶ソングが世界一の祝い歌へ大変身"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {"icon": "music", "title": "作曲：ミルドレッド", "sub": "幼児向けに音域を狭く設計", "color": "#38BDF8", "beat": 0},
+            {"icon": "book", "title": "作詞：パティ・ヒル", "sub": "姉妹タッグで親しみやすく", "color": "#F472B6", "beat": 0},
+            {"icon": "globe", "title": "世代・国境を超える名曲へ！", "sub": "小さな子でも歌える工夫が世界普及の鍵", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "長年", "icon": "coin", "title": "高額な使用料", "sub": "映画やテレビで使う度", "sub2": "著作権料を請求", "color": "#FB7185", "beat": 0},
+            {"year": "裁判へ", "icon": "scroll", "title": "著作権を検証", "sub": "原曲や歌詞の権利を", "sub2": "法廷で徹底審理", "color": "#38BDF8", "beat": 1},
+            {"year": "2016年", "icon": "check", "title": "和解が成立！", "sub": "晴れて自由な歌へ", "sub2": "パブリックドメイン", "color": "#34D399", "beat": 1}
+          ],
+          "footer": "2016年の和解を経て誰もが自由に歌える名曲へ！"
+        }
+      }
+    ]
+  },
+  "mus-phonautograph-1857": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "できたこと ○",
+          "icon": "soundwave",
+          "title": "音の記録",
+          "sub": "1857年に世界初成功",
+          "note": "音波を紙に描き出す",
+          "color": "#34D399"
+        },
+        "after": {
+          "badge": "弱点 ✕",
+          "icon": "cross",
+          "title": "音の再生不可",
+          "sub": "聴き返す機能ゼロ！",
+          "note": "観察専用の録音装置",
+          "color": "#FB7185"
+        },
+        "footer": "「録音」はできたのに「再生」できなかった装置！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "20年差",
+          "left": {
+            "badge": "1857年・仏",
+            "icon": "eye",
+            "title": "フォノトグラフ",
+            "big": "音を見る",
+            "desc": "L・スコット発明の研究装置",
+            "color": "#38BDF8",
+            "meter": 0.46,
+            "beat": 0
+          },
+          "right": {
+            "badge": "1877年・米",
+            "icon": "ear",
+            "title": "エジソン蓄音機",
+            "big": "音を聴く",
+            "desc": "20年後に初めて再生を実現",
+            "color": "#FFDA4D",
+            "meter": 0.96,
+            "beat": 1
+          },
+          "footer": "当時は「音を聴き返す」発想自体がなかった！"
+        }
+      },
+      {
+        "visual": "music_phonautograph_drum"
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "148年越し・奇跡の音声復元",
+          "bigScore": "1860 → 2008",
+          "scoreSub": "記録紙の白い線をデジタル解析で再生！",
+          "color": "#38BDF8",
+          "rows": [
+            {"k": "復元技術", "v": "高精細光学スキャン＋解析", "color": "#34D399", "beat": 0},
+            {"k": "甦った歌声", "v": "仏民謡『月の光に』", "color": "#FFDA4D", "beat": 1},
+            {"k": "歴史的意義", "v": "現存する世界最古の肉声", "color": "#F472B6", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "mus-ocarina-little-goose": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "bgmKey": "A",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bird",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "焼き物の笛",
+        "rightBadge": "伊ボローニャ方言",
+        "stat": "小さなガチョウ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {"icon": "bird", "word": "Oca", "meaning": "ガチョウ", "lang": "イタリア語", "color": "#38BDF8", "beat": 0},
+            {"icon": "spark", "word": "-ina", "meaning": "小さな〜", "lang": "縮小語尾", "color": "#F472B6", "beat": 0}
+          ],
+          "resultTag": "見た目そっくりの可愛い命名",
+          "result": "Ocarina（小さなガチョウ）",
+          "resultSub": "丸い胴体＋突き出た吹き口＝首を伸ばす鳥の姿！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [12.0, 43.3],
+          "scale": 1600,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [11.534, 44.537],
+          "insetPos": "tr",
+          "highlightCountries": [
+            {"name": "Italy", "color": "#F59E0B"}
+          ],
+          "zones": [
+            {"lon": 11.534, "lat": 44.537, "radiusPx": 34, "color": "#FFDA4D", "beat": 1}
+          ],
+          "labels": [
+            {"lon": 14.6, "lat": 43.8, "text": "アドリア海", "color": "#94A3B8", "size": 15}
+          ],
+          "pins": [
+            {"lon": 11.534, "lat": 44.537, "label": "ブードリオ", "sub": "伊ボローニャ近郊・1853年", "color": "#FFDA4D", "dx": -88, "dy": -46, "beat": 0},
+            {"lon": 12.496, "lat": 41.903, "label": "ローマ（首都）", "sub": "位置の目安", "color": "#38BDF8", "dx": 82, "dy": 32, "beat": 0}
+          ],
+          "chips": [
+            {"text": "17歳ドナーティが原型を作製", "color": "#FFDA4D", "beat": 0},
+            {"text": "素朴な土笛から10穴の西洋音階へ", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "共鳴構造",
+          "left": {
+            "badge": "リコーダー",
+            "icon": "soundwave",
+            "title": "細長い管",
+            "big": "管の長さ",
+            "desc": "空気柱の長さで音程が決まる",
+            "color": "#38BDF8",
+            "meter": 0.52,
+            "beat": 0
+          },
+          "right": {
+            "badge": "オカリナ",
+            "icon": "music",
+            "title": "丸い空洞全体",
+            "big": "穴の合計面積",
+            "desc": "空洞全体が共鳴し澄んだ音に",
+            "color": "#FFDA4D",
+            "meter": 0.94,
+            "beat": 1
+          },
+          "footer": "丸い空洞全体の共鳴が素朴で癒やしの音色を生む！"
+        }
+      }
+    ]
+  },
+  "mus-tritone-diabolus-in-musica": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "warning",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "ファ ＋ シ",
+        "rightBadge": "全音3つ分",
+        "stat": "音楽の悪魔"
+      }
+    },
+    "insights": [
+      {
+        "visual": "music_tritone_octave_split"
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "18世紀・昔",
+            "icon": "warning",
+            "title": "避けられた難題",
+            "sub": "声楽で正確に歌いにくい",
+            "note": "異名「音楽の悪魔」",
+            "color": "#FB7185"
+          },
+          "after": {
+            "badge": "現代音楽",
+            "icon": "spark",
+            "title": "不可欠なスパイス",
+            "sub": "ジャズ・ロック・映画",
+            "note": "強い緊張感が武器に！",
+            "color": "#FFDA4D"
+          },
+          "footer": "かつて恐れられた響きが現代の名曲を支える！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "緊張", "icon": "bolt", "title": "ファ ＋ シ（悪魔の音程）", "sub": "強い不安定さで次へ進みたくなる", "color": "#FB7185", "beat": 0},
+            {"badge": "解決", "icon": "heart", "title": "ミ ＋ ドへ一気に着地！", "sub": "隣へ動くだけで極上の心地よさに", "color": "#34D399", "beat": 0},
+            {"badge": "応用", "icon": "music", "title": "ポップスのサビへの推進力", "sub": "名曲の盛り上がり裏に隠れた魔法", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "緊張→解決の落差こそ音楽を前に進める原動力！"
+        }
+      }
+    ]
+  },
+  "mus-john-cage-433": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "JOHN CAGE (1952) 4'33\"",
+        "bigScore": "0 音",
+        "scoreSub": "全3楽章ずっと「TACET（休止）」の衝撃！",
+        "color": "#F472B6",
+        "rows": [
+          {"k": "初演時の長さ", "v": "4分33秒（3楽章構成）", "color": "#FFDA4D", "beat": 0},
+          {"k": "楽譜の指示", "v": "1音も弾かず休止のみ", "color": "#38BDF8", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "第1楽章", "icon": "piano", "title": "蓋を閉じる", "sub": "指示：TACET", "sub2": "1音も鳴らさない", "color": "#38BDF8", "beat": 0},
+            {"year": "第2楽章", "icon": "clock", "title": "開閉で区切る", "sub": "指示：TACET", "sub2": "静かに時を刻む", "color": "#F472B6", "beat": 0},
+            {"year": "第3楽章", "icon": "scroll", "title": "無音のまま終演", "sub": "全楽章「休み」", "sub2": "1952年伝説の初演", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "鍵盤の蓋を開閉するだけが初演のパフォーマンス！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "wave",
+          "mode": "spectrum",
+          "bands": [
+            {"label": "高い音：自分の神経系統の音", "color": "#38BDF8", "freq": 0.095, "amp": 14, "note": "無響室で聴こえた高音", "beat": 0},
+            {"label": "低い音：体内の血流の音", "color": "#FB7185", "freq": 0.042, "amp": 16, "note": "生きている限り鳴り響く", "beat": 0}
+          ],
+          "footer": "気づき：「完全な無音」はこの世に存在しない！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "会場の全環境音", "sub": "一期一会の音楽", "icon": "ear"},
+          "nodes": [
+            {"tag": "自然の音", "title": "外の風や雨音", "sub": "会場外から響く音", "color": "#38BDF8", "beat": 0},
+            {"tag": "観客の音", "title": "息遣い・衣擦れ", "sub": "そのまま音楽に！", "color": "#F472B6", "beat": 0},
+            {"tag": "多様な録音", "title": "オケ＆ロック版", "sub": "20世紀の哲学的名作", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "mus-tchaikovsky-1812-cannons": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "bgmKey": "G",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flame",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "序曲『1812年』",
+        "rightBadge": "楽譜に正式指定！",
+        "stat": "異色の楽器＝大砲"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [21.0, 52.2],
+          "scale": 780,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [21.0, 52.2],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {"name": "France", "color": "#38BDF8"},
+            {"name": "Russia", "color": "#FB7185"}
+          ],
+          "routes": [
+            {
+              "points": [[2.352, 48.857], [13.405, 52.52], [21.012, 52.23], [32.04, 54.78], [37.617, 55.756]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "1812年 ロシア遠征",
+              "labelAt": [21.0, 52.23],
+              "dx": 0,
+              "dy": -34,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {"lon": 2.352, "lat": 48.857, "label": "パリ（仏軍）", "sub": "ナポレオン軍進撃", "color": "#38BDF8", "dx": 22, "dy": 52, "beat": 0},
+            {"lon": 37.617, "lat": 55.756, "label": "モスクワ（露）", "sub": "撃退・大砲と鐘の祝福", "color": "#FB7185", "dx": -34, "dy": -52, "beat": 1}
+          ],
+          "chips": [
+            {"text": "ナポレオン軍撃退の戦勝ドラマ", "color": "#38BDF8", "beat": 0},
+            {"text": "戦場の轟音＝実物の大砲を楽譜に", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "国歌激突",
+          "left": {
+            "badge": "進撃のテーマ",
+            "icon": "music",
+            "title": "フランス国歌",
+            "big": "マルセイエーズ",
+            "desc": "仏軍進撃を描くも次第に消える",
+            "color": "#38BDF8",
+            "meter": 0.42,
+            "beat": 0
+          },
+          "right": {
+            "badge": "勝利のテーマ",
+            "icon": "trophy",
+            "title": "帝政ロシア国歌",
+            "big": "大砲＋鐘の轟音",
+            "desc": "仏国歌をかき消し勝利を宣言",
+            "color": "#FB7185",
+            "meter": 0.98,
+            "beat": 1
+          },
+          "footer": "音楽だけで戦況と勝敗が伝わる圧巻の構成！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "屋外の祝賀公演",
+            "icon": "flame",
+            "title": "本物の空砲！",
+            "sub": "自衛隊・軍が協力",
+            "note": "指揮に合わせて砲撃",
+            "color": "#FB923C"
+          },
+          "after": {
+            "badge": "屋内ホール",
+            "icon": "soundwave",
+            "title": "大太鼓や音源",
+            "sub": "安全のため迫力代用",
+            "note": "バスドラムを強打",
+            "color": "#38BDF8"
+          },
+          "footer": "会場に合わせて大砲の迫力を再現する現代の工夫"
+        }
+      }
+    ]
+  },
+  "mus-haydn-farewell-symphony": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "bgmKey": "F",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flame",
+        "color": "#FFDA4D",
+        "secondary": "#FB923C",
+        "leftBadge": "交響曲第45番",
+        "rightBadge": "演奏中に次々退場",
+        "stat": "作曲：ハイドン"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [16.65, 47.75],
+          "scale": 3400,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [16.872, 47.621],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {"name": "Austria", "color": "#0284C7"},
+            {"name": "Hungary", "color": "#F59E0B"}
+          ],
+          "routes": [
+            {
+              "points": [[16.872, 47.621], [16.523, 47.846]],
+              "color": "#FFDA4D",
+              "style": "dashed",
+              "animated": true,
+              "label": "家族の元へ帰りたい",
+              "labelAt": [16.70, 47.74],
+              "dx": 96,
+              "dy": -36,
+              "beat": 1
+            }
+          ],
+          "labels": [
+            {"lon": 14.6, "lat": 47.5, "text": "オーストリア", "color": "#BAE6FD", "size": 17},
+            {"lon": 18.8, "lat": 47.2, "text": "ハンガリー", "color": "#FEF08A", "size": 17}
+          ],
+          "pins": [
+            {"lon": 16.872, "lat": 47.621, "label": "夏の離宮", "sub": "エステルハーザ宮殿", "color": "#FB923C", "dx": 92, "dy": 56, "beat": 0},
+            {"lon": 16.523, "lat": 47.846, "label": "本拠地・家族", "sub": "アイゼンシュタット", "color": "#38BDF8", "dx": -92, "dy": -48, "beat": 0}
+          ],
+          "chips": [
+            {"text": "1772年・長期滞在で家族に会えず", "color": "#FB923C", "beat": 0},
+            {"text": "直接言えず曲そのもので直訴！", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": "haydn_farewell_candles"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "粋な演出", "icon": "flame", "title": "舞台に残る2人の静寂", "sub": "言葉を使わず音楽で望郷を伝達", "color": "#FB923C", "beat": 0},
+            {"badge": "大成功！", "icon": "check", "title": "侯爵が意図を即座に察知", "sub": "翌日の出発を命じ帰還が実現！", "color": "#34D399", "beat": 0},
+            {"badge": "慕われた名", "icon": "heart", "title": "団員思いの「パパ・ハイドン」", "sub": "今も本物のろうそく演出で上演", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "ユーモアと愛情が領主を動かした最高の抗議！"
+        }
+      }
+    ]
+  },
+  "mus-solfege-john-baptist": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [12.0, 43.0],
+        "scale": 1550,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [11.88, 43.463],
+        "insetPos": "tr",
+        "highlightCountries": [
+          {"name": "Italy", "color": "#F59E0B"}
+        ],
+        "labels": [
+          {"lon": 14.5, "lat": 41.2, "text": "イタリア", "color": "#FEF08A", "size": 19},
+          {"lon": 12.5, "lat": 41.9, "text": "ローマ", "color": "#CBD5E1", "size": 14}
+        ],
+        "pins": [
+          {"lon": 11.88, "lat": 43.463, "label": "アレッツォ", "sub": "11世紀・グイードが考案", "color": "#FFDA4D", "dx": -88, "dy": -40}
+        ],
+        "chips": [
+          {"text": "洗礼者ヨハネの聖歌が原点", "color": "#FFDA4D"},
+          {"text": "中世イタリア発の大発明", "color": "#F472B6"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {"label": "LA — Labii reatum", "sub": "6行目の頭 → ラ", "depth": "第6音", "color": "#A855F7", "beat": 1},
+            {"label": "SOL — Solve polluti", "sub": "5行目の頭 → ソ", "depth": "第5音", "color": "#38BDF8", "beat": 1},
+            {"label": "FA — Famuli tuorum", "sub": "4行目の頭 → ファ", "depth": "第4音", "color": "#2DD4BF", "beat": 1},
+            {"label": "MI — Mira gestorum", "sub": "3行目の頭 → ミ", "depth": "第3音", "color": "#34D399", "beat": 0},
+            {"label": "RE — Resonare fibris", "sub": "2行目の頭 → レ", "depth": "第2音", "color": "#F59E0B", "beat": 0},
+            {"label": "UT — Ut queant laxis", "sub": "1行目の頭 → ウト", "depth": "第1音", "color": "#FB7185", "beat": 0}
+          ],
+          "footer": "各行の頭が1音ずつ上がる聖歌の縦読みだった！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "11世紀・当初",
+            "icon": "scroll",
+            "title": "Ut（ウト）",
+            "sub": "子音 t で終わる",
+            "note": "声楽で歌いにくい難点",
+            "color": "#FB7185"
+          },
+          "after": {
+            "badge": "17世紀頃・改良",
+            "icon": "music",
+            "title": "Do（ド）",
+            "sub": "母音 o でよく響く",
+            "note": "一気に世界へ定着！",
+            "color": "#FFDA4D"
+          },
+          "footer": "歌いやすさを求めて「ウト」から「ド」へ進化！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {"icon": "letter", "word": "S", "meaning": "Sancte（聖なる）", "lang": "聖歌結びの1語目", "color": "#38BDF8", "beat": 0},
+            {"icon": "scroll", "word": "I", "meaning": "Ioannes（ヨハネ）", "lang": "聖歌結びの2語目", "color": "#F472B6", "beat": 0}
+          ],
+          "resultTag": "後から加わった7番目の音階",
+          "result": "S ＋ I ＝ Si（シ）",
+          "resultSub": "聖ヨハネの頭文字が加わり7音階が完成！"
+        }
+      }
+    ]
+  },
+  "mus-beethoven-eroica-napoleon": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "scroll",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "交響曲第3番『英雄』",
+        "rightBadge": "怒りの献呈取消！",
+        "stat": "相手：ナポレオン"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "1803年・憧れ",
+            "icon": "star",
+            "title": "真の英雄",
+            "sub": "フランス革命の理想",
+            "note": "当初は献呈を予定",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "1804年・激怒",
+            "icon": "bolt",
+            "title": "自ら皇帝に即位",
+            "sub": "「ただの凡人か！」",
+            "note": "理想を裏切った暴君へ",
+            "color": "#FB7185"
+          },
+          "footer": "憧れの革命児が皇帝になった1804年の衝撃劇！"
+        }
+      },
+      {
+        "visual": "music_eroica_scratched_cover"
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "それまでの交響曲", "val": "約25分", "num": 25, "sub": "当時の一般的な演奏時間", "color": "#94A3B8", "beat": 0},
+            {"label": "交響曲第3番『英雄』", "val": "約50分!", "num": 50, "sub": "従来の約2倍という革命的規模", "color": "#FFDA4D", "highlight": true, "beat": 0},
+            {"label": "音楽史への影響", "val": "ロマン派開幕", "num": 50, "sub": "難聴を乗り越えた不滅の金字塔", "color": "#F472B6", "beat": 1}
+          ],
+          "footer": "常識を覆す超大作がロマン派音楽の扉を開いた！"
+        }
+      }
+    ]
+  },
+  "mus-ravel-left-hand-concerto": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "hand",
+        "color": "#F472B6",
+        "secondary": "#FFDA4D",
+        "leftBadge": "左手だけで演奏",
+        "rightBadge": "不屈の情熱",
+        "stat": "ラヴェル渾身の名曲"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "第一次大戦", "icon": "warning", "title": "右腕を失う", "sub": "ピアニスト・パウル", "sub2": "哲学者の兄でもある", "color": "#FB7185", "beat": 0},
+            {"year": "不屈の執念", "icon": "hand", "title": "音楽は諦めない", "sub": "左手1本での演奏へ", "sub2": "新たな道を切り開く", "color": "#38BDF8", "beat": 1},
+            {"year": "巨匠へ委嘱", "icon": "piano", "title": "ラヴェルが作曲", "sub": "世界の巨匠へ依頼し", "sub2": "20世紀の傑作誕生", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "戦争の悲劇を不屈の芸術へ変えたピアニスト！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {"icon": "piano", "title": "ペダルで低音を響かす", "sub": "重厚なベース音を持続", "color": "#38BDF8", "beat": 1},
+            {"icon": "bolt", "title": "左手が高音へ大跳躍", "sub": "巧みな音符配置で旋律を奏でる", "color": "#F472B6", "beat": 1},
+            {"icon": "spark", "title": "目を閉じると両手に聴こえる！", "sub": "管弦楽の魔術師が設計した力強い音響", "color": "#FFDA4D", "beat": 0}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "衝突→定番",
+          "left": {
+            "badge": "初演前の秘話",
+            "icon": "bolt",
+            "title": "ジャズ風に戸惑い",
+            "big": "大ゲンカも！",
+            "desc": "斬新な響きを巡り2人が衝突",
+            "color": "#FB7185",
+            "meter": 0.42,
+            "beat": 0
+          },
+          "right": {
+            "badge": "現在の評価",
+            "icon": "trophy",
+            "title": "奇跡の定番曲",
+            "big": "両手奏者も挑戦",
+            "desc": "名手たちが左手1本で挑む傑作",
+            "color": "#34D399",
+            "meter": 0.96,
+            "beat": 1
+          },
+          "footer": "衝突を乗り越え世界中の名手が挑む不朽の名作！"
+        }
+      }
+    ]
+  },
+  "mus-liszt-piano-recital": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "bgmKey": "A",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "piano",
+        "color": "#FFDA4D",
+        "secondary": "#F472B6",
+        "leftBadge": "ピアノの魔術師",
+        "rightBadge": "横向き配置の祖",
+        "stat": "フランツ・リスト"
+      }
+    },
+    "insights": [
+      {
+        "visual": "music_liszt_stage_acoustics"
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "music",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#38BDF8",
+          "subjectLabel": "1840年・リサイタル誕生",
+          "callouts": [
+            {"title": "語源は「詩の朗読」", "sub": "ロンドン公演で初命名", "color": "#38BDF8", "beat": 0},
+            {"title": "単独で会場を支配", "sub": "1人ピアノ独奏会の確立", "color": "#F472B6", "beat": 0},
+            {"title": "楽譜なしの暗譜演奏", "sub": "現代コンサートの原型へ", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [7.5, 49.5],
+          "scale": 1200,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [7.5, 49.5],
+          "insetPos": "tr",
+          "highlightCountries": [
+            {"name": "United Kingdom", "color": "#38BDF8"},
+            {"name": "France", "color": "#F472B6"},
+            {"name": "Germany", "color": "#F59E0B"},
+            {"name": "Austria", "color": "#34D399"}
+          ],
+          "routes": [
+            {
+              "points": [[-0.128, 51.507], [2.352, 48.857], [13.405, 52.52], [16.374, 48.208]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "欧州ツアー熱狂",
+              "labelAt": [8.0, 50.8],
+              "dx": 0,
+              "dy": -24,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {"lon": -0.128, "lat": 51.507, "label": "ロンドン", "sub": "1840年・初リサイタル", "color": "#38BDF8", "dx": -26, "dy": -52, "beat": 0},
+            {"lon": 13.405, "lat": 52.52, "label": "ベルリン・欧州", "sub": "失神続出リストマニア!", "color": "#F472B6", "dx": 28, "dy": 52, "beat": 1}
+          ],
+          "chips": [
+            {"text": "美男子×超絶技巧で「リストマニア」", "color": "#F472B6", "beat": 0},
+            {"text": "手袋奪い合い・元祖アイドル！", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "mus-piano-string-tension": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "GRAND PIANO TENSION",
+        "bigScore": "約 20 トン",
+        "scoreSub": "大型トラックやバス2台分に匹敵する怪力！",
+        "color": "#FB923C",
+        "rows": [
+          {"k": "弦の総本数", "v": "約 230 本（鋼鉄製）", "color": "#38BDF8", "beat": 0},
+          {"k": "1本あたりの張力", "v": "約 80 〜 90 kg", "color": "#FFDA4D", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": "piano_tension_20tons"
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "初期の木製枠",
+            "icon": "tree",
+            "title": "木だけでは限界",
+            "sub": "弦を強く張れない",
+            "note": "音量も控えめだった",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "金色の鋳鉄枠",
+            "icon": "gear",
+            "title": "20トンを支える！",
+            "sub": "頑丈な鋳鉄フレーム",
+            "note": "大音量を手に入れた",
+            "color": "#FFDA4D"
+          },
+          "footer": "金色の鋳鉄フレーム導入が現代の大音量を生んだ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {"label": "上層：低音の太い弦（斜め交差）", "sub": "限られた幅で長い弦を実現する交差弦", "depth": "交差弦", "color": "#FB923C", "ratio": 1.1, "beat": 0},
+            {"label": "中層：中高音の弦（1音3本張り）", "sub": "響板の中央を豊かに震わせる設計", "depth": "約230本", "color": "#38BDF8", "ratio": 1.1, "beat": 0},
+            {"label": "基盤：金属工学 × 木工技術", "sub": "優美な音を支える超ハイテクな力持ち", "depth": "20t支持", "color": "#B45309", "ratio": 1.2, "beat": 1}
+          ],
+          "footer": "金属工学と木工技術が結晶した楽器の傑作！"
+        }
+      }
+    ]
+  },
+  "mus-violin-soundpost-friction": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "bgmKey": "G",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "music",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "接着剤ゼロ！",
+        "rightBadge": "弦の圧力で立つ",
+        "stat": "音の命「魂柱」"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "発音", "icon": "soundwave", "title": "弦の振動が表板へ伝わる", "sub": "鉛筆より細いスプルース材の棒が要", "color": "#38BDF8", "beat": 0},
+            {"badge": "仏語で魂", "icon": "spark", "title": "魂柱（アーム）が橋渡し", "sub": "表板から裏板へ響きを直接運ぶ", "color": "#FFDA4D", "beat": 0},
+            {"badge": "名器の響き", "icon": "music", "title": "ボディ全体が豊かに共鳴", "sub": "これがないと全く響かない最重要部品", "color": "#F472B6", "beat": 1}
+          ],
+          "footer": "フランス語で「魂（âme）」と呼ばれる心臓部！"
+        }
+      },
+      {
+        "visual": "violin_soundpost_cutaway"
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "gear",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#FB923C",
+          "subjectLabel": "1mmで音色が激変！",
+          "callouts": [
+            {"title": "f字孔から専用工具", "sub": "職人が内部へ差し込み調整", "color": "#38BDF8", "beat": 0},
+            {"title": "あえて接着しない訳", "sub": "位置を自在に微調整できる", "color": "#34D399", "beat": 0},
+            {"title": "1ミリ単位の繊細さ", "sub": "音の張りが劇的に変わる！", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "mus-hohle-fels-vulture-flute": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [10.4, 50.2],
+        "scale": 1700,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [9.754, 48.379],
+        "insetPos": "tr",
+        "highlightCountries": [
+          {"name": "Germany", "color": "#F59E0B"}
+        ],
+        "labels": [
+          {"lon": 10.8, "lat": 51.6, "text": "ドイツ", "color": "#FEF08A", "size": 20},
+          {"lon": 9.8, "lat": 47.0, "text": "アルプス山脈", "color": "#94A3B8", "size": 14}
+        ],
+        "pins": [
+          {"lon": 9.754, "lat": 48.379, "label": "ホーレ・フェルス", "sub": "南ドイツ・シュヴァーベン", "color": "#FFDA4D", "dx": -82, "dy": -26}
+        ],
+        "chips": [
+          {"text": "3万5000年以上前の最古級の笛", "color": "#FFDA4D"},
+          {"text": "材料はハゲワシの翼の骨！", "color": "#38BDF8"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "bone",
+          "iconColor": "#FFFDF7",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "全長約22cmの最古級の笛",
+          "callouts": [
+            {"title": "12の破片から復元", "sub": "2008年ドイツ洞窟で発掘", "color": "#38BDF8", "beat": 0},
+            {"title": "V字形の吹き口", "sub": "石器で緻密に加工された先端", "color": "#F472B6", "beat": 1},
+            {"title": "5つの指穴で音階", "sub": "すでにメロディを演奏！", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {"icon": "bone", "title": "天然のストロー構造", "sub": "飛ぶ鳥の骨は中が空洞で軽量", "color": "#34D399", "beat": 0},
+            {"icon": "bird", "title": "翼幅2.5m超の巨鳥", "sub": "シロエリハゲワシの長い翼骨", "color": "#38BDF8", "beat": 1},
+            {"icon": "music", "title": "石器で加工できる理想素材！", "sub": "穴を開けるだけで精巧な笛に", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "約3.5万年前", "icon": "ice", "title": "厳しい氷河期", "sub": "マンモス象牙の笛も", "sub2": "同じ洞窟から出土", "color": "#38BDF8", "beat": 0},
+            {"year": "豊かな文化", "icon": "music", "title": "音楽が根付く", "sub": "複数の素材で楽器を", "sub2": "作り上げた古代人", "color": "#F472B6", "beat": 0},
+            {"year": "人類の絆", "icon": "heart", "title": "仲間を団結", "sub": "音楽は厳しい時代を", "sub2": "生き抜く大切な力に", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "3万5000年前から音楽は人類の絆を深めていた！"
+        }
+      }
+    ]
+  },
+  "mus-horagai-lip-vibration": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "見た目の印象",
+          "icon": "wave",
+          "title": "貝殻製だから別？",
+          "sub": "金属じゃないのに…",
+          "note": "素材で見ると勘違い！",
+          "color": "#94A3B8"
+        },
+        "after": {
+          "badge": "楽器学の正解",
+          "icon": "check",
+          "title": "金管楽器の仲間",
+          "sub": "トランペットと同分類",
+          "note": "鍵は「唇の振動」！",
+          "color": "#FFDA4D"
+        },
+        "footer": "貝殻でも唇を震わせて鳴らせば金管楽器！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "金管楽器", "sub": "唇の振動＝リップリード", "icon": "soundwave"},
+          "nodes": [
+            {"tag": "金属製", "title": "トランペット", "sub": "唇を震わせて発音", "color": "#FFDA4D", "beat": 1},
+            {"tag": "貝殻製！", "title": "法螺貝", "sub": "同じ発音＝金管楽器", "color": "#FB923C", "beat": 1},
+            {"tag": "木製でも", "title": "アルプホルン等", "sub": "素材不問で金管仲間", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": "horagai_vs_sax_physics"
+      },
+      {
+        "visual": {
+          "kind": "wave",
+          "mode": "pulse",
+          "cx": 195,
+          "pulseColor": "#FB923C",
+          "coreColor": "#FFDA4D",
+          "coreLabel": "法螺貝",
+          "callouts": [
+            {"val": "天然のラッパ", "label": "螺旋状の空洞が増幅", "color": "#38BDF8", "beat": 0},
+            {"val": "山伏の合図", "label": "山々を越えて響き渡る", "color": "#34D399", "beat": 1},
+            {"val": "戦国の陣貝", "label": "合戦の通信機で大活躍", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  }
+}

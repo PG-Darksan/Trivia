@@ -1,0 +1,1674 @@
+{
+  "his-jomon-pottery": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bowl",
+        "color": "#F5C451",
+        "secondary": "#FB7185",
+        "leftBadge": "縄を転がした模様",
+        "rightBadge": "世界最古級の土器",
+        "stat": "アメリカ人が名付け親！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [139.65, 35.68],
+          "scale": 6800,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [139.73, 35.59],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {"name": "東京都", "color": "#F59E0B"}
+          ],
+          "labels": [
+            {"lon": 139.28, "lat": 35.72, "text": "東京都", "color": "#FEF08A", "size": 19},
+            {"lon": 139.88, "lat": 35.42, "text": "東京湾", "color": "#7DD3FC", "size": 15}
+          ],
+          "zones": [
+            {"lon": 139.73, "lat": 35.59, "radiusPx": 34, "color": "#FFDA4D", "beat": 0}
+          ],
+          "pins": [
+            {"lon": 139.73, "lat": 35.59, "label": "大森貝塚", "sub": "1877年モース発掘", "color": "#FFDA4D", "dx": 82, "dy": -46, "beat": 0}
+          ],
+          "chips": [
+            {"text": "米人学者モースが東京で発掘", "color": "#38BDF8", "beat": 0},
+            {"text": "英語の和訳から「縄文土器」へ！", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "bowl",
+          "iconColor": "#FB923C",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "縄目模様の実用効果",
+          "callouts": [
+            {"title": "実用的な知恵", "sub": "装飾だけの模様ではない", "color": "#FFDA4D", "beat": 0},
+            {"title": "粘土を強化", "sub": "転がして引き締め丈夫に", "color": "#34D399", "beat": 1},
+            {"title": "滑り止め効果", "sub": "濡れた手でも持ちやすい", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "約1.6万年前", "icon": "star", "title": "世界最古級の土器が誕生", "sub": "日本列島で煮炊き道具が普及", "color": "#38BDF8", "beat": 0},
+            {"badge": "煮炊き革命", "icon": "flame", "title": "ドングリのアク抜き成功", "sub": "鍋のように煮て食べられる食材増", "color": "#FB923C", "beat": 1},
+            {"badge": "暮らし変化", "icon": "building", "title": "豊かな定住生活が拡大！", "sub": "1万年以上続く縄文文化の礎に", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "土器の発明が食生活と定住社会を大きく変えた！"
+        }
+      }
+    ]
+  },
+  "his-gold-seal": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [130.7, 33.4],
+        "scale": 5200,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [130.30, 33.67],
+        "insetPos": "br",
+        "highlightPrefectures": [
+          {"name": "福岡県", "color": "#F59E0B"}
+        ],
+        "labels": [
+          {"lon": 130.75, "lat": 33.52, "text": "福岡県", "color": "#FEF08A", "size": 20},
+          {"lon": 130.05, "lat": 33.92, "text": "玄界灘", "color": "#7DD3FC", "size": 15}
+        ],
+        "pins": [
+          {"lon": 130.30, "lat": 33.67, "label": "福岡・志賀島", "sub": "国宝「金印」発見地", "color": "#FFDA4D", "dx": -22, "dy": -56}
+        ],
+        "chips": [
+          {"text": "西暦57年 光武帝授与の国宝", "color": "#FFDA4D"},
+          {"text": "江戸時代に偶然発見！", "color": "#38BDF8"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "西暦57年", "icon": "scroll", "title": "後漢書の記録", "sub": "光武帝が倭の奴国へ", "sub2": "金印を授与と記述", "color": "#38BDF8", "beat": 1},
+            {"year": "1784年", "icon": "island", "title": "溝掃除で発見", "sub": "志賀島の農民が偶然", "sub2": "大石の下からキラリ", "color": "#34D399", "beat": 0},
+            {"year": "大騒ぎ！", "icon": "star", "title": "歴史の生き証人", "sub": "中国の史書と一致し", "sub2": "国宝として現代へ", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "田んぼの溝掃除から世紀の国宝が見つかった！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "custom",
+          "name": "history_gold_seal_scale"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "謎",
+          "left": {"badge": "当時の用法", "icon": "coin", "title": "朱肉ではない！", "big": "粘土に押印", "desc": "封泥に押し付けて使用", "color": "#38BDF8", "beat": 0},
+          "right": {"badge": "最大の謎", "icon": "warning", "title": "なぜ石の下？", "big": "今も謎のまま", "desc": "戦乱から隠した説など", "color": "#FFDA4D", "beat": 1},
+          "footer": "小さな黄金に古代ロマンがぎっしり詰まっている！"
+        }
+      }
+    ]
+  },
+  "hist-meiji-calendar-next-day": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "clock_diff",
+        "mode": "calendar",
+        "left": {"month": "明治5年 12月", "day": "2", "sub": "旧暦の最終日", "note": "12月は2日だけ", "color": "#38BDF8"},
+        "right": {"month": "明治6年 1月", "day": "1", "sub": "太陽暦の元日", "note": "1873年スタート", "color": "#FFDA4D"},
+        "jumpLabel": "翌日ワープ",
+        "footer": "明治5年の12月はたった2日間で終了した！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "11月9日", "icon": "scroll", "title": "電撃の布告", "sub": "切替のわずか", "sub2": "20日余り前に発表", "color": "#FB7185", "beat": 1},
+            {"year": "12月2日", "icon": "calendar", "title": "12月が終了", "sub": "旧暦の12月は", "sub2": "たった2日間のみ", "color": "#38BDF8", "beat": 1},
+            {"year": "1873年元日", "icon": "sun", "title": "新暦が開始", "sub": "旧12月3日を", "sub2": "明治6年元日に！", "color": "#FFDA4D", "beat": 0}
+          ],
+          "footer": "直前すぎる改暦布告で日本中が驚いた！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "旧暦のまま（閏月あり）", "val": "13か月分", "num": 13, "sub": "財政難の政府には大負担", "color": "#FB7185", "beat": 0},
+            {"label": "太陽暦切替＋12月短縮", "val": "11か月分", "num": 11, "sub": "月給2か月分を節約！", "color": "#FFDA4D", "highlight": true, "beat": 1}
+          ],
+          "footer": "外交統一と財政難での給料節約が急いだ裏事情！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {"badge": "旧暦の混乱", "icon": "warning", "title": "暦屋は大パニック", "sub": "翌年の旧暦が販売中", "note": "商人も大混乱に", "color": "#FB7185"},
+          "after": {"badge": "近代の時間", "icon": "clock", "title": "1日24時間開始", "sub": "定時法も同時導入", "note": "時間感覚が近代化", "color": "#FFDA4D"},
+          "footer": "暦と時計が同時に近代日本へアップデート！"
+        }
+      }
+    ]
+  },
+  "his-niepce-le-gras": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "bgmKey": "F",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [2.8, 46.8],
+        "scale": 1650,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [4.86, 46.73],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "France", "color": "#F59E0B"}
+        ],
+        "labels": [
+          {"lon": 1.6, "lat": 47.4, "text": "フランス", "color": "#FEF08A", "size": 20}
+        ],
+        "pins": [
+          {"lon": 4.86, "lat": 46.73, "label": "ル・グラ（仏）", "sub": "1826〜27年 最古の写真", "color": "#FFDA4D", "dx": 44, "dy": -48}
+        ],
+        "chips": [
+          {"text": "フランスの発明家ニエプス撮影", "color": "#FFDA4D"},
+          {"text": "自宅の窓からの眺め", "color": "#38BDF8"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {"icon": "sun", "word": "Helios", "meaning": "太陽の光", "lang": "ギリシャ語", "color": "#FFDA4D", "beat": 0},
+            {"icon": "brush", "word": "Graphia", "meaning": "描くこと", "lang": "ギリシャ語", "color": "#38BDF8", "beat": 0}
+          ],
+          "resultTag": "アスファルト金属板で感光",
+          "result": "ヘリオグラフィー",
+          "resultSub": "暗箱＋レンズ＋光で硬くなるアスファルト！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "custom",
+          "name": "history_niepce_sun_arc"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1826年頃", "icon": "film", "title": "世界最古写真", "sub": "ニエプスが撮影", "sub2": "露光は約8時間", "color": "#38BDF8", "beat": 0},
+            {"year": "1829年", "icon": "person", "title": "ダゲールと提携", "sub": "より鮮明で速い", "sub2": "写真術を共同研究", "color": "#2DD4BF", "beat": 0},
+            {"year": "1839年", "icon": "spark", "title": "銀板写真発表", "sub": "ニエプス没後に完成", "sub2": "世界の写真時代開幕", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "相棒ダゲールへの継承が世界の写真時代を開いた！"
+        }
+      }
+    ]
+  },
+  "his-angkor-wat-hindu": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "bgmKey": "G",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [104.5, 13.0],
+        "scale": 1400,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [103.87, 13.41],
+        "insetPos": "tr",
+        "highlightCountries": [
+          {"name": "Cambodia", "color": "#F59E0B"}
+        ],
+        "labels": [
+          {"lon": 105.0, "lat": 12.2, "text": "カンボジア", "color": "#FEF08A", "size": 19},
+          {"lon": 101.2, "lat": 14.8, "text": "タイ", "color": "#94A3B8", "size": 15},
+          {"lon": 108.0, "lat": 13.8, "text": "ベトナム", "color": "#94A3B8", "size": 15}
+        ],
+        "pins": [
+          {"lon": 103.87, "lat": 13.41, "label": "アンコールワット", "sub": "元はヒンドゥー寺院", "color": "#FFDA4D", "dx": -42, "dy": -54}
+        ],
+        "chips": [
+          {"text": "12世紀前半にヴィシュヌ神へ創建", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {"badge": "12世紀前半", "icon": "temple", "title": "ヒンドゥー寺院", "sub": "スーリヤヴァルマン2世", "note": "ヴィシュヌ神を祀る", "color": "#F59E0B"},
+          "after": {"badge": "改修後〜現在", "icon": "spark", "title": "仏教の聖地へ", "sub": "上座部仏教へ改修", "note": "今も篤く信仰が続く", "color": "#34D399"},
+          "footer": "宗教が変わっても聖域として守り継がれた！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "custom",
+          "name": "history_angkor_meru_plan"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "方角",
+          "left": {"badge": "通常の寺院", "icon": "sun", "title": "東向きが定番", "big": "日の出の方角", "desc": "ヒンドゥー建築の王道", "color": "#38BDF8", "beat": 0},
+          "right": {"badge": "異例の設計", "icon": "compass", "title": "珍しい西向き", "big": "王の霊廟説", "desc": "西と縁あるヴィシュヌ神", "color": "#FFDA4D", "beat": 1},
+          "footer": "西向きの謎が今も歴史家のロマンをかきたてる！"
+        }
+      }
+    ]
+  },
+  "his-antikythera-mechanism": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "bgmKey": "A",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [23.8, 37.0],
+        "scale": 1950,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [23.31, 35.87],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "Greece", "color": "#38BDF8"}
+        ],
+        "labels": [
+          {"lon": 22.8, "lat": 38.6, "text": "ギリシャ本土", "color": "#BAE6FD", "size": 18},
+          {"lon": 25.0, "lat": 35.1, "text": "クレタ島", "color": "#BAE6FD", "size": 16},
+          {"lon": 25.6, "lat": 37.8, "text": "エーゲ海", "color": "#94A3B8", "size": 15}
+        ],
+        "zones": [
+          {"lon": 23.31, "lat": 35.87, "radiusPx": 32, "color": "#FFDA4D", "beat": 0}
+        ],
+        "pins": [
+          {"lon": 23.31, "lat": 35.87, "label": "アンティキティラ島", "sub": "沈没船から精密歯車！", "color": "#FFDA4D", "dx": -12, "dy": -52}
+        ],
+        "chips": [
+          {"text": "紀元前2〜1世紀の世界最古級計算機", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "常識を覆した古代テクノロジー",
+          "bigScore": "歯車 30枚超",
+          "scoreSub": "世界最古級のアナログ天文計算機",
+          "color": "#F5C451",
+          "rows": [
+            {"k": "製作された時代", "v": "紀元前2〜1世紀頃", "color": "#38BDF8", "beat": 0},
+            {"k": "内部の構造", "v": "精巧な青銅歯車を組込み", "color": "#34D399", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "1900年", "icon": "ship", "title": "海綿採りの潜水夫が発見", "sub": "ギリシャ沖の沈没船から引揚げ", "color": "#38BDF8", "beat": 0},
+            {"badge": "長年の謎", "icon": "gear", "title": "錆びた青銅の塊だった", "sub": "内部構造は肉眼では判別不能", "color": "#FB7185", "beat": 1},
+            {"badge": "100年越し", "icon": "microscope", "title": "現代のX線解析で解読！", "sub": "隠れた歯車と古代文字が判明", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "最新テクノロジーが2000年前の知恵を蘇らせた！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "custom",
+          "name": "history_antikythera_gears"
+        }
+      }
+    ]
+  },
+  "his-mansa-musa-gold": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [18.0, 23.5],
+        "scale": 560,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [15.0, 22.0],
+        "insetPos": "bl",
+        "highlightCountries": [
+          {"name": "466", "color": "#F59E0B"},
+          {"name": "Egypt", "color": "#FB7185"},
+          {"name": "Saudi Arabia", "color": "#34D399"}
+        ],
+        "labels": [
+          {"lon": -4.0, "lat": 20.5, "text": "マリ帝国", "color": "#FEF08A", "size": 17},
+          {"lon": 14.0, "lat": 25.0, "text": "サハラ砂漠", "color": "#CBD5E1", "size": 15}
+        ],
+        "routes": [
+          {
+            "points": [[-3.01, 16.77], [14.0, 26.0], [31.24, 30.04], [39.83, 21.42]],
+            "color": "#FFDA4D",
+            "style": "current",
+            "animated": true,
+            "label": "1324年 黄金大巡礼",
+            "labelAt": [14.0, 26.8],
+            "dx": 0,
+            "dy": -22,
+            "beat": 0
+          }
+        ],
+        "pins": [
+          {"lon": -3.01, "lat": 16.77, "label": "トンブクトゥ", "sub": "マリ帝国の拠点", "color": "#FFDA4D", "dx": 14, "dy": 42, "beat": 0},
+          {"lon": 31.24, "lat": 30.04, "label": "カイロ", "sub": "金相場が大暴落！", "color": "#FB7185", "dx": -14, "dy": -48, "beat": 0},
+          {"lon": 39.83, "lat": 21.42, "label": "メッカ", "sub": "巡礼の目的地", "color": "#34D399", "dx": -10, "dy": 46, "beat": 0}
+        ],
+        "chips": [
+          {"text": "西アフリカからカイロ・メッカへ大移動", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "gauge",
+          "value": "10年以上",
+          "ratio": 0.92,
+          "minLabel": "相場安定",
+          "maxLabel": "歴史的暴落",
+          "label": "カイロの金相場を暴落させた富！",
+          "sub": "数万人規模の従者が莫大な金を運び配りすぎた",
+          "color": "#FFDA4D"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "coin",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#B45309",
+          "subjectLabel": "1375年 カタロニア地図帳",
+          "callouts": [
+            {"title": "欧州中が驚愕", "sub": "圧倒的な富の噂が地中海へ", "color": "#38BDF8", "beat": 0},
+            {"title": "黄金の王を描写", "sub": "王冠と金塊を手にする姿", "color": "#FFDA4D", "beat": 1},
+            {"title": "伝説の富豪王", "sub": "世界地図に刻まれた威光", "color": "#FB7185", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {"icon": "coin", "title": "金鉱＆サハラ交易", "sub": "帝国最盛期の莫大な富", "color": "#FFDA4D", "beat": 0},
+            {"icon": "book", "title": "学者・建築家を招聘", "sub": "学問を愛した名君の投資", "color": "#38BDF8", "beat": 0},
+            {"icon": "temple", "title": "学都トンブクトゥ誕生！", "sub": "イスラム学問の一大中心地へ", "color": "#34D399", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "his-window-tax-england": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "building",
+        "color": "#F59E0B",
+        "secondary": "#FB7185",
+        "leftBadge": "1696年 イングランド",
+        "rightBadge": "窓の数で課税！",
+        "stat": "節税で窓をれんが封鎖"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {"badge": "前任・暖炉税", "icon": "flame", "title": "家の中へ立入り", "sub": "徴税官への猛反発", "note": "不評により廃止", "color": "#FB7185"},
+          "after": {"badge": "1696年・窓税", "icon": "building", "title": "外から窓を数える", "sub": "ウィリアム3世が導入", "note": "裕福さの指標に", "color": "#FFDA4D"},
+          "footer": "家へ立ち入らず課税しようと窓の数に着目！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "custom",
+          "name": "history_window_tax_house"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [-2.0, 53.8],
+          "scale": 1850,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [-0.13, 51.51],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {"name": "United Kingdom", "color": "#FB7185"}
+          ],
+          "labels": [
+            {"lon": -1.8, "lat": 52.8, "text": "イギリス", "color": "#FFE4E6", "size": 19}
+          ],
+          "pins": [
+            {"lon": -0.13, "lat": 51.51, "label": "ロンドン", "sub": "1851年・155年で廃止", "color": "#FFDA4D", "dx": 52, "dy": 42, "beat": 0},
+            {"lon": -3.19, "lat": 55.95, "label": "英各地の古建築", "sub": "塞がれた窓跡が現存", "color": "#38BDF8", "dx": 56, "dy": -36, "beat": 1}
+          ],
+          "chips": [
+            {"text": "医師や市民の反対で1851年廃止", "color": "#FFDA4D", "beat": 0},
+            {"text": "今も古いれんが建築に跡が残る", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "his-alaska-purchase-1867": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [-164.0, 63.5],
+        "scale": 620,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [-152.0, 64.0],
+        "insetPos": "bl",
+        "highlightCountries": [
+          {"name": "Russia", "color": "#FB7185"},
+          {"name": "United States of America", "color": "#38BDF8"}
+        ],
+        "labels": [
+          {"lon": 164.0, "lat": 63.0, "text": "ロシア", "color": "#FDA4AF", "size": 19},
+          {"lon": -169.0, "lat": 59.5, "text": "ベーリング海", "color": "#94A3B8", "size": 14}
+        ],
+        "routes": [
+          {
+            "points": [[172.0, 64.0], [-169.0, 65.8], [-150.0, 64.0]],
+            "color": "#FFDA4D",
+            "style": "current",
+            "animated": true,
+            "label": "1867年 売却",
+            "labelAt": [-169.0, 66.8],
+            "dx": 0,
+            "dy": -20
+          }
+        ],
+        "pins": [
+          {"lon": -150.0, "lat": 64.0, "label": "アラスカ", "sub": "720万ドルで買収！", "color": "#FFDA4D", "dx": -12, "dy": -52}
+        ],
+        "chips": [
+          {"text": "ロシアからアメリカへ歴史的大取引", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "取引",
+          "left": {"badge": "アメリカ側", "icon": "coin", "title": "スワード国務長官", "big": "約2セント/A", "desc": "720万ドルの破格交渉", "color": "#38BDF8", "beat": 0},
+          "right": {"badge": "ロシア側", "icon": "ice", "title": "財政難＆防衛苦", "big": "売却を決断", "desc": "遠隔地の維持負担が重荷", "color": "#FB7185", "beat": 1},
+          "footer": "1エーカー約2セント！両国の事情が一致した取引"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {"badge": "当初の酷評", "icon": "ice", "title": "スワードの冷蔵庫", "sub": "氷と雪だけの土地", "note": "愚行と批判が殺到", "color": "#94A3B8"},
+          "after": {"badge": "180度大逆転", "icon": "spark", "title": "史上屈指のお買得", "sub": "金鉱・石油・ガス発見", "note": "莫大な資源の宝庫！", "color": "#FFDA4D"},
+          "footer": "地下資源の発見で「愚行」から大逆転評価へ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1867年", "icon": "scroll", "title": "アラスカ買収", "sub": "720万ドルで獲得", "sub2": "当初は冷ややかな目", "color": "#38BDF8", "beat": 0},
+            {"year": "1890年代", "icon": "coin", "title": "ゴールドラッシュ", "sub": "資源と北極圏の", "sub2": "戦略的要衝へ躍進", "color": "#F59E0B", "beat": 0},
+            {"year": "1959年", "icon": "star", "title": "49番目の州へ", "sub": "全米最大の州に昇格", "sub2": "先見の明を完全証明", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "歴史上屈指の逆転劇を生んだ世紀の買収！"
+        }
+      }
+    ]
+  },
+  "his-athens-ostracism": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [23.5, 38.0],
+        "scale": 1750,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [23.73, 37.98],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "Greece", "color": "#38BDF8"}
+        ],
+        "labels": [
+          {"lon": 22.0, "lat": 39.3, "text": "ギリシャ", "color": "#BAE6FD", "size": 19},
+          {"lon": 25.5, "lat": 37.8, "text": "エーゲ海", "color": "#94A3B8", "size": 15}
+        ],
+        "pins": [
+          {"lon": 23.73, "lat": 37.98, "label": "古代アテネ", "sub": "BC5世紀 陶片追放", "color": "#FFDA4D", "dx": 42, "dy": -46}
+        ],
+        "chips": [
+          {"text": "割れた陶器の破片が投票用紙に！", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "比較",
+          "left": {"badge": "超高級品", "icon": "scroll", "title": "パピルス", "big": "高すぎて無理", "desc": "市民の投票には不向き", "color": "#FB7185", "meter": 0.9, "beat": 0},
+          "right": {"badge": "エコ再利用", "icon": "bowl", "title": "オストラコン", "big": "割れた壺の破片", "desc": "名前を刻み「陶片追放」", "color": "#34D399", "meter": 0.25, "beat": 1},
+          "footer": "身近な壺のかけらを再利用した古代の知恵！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "民主制を守る陶片追放ルール",
+          "bigScore": "6,000票以上",
+          "scoreSub": "独裁者の恐れがある政治家を未然に遠ざける",
+          "color": "#38BDF8",
+          "rows": [
+            {"k": "制度の目的", "v": "独裁を未然に防ぐ民主制防衛", "color": "#34D399", "beat": 0},
+            {"k": "成立時の処分", "v": "最多得票者を10年間追放", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "fromTag": "古代ギリシャ語",
+          "fromText": "Ostrakon",
+          "fromSub": "陶片・陶片追放",
+          "toTag": "現代の英語",
+          "toText": "Ostracize",
+          "toSub": "仲間外れ・追放する",
+          "rotateDeg": 0,
+          "explainTitle": "財産没収なし＆10年後に帰国OK！",
+          "explainSub": "処罰ではなく民主制を守るための予防策だった"
+        }
+      }
+    ]
+  },
+  "his-gregorian-oct15": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "bgmKey": "F",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "clock_diff",
+        "mode": "calendar",
+        "left": {"month": "1582年 10月", "day": "4", "sub": "木曜日（ユリウス暦）", "note": "翌日は5日じゃない!", "color": "#38BDF8"},
+        "right": {"month": "1582年 10月", "day": "15", "sub": "金曜日（グレゴリオ暦）", "note": "5〜14日が消滅!", "color": "#FFDA4D"},
+        "jumpLabel": "10日省略！",
+        "footer": "1582年10月5日〜14日は存在しない幻の日付！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "10月4日夜", "icon": "moon", "title": "木曜日の夜に就寝", "sub": "ここまでは従来のユリウス暦", "color": "#38BDF8", "beat": 0},
+            {"badge": "10日ワープ", "icon": "calendar", "title": "翌朝いきなり10月15日！", "sub": "先行導入国で5〜14日が消滅", "color": "#FB7185", "beat": 0},
+            {"badge": "曜日は連続", "icon": "check", "title": "木曜の翌日はピタリ金曜", "sub": "日付だけ飛ばし曜日は維持！", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "日付は10日ワープしても曜日だけは途切れなかった！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "orbit",
+          "mode": "orbit",
+          "centerBody": {"label": "太陽", "r": 34, "color": "#FB923C"},
+          "rings": [
+            {"rx": 110, "ry": 64, "speed": 1.1, "startDeg": 30, "r": 14, "color": "#38BDF8", "orbitColor": "rgba(56,189,248,0.45)", "label": "実際の太陽年", "beat": 0},
+            {"rx": 176, "ry": 100, "speed": 0.95, "startDeg": 165, "r": 16, "color": "#FB7185", "orbitColor": "rgba(251,113,133,0.45)", "label": "ユリウス暦", "beat": 0}
+          ],
+          "badges": [
+            {"k": "1年あたりのズレ", "v": "毎年 約11分長い", "color": "#38BDF8", "beat": 0},
+            {"k": "約1600年で蓄積", "v": "約10日分の大ズレ！", "color": "#FB7185", "beat": 1}
+          ],
+          "footer": "春分のズレを直すため大胆に10日間を省略した！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "world",
+          "center": [72.0, 34.0],
+          "scale": 155,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [12.5, 41.9],
+          "insetPos": "bl",
+          "highlightCountries": [
+            {"name": "Italy", "color": "#FFDA4D"},
+            {"name": "United Kingdom", "color": "#38BDF8"},
+            {"name": "Japan", "color": "#FB7185"}
+          ],
+          "routes": [
+            {
+              "points": [[12.5, 41.9], [75.0, 44.0], [139.7, 35.7]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "約290年かけ世界へ",
+              "labelAt": [75.0, 44.0],
+              "dx": 0,
+              "dy": -20,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {"lon": 12.5, "lat": 41.9, "label": "ローマ 1582年", "sub": "グレゴリウス13世宣言", "color": "#FFDA4D", "dx": -14, "dy": -46, "beat": 0},
+            {"lon": 139.7, "lat": 35.7, "label": "日本 1873年", "sub": "明治改暦で移行！", "color": "#FB7185", "dx": -34, "dy": 46, "beat": 1}
+          ],
+          "chips": [
+            {"text": "うるう年ルールもより精密に改良", "color": "#38BDF8", "beat": 0},
+            {"text": "国ごとに移行時期がバラバラだった", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "his-dojima-rice-exchange": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "bgmKey": "G",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [135.5, 34.68],
+        "scale": 6800,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [135.50, 34.69],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {"name": "大阪府", "color": "#F59E0B"}
+        ],
+        "labels": [
+          {"lon": 135.56, "lat": 34.50, "text": "大阪府", "color": "#FEF08A", "size": 19},
+          {"lon": 135.15, "lat": 34.54, "text": "大阪湾", "color": "#7DD3FC", "size": 15}
+        ],
+        "pins": [
+          {"lon": 135.50, "lat": 34.69, "label": "大坂・堂島米会所", "sub": "1730年 幕府公認市場", "color": "#FFDA4D", "dx": 56, "dy": -48}
+        ],
+        "chips": [
+          {"text": "世界初の本格的な先物取引所！", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "2本立て",
+          "left": {"badge": "現物取引", "icon": "bowl", "title": "正米商い", "big": "実物の米", "desc": "米俵そのものを売買", "color": "#38BDF8", "beat": 0},
+          "right": {"badge": "先物取引", "icon": "scroll", "title": "帳合米商い", "big": "差金決済！", "desc": "将来の米価を帳面売買", "color": "#FFDA4D", "beat": 1},
+          "footer": "値動きの差額だけで決済する画期的な仕組み！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "堂島米会所", "sub": "現代金融の原型", "icon": "coin"},
+          "nodes": [
+            {"tag": "組織の完成度", "title": "厳格な会員制度", "sub": "公認仲買人だけが参加", "color": "#38BDF8", "beat": 0},
+            {"tag": "決済インフラ", "title": "期日＆清算機能", "sub": "現代の清算機関に相当", "color": "#34D399", "beat": 1},
+            {"tag": "世界的評価", "title": "デリバティブ原点", "sub": "現代の先物市場へ直結", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "全国の藩", "icon": "ship", "title": "年貢米を大坂の蔵屋敷へ", "sub": "海路で大量の米が集結", "color": "#38BDF8", "beat": 0},
+            {"badge": "藩の財政", "icon": "coin", "title": "米をお金に換えて運用", "sub": "全国経済の中心地に成長", "color": "#2DD4BF", "beat": 0},
+            {"badge": "1730年", "icon": "temple", "title": "江戸幕府が市場を公認！", "sub": "大坂はまさに「天下の台所」", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "全国の年貢米が集まった大坂から金融革新が誕生！"
+        }
+      }
+    ]
+  },
+  "his-gobekli-tepe": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "bgmKey": "A",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [35.5, 38.5],
+        "scale": 1350,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [38.92, 37.22],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "Turkey", "color": "#F59E0B"}
+        ],
+        "labels": [
+          {"lon": 33.5, "lat": 39.2, "text": "トルコ", "color": "#FEF08A", "size": 20},
+          {"lon": 35.0, "lat": 42.6, "text": "黒海", "color": "#7DD3FC", "size": 15}
+        ],
+        "pins": [
+          {"lon": 38.92, "lat": 37.22, "label": "ギョベクリ・テペ", "sub": "約1万1500年前の巨石遺跡", "color": "#FFDA4D", "dx": -18, "dy": 52}
+        ],
+        "chips": [
+          {"text": "農耕より前に狩猟採集民が建造！", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "エジプトのピラミッド", "val": "約4,500年前", "num": 4500, "sub": "青銅器時代の巨石文明", "color": "#38BDF8", "beat": 0},
+            {"label": "ストーンヘンジ（英）", "val": "約5,000年前", "num": 5000, "sub": "これより6000年も古い！", "color": "#2DD4BF", "beat": 0},
+            {"label": "ギョベクリ・テペ", "val": "約11,500年前", "num": 11500, "sub": "土器普及前の先土器新石器", "color": "#FFDA4D", "highlight": true, "beat": 1}
+          ],
+          "footer": "紀元前9600年頃！土器すら普及前の衝撃の古さ"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "temple",
+          "iconColor": "#F5C451",
+          "iconAccent": "#FFFDF7",
+          "subjectLabel": "重さ数トンのT字形石柱",
+          "callouts": [
+            {"title": "円形に並ぶ巨石", "sub": "石灰岩のT字柱が囲む空間", "color": "#FFDA4D", "beat": 0},
+            {"title": "野生動物の彫刻", "sub": "キツネやイノシシを浮彫り", "color": "#FB7185", "beat": 1},
+            {"title": "金属器ゼロの技", "sub": "石器だけで精巧に加工！", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {"badge": "従来の定説", "icon": "leaf", "title": "農耕 → 神殿", "sub": "農耕で定住した後に", "note": "巨大神殿を建てた説", "color": "#94A3B8"},
+          "after": {"badge": "覆った新説", "icon": "temple", "title": "神殿 → 農耕！", "sub": "祭祀で人々が集結し", "note": "定住と農耕を促した？", "color": "#FFDA4D"},
+          "footer": "人類史の常識をひっくり返した世紀の大発見！"
+        }
+      }
+    ]
+  },
+  "his-fuhonsen-asukaike": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [135.82, 34.52],
+        "scale": 7200,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [135.82, 34.48],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {"name": "奈良県", "color": "#F59E0B"}
+        ],
+        "labels": [
+          {"lon": 135.92, "lat": 34.30, "text": "奈良県", "color": "#FEF08A", "size": 19}
+        ],
+        "pins": [
+          {"lon": 135.82, "lat": 34.48, "label": "飛鳥池遺跡", "sub": "和同開珎より古い富本銭！", "color": "#FFDA4D", "dx": 52, "dy": -48}
+        ],
+        "chips": [
+          {"text": "1999年の発表で教科書が書き換わった！", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {"badge": "かつての常識", "icon": "coin", "title": "和同開珎（708年）", "sub": "日本最古の貨幣と", "note": "長く教科書で学習", "color": "#94A3B8"},
+          "after": {"badge": "1999年大発見", "icon": "spark", "title": "富本銭（7世紀後半）", "sub": "飛鳥池遺跡の地層から", "note": "鋳型・未完成品も出土", "color": "#FFDA4D"},
+          "footer": "鋳型とセット出土で国産最古級の銅銭と証明！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "683年", "icon": "book", "title": "日本書紀の謎", "sub": "天武天皇が命じた", "sub2": "「銅銭を用いよ」", "color": "#38BDF8", "beat": 0},
+            {"year": "飛鳥池遺跡", "icon": "pin", "title": "年代が完全一致", "sub": "7世紀後半の地層と", "sub2": "ピタリと重なった！", "color": "#34D399", "beat": 1},
+            {"year": "歴史が動く", "icon": "coin", "title": "富本銭と結論", "sub": "和同開珎より20年以上", "sub2": "早い銅銭だった！", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "『日本書紀』の一文と発掘が見事に結び付いた！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "coin",
+          "iconColor": "#F5C451",
+          "iconAccent": "#92400E",
+          "subjectLabel": "謎多き飛鳥の「富本銭」",
+          "callouts": [
+            {"title": "「富本」の刻印", "sub": "国の富を願う美しい文字", "color": "#FFDA4D", "beat": 0},
+            {"title": "七つの点の模様", "sub": "北斗七星を表す説も！", "color": "#38BDF8", "beat": 0},
+            {"title": "貨幣かお守りか", "sub": "用途は今も研究が続く謎", "color": "#FB7185", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "his-hyakumanto-darani": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "scroll",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "770年完成・称徳天皇",
+        "rightBadge": "100万部の印刷！",
+        "stat": "世界最古級の現存印刷物"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "国家安泰を願う超巨大プロジェクト",
+          "bigScore": "1,000,000基",
+          "scoreSub": "764年の内乱後に称徳天皇が発願（770年完成）",
+          "color": "#FFDA4D",
+          "rows": [
+            {"k": "木塔の仕様", "v": "高さ約20cmの三重塔＋経文", "color": "#38BDF8", "beat": 0},
+            {"k": "寄進の規模", "v": "南都十大寺へ10万基ずつ", "color": "#34D399", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "百万塔陀羅尼（日本）", "val": "770年完成", "num": 100, "sub": "版に墨を塗り100万枚を大量印刷！", "color": "#FFDA4D", "highlight": true, "beat": 0},
+            {"label": "グーテンベルク活版印刷", "val": "約700年後", "num": 38, "sub": "1450年代（欧州の印刷革命）", "color": "#38BDF8", "beat": 1}
+          ],
+          "footer": "年代が明確な現存印刷物として世界最古級の偉業！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [135.75, 34.62],
+          "scale": 7200,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [135.73, 34.61],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {"name": "奈良県", "color": "#F59E0B"}
+          ],
+          "labels": [
+            {"lon": 135.92, "lat": 34.42, "text": "奈良県", "color": "#FEF08A", "size": 19}
+          ],
+          "pins": [
+            {"lon": 135.73, "lat": 34.61, "label": "奈良・法隆寺", "sub": "今も4万基余が現存！", "color": "#FFDA4D", "dx": 52, "dy": -46, "beat": 0}
+          ],
+          "chips": [
+            {"text": "他寺は戦火で焼失も法隆寺に残存", "color": "#38BDF8", "beat": 0},
+            {"text": "1250年前の和紙と墨がくっきり！", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "his-hanaoka-seishu": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [135.45, 34.10],
+        "scale": 6200,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [135.38, 34.26],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {"name": "和歌山県", "color": "#F59E0B"}
+        ],
+        "labels": [
+          {"lon": 135.58, "lat": 33.86, "text": "和歌山県（紀伊国）", "color": "#FEF08A", "size": 18}
+        ],
+        "pins": [
+          {"lon": 135.38, "lat": 34.26, "label": "紀伊国・華岡青洲", "sub": "1804年 世界初の全身麻酔", "color": "#FFDA4D", "dx": 54, "dy": -46}
+        ],
+        "chips": [
+          {"text": "鎖国下の江戸から世界医学史の頂点へ", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "42年差",
+          "left": {"badge": "世界初！", "icon": "flask", "title": "華岡青洲（日本）", "big": "1804年 成功", "desc": "紀伊国の町医者が大快挙", "color": "#FFDA4D", "meter": 0.95, "beat": 0},
+          "right": {"badge": "欧米の実験", "icon": "globe", "title": "エーテル麻酔", "big": "1846年 成功", "desc": "青洲より42年も後のこと", "color": "#38BDF8", "meter": 0.55, "beat": 1},
+          "footer": "鎖国下の日本が世界の医学を42年もリードした！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {"icon": "flower", "title": "チョウセンアサガオ", "sub": "強い麻酔作用を持つ薬草", "color": "#F472B6", "beat": 0},
+            {"icon": "warning", "title": "猛毒トリカブト等", "sub": "分量を誤れば命を落とす", "color": "#FB7185", "beat": 0},
+            {"icon": "flask", "title": "約20年かけ「通仙散」完成！", "sub": "毒草を安全な飲み薬の麻酔へ昇華", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "家族の志願", "icon": "heart", "title": "母と妻が実験台", "sub": "人への安全を確かめ", "sub2": "自ら服用を志願", "color": "#FB7185", "beat": 0},
+            {"year": "痛ましい代償", "icon": "eye", "title": "妻が失明の犠牲", "sub": "命がけの献身を経て", "sub2": "適正な配合に到達", "color": "#38BDF8", "beat": 1},
+            {"year": "1804年", "icon": "check", "title": "痛みなき手術", "sub": "60歳女性の乳がんを", "sub2": "全身麻酔で摘出成功", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "家族の深い献身が歴史的な全身麻酔を実現した！"
+        }
+      }
+    ]
+  },
+  "his-matsuura-takeshiro": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "compass",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "原案は「北加伊道」",
+        "rightBadge": "蝦夷地を6度踏査",
+        "stat": "北海道の名付け親！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "fromTag": "1869年・6候補の筆頭",
+          "fromText": "北加伊道",
+          "fromSub": "松浦武四郎が上申",
+          "toTag": "東海道等に倣い改称",
+          "toText": "北海道",
+          "toSub": "「加伊」→「海」へ",
+          "rotateDeg": 0,
+          "explainTitle": "6つの候補案から「北海道」が誕生！",
+          "explainSub": "開拓判官となった武四郎の原案が現代の地名に"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {"icon": "person", "title": "アイヌの古老との交流", "sub": "現地の文化と言葉を尊重", "color": "#34D399", "beat": 0},
+            {"icon": "letter", "title": "「加伊（カイ）」の意味", "sub": "この国に生まれた者", "color": "#38BDF8", "beat": 0},
+            {"icon": "heart", "title": "アイヌの人々への深い敬意！", "sub": "単なる北の島ではない想いを刻印", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [140.0, 39.2],
+          "scale": 1650,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [142.8, 43.4],
+          "insetPos": "br",
+          "highlightPrefectures": [
+            {"name": "北海道", "color": "#F59E0B"},
+            {"name": "三重県", "color": "#38BDF8"}
+          ],
+          "routes": [
+            {
+              "points": [[136.53, 34.58], [140.5, 39.0], [142.8, 43.4]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "幕末に6度踏査！",
+              "labelAt": [140.5, 39.0],
+              "dx": -66,
+              "dy": -12,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {"lon": 136.53, "lat": 34.58, "label": "三重県・松阪市", "sub": "武四郎の出身地", "color": "#38BDF8", "dx": -18, "dy": -48, "beat": 0},
+            {"lon": 142.8, "lat": 43.4, "label": "北海道（蝦夷地）", "sub": "精密地図＆地名を記録", "color": "#FFDA4D", "dx": -24, "dy": 46, "beat": 0}
+          ],
+          "chips": [
+            {"text": "現在の市区町村名にもアイヌ語由来多数", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "hist-takanawa-embankment": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "bgmKey": "F",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [139.72, 35.56],
+        "scale": 9500,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [139.74, 35.63],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {"name": "東京都", "color": "#F59E0B"},
+          {"name": "神奈川県", "color": "#38BDF8"}
+        ],
+        "labels": [
+          {"lon": 139.88, "lat": 35.53, "text": "東京湾", "color": "#7DD3FC", "size": 17}
+        ],
+        "routes": [
+          {
+            "points": [[139.76, 35.67], [139.74, 35.63], [139.64, 35.45]],
+            "color": "#FFDA4D",
+            "style": "current",
+            "animated": true,
+            "label": "海上約2.7km！",
+            "labelAt": [139.74, 35.63],
+            "dx": 74,
+            "dy": 0
+          }
+        ],
+        "pins": [
+          {"lon": 139.76, "lat": 35.67, "label": "新橋", "color": "#34D399", "dx": 52, "dy": -36},
+          {"lon": 139.74, "lat": 35.63, "label": "高輪築堤", "sub": "海上の石垣線路！", "color": "#FFDA4D", "dx": -82, "dy": -24},
+          {"lon": 139.64, "lat": 35.45, "label": "横浜", "color": "#38BDF8", "dx": -48, "dy": 32}
+        ],
+        "chips": [
+          {"text": "1872年 日本初の鉄道は東京湾の海上へ！", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "陸地の壁", "icon": "warning", "title": "兵部省の用地や屋敷が林立", "sub": "高輪の陸地確保が大難航！", "color": "#FB7185", "beat": 0},
+            {"badge": "大胆な決断", "icon": "lightbulb", "title": "大隈重信「海の上に築こう」", "sub": "東京湾の浅瀬へルート変更", "color": "#38BDF8", "beat": 1},
+            {"badge": "海上鉄道", "icon": "train", "title": "約2.7kmの石垣堤防が完成", "sub": "陸を避けた明治の逆転発想！", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "用地買収の壁を「海上に築く」発想で突破した！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "custom",
+          "name": "history_takanawa_sea_railway"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "明治以降", "icon": "wave", "title": "地中に眠る", "sub": "周囲の埋立てが進み", "sub2": "築堤は地下へ隠れた", "color": "#38BDF8", "beat": 0},
+            {"year": "2019年", "icon": "spark", "title": "品川で再出現！", "sub": "駅再開発の工事で", "sub2": "150年ぶりに石垣発見", "color": "#34D399", "beat": 0},
+            {"year": "国の史跡", "icon": "temple", "title": "未来へ保存", "sub": "日本の近代化を語る", "sub2": "貴重な遺構に指定", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "約150年の時を経て品川の地下から奇跡の出現！"
+        }
+      }
+    ]
+  },
+  "hist-early-payphone-coins": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "bgmKey": "G",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "coin",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "1900年 自働電話",
+        "rightBadge": "2種類の鐘の音！",
+        "stat": "交換係が耳で硬貨判別"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "custom",
+          "name": "history_payphone_bell_coins"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1900年9月", "icon": "train", "title": "駅構内へ登場", "sub": "上野駅と新橋駅に", "sub2": "日本初の公衆電話", "color": "#38BDF8", "beat": 0},
+            {"year": "自働電話", "icon": "letter", "title": "「働」の漢字", "sub": "硬貨で自動に働く", "sub2": "意味を込めて命名", "color": "#2DD4BF", "beat": 1},
+            {"year": "1925年", "icon": "spark", "title": "公衆電話へ改称", "sub": "高額だった電話が", "sub2": "広く市民に定着", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "上野・新橋駅から始まった明治レトロな電話史！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "STEP 1", "icon": "mic", "title": "受話器を取り交換係へ申告", "sub": "まずかけたい相手番号を伝える", "color": "#38BDF8", "beat": 0},
+            {"badge": "STEP 2", "icon": "coin", "title": "指示を受け硬貨を入れて鳴らす", "sub": "5銭・10銭の鐘の音を届ける", "color": "#2DD4BF", "beat": 0},
+            {"badge": "STEP 3", "icon": "ear", "title": "交換係が耳で確認し接続！", "sub": "機械と人間の耳のタッグ技", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "明治のアナログ技術の粋が詰まった神ギミック！"
+        }
+      }
+    ]
+  },
+  "hist-tokyo-station-dome-zodiac": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "bgmKey": "A",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "東京駅丸の内駅舎・南北ドーム天井",
+        "bigScore": "8種類のみ",
+        "scoreSub": "十二支なのに4つの干支が足りない！？",
+        "color": "#FFDA4D",
+        "rows": [
+          {"k": "東京駅にある干支", "v": "丑・寅・辰・巳・未・申・戌・亥", "color": "#34D399", "beat": 0},
+          {"k": "消えた4干支", "v": "子・卯・午・酉（東西南北）", "color": "#FB7185", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "custom",
+          "name": "history_tokyo_station_zodiac"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [135.0, 34.8],
+          "scale": 2500,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [135.0, 34.8],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {"name": "東京都", "color": "#F59E0B"},
+            {"name": "佐賀県", "color": "#FB7185"}
+          ],
+          "routes": [
+            {
+              "points": [[139.77, 35.68], [135.0, 34.6], [130.02, 33.19]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "同じ建築家・辰野金吾",
+              "labelAt": [135.0, 34.6],
+              "dx": 0,
+              "dy": -24,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {"lon": 139.77, "lat": 35.68, "label": "東京駅ドーム", "sub": "8種類の干支を配置", "color": "#FFDA4D", "dx": -12, "dy": -46, "beat": 0},
+            {"lon": 130.02, "lat": 33.19, "label": "佐賀・武雄温泉", "sub": "残る子・卯・午・酉発見！", "color": "#FB7185", "dx": 42, "dy": 46, "beat": 1}
+          ],
+          "chips": [
+            {"text": "東京8干支 ＋ 武雄4干支 ＝ 十二支完成！", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1914年", "icon": "building", "title": "丸の内駅舎誕生", "sub": "辰野金吾が設計した", "sub2": "壮麗な赤れんが駅", "color": "#38BDF8", "beat": 0},
+            {"year": "1945年", "icon": "flame", "title": "空襲で焼失", "sub": "南北ドームの天井が", "sub2": "戦災により失われた", "color": "#FB7185", "beat": 0},
+            {"year": "2012年", "icon": "spark", "title": "完全復原！", "sub": "戦前の資料をもとに", "sub2": "自分の干支を探そう", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "東京駅を訪れたらぜひ天井を見上げてみて！"
+        }
+      }
+    ]
+  },
+  "his-aizawa-iwajuku": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [139.15, 36.35],
+        "scale": 5800,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [139.29, 36.40],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {"name": "群馬県", "color": "#F59E0B"}
+        ],
+        "labels": [
+          {"lon": 138.92, "lat": 36.48, "text": "群馬県", "color": "#FEF08A", "size": 20}
+        ],
+        "pins": [
+          {"lon": 139.29, "lat": 36.40, "label": "岩宿遺跡（群馬）", "sub": "日本の旧石器時代を証明", "color": "#FFDA4D", "dx": 52, "dy": -46}
+        ],
+        "chips": [
+          {"text": "納豆行商×独学の相沢忠洋が世紀の大発見", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "custom",
+          "name": "history_iwajuku_strata"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1946年", "icon": "crystal", "title": "最初の石片", "sub": "専門家は半信半疑", "sub2": "相手にされなかった", "color": "#38BDF8", "beat": 0},
+            {"year": "3年間の通い", "icon": "runner", "title": "諦めない執念", "sub": "納豆行商の合間に", "sub2": "赤土の崖を調査継続", "color": "#34D399", "beat": 0},
+            {"year": "1949年", "icon": "spark", "title": "黒曜石の槍先", "sub": "明治大学が発掘へ！", "sub2": "歴史的証明が実現", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "3年間通い続けた執念が学界を大きく動かした！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "ratio",
+          "items": [
+            {"label": "1946年以前の定説", "val": "0か所", "num": 5, "sub": "縄文以前は無人の列島", "color": "#94A3B8", "beat": 0},
+            {"label": "現在の旧石器遺跡", "val": "1万か所超", "num": 100, "sub": "日本各地で続々発見！", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "1人の青年の情熱が日本史の1ページ目を開いた！"
+        }
+      }
+    ]
+  },
+  "his-lascaux-cave": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [2.2, 46.2],
+        "scale": 1750,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [1.17, 45.05],
+        "insetPos": "tr",
+        "highlightCountries": [
+          {"name": "France", "color": "#38BDF8"}
+        ],
+        "labels": [
+          {"lon": 2.4, "lat": 47.4, "text": "フランス", "color": "#BAE6FD", "size": 20}
+        ],
+        "pins": [
+          {"lon": 1.17, "lat": 45.05, "label": "ラスコー洞窟", "sub": "仏南西部・約2万年前", "color": "#FFDA4D", "dx": -10, "dy": 52}
+        ],
+        "chips": [
+          {"text": "飼い犬を助けた少年たちが偶然発見！", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1940年9月", "icon": "paw", "title": "愛犬が穴へ落下", "sub": "飼い犬「ロボット」が", "sub2": "倒木の下の穴へ落ちる", "color": "#38BDF8", "beat": 0},
+            {"year": "少年4人", "icon": "lightbulb", "title": "穴を広げ潜入", "sub": "ランプの灯りで", "sub2": "暗い洞窟の壁を照らす", "color": "#2DD4BF", "beat": 0},
+            {"year": "地下美術館", "icon": "brush", "title": "2万年前の壁画", "sub": "馬や野牛が躍動する", "sub2": "世紀の世界遺産発見！", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "映画のような偶然の冒険から世紀の大発見へ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "brush",
+          "iconColor": "#FB7185",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "約2万年前の超絶壁画",
+          "callouts": [
+            {"title": "600点超の動物画", "sub": "馬・野牛・鹿が躍動する", "color": "#FFDA4D", "beat": 0},
+            {"title": "天然の鉱物顔料", "sub": "赤黄の土や木炭で鮮やか", "color": "#FB923C", "beat": 0},
+            {"title": "岩の凹凸を活用", "sub": "筋肉の立体感まで計算！", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {"badge": "公開後の危機", "icon": "warning", "title": "壁画にカビ発生", "sub": "観光客の息の湿気と", "note": "CO2で本物が劣化危機", "color": "#FB7185"},
+          "after": {"badge": "1963年〜現在", "icon": "check", "title": "原寸大レプリカ", "sub": "本物は一般非公開に", "note": "ミリ単位で精密再現！", "color": "#34D399"},
+          "footer": "本物を守りながら感動を伝える現代の保存技術！"
+        }
+      }
+    ]
+  },
+  "his-dujiangyan": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [106.0, 32.5],
+        "scale": 820,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [103.62, 31.00],
+        "insetPos": "tr",
+        "highlightCountries": [
+          {"name": "China", "color": "#F59E0B"}
+        ],
+        "labels": [
+          {"lon": 111.0, "lat": 34.5, "text": "中国", "color": "#FEF08A", "size": 21},
+          {"lon": 103.8, "lat": 29.0, "text": "四川省", "color": "#FDE68A", "size": 16}
+        ],
+        "pins": [
+          {"lon": 103.62, "lat": 31.00, "label": "都江堰（四川省）", "sub": "BC3世紀・2200年現役", "color": "#FFDA4D", "dx": -18, "dy": -52}
+        ],
+        "chips": [
+          {"text": "秦の李氷が築いたダムなし水利施設", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "custom",
+          "name": "history_dujiangyan_fishmouth"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {"icon": "flame", "title": "岩山を火で熱する", "sub": "火薬がない時代の知恵", "color": "#FB923C", "beat": 0},
+            {"icon": "drop", "title": "冷水をかけて急冷", "sub": "熱膨張の差で岩を破砕！", "color": "#38BDF8", "beat": 0},
+            {"icon": "leaf", "title": "豊かな「天府の国」誕生！", "sub": "洪水と干ばつを克服した穀倉地帯", "color": "#34D399", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "古代中国・秦のオーパーツ級傑作",
+          "bigScore": "2200年超 現役",
+          "scoreSub": "紀元前3世紀から今も成都平原へ水を運ぶ",
+          "color": "#FFDA4D",
+          "rows": [
+            {"k": "歴史への影響", "v": "豊かな食料が秦の中国統一を支えた", "color": "#38BDF8", "beat": 0},
+            {"k": "世界的な評価", "v": "2000年 ユネスコ世界遺産登録", "color": "#34D399", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "his-al-qarawiyyin": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [3.0, 37.5],
+        "scale": 1020,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [-4.97, 34.06],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "Morocco", "color": "#F59E0B"},
+          {"name": "Tunisia", "color": "#34D399"},
+          {"name": "Italy", "color": "#38BDF8"}
+        ],
+        "labels": [
+          {"lon": 4.0, "lat": 38.6, "text": "地中海", "color": "#7DD3FC", "size": 16}
+        ],
+        "routes": [
+          {
+            "points": [[10.10, 35.68], [2.0, 35.5], [-4.97, 34.06]],
+            "color": "#34D399",
+            "style": "current",
+            "animated": true,
+            "label": "創設者の移住",
+            "labelAt": [2.5, 35.4],
+            "dx": 0,
+            "dy": -18
+          }
+        ],
+        "pins": [
+          {"lon": -4.97, "lat": 34.06, "label": "モロッコ・フェズ", "sub": "859年 世界最古大学", "color": "#FFDA4D", "dx": 16, "dy": 46},
+          {"lon": 10.10, "lat": 35.68, "label": "カイラワーン", "sub": "チュニジア（故郷）", "color": "#34D399", "dx": 36, "dy": 40}
+        ],
+        "chips": [
+          {"text": "1人の女性が859年に創設した現役大学！", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "アル＝カラウィーイーン", "val": "859年創設", "num": 1167, "sub": "平安時代前期から1160年超現役！", "color": "#FFDA4D", "highlight": true, "beat": 0},
+            {"label": "ボローニャ大学（欧州）", "val": "1088年創設", "num": 938, "sub": "欧州最古より200年以上早い！", "color": "#38BDF8", "beat": 1}
+          ],
+          "footer": "ユネスコ認定！欧州の大学より200年以上も古い"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "創設者", "icon": "person", "title": "商人の娘ファーティマ", "sub": "チュニジアのカイラワーン出身", "color": "#38BDF8", "beat": 0},
+            {"badge": "気高い志", "icon": "coin", "title": "相続財産をすべて投入", "sub": "モスクと学びの場を創設した", "color": "#2DD4BF", "beat": 1},
+            {"badge": "大学名の由来", "icon": "temple", "title": "故郷の名を冠して誕生！", "sub": "アル＝カラウィーイーン大学", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "1人の女性の気高い志が千年の学び舎を生んだ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "地中海の知の拠点", "sub": "世界遺産フェズ旧市街", "icon": "book"},
+          "nodes": [
+            {"tag": "幅広い講義", "title": "法学・天文・医学", "sub": "数学まで多彩に研究", "color": "#38BDF8", "beat": 0},
+            {"tag": "知の集積", "title": "世界の知性が集結", "sub": "地中海世界の学問を牽引", "color": "#34D399", "beat": 0},
+            {"tag": "歴史的遺産", "title": "最古級の図書館", "sub": "貴重な写本が今も現存！", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  }
+}

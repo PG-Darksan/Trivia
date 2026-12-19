@@ -1,0 +1,1563 @@
+{
+  "bdy-adult-bones": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bone",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "赤ちゃん 約300個",
+        "rightBadge": "大人 約206個",
+        "stat": "成長で100個減"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "赤ちゃん",
+            "icon": "bone",
+            "title": "骨は約300個",
+            "sub": "頭蓋骨も分かれた状態",
+            "note": "産道を通る柔軟な構造",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "おとな",
+            "icon": "check",
+            "title": "癒合で約206個",
+            "sub": "骨同士がくっつく！",
+            "note": "頑丈な骨格へ進化",
+            "color": "#FFDA4D"
+          },
+          "footer": "減ったのではなく「癒合」して1つにまとまった！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "最大：太ももの大腿骨", "val": "約40cm", "num": 400, "sub": "身長の約1/4の長さ!", "color": "#38BDF8", "beat": 0},
+            {"label": "参考：手のひらの骨", "val": "約6cm", "num": 60, "color": "#2DD4BF", "beat": 0},
+            {"label": "最小：耳のアブミ骨", "val": "約3mm", "num": 3, "color": "#FFDA4D", "highlight": true, "beat": 1}
+          ],
+          "footer": "最大と最小の骨の長さはなんと100倍以上の差！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "全身 206個", "sub": "半分以上が手足!", "icon": "bone"},
+          "nodes": [
+            {"tag": "両手（片手27個）", "title": "計 54個", "sub": "繊細な指先の動き", "color": "#38BDF8", "beat": 0},
+            {"tag": "両足（片足26個）", "title": "計 52個", "sub": "安定した二足歩行", "color": "#2DD4BF", "beat": 0},
+            {"tag": "手と足の合計", "title": "106個 (51%)", "sub": "全身の半分以上!", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "bdy-tooth-enamel": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "人体・最強硬度ランキング",
+        "bigScore": "モース硬度 7",
+        "scoreSub": "骨より硬い！歯のエナメル質（無機質96%）",
+        "color": "#38BDF8",
+        "rows": [
+          {"k": "硬さの目安", "v": "鉄を超え水晶レベル!", "color": "#FFDA4D", "beat": 0},
+          {"k": "唯一の弱点", "v": "酸に弱く再生しない", "color": "#FB7185", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "鉄（スチール）", "val": "硬度 4〜5", "num": 4.5, "color": "#94A3B8", "beat": 0},
+            {"label": "ヒトの骨（大腿骨）", "val": "硬度 約5", "num": 5.0, "color": "#38BDF8", "beat": 0},
+            {"label": "歯のエナメル質", "val": "硬度 約7", "num": 7.0, "sub": "96%無機質!", "color": "#FFDA4D", "highlight": true, "beat": 1},
+            {"label": "水晶（クォーツ）", "val": "硬度 7", "num": 7.0, "sub": "宝石と同等!", "color": "#2DD4BF", "beat": 1}
+          ],
+          "footer": "ミネラル結晶96%が鉄以上の驚異的な硬さを生む！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "比較",
+          "left": {
+            "badge": "ヒトの骨",
+            "icon": "bone",
+            "title": "折れても修復",
+            "big": "再生できる",
+            "desc": "細胞が新しい骨を作る",
+            "color": "#34D399",
+            "meter": 0.9,
+            "beat": 0
+          },
+          "right": {
+            "badge": "エナメル質",
+            "icon": "tooth",
+            "title": "酸に溶けやすい",
+            "big": "再生不可!",
+            "desc": "削れると元に戻らない",
+            "color": "#FB7185",
+            "meter": 0.15,
+            "beat": 1
+          },
+          "footer": "最強の硬さでも「酸」と「虫歯」には要注意！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "cycle",
+          "centerLabel": "歯の修復",
+          "steps": [
+            {"icon": "bowl", "title": "食後に酸性化", "sub": "歯が少し溶ける", "color": "#FB7185", "beat": 0},
+            {"icon": "drop", "title": "唾液が中和", "sub": "ミネラル供給", "color": "#38BDF8", "beat": 0},
+            {"icon": "crystal", "title": "再石灰化!", "sub": "初期傷を修復", "color": "#34D399", "beat": 1},
+            {"icon": "clock", "title": "食間を空ける", "sub": "唾液タイム確保", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "唾液が働く時間を確保するのが虫歯予防のコツ！"
+        }
+      }
+    ]
+  },
+  "bdy-veins-look-blue-light": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {"badge": "よくある誤解", "icon": "drop", "title": "静脈の血は青い？", "sub": "酸素が少ないと青色", "note": "✕ これはウソ！", "color": "#38BDF8"},
+        "after": {"badge": "医学の真実", "icon": "heart", "title": "血は常に「赤色」", "sub": "暗い赤（暗赤色）", "note": "✓ 青く見えるのは光の錯覚", "color": "#FB7185"},
+        "footer": "採血の血が青くないのが動かぬ証拠！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "比較",
+          "left": {"badge": "動脈血", "icon": "drop", "title": "酸素たっぷり", "big": "鮮やかな赤", "desc": "ヘモグロビンが酸素と結合", "color": "#EF4444", "meter": 0.95, "beat": 0},
+          "right": {"badge": "静脈血", "icon": "drop", "title": "酸素が少ない", "big": "暗い赤色", "desc": "青には絶対にならない！", "color": "#B91C1C", "meter": 0.45, "beat": 1},
+          "footer": "酸素の有無で変わるのは「赤の明るさ」だけ"
+        }
+      },
+      {
+        "visual": "veins_skin_optics"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {"icon": "wave", "title": "静脈上の反射光", "sub": "赤い光が大きく減少", "color": "#38BDF8", "beat": 0},
+            {"icon": "eye", "title": "周囲の肌との対比", "sub": "肌は赤みを多く反射", "color": "#FDBA74", "beat": 0},
+            {"icon": "brain", "title": "脳が「青・緑」と錯覚！", "sub": "相対的な色の差を強調して認識", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "bdy-jet-lag-eastward-harder": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "F",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "clock",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "東向き：つらい",
+        "rightBadge": "西向き：楽",
+        "stat": "体内時計 24.2h"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "clocks",
+          "clocks": [
+            {"label": "地球の1日", "hour": 12, "min": 0, "timeText": "24.0 時間", "sub": "太陽のリズム", "color": "#38BDF8", "beat": 0},
+            {"label": "ヒトの体内時計", "hour": 12, "min": 12, "timeText": "約24.2 時間", "sub": "長め→夜更かしが得意", "color": "#FFDA4D", "beat": 1}
+          ],
+          "diffBadge": "+12分",
+          "footer": "体内時計が長めだから「遅らせる」方が圧倒的に楽！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "world",
+          "center": [139.7, 25.0],
+          "scale": 116,
+          "zoomFrom": 0.90,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [139.7, 35.7],
+          "insetPos": "bl",
+          "highlightCountries": [
+            {"name": "Japan", "color": "#FFDA4D"},
+            {"name": "France", "color": "#34D399"},
+            {"name": "United Kingdom", "color": "#34D399"},
+            {"name": "Germany", "color": "#34D399"},
+            {"name": "United States of America", "color": "#FB7185"}
+          ],
+          "routes": [
+            {
+              "points": [[139.7, 35.7], [75.0, 54.0], [2.35, 48.86]],
+              "color": "#34D399",
+              "style": "current",
+              "animated": true,
+              "label": "西向き：1日が延びる",
+              "labelAt": [72.0, 56.0],
+              "dy": -16,
+              "beat": 0
+            },
+            {
+              "points": [[139.7, 35.7], [-170.0, 44.0], [-118.24, 34.05]],
+              "color": "#FB7185",
+              "style": "current",
+              "animated": true,
+              "label": "東向き：1日が縮む!",
+              "labelAt": [-170.0, 46.0],
+              "dy": -18,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {"lon": 139.7, "lat": 35.7, "label": "日本（出発）", "color": "#FFDA4D", "dx": 0, "dy": 42, "beat": 0},
+            {"lon": 2.35, "lat": 48.86, "label": "欧州（西）", "sub": "夜更かし調整で楽", "color": "#34D399", "dx": 22, "dy": -40, "beat": 0},
+            {"lon": -118.24, "lat": 34.05, "label": "米国（東）", "sub": "無理な早寝で負担大", "color": "#FB7185", "dx": -18, "dy": 48, "beat": 1}
+          ],
+          "chips": [
+            {"text": "西向き＝遅らせる調整◎", "color": "#34D399", "beat": 0},
+            {"text": "東向き＝早める調整✕", "color": "#FB7185", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "STEP 1", "icon": "sun", "title": "現地の朝の太陽光を浴びる", "sub": "目からの光が脳の親時計をリセット", "color": "#FFDA4D", "beat": 0},
+            {"badge": "STEP 2", "icon": "bowl", "title": "現地の時間に朝食をとる", "sub": "内臓の時計も現地リズムへ同調", "color": "#34D399", "beat": 1},
+            {"badge": "効果", "icon": "check", "title": "24.2時間 → 24時間へ補正！", "sub": "光と食事のWリセットが最短ルート", "color": "#38BDF8", "beat": 1}
+          ],
+          "footer": "時差ボケ解消のカギは「朝の光」＋「食事時間」"
+        }
+      }
+    ]
+  },
+  "bdy-funny-bone-ulnar-nerve": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "G",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bolt",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "肘をコツン！",
+        "rightBadge": "小指までビリッ",
+        "stat": "正体：尺骨神経"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {"label": "皮膚（ごく薄い層）", "sub": "クッションほぼゼロ！", "depth": "表面", "ratio": 0.9, "color": "#FDBA74", "textColor": "#7C2D12", "beat": 0},
+            {"label": "尺骨神経（むき出し）", "sub": "筋肉も脂肪もなく無防備", "depth": "直撃層", "ratio": 1.0, "color": "#F59E0B", "textColor": "#0F172A", "beat": 0},
+            {"label": "肘の硬い骨", "sub": "逃げ場がなく挟まれる！", "depth": "硬い土台", "ratio": 1.3, "color": "#475569", "textColor": "#FFFFFF", "beat": 1}
+          ],
+          "rays": [
+            {"x": 380, "y1": 20, "y2": 182, "color": "#FB7185", "label": "コツンと直撃!", "beat": 1}
+          ],
+          "footer": "皮膚と硬い骨のあいだに神経が直接挟まれて電撃痛！"
+        }
+      },
+      {
+        "visual": "body_funny_bone_ulnar"
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "≈",
+          "parts": [
+            {"icon": "bone", "word": "Humerus", "meaning": "上腕骨（二の腕）", "lang": "医学ラテン語由来", "color": "#38BDF8", "beat": 0},
+            {"icon": "spark", "word": "Humorous", "meaning": "面白い・滑稽な", "lang": "発音がそっくり!", "color": "#FFDA4D", "beat": 1}
+          ],
+          "resultTag": "英語のダジャレから定着した俗称",
+          "result": "Funny Bone（面白い骨）",
+          "resultSub": "ちっとも面白くないのに名付けられたユーモア語源！"
+        }
+      }
+    ]
+  },
+  "bdy-pruney-fingers-nerves": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "A",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "よくある誤解",
+          "icon": "drop",
+          "title": "水を吸って膨張？",
+          "sub": "スポンジみたいにふやける",
+          "note": "✕ 単なる吸水ではない",
+          "color": "#94A3B8"
+        },
+        "after": {
+          "badge": "体の真実",
+          "icon": "bolt",
+          "title": "自律神経の命令！",
+          "sub": "血管を縮めてシワを作る",
+          "note": "✓ 体が能動的に起こす反応",
+          "color": "#38BDF8"
+        },
+        "footer": "長風呂のシワシワは脳と神経のコントロールだった！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "検証",
+          "left": {
+            "badge": "正常な指",
+            "icon": "hand",
+            "title": "神経が通っている",
+            "big": "シワが出る",
+            "desc": "水に浸すと血管が反応",
+            "color": "#38BDF8",
+            "meter": 0.9,
+            "beat": 0
+          },
+          "right": {
+            "badge": "神経損傷の指",
+            "icon": "warning",
+            "title": "神経が途切れた指",
+            "big": "シワが出ない",
+            "desc": "同じ水に浸してもツルツル",
+            "color": "#FB7185",
+            "meter": 0.1,
+            "beat": 1
+          },
+          "footer": "単なる吸水なら神経と無関係なはず→神経説が実証！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "STEP 1", "icon": "drop", "title": "長時間水に浸る刺激", "sub": "汗腺から水が入り神経が感知", "color": "#38BDF8", "beat": 0},
+            {"badge": "STEP 2", "icon": "bolt", "title": "交感神経が血管を収縮", "sub": "指先の細い血管をキュッと縮める", "color": "#FB7185", "beat": 0},
+            {"badge": "STEP 3", "icon": "hand", "title": "皮膚の下が縮んでシワ形成", "sub": "表面の皮膚が内側に引き込まれる", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "膨らんだのではなく「内側が縮んで」シワが寄る！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "hand",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "雨用タイヤと同じ溝",
+          "callouts": [
+            {"title": "水を逃がす溝", "sub": "接地面の水を排水", "color": "#38BDF8", "beat": 0},
+            {"title": "グリップ力UP", "sub": "濡れた物が滑らない", "color": "#34D399", "beat": 1},
+            {"title": "2013年 英国実験", "sub": "濡れ物を速く掴む", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "bdy-tongue-map-myth": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "昔の教科書",
+          "icon": "cross",
+          "title": "部位ごとに限定？",
+          "sub": "先＝甘味・奥＝苦味",
+          "note": "✕ 実は科学的な誤解",
+          "color": "#FB7185"
+        },
+        "after": {
+          "badge": "現代の科学",
+          "icon": "check",
+          "title": "どこでも五味感知",
+          "sub": "味蕾があれば全味OK",
+          "note": "✓ 甘塩酸苦うま味すべて",
+          "color": "#34D399"
+        },
+        "footer": "100年以上信じられた「舌の味覚地図」はウソだった！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1901年", "icon": "microscope", "title": "ヘニヒの論文", "sub": "独研究者がわずかな", "sub2": "感度差をグラフ化", "color": "#38BDF8", "beat": 0},
+            {"year": "1942年", "icon": "book", "title": "米学者が誤図解", "sub": "誇張して図式化し", "sub2": "「部位限定」が定着", "color": "#FB7185", "beat": 1},
+            {"year": "現在", "icon": "check", "title": "科学的に訂正", "sub": "どこでも全味を感知", "sub2": "と現代科学で確定", "color": "#34D399", "beat": 1}
+          ],
+          "footer": "わずかな感度差のグラフが「ここだけ感じる」に誤解！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "舌のどこでも", "sub": "味蕾が五味感知!", "icon": "spark"},
+          "nodes": [
+            {"tag": "基本味 ①②", "title": "甘味・塩味", "sub": "舌先でも奥でもOK", "color": "#FFDA4D", "beat": 0},
+            {"tag": "基本味 ③④", "title": "酸味・苦味", "sub": "舌先でレモンも分かる", "color": "#FB7185", "beat": 0},
+            {"tag": "基本味 ⑤", "title": "うま味", "sub": "日本発の第5の味覚", "color": "#34D399", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "microscope",
+          "iconColor": "#2DD4BF",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "味覚センサー「味蕾」",
+          "callouts": [
+            {"title": "全味細胞が同居", "sub": "1つの味蕾で五味OK", "color": "#FFDA4D", "beat": 0},
+            {"title": "舌以外にも分布", "sub": "上あごや喉の奥にも", "color": "#38BDF8", "beat": 1},
+            {"title": "乳幼児は超敏感", "sub": "頬の内側にも多数", "color": "#F472B6", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "bdy-recorded-voice-bone-conduction": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "mic",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "普段の自分の声",
+        "rightBadge": "録音した声",
+        "stat": "正体：骨伝導！"
+      }
+    },
+    "insights": [
+      {
+        "visual": "body_bone_conduction_voice"
+      },
+      {
+        "visual": {
+          "kind": "wave",
+          "mode": "spectrum",
+          "bands": [
+            {"label": "骨導音（頭蓋骨を振動）", "color": "#FFDA4D", "freq": 0.036, "amp": 18, "note": "低い音が太く響く!", "reach": 0.96, "beat": 0},
+            {"label": "気導音（空気→マイク）", "color": "#38BDF8", "freq": 0.088, "amp": 14, "note": "中高音中心・軽め", "reach": 0.92, "beat": 1}
+          ],
+          "footer": "マイクには骨の重低音が入らないから高く軽く聞こえる！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "比較",
+          "left": {
+            "badge": "自分だけに届く",
+            "icon": "ear",
+            "title": "気導音 ＋ 骨導音",
+            "big": "低くて太い",
+            "desc": "耳を塞いでも頭内で響く",
+            "color": "#FFDA4D",
+            "meter": 0.9,
+            "beat": 0
+          },
+          "right": {
+            "badge": "他人に届く声",
+            "icon": "mic",
+            "title": "気導音のみ（録音）",
+            "big": "本来の声",
+            "desc": "録音ボイスこそ周囲の声!",
+            "color": "#38BDF8",
+            "meter": 0.65,
+            "beat": 1
+          },
+          "footer": "両耳をふさいで喋ると骨伝導だけの声を今すぐ体験できる！"
+        }
+      }
+    ]
+  },
+  "bdy-knuckle-cracking-bubbles": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "よくある誤解",
+          "icon": "bone",
+          "title": "骨が擦れる音？",
+          "sub": "骨同士がぶつかる",
+          "note": "✕ 実は骨の音じゃない",
+          "color": "#94A3B8"
+        },
+        "after": {
+          "badge": "MRIで解明",
+          "icon": "drop",
+          "title": "関節液の気泡！",
+          "sub": "キャビテーション現象",
+          "note": "✓ ガスの泡が生まれる音",
+          "color": "#38BDF8"
+        },
+        "footer": "指の「ポキッ」は骨ではなく潤滑液の泡の音だった！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "wave",
+          "mode": "pulse",
+          "cx": 195,
+          "pulseColor": "#38BDF8",
+          "coreColor": "#FFDA4D",
+          "coreLabel": "ポキッ!",
+          "callouts": [
+            {"val": "内圧が急低下", "label": "関節液に気泡発生", "color": "#38BDF8", "beat": 0},
+            {"val": "キャビテーション", "label": "泡の誕生で衝撃音", "color": "#FFDA4D", "beat": 1},
+            {"val": "2015年 MRI", "label": "気泡形成を直接撮影", "color": "#34D399", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "指鳴らしの驚異データ",
+          "bigScore": "20分 ＆ 50年",
+          "scoreSub": "再発生の待ち時間 ＆ イグ・ノーベル賞の人体実験",
+          "color": "#FFDA4D",
+          "rows": [
+            {"k": "連続NGの訳", "v": "ガス再溶解に約20分", "color": "#38BDF8", "beat": 0},
+            {"k": "米医師の実験", "v": "50年間左手だけ鳴らす", "color": "#FB7185", "beat": 1},
+            {"k": "検証結果", "v": "左右に関節炎の差なし!", "color": "#34D399", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "hand",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "指関節の保護構造",
+          "callouts": [
+            {"title": "軟骨＆関節液", "sub": "骨の直接衝突を防ぐ", "color": "#34D399", "beat": 0},
+            {"title": "靱帯・関節包", "sub": "無理曲げは負担大", "color": "#FB7185", "beat": 1},
+            {"title": "やりすぎ注意", "sub": "痛みや腫れを予防", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "bdy-blue-eyes-no-pigment": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "eye",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "青い色素ゼロ!",
+        "rightBadge": "光の散乱マジック",
+        "stat": "空と同じ光散乱"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "違い",
+          "left": {
+            "badge": "茶・黒の瞳",
+            "icon": "eye",
+            "title": "メラニンが多い",
+            "big": "光を吸収",
+            "desc": "色素が光を吸収し濃い色",
+            "color": "#F59E0B",
+            "meter": 0.92,
+            "beat": 0
+          },
+          "right": {
+            "badge": "青い瞳",
+            "icon": "prism",
+            "title": "メラニンが少ない",
+            "big": "青い光が散乱",
+            "desc": "青い色素は一切ゼロ!",
+            "color": "#38BDF8",
+            "meter": 0.15,
+            "beat": 1
+          },
+          "footer": "瞳の色の違いを決めるのは「黒褐色メラニン」の量だけ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "wave",
+          "mode": "spectrum",
+          "bands": [
+            {"label": "青い光（短い波長）", "color": "#38BDF8", "freq": 0.098, "amp": 15, "note": "虹彩繊維で散乱反射!", "reach": 0.56, "beat": 0},
+            {"label": "赤い光（長い波長）", "color": "#FB7185", "freq": 0.042, "amp": 16, "note": "奥へ通り抜け吸収", "reach": 0.96, "beat": 1}
+          ],
+          "footer": "晴れた昼間の青い空とまったく同じ「光の散乱」現象！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {"icon": "sun", "title": "差し込む環境光", "sub": "日差し・照明で変化", "color": "#FFDA4D", "beat": 0},
+            {"icon": "eye", "title": "透明角膜＋低メラニン", "sub": "構造自体が散乱レンズ", "color": "#38BDF8", "beat": 0},
+            {"icon": "crystal", "title": "光で揺らぐ構造色の青！", "sub": "色素なしで生まれる天然の宝石色", "color": "#7DD3FC", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "bdy-brain-no-pain-receptors": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "F",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "素朴なイメージ",
+          "icon": "brain",
+          "title": "脳に触れたら激痛？",
+          "sub": "全身の痛みの中枢",
+          "note": "✕ 脳自身は無痛！",
+          "color": "#FB7185"
+        },
+        "after": {
+          "badge": "医学の真実",
+          "icon": "check",
+          "title": "痛覚センサーゼロ",
+          "sub": "脳実質は痛みを感じない",
+          "note": "✓ 起きたまま手術も可能",
+          "color": "#34D399"
+        },
+        "footer": "痛みを処理する司令塔なのに自分の痛みは感じない！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {"label": "頭皮・頭蓋骨の膜", "sub": "痛みセンサーあり→局所麻酔", "depth": "要麻酔", "ratio": 1.0, "color": "#FB7185", "textColor": "#FFFFFF", "beat": 1},
+            {"label": "髄膜・脳の血管", "sub": "痛みセンサー豊富（頭痛の元）", "depth": "敏感層", "ratio": 1.0, "color": "#F59E0B", "textColor": "#0F172A", "beat": 1},
+            {"label": "脳実質（脳の本体）", "sub": "侵害受容器ゼロ＝触れても無痛", "depth": "無痛エリア", "ratio": 1.4, "color": "#38BDF8", "textColor": "#0F172A", "beat": 0}
+          ],
+          "footer": "外側の膜だけ麻酔すれば脳本体を触っても痛みゼロ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "STEP 1", "icon": "brain", "title": "頭皮・髄膜に局所麻酔", "sub": "患者の意識をクリアに保つ", "color": "#38BDF8", "beat": 0},
+            {"badge": "STEP 2", "icon": "mic", "title": "会話・手足テストを実施", "sub": "話しながら言語・運動野を確認", "color": "#34D399", "beat": 0},
+            {"badge": "効果", "icon": "check", "title": "重要機能を守り安全摘出！", "sub": "リアルタイム検証で後遺症を最小化", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "脳が痛まない性質を医療に活かした「覚醒下手術」"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "頭痛の震源地", "sub": "脳本体ではない!", "icon": "warning"},
+          "nodes": [
+            {"tag": "震源 ①", "title": "脳を覆う髄膜", "sub": "引っ張りや炎症を感知", "color": "#FB7185", "beat": 0},
+            {"tag": "震源 ②", "title": "頭部の血管", "sub": "拡張や拍動が神経刺激", "color": "#F59E0B", "beat": 1},
+            {"tag": "震源 ③", "title": "頭・首の筋肉", "sub": "コリや緊張が痛みに", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "bdy-caffeine-adenosine-block": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "G",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "brain",
+        "color": "#FFDA4D",
+        "secondary": "#A78BFA",
+        "leftBadge": "眠気：アデノシン",
+        "rightBadge": "先回りブロック!",
+        "stat": "偽のカギで遮断"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "gauge",
+          "value": "眠気 MAX",
+          "ratio": 0.86,
+          "minLabel": "起床直後",
+          "maxLabel": "夜（蓄積）",
+          "label": "起きているほど「アデノシン」が蓄積",
+          "sub": "受容体に結合すると脳が休息モードへ切り替わる",
+          "color": "#A78BFA"
+        }
+      },
+      {
+        "visual": "body_caffeine_adenosine_lock"
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "摂取中", "icon": "bolt", "title": "受容体にフタ", "sub": "眠気を一時遮断", "sub2": "疲れは裏で蓄積中", "color": "#FFDA4D", "beat": 0},
+            {"year": "数時間後", "icon": "clock", "title": "カフェイン分解", "sub": "フタが外れると", "sub2": "待機物質が一気結合", "color": "#FB7185", "beat": 1},
+            {"year": "切れた後", "icon": "warning", "title": "強烈な眠気！", "sub": "反動の睡魔に注意", "sub2": "根本解決は睡眠だけ", "color": "#A78BFA", "beat": 1}
+          ],
+          "footer": "カフェインは疲れの先送り！最後はしっかり睡眠を"
+        }
+      }
+    ]
+  },
+  "bdy-muscle-little-mouse": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "A",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "paw",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "筋肉 muscle",
+        "rightBadge": "小さなネズミ!",
+        "stat": "語源：子ネズミ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {"icon": "paw", "word": "mus", "meaning": "ネズミ", "lang": "ラテン語", "color": "#FFDA4D", "beat": 0},
+            {"icon": "letter", "word": "-culus", "meaning": "小さな〜（縮小辞）", "lang": "ラテン語語尾", "color": "#38BDF8", "beat": 0}
+          ],
+          "resultTag": "皮膚の下を走る力こぶの見た目から命名！",
+          "result": "musculus → muscle",
+          "resultSub": "古代ローマ人は腕の力こぶを小さなネズミに見立てた"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "ギリシャ語 mys", "sub": "ネズミ＝筋肉!", "icon": "scroll"},
+          "nodes": [
+            {"tag": "心筋（心臓）", "title": "Myocardium", "sub": "myo(筋)＋card(心)", "color": "#FB7185", "beat": 0},
+            {"tag": "筋色素", "title": "Myoglobin", "sub": "筋肉の酸素貯蔵", "color": "#38BDF8", "beat": 1},
+            {"tag": "筋肉の学問", "title": "Myology", "sub": "医学用語に今も残る", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "同語源",
+          "left": {
+            "badge": "muscle",
+            "icon": "runner",
+            "title": "筋肉（マッスル）",
+            "big": "力こぶの形",
+            "desc": "皮膚の下を走るネズミ",
+            "color": "#FFDA4D",
+            "meter": 0.88,
+            "beat": 0
+          },
+          "right": {
+            "badge": "mussel",
+            "icon": "wave",
+            "title": "ムール貝",
+            "big": "貝殻の形",
+            "desc": "小さなネズミそっくり!",
+            "color": "#38BDF8",
+            "meter": 0.88,
+            "beat": 1
+          },
+          "footer": "筋肉(muscle)もムール貝(mussel)も元は「子ネズミ」"
+        }
+      }
+    ]
+  },
+  "bdy-fingers-no-muscles": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "思い込み",
+          "icon": "hand",
+          "title": "指に筋肉がある？",
+          "sub": "指の中で曲げ伸ばし",
+          "note": "✕ 指に骨格筋はゼロ！",
+          "color": "#94A3B8"
+        },
+        "after": {
+          "badge": "人体の構造",
+          "icon": "gear",
+          "title": "前腕が遠隔操作！",
+          "sub": "長い腱で引っ張る",
+          "note": "✓ 操り人形と同じ仕組み",
+          "color": "#FFDA4D"
+        },
+        "footer": "指を握ると動くのは指ではなく「前腕」の筋肉！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "hand",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#38BDF8",
+          "subjectLabel": "指の中は骨と腱だけ",
+          "callouts": [
+            {"title": "骨格筋はゼロ", "sub": "骨・靭帯・腱のみ", "color": "#FB7185", "beat": 0},
+            {"title": "動力は前腕に", "sub": "肘〜手首の筋が伸縮", "color": "#38BDF8", "beat": 1},
+            {"title": "今すぐ確認!", "sub": "握ると前腕が動く", "color": "#34D399", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": "body_fingers_puppet_tendons"
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "設計",
+          "left": {
+            "badge": "もし指に筋肉",
+            "icon": "cross",
+            "title": "太くて重い指に",
+            "big": "不器用✕",
+            "desc": "細かい作業が一切できない",
+            "color": "#FB7185",
+            "meter": 0.25,
+            "beat": 0
+          },
+          "right": {
+            "badge": "実際の人体",
+            "icon": "check",
+            "title": "動力源を前腕へ",
+            "big": "細さ×握力",
+            "desc": "繊細さと強さを完璧両立",
+            "color": "#34D399",
+            "meter": 0.96,
+            "beat": 1
+          },
+          "footer": "ロボット工学も手本にする人体の遠隔ワイヤー設計！"
+        }
+      }
+    ]
+  },
+  "bdy-cerebrospinal-fluid-buoyancy": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "脳を守る驚異の浮力マジック",
+        "bigScore": "1,400g → 50g",
+        "scoreSub": "脳脊髄液に浮かぶことで95%以上の重みを軽減！",
+        "color": "#38BDF8",
+        "rows": [
+          {"k": "実際の脳の重さ", "v": "約1.4kg（豆腐並みに柔軟）", "color": "#F472B6", "beat": 0},
+          {"k": "見かけの重さ", "v": "約50g（卵1個分ほど！）", "color": "#FFDA4D", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": "body_brain_csf_buoyancy"
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "脳脊髄液", "sub": "脳を守る3大機能", "icon": "drop"},
+          "nodes": [
+            {"tag": "機能 ①", "title": "浮力で軽量化", "sub": "自重の圧迫を防止", "color": "#38BDF8", "beat": 0},
+            {"tag": "機能 ②", "title": "衝撃吸収クッション", "sub": "頭蓋骨との衝突緩和", "color": "#FFDA4D", "beat": 0},
+            {"tag": "機能 ③", "title": "老廃物の洗浄", "sub": "脳のゴミを洗い流す", "color": "#34D399", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "ratio",
+          "items": [
+            {"val": "150mL", "num": 150, "label": "体内の常時量", "sub": "頭蓋〜脊髄に循環", "color": "#38BDF8", "beat": 0},
+            {"val": "500mL", "num": 500, "label": "1日の生産量", "sub": "毎日3〜4回総入れ替え!", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "ペットボトル1本分を毎日作り替えて脳を清潔キープ！"
+        }
+      }
+    ]
+  },
+  "bdy-height-morning-tallest": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "person",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "朝：一番高い",
+        "rightBadge": "夜：最大−2cm",
+        "stat": "朝が最大＋2cm"
+      }
+    },
+    "insights": [
+      {
+        "visual": "body_spine_morning_height"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "cycle",
+          "centerLabel": "1日の身長",
+          "steps": [
+            {"icon": "sun", "title": "起床直後", "sub": "最大＋2cm!", "color": "#FFDA4D", "beat": 0},
+            {"icon": "clock", "title": "起床1時間", "sub": "半分以上縮む", "color": "#FB7185", "beat": 0},
+            {"icon": "runner", "title": "日中の活動", "sub": "重力で圧縮", "color": "#38BDF8", "beat": 1},
+            {"icon": "moon", "title": "夜の睡眠", "sub": "水分が回復!", "color": "#34D399", "beat": 1}
+          ],
+          "footer": "健康診断で少しでも高く測りたいなら午前中が狙い目！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "重力",
+          "left": {
+            "badge": "宇宙（無重力）",
+            "icon": "rocket",
+            "title": "圧迫ゼロで膨張",
+            "big": "+数cm伸長!",
+            "desc": "椎間板がめいっぱい広がる",
+            "color": "#38BDF8",
+            "meter": 0.96,
+            "beat": 0
+          },
+          "right": {
+            "badge": "地球へ帰還後",
+            "icon": "globe",
+            "title": "1Gの重力が復活",
+            "big": "元の身長へ",
+            "desc": "再び圧縮されて戻る",
+            "color": "#FFDA4D",
+            "meter": 0.72,
+            "beat": 1
+          },
+          "footer": "宇宙服も身長が伸びることを計算して設計される！"
+        }
+      }
+    ]
+  },
+  "bdy-stapes-smallest": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "人体ギネス級・極小パーツ",
+        "bigScore": "約 3 mm",
+        "scoreSub": "米粒より小さい人体最小の骨「アブミ骨」",
+        "color": "#FFDA4D",
+        "rows": [
+          {"k": "ある場所", "v": "耳の奥（中耳の鼓室）", "color": "#38BDF8", "beat": 0},
+          {"k": "大事な役目", "v": "音の振動を増幅し内耳へ", "color": "#34D399", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "ratio",
+          "items": [
+            {"val": "40cm", "num": 400, "label": "太ももの大腿骨", "sub": "人体最大・成長で伸びる", "color": "#38BDF8", "beat": 0},
+            {"val": "3mm", "num": 14, "label": "耳のアブミ骨", "sub": "誕生時にほぼ完成済!", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "サイズ差は100倍以上！生まれた時から大人サイズ"
+        }
+      },
+      {
+        "visual": "body_stapes_ear_relay"
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "ear",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#FB7185",
+          "subjectLabel": "馬具「鐙」にそっくり",
+          "callouts": [
+            {"title": "馬具「鐙」由来", "sub": "英語Stapesも鐙", "color": "#FFDA4D", "beat": 0},
+            {"title": "最小筋とペア", "sub": "アブミ骨筋が直結", "color": "#38BDF8", "beat": 1},
+            {"title": "爆音ブレーキ", "sub": "大音量から内耳保護", "color": "#FB7185", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "bdy-identical-twin-fingerprints": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "F",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "versus",
+        "center": "双子",
+        "left": {
+          "badge": "DNA（遺伝子）",
+          "icon": "dna",
+          "title": "一卵性双生児",
+          "big": "ほぼ一致！",
+          "desc": "設計図はそっくり同じ",
+          "color": "#38BDF8",
+          "meter": 0.99,
+          "beat": 0
+        },
+        "right": {
+          "badge": "指の指紋",
+          "icon": "hand",
+          "title": "双子同士でも",
+          "big": "全く別物！",
+          "desc": "世界に1つだけの模様",
+          "color": "#FFDA4D",
+          "meter": 0.05,
+          "beat": 0
+        },
+        "footer": "DNAが同じでも「指紋」だけは絶対に一致しない！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {"icon": "dna", "title": "遺伝子の設計図", "sub": "大まかな型を決定", "color": "#38BDF8", "beat": 0},
+            {"icon": "drop", "title": "子宮内の偶然環境", "sub": "位置・羊水流・成長差", "color": "#2DD4BF", "beat": 1},
+            {"icon": "hand", "title": "唯一無二の指紋が誕生！", "sub": "一卵性双生児でも細部が必ず異なる", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "妊娠3〜6か月", "icon": "spark", "title": "子宮内で完成", "sub": "生まれる前に", "sub2": "模様が完全確定", "color": "#38BDF8", "beat": 0},
+            {"year": "成長期", "icon": "hand", "title": "拡大するだけ", "sub": "指が大きくなっても", "sub2": "渦のパターンは不変", "color": "#34D399", "beat": 1},
+            {"year": "浅い傷でも", "icon": "check", "title": "同じ紋が再生", "sub": "真皮の層が記憶し", "sub2": "一生ずっと不変！", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "「万人不同・終生不変」——生まれる前から一生の証！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "指紋の役割", "sub": "認証＆機能性!", "icon": "hand"},
+          "nodes": [
+            {"tag": "個人識別", "title": "スマホ指紋認証", "sub": "双子でも解除不可!", "color": "#38BDF8", "beat": 0},
+            {"tag": "物理機能", "title": "すべり止め効果", "sub": "摩擦で物を掴みやすく", "color": "#FFDA4D", "beat": 1},
+            {"tag": "感覚機能", "title": "触覚の増幅", "sub": "微細なザラつき感知", "color": "#34D399", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "bdy-brain-freeze-trigeminal": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "G",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "ice",
+        "color": "#38BDF8",
+        "secondary": "#FB7185",
+        "leftBadge": "口がキンキン！",
+        "rightBadge": "額がキーン！？",
+        "stat": "犯人：三叉神経"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "国際分類あり", "icon": "ice", "title": "アイスクリーム頭痛", "sub": "医学書にも載る正式な現象", "color": "#38BDF8", "beat": 0},
+            {"badge": "急冷刺激", "icon": "thermometer", "title": "上あごの血管が急変化", "sub": "冷たさで急収縮→反動で急拡張", "color": "#FB7185", "beat": 1},
+            {"badge": "信号発生", "icon": "bolt", "title": "強い警報パルスが発射！", "sub": "周囲の神経を一気に刺激", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "実は正式な医学分類にも載っている「寒冷刺激頭痛」"
+        }
+      },
+      {
+        "visual": "body_trigeminal_brain_freeze"
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "キーン発動!",
+            "icon": "warning",
+            "title": "上あごが急冷",
+            "sub": "一気にかき込むと直撃",
+            "note": "三叉神経がパニック",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "すぐ効く対策",
+            "icon": "check",
+            "title": "舌を上あごへ！",
+            "sub": "体温で素早く温める",
+            "note": "ゆっくり溶かせば予防◎",
+            "color": "#FFDA4D"
+          },
+          "footer": "舌で上あごを温めれば急冷が収まりスッと楽になる！"
+        }
+      }
+    ]
+  },
+  "bdy-nasal-cycle-alternation": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "A",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "clock_diff",
+        "mode": "clocks",
+        "clocks": [
+          {"label": "午前（左メイン）", "hour": 9, "min": 0, "timeText": "左 ◎ ／ 右 △", "sub": "左が全開・右は休憩中", "color": "#38BDF8", "beat": 0},
+          {"label": "数時間後（交代!）", "hour": 12, "min": 0, "timeText": "左 △ ／ 右 ◎", "sub": "今度は右がメインへ!", "color": "#34D399", "beat": 0}
+        ],
+        "diffBadge": "2交代制",
+        "footer": "左右の鼻の穴は数時間ごとに自動でバトンタッチ！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "cycle",
+          "centerLabel": "鼻周期",
+          "steps": [
+            {"icon": "bolt", "title": "自律神経", "sub": "血流を調整", "color": "#FFDA4D", "beat": 0},
+            {"icon": "wave", "title": "片側が全開", "sub": "メイン呼吸", "color": "#38BDF8", "beat": 0},
+            {"icon": "drop", "title": "反対は膨張", "sub": "粘膜が休憩", "color": "#34D399", "beat": 1},
+            {"icon": "clock", "title": "数時間で交代", "sub": "左右入替え!", "color": "#F472B6", "beat": 1}
+          ],
+          "footer": "健康でも片方だけ狭いのは「鼻周期」という正常な働き"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "2効果",
+          "left": {
+            "badge": "メリット ①",
+            "icon": "drop",
+            "title": "粘膜の保湿・保護",
+            "big": "乾燥を防ぐ",
+            "desc": "交互に休んで防御力維持",
+            "color": "#38BDF8",
+            "meter": 0.9,
+            "beat": 0
+          },
+          "right": {
+            "badge": "メリット ②",
+            "icon": "spark",
+            "title": "気流速の左右差",
+            "big": "嗅覚UP説!",
+            "desc": "速い・遅いで匂い幅広く感知",
+            "color": "#FFDA4D",
+            "meter": 0.85,
+            "beat": 1
+          },
+          "footer": "交代制は「粘膜メンテナンス」と「嗅覚アップ」の一石二鳥！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1895年", "icon": "microscope", "title": "独で初報告", "sub": "医師カイザーが", "sub2": "鼻周期を発見！", "color": "#38BDF8", "beat": 0},
+            {"year": "横向き寝", "icon": "moon", "title": "下側が狭まる", "sub": "血流と自律神経の", "sub2": "自然な反射反応", "color": "#A78BFA", "beat": 1},
+            {"year": "今すぐ確認", "icon": "check", "title": "片鼻テスト", "sub": "片方ずつ塞ぐと", "sub2": "左右差を実感!", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "130年前から研究が続く、身近すぎる自律神経の秘密"
+        }
+      }
+    ]
+  },
+  "bdy-heartbeats-per-day": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "人体最強エンジン・心臓スペック",
+        "bigScore": "1日 10万回",
+        "scoreSub": "生まれてから一生で約30億回も無休で拍動！",
+        "color": "#FB7185",
+        "rows": [
+          {"k": "1日の送血量", "v": "約7,000L（浴槽35杯分）", "color": "#38BDF8", "beat": 0},
+          {"k": "休止時間", "v": "生涯ゼロ（24時間稼働）", "color": "#FFDA4D", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "1分間（安静時）", "val": "約 70回", "num": 15, "color": "#38BDF8", "beat": 0},
+            {"label": "1時間", "val": "約 4,200回", "num": 35, "color": "#2DD4BF", "beat": 0},
+            {"label": "1日（24時間）", "val": "約 10万回", "num": 65, "sub": "毎日休まず!", "color": "#FFDA4D", "beat": 0},
+            {"label": "一生（約80年）", "val": "約 30億回!", "num": 100, "sub": "驚異のタフさ!", "color": "#FB7185", "highlight": true, "beat": 1}
+          ],
+          "footer": "眠っている間も休まず打ち続ける驚異の30億回！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "wave",
+          "mode": "pulse",
+          "cx": 195,
+          "pulseColor": "#FB7185",
+          "coreColor": "#EF4444",
+          "coreLabel": "ドクン!",
+          "callouts": [
+            {"val": "70 mL / 拍", "label": "こぶし大のポンプ", "color": "#38BDF8", "beat": 0},
+            {"val": "約 7,000 L", "label": "1日の総送血量", "color": "#FB7185", "beat": 0},
+            {"val": "浴槽 35杯分", "label": "毎日全身へ循環!", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "heart",
+          "iconColor": "#FB7185",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "バテない心筋の設計",
+          "callouts": [
+            {"title": "ミトコンドリア", "sub": "エネルギー工場密集", "color": "#FFDA4D", "beat": 0},
+            {"title": "専用の冠動脈", "sub": "酸素と燃料を最優先", "color": "#38BDF8", "beat": 0},
+            {"title": "1拍ごとに回復", "sub": "弛緩期で即リセット", "color": "#34D399", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "bdy-primary-urine-volume": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "drop",
+        "color": "#38BDF8",
+        "secondary": "#34D399",
+        "leftBadge": "原尿 150L/日",
+        "rightBadge": "99%を再吸収!",
+        "stat": "99%神リサイクル"
+      }
+    },
+    "insights": [
+      {
+        "visual": "body_kidney_recycle_150l"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "約200万個", "icon": "microscope", "title": "超精密ユニット「ネフロン」", "sub": "左右の腎臓にぎっしり並ぶろ過器", "color": "#38BDF8", "beat": 0},
+            {"badge": "第1工程", "icon": "drop", "title": "糸球体で血液をざっとろ過", "sub": "1日約150Lもの原尿をどんどん生成", "color": "#2DD4BF", "beat": 1},
+            {"badge": "第2工程", "icon": "check", "title": "尿細管で必要栄養を回収！", "sub": "水分・糖・ミネラル99%を血液へ戻す", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "200万台のミクロ浄水場が24時間ノンストップ稼働！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "ゴミだけ選別",
+            "icon": "warning",
+            "title": "未知の毒を見逃す",
+            "sub": "リスト外の有害物質が残留",
+            "note": "✕ 危険が残りやすい",
+            "color": "#FB7185"
+          },
+          "after": {
+            "badge": "腎臓の全出し法",
+            "icon": "check",
+            "title": "必要物だけ回収！",
+            "sub": "150L出して99%戻す",
+            "note": "✓ 未知の毒も確実排出",
+            "color": "#34D399"
+          },
+          "footer": "棚の中身を一度全部出して片付けるのと同じ神発想！"
+        }
+      }
+    ]
+  },
+  "bdy-small-vs-large-intestine-name": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "versus",
+        "center": "逆転",
+        "left": {
+          "badge": "小腸（細い管）",
+          "icon": "wave",
+          "title": "全長 約6〜7m",
+          "big": "直径2〜3cm",
+          "desc": "長いのに細いから「小」",
+          "color": "#FFDA4D",
+          "meter": 0.35,
+          "beat": 0
+        },
+        "right": {
+          "badge": "大腸（太い管）",
+          "icon": "wave",
+          "title": "全長 約1.5m",
+          "big": "直径5〜8cm",
+          "desc": "短いのに太いから「大」",
+          "color": "#38BDF8",
+          "meter": 0.9,
+          "beat": 0
+        },
+        "footer": "小腸・大腸の名前は「長さ」ではなく「管の太さ」！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "小腸の「長さ」", "val": "約 6〜7 m", "num": 650, "sub": "大腸の約4倍長い!", "color": "#FFDA4D", "highlight": true, "beat": 0},
+            {"label": "大腸の「長さ」", "val": "約 1.5 m", "num": 150, "color": "#38BDF8", "beat": 1},
+            {"label": "小腸の「太さ(直径)」", "val": "約 2〜3 cm", "num": 250, "color": "#FDBA74", "beat": 0},
+            {"label": "大腸の「太さ(直径)」", "val": "約 5〜8 cm", "num": 650, "sub": "2倍以上も太い!", "color": "#34D399", "beat": 1}
+          ],
+          "footer": "長さは小腸が4倍、太さは大腸が2倍以上という逆転関係"
+        }
+      },
+      {
+        "visual": "body_intestine_size_villi"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "小腸から到着", "icon": "bowl", "title": "栄養吸収後の残りかす", "sub": "まだ水分たっぷりの状態で流入", "color": "#FFDA4D", "beat": 0},
+            {"badge": "大腸の仕事①", "icon": "drop", "title": "水分・電解質をじっくり回収", "sub": "太い管でゆっくり移動させ吸収", "color": "#38BDF8", "beat": 0},
+            {"badge": "大腸の仕事②", "icon": "bug", "title": "腸内細菌と便を仕上げる！", "sub": "膨大な細菌が棲む最終タンク", "color": "#34D399", "beat": 1}
+          ],
+          "footer": "「細長い小腸＝栄養吸収」「太い大腸＝水分回収」の完璧分業"
+        }
+      }
+    ]
+  },
+  "bdy-breathing-trigger-co2": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "よくある思い込み",
+          "icon": "cross",
+          "title": "酸素が尽きた？",
+          "sub": "酸欠だから苦しい",
+          "note": "✕ 酸素はまだ残っている",
+          "color": "#94A3B8"
+        },
+        "after": {
+          "badge": "生理学の真実",
+          "icon": "warning",
+          "title": "CO2増加が原因！",
+          "sub": "二酸化炭素が引き金",
+          "note": "✓ 脳幹が敏感に警報発令",
+          "color": "#FB7185"
+        },
+        "footer": "息苦しさの正体は酸欠ではなく「CO2の上昇」だった！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "感度",
+          "left": {
+            "badge": "血中 O2（酸素）",
+            "icon": "drop",
+            "title": "減少への反応",
+            "big": "反応は遅め",
+            "desc": "まだ余裕が残っている段階",
+            "color": "#38BDF8",
+            "meter": 0.35,
+            "beat": 0
+          },
+          "right": {
+            "badge": "血中 CO2",
+            "icon": "warning",
+            "title": "上昇への反応",
+            "big": "超・高感度!",
+            "desc": "わずかな増加で強烈な苦しさ",
+            "color": "#FB7185",
+            "meter": 0.96,
+            "beat": 1
+          },
+          "footer": "脳は酸素不足より先に「CO2の蓄積」を最速で察知！"
+        }
+      },
+      {
+        "visual": "body_co2_breathing_alarm"
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "潜水前", "icon": "warning", "title": "無理な過呼吸", "sub": "血中CO2だけを", "sub2": "無理やり下げすぎ", "color": "#F59E0B", "beat": 0},
+            {"year": "潜水途中", "icon": "clock", "title": "警報が遅れる", "sub": "苦しさを感じぬまま", "sub2": "酸素だけが急低下!", "color": "#FB7185", "beat": 1},
+            {"year": "超危険！", "icon": "cross", "title": "水中失神の罠", "sub": "シャローウォーター", "sub2": "過呼吸潜水は厳禁", "color": "#EF4444", "beat": 1}
+          ],
+          "footer": "息苦しさは命を守る警報！潜水前の過呼吸は絶対NG"
+        }
+      }
+    ]
+  }
+}

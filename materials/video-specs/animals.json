@@ -1,0 +1,1660 @@
+{
+  "octopus": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": "octopus_hero"
+    },
+    "insights": [
+      {
+        "visual": "octopus_hearts"
+      },
+      {
+        "visual": "octopus_blood_compare"
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "生態",
+          "left": {
+            "badge": "泳ぐとき",
+            "icon": "wave",
+            "title": "ジェット噴射",
+            "big": "体心臓が停止",
+            "desc": "すぐ疲れる非常手段",
+            "color": "#FB7185",
+            "meter": 0.28,
+            "beat": 0
+          },
+          "right": {
+            "badge": "普段の移動",
+            "icon": "brain",
+            "title": "海底を歩く",
+            "big": "実質9つの脳",
+            "desc": "中枢1＋8本の足に神経",
+            "color": "#34D399",
+            "meter": 0.94,
+            "beat": 1
+          },
+          "footer": "心臓を守りながら賢い8本足で歩く海の知性派"
+        }
+      }
+    ]
+  },
+  "giraffe-neck": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bone",
+        "color": "#FFDA4D",
+        "secondary": "#34D399",
+        "leftBadge": "首の長さ 約2m",
+        "rightBadge": "骨はたった7個",
+        "stat": "人間と同じ頸椎7個"
+      }
+    },
+    "insights": [
+      {
+        "visual": "giraffe_vertebrae"
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "超圧",
+          "left": {
+            "badge": "2m上の脳へ",
+            "icon": "drop",
+            "title": "超高血圧",
+            "big": "人間の2倍超",
+            "desc": "高い頭まで血を押し上げる",
+            "color": "#FB7185",
+            "meter": 0.95,
+            "beat": 0
+          },
+          "right": {
+            "badge": "最強ポンプ",
+            "icon": "heart",
+            "title": "超巨大な心臓",
+            "big": "重さ 約11kg",
+            "desc": "桁違いの力で全身へ送血",
+            "color": "#FFDA4D",
+            "meter": 0.92,
+            "beat": 1
+          },
+          "footer": "2m超の高さへ血を届ける驚異の循環パワー"
+        }
+      },
+      {
+        "visual": "giraffe_rete_mirabile"
+      }
+    ]
+  },
+  "ani-wombat-cube-poop": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [136.0, -27.5],
+        "scale": 520,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [146.5, -37.5],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "Australia", "color": "#10B981"}
+        ],
+        "labels": [
+          {"lon": 133.0, "lat": -24.5, "text": "オーストラリア", "color": "#A7F3D0", "size": 18}
+        ],
+        "pins": [
+          {"lon": 146.5, "lat": -37.5, "label": "豪州南東部", "sub": "ウォンバットの生息地", "color": "#FFDA4D", "dx": -34, "dy": -46}
+        ],
+        "chips": [
+          {"text": "豪州の有袋類ウォンバット", "color": "#34D399"},
+          {"text": "動物界で超珍しい立方体フン", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "丸い形だと",
+            "icon": "cross",
+            "title": "コロコロ落下",
+            "sub": "岩や倒木から転がる",
+            "note": "縄張りの印が残らない",
+            "color": "#FB7185"
+          },
+          "after": {
+            "badge": "立方体なら",
+            "icon": "check",
+            "title": "ピタッと安定",
+            "sub": "角ばって落ちにくい",
+            "note": "においで縄張りを主張",
+            "color": "#34D399"
+          },
+          "footer": "転がりにくさが最強のマーキングを生む！"
+        }
+      },
+      {
+        "visual": "wombat_cube_intestine"
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "ウォンバット驚異の記録",
+          "bigScore": "80〜100個/晩",
+          "scoreSub": "1辺約2cmの立方体を一晩に並べて縄張り主張",
+          "color": "#FFDA4D",
+          "rows": [
+            {"k": "1個のサイズ", "v": "1辺 約2cm の立方体", "color": "#38BDF8", "beat": 0},
+            {"k": "2019年 受賞", "v": "イグ・ノーベル物理学賞", "color": "#34D399", "beat": 1},
+            {"k": "成形の秘密", "v": "約9mの腸の硬さムラ", "color": "#FB7185", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "ani-immortal-jellyfish": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "F",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "spark",
+        "color": "#FB7185",
+        "secondary": "#38BDF8",
+        "leftBadge": "傘 4〜10mm",
+        "rightBadge": "若返るクラゲ",
+        "stat": "ポリプへ時間逆行"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "cycle",
+          "centerLabel": "若返り環",
+          "steps": [
+            {"icon": "drop", "title": "ポリプ", "sub": "若い状態で成長", "color": "#38BDF8", "beat": 0},
+            {"icon": "spark", "title": "成熟個体", "sub": "海で子孫を残す", "color": "#FB7185", "beat": 0},
+            {"icon": "warning", "title": "老化・傷", "sub": "普通は溶けて死", "color": "#FBBF24", "beat": 0},
+            {"icon": "dna", "title": "丸まり戻", "sub": "再びポリプへ！", "color": "#34D399", "beat": 1}
+          ],
+          "footer": "老化や傷を合図にライフサイクルを巻き戻す！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "dna",
+          "iconColor": "#FB7185",
+          "iconAccent": "#38BDF8",
+          "subjectLabel": "極小ベニクラゲ",
+          "callouts": [
+            {"title": "細胞の分化転換", "sub": "大人の細胞を初期化", "color": "#FFDA4D", "beat": 0},
+            {"title": "極小サイズ", "sub": "傘の直径は4〜10mm", "color": "#38BDF8", "beat": 1},
+            {"title": "名前の由来", "sub": "透ける赤い消化器", "color": "#FB7185", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "驚異の記録",
+            "icon": "trophy",
+            "title": "連続14回若返り",
+            "sub": "久保田博士の飼育研究",
+            "note": "寿命による死を回避",
+            "color": "#34D399"
+          },
+          "after": {
+            "badge": "本当の弱点",
+            "icon": "warning",
+            "title": "無敵ではない",
+            "sub": "魚に捕食・病気で死亡",
+            "note": "自然界では命を落とす",
+            "color": "#FB7185"
+          },
+          "footer": "老いない＝死なない、ではないのが自然の現実"
+        }
+      }
+    ]
+  },
+  "ani-zebra-stripes-flies": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "G",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "よくある想像",
+          "icon": "paw",
+          "title": "ライオン対策？",
+          "sub": "肉食獣からの迷彩柄",
+          "note": "草原ではむしろ目立つ",
+          "color": "#94A3B8"
+        },
+        "after": {
+          "badge": "有力な役割",
+          "icon": "bug",
+          "title": "強力な虫よけ！",
+          "sub": "吸血アブの着地を妨害",
+          "note": "小さな虫への最強防御",
+          "color": "#FFDA4D"
+        },
+        "footer": "白黒の縞は小さな吸血昆虫への防衛策だった！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "2019実験", "icon": "microscope", "title": "ウマにシマウマ模様の服", "sub": "無地の服とアブの着地数を比較観察", "color": "#38BDF8", "beat": 0},
+            {"badge": "視覚錯乱", "icon": "eye", "title": "縞の直前で減速に失敗！", "sub": "虫が距離感を見失い着地できない", "color": "#FFDA4D", "beat": 1},
+            {"badge": "実験結果", "icon": "check", "title": "跳ね返り・素通りが続出", "sub": "縞模様だけで吸血アブを大幅に防御", "color": "#34D399", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [26.0, -7.0],
+          "scale": 430,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [35.0, -4.0],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {"name": "Kenya", "color": "#F59E0B"},
+            {"name": "Tanzania", "color": "#F59E0B"},
+            {"name": "South Africa", "color": "#10B981"},
+            {"name": "Namibia", "color": "#10B981"}
+          ],
+          "labels": [
+            {"lon": 21.0, "lat": 6.0, "text": "アフリカ大陸", "color": "#CBD5E1", "size": 17}
+          ],
+          "pins": [
+            {"lon": 35.0, "lat": -2.5, "label": "東アフリカ草原", "sub": "感染症を運ぶ吸血虫", "color": "#FB7185", "dx": 28, "dy": -40, "beat": 0},
+            {"lon": 24.0, "lat": -24.0, "label": "南部サバンナ", "sub": "白黒明暗差で目を惑わす", "color": "#FFDA4D", "dx": -14, "dy": 42, "beat": 1}
+          ],
+          "chips": [
+            {"text": "吸血昆虫＝致命的な感染症", "color": "#FB7185", "beat": 0},
+            {"text": "短い毛を強い明暗差で防御", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "通常の黒毛和牛（縞なし）", "val": "100% 基準", "num": 100, "sub": "アブなどの吸血昆虫が多数付着", "color": "#94A3B8", "beat": 0},
+            {"label": "日本の「シマウシ」（白縞）", "val": "約50%に半減", "num": 50, "sub": "虫の付着が半減！", "color": "#34D399", "highlight": true, "beat": 1}
+          ],
+          "footer": "2025年 イグ・ノーベル生物学賞を受賞した快挙！"
+        }
+      }
+    ]
+  },
+  "ani-red-panda-original-name": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "A",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "paw",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "1825年が元祖",
+        "rightBadge": "44年も先輩！",
+        "stat": "元祖は赤茶色！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1825年", "icon": "book", "title": "元祖パンダ", "sub": "キュヴィエ記載", "sub2": "最初は赤茶だけ", "color": "#FB923C", "beat": 0},
+            {"year": "1869年", "icon": "paw", "title": "白黒が登場", "sub": "44年遅れで発見", "sub2": "体がずっと巨大", "color": "#38BDF8", "beat": 1},
+            {"year": "改名の歴史", "icon": "letter", "title": "レッサー追加", "sub": "小さい意味付き", "sub2": "主役の座を譲渡", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "44年後に現れた後輩に「パンダ」の名を譲った歴史"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "別科",
+          "left": {
+            "badge": "白黒パンダ",
+            "icon": "paw",
+            "title": "ジャイアント",
+            "big": "クマ科",
+            "desc": "元祖とは遠い親戚関係",
+            "color": "#94A3B8",
+            "meter": 0.85,
+            "beat": 0
+          },
+          "right": {
+            "badge": "元祖パンダ",
+            "icon": "star",
+            "title": "レッドパンダ",
+            "big": "独立した科",
+            "desc": "英語では赤い毛で命名",
+            "color": "#FB923C",
+            "meter": 0.65,
+            "beat": 1
+          },
+          "footer": "同じ名前でも分類上はまったく別の動物グループ"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {"icon": "paw", "title": "レッサーパンダ科", "sub": "手首の骨が第6の指へ", "color": "#FB923C", "beat": 0},
+            {"icon": "bone", "title": "クマ科（白黒）", "sub": "独立して第6の指を獲得", "color": "#38BDF8", "beat": 0},
+            {"icon": "leaf", "title": "竹食への「収斂進化」", "sub": "別系統でも同じ食性で似た構造へ！", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "ani-glass-frog-liver-blood": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [-80.0, 6.0],
+        "scale": 560,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [-82.0, 8.5],
+        "insetPos": "tr",
+        "highlightCountries": [
+          {"name": "Costa Rica", "color": "#10B981"},
+          {"name": "Panama", "color": "#10B981"},
+          {"name": "Colombia", "color": "#059669"},
+          {"name": "Ecuador", "color": "#34D399"}
+        ],
+        "labels": [
+          {"lon": -73.0, "lat": 3.5, "text": "南米北部", "color": "#A7F3D0", "size": 16}
+        ],
+        "pins": [
+          {"lon": -84.0, "lat": 9.9, "label": "中南米の熱帯雨林", "sub": "透明カエルの生息地", "color": "#34D399", "dx": -16, "dy": -46}
+        ],
+        "chips": [
+          {"text": "お腹が透けるグラスフロッグ", "color": "#34D399"},
+          {"text": "眠る時だけ血の約9割を肝臓へ", "color": "#FB7185"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": "glass_frog_liver"
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {"label": "緑の葉の裏（背景）", "sub": "昼間にじっと眠る隠れ家", "depth": "背景", "color": "#065F46", "ratio": 0.95, "beat": 1},
+            {"label": "半透明の皮膚・筋肉", "sub": "赤血球が消え光が通過", "depth": "透明度UP", "color": "#0D9488", "ratio": 1.05, "beat": 0},
+            {"label": "鏡のような結晶の膜", "sub": "光を反射し赤みを隠す", "depth": "鏡ベール", "color": "#64748B", "ratio": 1.05, "beat": 0},
+            {"label": "肝臓（赤血球89%）", "sub": "赤い血の塊をギュッと収納", "depth": "中心収納", "color": "#991B1B", "ratio": 1.15, "beat": 0}
+          ],
+          "rays": [
+            {"x": 384, "y1": 24, "y2": 212, "color": "#34D399", "bounce": true, "label": "鏡膜で反射", "beat": 1}
+          ],
+          "footer": "「透明化＋鏡のベール」で葉の裏に完全ステルス！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "謎",
+          "left": {
+            "badge": "通常なら危険",
+            "icon": "warning",
+            "title": "赤血球が密集",
+            "big": "血栓が発生",
+            "desc": "血管が詰まり命の危機",
+            "color": "#FB7185",
+            "meter": 0.9,
+            "beat": 0
+          },
+          "right": {
+            "badge": "カエルの奇跡",
+            "icon": "heart",
+            "title": "血栓ゼロで復活",
+            "big": "数分で再循環",
+            "desc": "人間の血栓研究へ応用期待",
+            "color": "#34D399",
+            "meter": 0.95,
+            "beat": 1
+          },
+          "footer": "医学界も注目する「固まらない血液」の謎"
+        }
+      }
+    ]
+  },
+  "ani-parrotfish-white-sand": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [-157.5, 20.6],
+        "scale": 3200,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [-157.8, 21.3],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "United States of America", "color": "#10B981"}
+        ],
+        "labels": [
+          {"lon": -155.5, "lat": 19.6, "text": "ハワイ島", "color": "#A7F3D0", "size": 16},
+          {"lon": -156.4, "lat": 20.85, "text": "マウイ島", "color": "#CBD5E1", "size": 14}
+        ],
+        "pins": [
+          {"lon": -157.85, "lat": 21.31, "label": "ハワイ・オアフ島", "sub": "白砂の多くはブダイ由来", "color": "#FFDA4D", "dx": -34, "dy": -44}
+        ],
+        "chips": [
+          {"text": "太平洋の楽園ハワイ", "color": "#38BDF8"},
+          {"text": "白砂の多くはブダイのフン！", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "STEP 1", "icon": "tooth", "title": "オウム型の前歯でかじる", "sub": "サンゴ表面の藻類を骨格ごと削る", "color": "#38BDF8", "beat": 0},
+            {"badge": "STEP 2", "icon": "gear", "title": "喉の奥「咽頭歯」で粉砕", "sub": "硬いサンゴ骨格を細かくすりつぶす", "color": "#2DD4BF", "beat": 1},
+            {"badge": "STEP 3", "icon": "island", "title": "白い炭酸カルシウム砂へ", "sub": "きめ細かな白砂として海へ排出！", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "gauge",
+          "value": "最大 約7割",
+          "ratio": 0.70,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "label": "ハワイ白砂ビーチのブダイ由来割合",
+          "sub": "大型1匹で年間数百kgもの白砂を生み出す！",
+          "color": "#FFDA4D"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "見た目の誤解",
+            "icon": "cross",
+            "title": "サンゴの悪者？",
+            "sub": "かじって壊すように見える",
+            "note": "実は真逆の働き！",
+            "color": "#FB7185"
+          },
+          "after": {
+            "badge": "本当の役割",
+            "icon": "fish",
+            "title": "サンゴ礁守り神",
+            "sub": "藻類を掃除し新サンゴ育む",
+            "note": "さらに白砂ビーチも生産",
+            "color": "#34D399"
+          },
+          "footer": "海を掃除して美しい砂浜まで届ける守り神！"
+        }
+      }
+    ]
+  },
+  "ani-tardigrade-cryptobiosis": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "microscope",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "体長 1mm未満",
+        "rightBadge": "宇宙でも生還",
+        "stat": "最強モード＝乾眠"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "cycle",
+          "centerLabel": "乾眠の輪",
+          "steps": [
+            {"icon": "leaf", "title": "普段活動", "sub": "コケの中で暮らす", "color": "#34D399", "beat": 0},
+            {"icon": "sun", "title": "周囲乾燥", "sub": "水分を抜いて縮む", "color": "#FB923C", "beat": 0},
+            {"icon": "crystal", "title": "タル乾眠", "sub": "代謝をほぼ停止", "color": "#38BDF8", "beat": 1},
+            {"icon": "drop", "title": "水で復活", "sub": "一滴で元気に戻る", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "水分を抜くだけで生命を一時停止できる奇跡！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "クマムシ乾眠の極限耐久",
+          "bigScore": "宇宙10日間生還",
+          "scoreSub": "2007年の宇宙実験で真空曝露後の繁殖も確認！",
+          "color": "#38BDF8",
+          "rows": [
+            {"k": "極低温耐性", "v": "－200℃以下も生還", "color": "#38BDF8", "beat": 0},
+            {"k": "高温・放射線", "v": "100℃超＆強放射線OK", "color": "#FB923C", "beat": 0},
+            {"k": "2007宇宙実験", "v": "10日間真空→生還＆繁殖", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "弱点",
+          "left": {
+            "badge": "乾眠モード",
+            "icon": "rocket",
+            "title": "地球最強クラス",
+            "big": "宇宙真空OK",
+            "desc": "極限環境にもびくともせず",
+            "color": "#38BDF8",
+            "meter": 0.98,
+            "beat": 0
+          },
+          "right": {
+            "badge": "普段の活動時",
+            "icon": "warning",
+            "title": "超デリケート",
+            "big": "意外に弱い",
+            "desc": "捕食や急変であっさり死ぬ",
+            "color": "#FB7185",
+            "meter": 0.18,
+            "beat": 1
+          },
+          "footer": "無敵になれるのは「乾眠できた時」だけのギャップ！"
+        }
+      }
+    ]
+  },
+  "ani-pistol-shrimp-cavitation": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "wave",
+        "mode": "pulse",
+        "coreLabel": "泡崩壊",
+        "coreColor": "#FFDA4D",
+        "pulseColor": "#38BDF8",
+        "callouts": [
+          {"val": "時速100km", "label": "超高速の水流噴射", "color": "#38BDF8", "beat": 0},
+          {"val": "約4700℃", "label": "一瞬太陽の表面並み", "color": "#FB923C", "beat": 0},
+          {"val": "水中衝撃波", "label": "離れた獲物を気絶！", "color": "#FFDA4D", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": "pistol_shrimp_bubble"
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "鉄の融点（参考）", "val": "約1,538℃", "num": 1538, "color": "#94A3B8", "beat": 0},
+            {"label": "テッポウエビの泡（瞬間）", "val": "約4,700℃！", "num": 4700, "sub": "微かな発光＆ソナー撹乱の爆音", "color": "#FB923C", "highlight": true, "beat": 0},
+            {"label": "太陽の表面温度", "val": "約5,500℃", "num": 5500, "sub": "泡崩壊の一瞬はほぼ太陽並み！", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "群れの爆音は潜水艦のソナーを撹乱するレベル！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "大ピンチ", "icon": "warning", "title": "大ハサミ喪失", "sub": "自慢の鉄砲側が", "sub2": "取れてしまう", "color": "#FB7185", "beat": 0},
+            {"year": "脱皮で変化", "icon": "gear", "title": "左右が逆転！", "sub": "残った小ハサミが", "sub2": "巨大化を開始", "color": "#38BDF8", "beat": 0},
+            {"year": "再生完了", "icon": "spark", "title": "新・鉄砲完成", "sub": "元の側には小ハサミ", "sub2": "左右スイッチ再生", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "左右の役割を入れ替えて最強の武器を素早く復旧！"
+        }
+      }
+    ]
+  },
+  "ani-koala-fingerprints": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "F",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [137.0, -26.5],
+        "scale": 520,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [148.0, -29.0],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "Australia", "color": "#0EA5E9"}
+        ],
+        "labels": [
+          {"lon": 133.0, "lat": -25.0, "text": "オーストラリア", "color": "#BAE6FD", "size": 18}
+        ],
+        "pins": [
+          {"lon": 150.5, "lat": -28.0, "label": "東部ユーカリ林", "sub": "コアラの主な生息域", "color": "#34D399", "dx": -34, "dy": -38},
+          {"lon": 138.6, "lat": -34.9, "label": "アデレード大", "sub": "1996年に指紋を報告", "color": "#FFDA4D", "dx": -26, "dy": 42}
+        ],
+        "chips": [
+          {"text": "霊長類ではない有袋類", "color": "#38BDF8"},
+          {"text": "顕微鏡でも人間そっくりの指紋", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "1億年前分岐", "sub": "哺乳類の進化系統", "icon": "dna"},
+          "nodes": [
+            {"tag": "霊長類", "title": "人間・サル", "sub": "渦巻き指紋あり ✓", "color": "#38BDF8", "beat": 0},
+            {"tag": "有袋類・唯一", "title": "コアラ", "sub": "そっくり指紋 ✓", "color": "#FFDA4D", "beat": 1},
+            {"tag": "有袋類・近縁", "title": "ウォンバット", "sub": "指紋なし ✕", "color": "#94A3B8", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {"icon": "tree", "title": "細い枝をガッチリ把握", "sub": "すべり止めグリップが必要", "color": "#34D399", "beat": 0},
+            {"icon": "leaf", "title": "ユーカリを1枚ずつ厳選", "sub": "繊細な触覚で葉を判別", "color": "#38BDF8", "beat": 0},
+            {"icon": "hand", "title": "霊長類と同じ「収斂進化」", "sub": "遠い系統でも同じ指紋を進化！", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "hand",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#34D399",
+          "subjectLabel": "コアラの前足構造",
+          "callouts": [
+            {"title": "1996年の報告", "sub": "電子顕微鏡でも判別困難", "color": "#38BDF8", "beat": 0},
+            {"title": "親指役が2本！", "sub": "5本指のうち2本が対向", "color": "#FFDA4D", "beat": 1},
+            {"title": "木登り特化型", "sub": "枝を挟み込み落下防止", "color": "#34D399", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "ani-icefish-clear-blood": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "G",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [10.0, -82.0],
+        "scale": 410,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [10.0, -70.0],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "Antarctica", "color": "#BAE6FD"}
+        ],
+        "labels": [
+          {"lon": 10.0, "lat": -82.0, "text": "南極大陸", "color": "#0F172A", "size": 17}
+        ],
+        "zones": [
+          {"lon": -45.0, "lat": -63.0, "radiusPx": 50, "color": "#38BDF8", "label": "南極海", "beat": 0}
+        ],
+        "pins": [
+          {"lon": -58.0, "lat": -62.5, "label": "コオリウオ生息域", "sub": "水温－1℃の極寒の海", "color": "#FFDA4D", "dx": 52, "dy": -36}
+        ],
+        "chips": [
+          {"text": "脊椎動物で唯一の例外", "color": "#38BDF8"},
+          {"text": "血液が水のように無色透明！", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "比較",
+          "left": {
+            "badge": "普通の脊椎動物",
+            "icon": "drop",
+            "title": "赤い血液",
+            "big": "ヘモグロビン有",
+            "desc": "赤血球が酸素を運ぶ",
+            "color": "#FB7185",
+            "meter": 0.92,
+            "beat": 0
+          },
+          "right": {
+            "badge": "コオリウオ科",
+            "icon": "ice",
+            "title": "無色透明の血",
+            "big": "ヘモグロビン無",
+            "desc": "赤血球ほぼゼロ・エラ真っ白",
+            "color": "#38BDF8",
+            "meter": 0.08,
+            "beat": 1
+          },
+          "footer": "赤い酸素の運び屋を丸ごと捨てた奇跡の魚！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {"icon": "ice", "title": "－1℃の極寒海水", "sub": "酸素がたっぷり溶け込む", "color": "#38BDF8", "beat": 0},
+            {"icon": "fish", "title": "低代謝＆無鱗の皮膚", "sub": "皮膚からも直接酸素吸収", "color": "#2DD4BF", "beat": 1},
+            {"icon": "check", "title": "赤血球なしでも生存OK！", "sub": "冷たい海の利点を活かす逆転技", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "heart",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "極寒仕様のボディ",
+          "callouts": [
+            {"title": "サラサラ透明血", "sub": "低温でもドロドロしない", "color": "#38BDF8", "beat": 0},
+            {"title": "巨大な心臓", "sub": "大量の透明血を全身へ", "color": "#FFDA4D", "beat": 1},
+            {"title": "2013年の快挙", "sub": "葛西臨海水族園が初孵化", "color": "#34D399", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "ani-bombardier-beetle-spray": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "A",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bug",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "日本にも生息",
+        "rightBadge": "お尻から噴射",
+        "stat": "約100℃の熱ガス"
+      }
+    },
+    "insights": [
+      {
+        "visual": "bombardier_beetle_chamber"
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {"icon": "flame", "word": "Bombardier", "meaning": "砲撃手・砲兵", "lang": "英語名", "color": "#FB923C", "beat": 0},
+            {"icon": "bug", "word": "Beetle", "meaning": "甲虫（ゴミムシ）", "lang": "英語名", "color": "#38BDF8", "beat": 0}
+          ],
+          "resultTag": "英語名は物騒な「砲撃甲虫」",
+          "result": "自在な照準で精密射撃！",
+          "resultSub": "お尻の先を曲げて襲われた方向へ正確に狙い撃ち"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "2018神戸大", "icon": "warning", "title": "カエル丸飲み", "sub": "ヒキガエルの胃へ", "sub2": "絶体絶命ピンチ", "color": "#FB7185", "beat": 0},
+            {"year": "胃内で反撃", "icon": "flame", "title": "熱ガス炸裂！", "sub": "胃の中で100℃発射", "sub2": "カエルが悶絶", "color": "#FB923C", "beat": 1},
+            {"year": "大逆転", "icon": "check", "title": "吐き出させ生還", "sub": "生きたまま脱出", "sub2": "驚異の防御兵器", "color": "#34D399", "beat": 1}
+          ],
+          "footer": "丸飲みされても胃の中から反撃する最強の昆虫！"
+        }
+      }
+    ]
+  },
+  "polar-bear-skin": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [-15.0, 80.0],
+        "scale": 380,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [-15.0, 76.0],
+        "insetPos": "bl",
+        "highlightCountries": [
+          {"name": "Greenland", "color": "#BAE6FD"},
+          {"name": "Norway", "color": "#38BDF8"},
+          {"name": "Canada", "color": "#0284C7"},
+          {"name": "Russia", "color": "#0369A1"}
+        ],
+        "zones": [
+          {"lon": 0.0, "lat": 82.0, "radiusPx": 66, "color": "#38BDF8", "label": "北極海", "beat": 0}
+        ],
+        "pins": [
+          {"lon": 16.0, "lat": 78.2, "label": "北極圏（－40℃）", "sub": "ホッキョクグマ生息域", "color": "#FFDA4D", "dx": 48, "dy": 44}
+        ],
+        "chips": [
+          {"text": "外見は真っ白なシロクマ", "color": "#E2E8F0"},
+          {"text": "毛の下の地肌は真っ黒！", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": "polar_bear_fur_optics"
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "両立",
+          "left": {
+            "badge": "外側の体毛",
+            "icon": "ice",
+            "title": "透明な中空毛",
+            "big": "雪に紛れる白",
+            "desc": "光の乱反射で迷彩効果",
+            "color": "#BAE6FD",
+            "meter": 0.92,
+            "beat": 0
+          },
+          "right": {
+            "badge": "内側の地肌",
+            "icon": "sun",
+            "title": "真っ黒な皮膚",
+            "big": "太陽熱を吸収",
+            "desc": "黒い服と同じく効率保温",
+            "color": "#FFDA4D",
+            "meter": 0.95,
+            "beat": 1
+          },
+          "footer": "外は迷彩の白、内は吸熱の黒という二重の利点！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {"label": "透明な中空の毛", "sub": "空洞に温かい空気をため断熱", "depth": "第1層", "color": "#0EA5E9", "ratio": 1.1, "beat": 0},
+            {"label": "真っ黒な地肌", "sub": "届いた太陽熱を効率吸収", "depth": "第2層", "color": "#1E293B", "ratio": 0.9, "beat": 0},
+            {"label": "分厚い皮下脂肪層", "sub": "氷点下の海でも体温キープ", "depth": "第3層", "color": "#B45309", "ratio": 1.25, "beat": 1}
+          ],
+          "rays": [
+            {"x": 385, "y1": 24, "y2": 182, "color": "#FFDA4D", "label": "太陽熱吸収", "beat": 0}
+          ],
+          "footer": "－40℃の北極を耐える最強3層の天然防寒スーツ！"
+        }
+      }
+    ]
+  },
+  "ani-hippo-riverbed-walking": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "よくある誤解",
+          "icon": "wave",
+          "title": "水泳の達人？",
+          "sub": "スイスイ浮いて泳ぐ姿",
+          "note": "✕ 浮くことも泳ぐのも不可",
+          "color": "#38BDF8"
+        },
+        "after": {
+          "badge": "驚きの真実",
+          "icon": "paw",
+          "title": "川底を歩く！",
+          "sub": "沈んで底を蹴り進む",
+          "note": "✓ 水中ウォーキング派",
+          "color": "#FFDA4D"
+        },
+        "footer": "川の主・カバはまさかの「泳げない巨体」だった！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {"label": "水面（浮けない）", "sub": "手足をかいて泳ぐことは不可", "depth": "水面", "color": "#0EA5E9", "ratio": 0.95, "beat": 0},
+            {"label": "水中（高密度で沈降）", "sub": "緻密な骨と筋肉がぎっしり", "depth": "高密度", "color": "#0369A1", "ratio": 1.15, "beat": 0},
+            {"label": "川底（歩行ステージ）", "sub": "そのまま沈んで足をつけ前進", "depth": "川底", "color": "#78350F", "ratio": 1.1, "beat": 1}
+          ],
+          "movers": [
+            {"icon": "paw", "x": 386, "fromY": 72, "toY": 286, "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "重い骨と筋肉＝天然のウエイトで川底に沈む！"
+        }
+      },
+      {
+        "visual": "hippo_riverbed_walk"
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "カバの水辺サバイバル能力",
+          "bigScore": "最大 16時間/日",
+          "scoreSub": "乾燥と強い日差しから皮膚を守るため水中で生活",
+          "color": "#38BDF8",
+          "rows": [
+            {"k": "日中の水中滞在", "v": "最大 約16時間", "color": "#38BDF8", "beat": 0},
+            {"k": "息止め時間", "v": "およそ 5分間キープ", "color": "#34D399", "beat": 1},
+            {"k": "水中移動スタイル", "v": "川底歩き＆キック跳躍", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "ani-panda-wrist-thumb": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bone",
+        "color": "#34D399",
+        "secondary": "#FFDA4D",
+        "leftBadge": "5本指＋1本",
+        "rightBadge": "偽の親指！",
+        "stat": "正体は手首の骨"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "hand",
+          "iconColor": "#FFFDF7",
+          "iconAccent": "#34D399",
+          "subjectLabel": "パンダの前足骨格",
+          "callouts": [
+            {"title": "本来の5本指", "sub": "横並びの肉食型の前足", "color": "#38BDF8", "beat": 0},
+            {"title": "橈側種子骨", "sub": "手首の骨が親指状に突出", "color": "#FFDA4D", "beat": 0},
+            {"title": "竹を挟み込む", "sub": "5本指と向かい合い把握", "color": "#34D399", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "元の分類", "icon": "paw", "title": "食肉目のクマ", "sub": "ライオンと同類", "sub2": "肉食の体と前足", "color": "#FB7185", "beat": 0},
+            {"year": "食性転換", "icon": "leaf", "title": "竹を主食に", "sub": "ライバル少ない", "sub2": "竹林へ進出適応", "color": "#34D399", "beat": 1},
+            {"year": "骨格改造", "icon": "bone", "title": "手首が親指化", "sub": "第6の指を獲得", "sub2": "細い茎も握れる", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "肉食の体のまま竹をつかむための大胆な進化改造！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "gauge",
+          "value": "1日の大半",
+          "ratio": 0.74,
+          "minLabel": "休息",
+          "maxLabel": "食事",
+          "label": "肉食の名残で消化効率が低く食べ続ける毎日",
+          "sub": "座って竹を握る姿＝手首の骨の進化のたまもの！",
+          "color": "#34D399"
+        }
+      }
+    ]
+  },
+  "ani-beaver-iron-teeth": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "tooth",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "サビ色前歯",
+        "rightBadge": "鉄コート済み",
+        "stat": "太い木も倒す歯"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "比較",
+          "left": {
+            "badge": "人間の前歯",
+            "icon": "tooth",
+            "title": "白いエナメル質",
+            "big": "カルシウム主体",
+            "desc": "硬い木を削る仕様ではない",
+            "color": "#E2E8F0",
+            "meter": 0.45,
+            "beat": 0
+          },
+          "right": {
+            "badge": "ビーバーの前歯",
+            "icon": "spark",
+            "title": "鉄入りエナメル",
+            "big": "サビ色オレンジ",
+            "desc": "超硬質ですり減りにくい！",
+            "color": "#FB923C",
+            "meter": 0.96,
+            "beat": 1
+          },
+          "footer": "表面を鉄分で武装した自然界の工具マスター！"
+        }
+      },
+      {
+        "visual": "beaver_iron_tooth"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "ダム建設", "icon": "tree", "title": "木を倒して川をせき止める", "sub": "深い池を作り外敵の侵入をガード", "color": "#34D399", "beat": 0},
+            {"badge": "安全な巣", "icon": "wave", "title": "入口が水中の鉄壁ハウス", "sub": "家族を守る天然の安全シェルター", "color": "#38BDF8", "beat": 0},
+            {"badge": "一生伸びる", "icon": "tooth", "title": "毎日の木かじりで長さ調整", "sub": "一生伸び続ける鉄の歯を整える習慣", "color": "#FB923C", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "ani-owl-head-270": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "F",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "scale_chart",
+        "mode": "gauge",
+        "value": "最大 270°",
+        "ratio": 0.75,
+        "minLabel": "0°",
+        "maxLabel": "360°",
+        "label": "体を動かさず真後ろまで見渡せる首",
+        "sub": "人間なら大事故のねじれに耐える驚異の構造！",
+        "color": "#FFDA4D"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "頸椎",
+          "left": {
+            "badge": "人間",
+            "icon": "eye",
+            "title": "眼球が動く",
+            "big": "首の骨 7個",
+            "desc": "目を動かして周囲を確認",
+            "color": "#38BDF8",
+            "meter": 0.5,
+            "beat": 0
+          },
+          "right": {
+            "badge": "フクロウ",
+            "icon": "bird",
+            "title": "目は頭骨に固定",
+            "big": "首の骨 14個",
+            "desc": "2倍の骨で大きく周囲を見る",
+            "color": "#FFDA4D",
+            "meter": 1.0,
+            "beat": 1
+          },
+          "footer": "眼球が動かない弱点を「14個の首の骨」で逆転！"
+        }
+      },
+      {
+        "visual": "owl_neck_270"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {"icon": "drop", "title": "顎下の血液タンク", "sub": "一時的に血液をためる膨らみ", "color": "#FB7185", "beat": 0},
+            {"icon": "heart", "title": "血管バイパス経路", "sub": "詰まっても迂回ルートで送血", "color": "#38BDF8", "beat": 1},
+            {"icon": "brain", "title": "270°ひねっても酸欠ゼロ！", "sub": "二重の予備機構で脳を完全保護", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "ani-common-swift-10-months": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "G",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "clock_diff",
+        "mode": "calendar",
+        "left": {
+          "month": "夏・巣立ち",
+          "day": "8月",
+          "sub": "大空へ離陸！",
+          "note": "ここから着地なし",
+          "color": "#38BDF8"
+        },
+        "right": {
+          "month": "翌年・繁殖期",
+          "day": "6月",
+          "sub": "約10か月後！",
+          "note": "ついに地面へ帰還",
+          "color": "#FFDA4D"
+        },
+        "jumpLabel": "約10か月",
+        "footer": "1年の大半を空の上で暮らす究極の飛翔鳥！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [12.0, 28.0],
+          "scale": 310,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [13.2, 55.7],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {"name": "Sweden", "color": "#FFDA4D"}
+          ],
+          "routes": [
+            {
+              "points": [[13.2, 55.7], [8.0, 35.0], [16.0, 4.0]],
+              "color": "#38BDF8",
+              "style": "current",
+              "animated": true,
+              "label": "無着陸の空中移動",
+              "labelAt": [10.0, 30.0],
+              "dx": 72,
+              "dy": 0,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {"lon": 13.2, "lat": 55.7, "label": "スウェーデン・ルンド大", "sub": "99%超の空中生活を実証", "color": "#FFDA4D", "dx": 48, "dy": -34, "beat": 0},
+            {"lon": 16.0, "lat": 4.0, "label": "越冬地の上空", "sub": "10か月着地ゼロ個体も！", "color": "#38BDF8", "dx": 14, "dy": 40, "beat": 1}
+          ],
+          "chips": [
+            {"text": "99%以上が空の上", "color": "#38BDF8", "beat": 0},
+            {"text": "最長10か月・無着陸記録", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "空中で完結", "sub": "降りない生活術", "icon": "bird"},
+          "nodes": [
+            {"tag": "食事", "title": "空中捕食", "sub": "飛ぶ虫をそのまま食べる", "color": "#34D399", "beat": 0},
+            {"tag": "水分補給", "title": "水面かすめ", "sub": "着水せず飛んだまま飲む", "color": "#38BDF8", "beat": 0},
+            {"tag": "睡眠の謎", "title": "高空で滑空", "sub": "飛びながら眠る可能性", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "空の上の生活（非繁殖期）", "val": "約10か月", "num": 10, "sub": "地上の天敵を避け鎌形の翼で飛び続ける", "color": "#38BDF8", "highlight": true, "beat": 1},
+            {"label": "地面に降りる（繁殖期のみ）", "val": "約2か月", "num": 2, "color": "#34D399", "beat": 0}
+          ],
+          "footer": "地面に降りるのは卵とヒナを育てる約2か月だけ！"
+        }
+      }
+    ]
+  },
+  "ani-kingfisher-shinkansen": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "A",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "train",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "500系新幹線",
+        "rightBadge": "小鳥カワセミ",
+        "stat": "嘴の形を応用！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "wave",
+          "mode": "pulse",
+          "coreLabel": "爆音！",
+          "coreColor": "#FB7185",
+          "pulseColor": "#FFDA4D",
+          "callouts": [
+            {"val": "時速300km", "label": "トンネル進入で空気圧縮", "color": "#38BDF8", "beat": 0},
+            {"val": "微気圧波", "label": "出口でドーンと爆音発生", "color": "#FB7185", "beat": 0},
+            {"val": "最大の壁", "label": "住宅地の騒音抑制が急務", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": "kingfisher_shinkansen"
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "自然模倣技術", "sub": "バイオミミクリー", "icon": "lightbulb"},
+          "nodes": [
+            {"tag": "先頭ノーズ", "title": "カワセミ嘴", "sub": "トンネル爆音を大幅削減", "color": "#38BDF8", "beat": 0},
+            {"tag": "パンタグラフ", "title": "フクロウ羽", "sub": "ギザギザで羽音を消去", "color": "#FFDA4D", "beat": 0},
+            {"tag": "世界が注目", "title": "日本の鉄道", "sub": "自然の進化に学ぶ傑作", "color": "#34D399", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "ani-honeyguide-human-mutualism": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [35.0, -10.5],
+        "scale": 520,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [36.0, -11.0],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "Tanzania", "color": "#34D399"},
+          {"name": "Mozambique", "color": "#F59E0B"},
+          {"name": "Kenya", "color": "#10B981"}
+        ],
+        "labels": [
+          {"lon": 34.8, "lat": -6.2, "text": "タンザニア", "color": "#A7F3D0", "size": 17},
+          {"lon": 36.2, "lat": -16.2, "text": "モザンビーク", "color": "#FEF08A", "size": 17}
+        ],
+        "pins": [
+          {"lon": 35.5, "lat": -4.0, "label": "東アフリカの森", "sub": "ノドグロミツオシエ生息", "color": "#34D399", "dx": 42, "dy": -36},
+          {"lon": 37.5, "lat": -12.3, "label": "モザンビーク北部", "sub": "合図で会話する研究地", "color": "#FFDA4D", "dx": 52, "dy": 38}
+        ],
+        "chips": [
+          {"text": "野生の鳥が人間を巣へ案内", "color": "#34D399"},
+          {"text": "狙いはミツロウと幼虫", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "STEP 1", "icon": "bird", "title": "鳴き声で人間を巣へ誘導", "sub": "木から木へ飛びハチの巣まで案内", "color": "#38BDF8", "beat": 0},
+            {"badge": "STEP 2", "icon": "flame", "title": "人間が煙でハチを追い払う", "sub": "頑丈な巣を開けて貴重な蜂蜜を採取", "color": "#FB923C", "beat": 1},
+            {"badge": "STEP 3", "icon": "spark", "title": "残ったミツロウと幼虫を獲得", "sub": "鳥もお腹いっぱい報酬をいただく！", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "共生",
+          "left": {
+            "badge": "鳥のメリット",
+            "icon": "bird",
+            "title": "巣を安全攻略",
+            "big": "ミツロウ・幼虫",
+            "desc": "道具と火を使う人間を頼る",
+            "color": "#34D399",
+            "meter": 0.9,
+            "beat": 0
+          },
+          "right": {
+            "badge": "人間のメリット",
+            "icon": "person",
+            "title": "発見率が急増",
+            "big": "貴重な蜂蜜",
+            "desc": "森の奥の巣を効率よく発見",
+            "color": "#FFDA4D",
+            "meter": 0.92,
+            "beat": 1
+          },
+          "footer": "お互いの弱点を補い合う見事な「相利共生」！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "完全な野生", "icon": "tree", "title": "飼育ゼロ相棒", "sub": "訓練もペット化も", "sub2": "一切なしの野生鳥", "color": "#34D399", "beat": 0},
+            {"year": "地域特有の声", "icon": "soundwave", "title": "人間から合図", "sub": "蜂蜜採り特有の", "sub2": "掛け声で鳥を呼ぶ", "color": "#38BDF8", "beat": 1},
+            {"year": "双方向会話", "icon": "heart", "title": "鳥が応えて集合", "sub": "人の合図に反応し", "sub2": "協力する奇跡の絆", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "完全に野生のまま掛け声で通じ合う異種間の絆！"
+        }
+      }
+    ]
+  },
+  "ani-greenland-shark-eye-lens": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [-36.0, 68.0],
+        "scale": 520,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [-40.0, 70.0],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "Greenland", "color": "#BAE6FD"},
+          {"name": "Iceland", "color": "#38BDF8"},
+          {"name": "Norway", "color": "#0284C7"}
+        ],
+        "labels": [
+          {"lon": -42.0, "lat": 72.5, "text": "グリーンランド", "color": "#0F172A", "size": 16},
+          {"lon": -19.0, "lat": 65.0, "text": "アイスランド", "color": "#BAE6FD", "size": 14}
+        ],
+        "zones": [
+          {"lon": -30.0, "lat": 64.0, "radiusPx": 56, "color": "#38BDF8", "label": "北大西洋", "beat": 0}
+        ],
+        "pins": [
+          {"lon": -36.0, "lat": 63.0, "label": "ニシオンデンザメ", "sub": "極寒深海の最長寿ザメ", "color": "#FFDA4D", "dx": 28, "dy": 48}
+        ],
+        "chips": [
+          {"text": "脊椎動物最長寿・最低272歳", "color": "#FFDA4D"},
+          {"text": "年齢の鍵は「目の水晶体」", "color": "#38BDF8"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "eye",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "タイムカプセル水晶体",
+          "callouts": [
+            {"title": "軟骨は年輪なし", "sub": "硬い骨がなく長年謎", "color": "#94A3B8", "beat": 0},
+            {"title": "不変の水晶体", "sub": "胎児期から一生残存", "color": "#FFDA4D", "beat": 1},
+            {"title": "放射性炭素分析", "sub": "ついに年齢推定に成功", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "体長5mメスの最低年齢", "val": "最低 272歳", "num": 272, "sub": "推定約400歳（江戸時代生まれも！）", "color": "#FFDA4D", "highlight": true, "beat": 0},
+            {"label": "メスが大人になる年齢", "val": "約 150歳！", "num": 150, "sub": "150年かけて繁殖可能へ", "color": "#38BDF8", "beat": 1},
+            {"label": "人間の寿命（参考）", "val": "約 80〜100歳", "num": 90, "sub": "まだ子ども時代", "color": "#94A3B8", "beat": 0}
+          ],
+          "footer": "常識外れの長寿＆超スロー成長の深海ザメ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "長寿の秘訣",
+            "icon": "ice",
+            "title": "極寒スロー生活",
+            "sub": "冷たい海で低代謝維持",
+            "note": "何百年も生きる省エネ体",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "深刻な課題",
+            "icon": "warning",
+            "title": "回復に数百年",
+            "sub": "漁業での混獲が大打撃",
+            "note": "世代交代が極めて遅い",
+            "color": "#FB7185"
+          },
+          "footer": "奇跡の長寿ザメを守るため、混獲防止の保護が急務"
+        }
+      }
+    ]
+  },
+  "ani-barreleye-tubular-eyes": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "eye",
+        "color": "#34D399",
+        "secondary": "#38BDF8",
+        "leftBadge": "頭が透明ドーム",
+        "rightBadge": "緑の筒＝本物の目",
+        "stat": "深海のSF生物"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "みんな騙される",
+            "icon": "cross",
+            "title": "顔の前の2穴",
+            "sub": "目に見えるけど実は鼻！",
+            "note": "においを感じる嗅覚器官",
+            "color": "#FB7185"
+          },
+          "after": {
+            "badge": "本物の目！",
+            "icon": "eye",
+            "title": "頭の中の緑の筒",
+            "sub": "透明ドーム内で集光",
+            "note": "深海の微かな光を捕捉",
+            "color": "#34D399"
+          },
+          "footer": "口の上の穴は鼻、透明な頭の中が本物の目だった！"
+        }
+      },
+      {
+        "visual": "barreleye_skull"
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "長年の謎", "icon": "warning", "title": "網だと破損", "sub": "引き上げると破れ", "sub2": "構造が全く不明", "color": "#94A3B8", "beat": 0},
+            {"year": "2009年判明", "icon": "telescope", "title": "探査機で撮影", "sub": "生きた姿の目が", "sub2": "回る様子を確認！", "color": "#38BDF8", "beat": 0},
+            {"year": "驚きの役割", "icon": "check", "title": "毒針を防ぐ盾", "sub": "クラゲの刺胞から", "sub2": "大切な目を保護", "color": "#34D399", "beat": 1}
+          ],
+          "footer": "透明ドームは「深海の展望窓」兼「毒針シールド」"
+        }
+      }
+    ]
+  },
+  "bio-amami-puffer-nest": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [129.6, 29.2],
+        "scale": 3200,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [129.49, 28.38],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {"name": "鹿児島県", "color": "#F59E0B"}
+        ],
+        "labels": [
+          {"lon": 130.6, "lat": 31.6, "text": "鹿児島本土", "color": "#FEF08A", "size": 16},
+          {"lon": 127.8, "lat": 26.5, "text": "沖縄本島", "color": "#CBD5E1", "size": 15}
+        ],
+        "zones": [
+          {"lon": 129.49, "lat": 28.38, "radiusPx": 38, "color": "#38BDF8", "beat": 0}
+        ],
+        "pins": [
+          {"lon": 129.49, "lat": 28.38, "label": "鹿児島県・奄美大島", "sub": "海底に直径2mの幾何学模様", "color": "#FFDA4D", "dx": 56, "dy": -36}
+        ],
+        "chips": [
+          {"text": "奄美大島沖の海底", "color": "#38BDF8"},
+          {"text": "小さなフグが作る愛の産卵床", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1995年発見", "icon": "spark", "title": "海底の謎模様", "sub": "奄美大島沖で発見", "sub2": "宇宙人説も話題に", "color": "#38BDF8", "beat": 0},
+            {"year": "正体判明", "icon": "fish", "title": "小さなフグ作", "sub": "ヒレで砂を掘る", "sub2": "オスの姿を確認", "color": "#2DD4BF", "beat": 1},
+            {"year": "2014年登録", "icon": "star", "title": "新種として命名", "sub": "アマミホシゾラ", "sub2": "フグとして登録！", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "19年越しのミステリー解明で誕生した日本固有の新種！"
+        }
+      },
+      {
+        "visual": "amami_puffer_circle"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "流体力学", "icon": "wave", "title": "放射状の溝が潮流を弱める", "sub": "細かな柔らかい砂だけが中心へ集合", "color": "#38BDF8", "beat": 0},
+            {"badge": "メスの審査", "icon": "fish", "title": "仕上がりを確かめ中心に産卵", "sub": "美しい巣ほどメスに選ばれやすい", "color": "#FB7185", "beat": 1},
+            {"badge": "イクメン", "icon": "heart", "title": "孵化までオスが卵を守り抜く", "sub": "美しさと機能美が融合した愛の巣！", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  }
+}

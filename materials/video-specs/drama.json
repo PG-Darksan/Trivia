@@ -1,0 +1,1046 @@
+{
+  "drm-nigehaji-proverb": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [17.5, 47.4],
+        "scale": 780,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [19.04, 47.5],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "Hungary", "color": "#FFDA4D"}
+        ],
+        "labels": [
+          {"lon": 10.4, "lat": 51.2, "text": "ドイツ", "color": "#CBD5E1", "size": 15},
+          {"lon": 12.6, "lat": 42.7, "text": "イタリア", "color": "#CBD5E1", "size": 15}
+        ],
+        "zones": [
+          {"lon": 19.4, "lat": 47.2, "radiusPx": 34, "color": "#FFDA4D"}
+        ],
+        "pins": [
+          {"lon": 19.04, "lat": 47.5, "label": "ハンガリー", "sub": "ことわざ発祥の地", "color": "#FFDA4D", "dx": 42, "dy": -48}
+        ],
+        "chips": [
+          {"text": "中欧ハンガリーの古いことわざ", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {"icon": "letter", "word": "逃げるは恥", "meaning": "Szégyen a futás", "lang": "ハンガリー語", "color": "#38BDF8", "beat": 0},
+            {"icon": "spark", "word": "だが役に立つ", "meaning": "de hasznos.", "lang": "前向きな知恵", "color": "#FB7185", "beat": 0}
+          ],
+          "resultTag": "本来の意味",
+          "result": "自分の戦う場所を選べ！",
+          "resultSub": "新しい生き方を探す物語にぴったりの題名"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "原作漫画", "icon": "book", "title": "海野つなみ命名", "sub": "海外のことわざから", "sub2": "印象的な題名を選定", "color": "#38BDF8", "beat": 0},
+            {"year": "2016年秋", "icon": "tv", "title": "連ドラ化で人気", "sub": "放送回を重ねるたび", "sub2": "視聴率が急上昇！", "color": "#2DD4BF", "beat": 0},
+            {"year": "最終回", "icon": "trophy", "title": "20%超の大ヒット", "sub": "国民的ラブコメへ", "sub2": "社会現象を巻き起こす", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "原作からドラマへ！口コミで伸び続けた傑作"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {"icon": "music", "title": "恋ダンス大流行", "sub": "忘年会やSNSを席巻", "color": "#FB7185", "beat": 0},
+            {"icon": "globe", "title": "ハンガリー注目", "sub": "大使館も大喜び！", "color": "#38BDF8", "beat": 1},
+            {"icon": "heart", "title": "国境を越えた文化交流！", "sub": "ことわざの縁が両国の距離を縮めた", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "drm-hanzawa-bank": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "building",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "東京中央銀行",
+        "rightBadge": "倍返しだ！",
+        "stat": "最終回 42.2%"
+      }
+    },
+    "insights": [
+      {
+        "visual": "hanzawa_merger_factions"
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "book",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#38BDF8",
+          "subjectLabel": "原作者・池井戸潤",
+          "callouts": [
+            {"title": "元メガバンク行員", "sub": "大卒後に金融現場へ", "color": "#38BDF8", "beat": 0},
+            {"title": "融資と出向の重み", "sub": "銀行内部を知り尽くす", "color": "#FB7185", "beat": 1},
+            {"title": "圧巻の交渉劇", "sub": "リアルな緊張感の源泉", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "2013年『半沢直樹』最終回レコード",
+          "bigScore": "42.2%",
+          "scoreSub": "関東地区・平均世帯視聴率（平成ドラマ史に残る記録）",
+          "color": "#FFDA4D",
+          "rows": [
+            {"k": "瞬間最高視聴率", "v": "驚異の 46.7%！", "color": "#FB7185", "beat": 0},
+            {"k": "2013年 流行語大賞", "v": "「倍返し」が受賞", "color": "#FFDA4D", "beat": 1},
+            {"k": "放送の熱狂", "v": "日曜夜に日本中が釘付け", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "drm-odoru-aoshima-job": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {"badge": "脱サラ前", "icon": "building", "title": "敏腕営業マン", "sub": "名刺交換＆交渉のプロ", "note": "元サラリーマン", "color": "#38BDF8"},
+        "after": {"badge": "脱サラ後", "icon": "person", "title": "湾岸署の刑事", "sub": "主人公・青島俊作", "note": "現場の常識を覆す！", "color": "#FFDA4D"},
+        "footer": "会社員目線が刑事ドラマの常識を破壊した！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "対比",
+          "left": {"badge": "警視庁＝本店", "icon": "building", "title": "キャリア組", "big": "会議室で指揮", "desc": "縦割りと組織の論理", "color": "#FB7185", "meter": 0.84, "beat": 0},
+          "right": {"badge": "湾岸署＝支店", "icon": "person", "title": "所轄の現場", "big": "名刺と予算！", "desc": "全国の会社員が共感", "color": "#38BDF8", "meter": 0.96, "beat": 1},
+          "footer": "警察を「本店と支店」で描いた革命的視点"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "転身", "icon": "building", "title": "脱サラして警察官へ", "sub": "敏腕営業マンから新たな挑戦", "color": "#38BDF8", "beat": 0},
+            {"badge": "配属", "icon": "pin", "title": "交番勤務→湾岸署刑事課", "sub": "組織の壁に直面する現場へ", "color": "#2DD4BF", "beat": 0},
+            {"badge": "痛快劇", "icon": "spark", "title": "交渉力と人懐っこさで突破", "sub": "営業スキルが現場を動かす武器に！", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "営業マンならではの強みが物語を熱くした"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "1997年 連続ドラマ", "val": "人気爆発", "num": 52, "sub": "口コミで熱狂ファン拡大", "color": "#38BDF8", "beat": 0},
+            {"label": "1998年 劇場版 第1作", "val": "101.0億円", "num": 101, "sub": "映画界でも大ヒット！", "color": "#2DD4BF", "beat": 0},
+            {"label": "2003年 劇場版 第2作", "val": "173.5億円", "num": 173.5, "sub": "22年間・邦画実写歴代1位！", "color": "#FFDA4D", "highlight": true, "beat": 1}
+          ],
+          "footer": "テレビから映画へ！22年間破られなかった金字塔"
+        }
+      }
+    ]
+  },
+  "drm-nobuta-original-char": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "F",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "star",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "草野彰は限定",
+        "rightBadge": "山下智久が熱演",
+        "stat": "2005年 名作"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {"badge": "原作小説", "icon": "book", "title": "野ブタは男子！", "sub": "小谷信太（男子生徒）", "note": "草野彰は登場せず", "color": "#38BDF8"},
+          "after": {"badge": "ドラマ版", "icon": "tv", "title": "3人の青春劇へ", "sub": "女子・信子＋草野彰", "note": "堀北真希＆山下智久", "color": "#FFDA4D"},
+          "footer": "大胆な改変が世代を超える名作を生んだ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "野ブタ。名作化", "sub": "脚本・木皿泉の力", "icon": "clapper"},
+          "nodes": [
+            {"tag": "文藝賞の原作", "title": "白岩玄の鋭さ", "sub": "思春期のリアル描写", "color": "#38BDF8", "beat": 0},
+            {"tag": "夫婦脚本家", "title": "温かなユーモア", "sub": "木皿泉の名脚色", "color": "#34D399", "beat": 0},
+            {"tag": "大流行の名言", "title": "野ブタパワー注入", "sub": "学校中で真似が流行", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "ドラマ限定キャラが生んだ音楽の奇跡",
+          "bigScore": "100万枚超",
+          "scoreSub": "主題歌『青春アミーゴ』発売4週でミリオン達成！",
+          "color": "#FB7185",
+          "rows": [
+            {"k": "奇跡のユニット", "v": "修二と彰（亀梨×山下）", "color": "#38BDF8", "beat": 0},
+            {"k": "ヒットの規模", "v": "2005年を代表する名曲", "color": "#FFDA4D", "beat": 1},
+            {"k": "誕生のきっかけ", "v": "ドラマ版の草野彰！", "color": "#34D399", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "drm-doctor-x-melon": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "G",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "spark",
+        "color": "#34D399",
+        "secondary": "#FFDA4D",
+        "leftBadge": "メロンです",
+        "rightBadge": "請求書です",
+        "stat": "高級メロンが定番！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "難手術成功", "icon": "heart", "title": "大門未知子が完璧に執刀", "sub": "「私、失敗しないので」", "color": "#38BDF8", "beat": 0},
+            {"badge": "名物シーン", "icon": "coin", "title": "「メロンです、請求書です」", "sub": "神原晶が高級メロンと高額請求を持参", "color": "#34D399", "beat": 0},
+            {"badge": "お約束", "icon": "runner", "title": "軽やかなスキップで帰宅！", "sub": "高額請求の緊張を一気に笑いへ転換", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "シリアスとユーモアの絶妙バランスが魅力"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "bottle",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#38BDF8",
+          "subjectLabel": "術後ガムシロップ",
+          "callouts": [
+            {"title": "コップ一杯一気飲み", "sub": "大門未知子の定番習慣", "color": "#FFDA4D", "beat": 0},
+            {"title": "極限の集中力消耗", "sub": "手術で脳がフル稼働", "color": "#FB7185", "beat": 1},
+            {"title": "素早い糖分補給！", "sub": "プロ外科医のこだわり", "color": "#34D399", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "2012年", "icon": "tv", "title": "シリーズ開幕", "sub": "孤高のフリーランス", "sub2": "外科医が大ヒット！", "color": "#38BDF8", "beat": 0},
+            {"year": "全7期", "icon": "trophy", "title": "全作で高視聴率", "sub": "お決まりの名演出が", "sub2": "国民的定番へ成長", "color": "#34D399", "beat": 0},
+            {"year": "2024年", "icon": "film", "title": "劇場版で集大成", "sub": "12年の歩みを凝縮", "sub2": "ファンを笑顔に！", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "12年愛され続けた医療ドラマの金字塔"
+        }
+      }
+    ]
+  },
+  "drm-oshin-prefecture": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "A",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [140.1, 38.4],
+        "scale": 3200,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [140.1, 38.4],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {"name": "山形県", "color": "#FFDA4D"}
+        ],
+        "routes": [
+          {
+            "points": [[140.12, 37.92], [140.28, 38.35], [140.32, 38.72], [139.83, 38.92]],
+            "color": "#38BDF8",
+            "style": "current",
+            "animated": true,
+            "label": "最上川",
+            "labelAt": [140.28, 38.62],
+            "dx": -56,
+            "dy": -8
+          }
+        ],
+        "pins": [
+          {"lon": 140.28, "lat": 38.33, "label": "山形県・最上川", "sub": "おしんの故郷＆ロケ地", "color": "#FFDA4D", "dx": 76, "dy": 22}
+        ],
+        "chips": [
+          {"text": "東北・山形県が物語の原点", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "全297回 期間平均", "val": "52.6%", "num": 52.6, "sub": "1年間ずっと半数超が視聴！", "color": "#38BDF8", "beat": 0},
+            {"label": "回別 最高視聴率", "val": "62.9%", "num": 62.9, "sub": "日本ドラマ史上いまだ不滅の1位", "color": "#FFDA4D", "highlight": true, "beat": 1}
+          ],
+          "footer": "1983年放送・桁違いの視聴率神話！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {"icon": "heart", "word": "心・信じる", "meaning": "まっすぐな心", "lang": "橋田壽賀子の想い", "color": "#FB7185", "beat": 1},
+            {"icon": "ice", "word": "辛抱（しん）", "meaning": "厳冬を耐える強さ", "lang": "最上川のいかだ下り", "color": "#38BDF8", "beat": 0}
+          ],
+          "resultTag": "大切な「しん」を込めた名前",
+          "result": "お し ん",
+          "resultSub": "山形県中山町・厳冬の最上川ロケが伝説に"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [95.0, 34.0],
+          "scale": 310,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [53.7, 32.4],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {"name": "Japan", "color": "#38BDF8"},
+            {"name": "Iran", "color": "#FFDA4D"}
+          ],
+          "routes": [
+            {
+              "points": [[139.7, 35.7], [96.0, 41.0], [51.4, 35.7]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "世界60か国超へ！",
+              "labelAt": [96.0, 41.5],
+              "dx": 0,
+              "dy": -16,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {"lon": 139.7, "lat": 35.7, "label": "日本（NHK）", "sub": "世界へ発信", "color": "#38BDF8", "dx": -18, "dy": 46, "beat": 0},
+            {"lon": 51.4, "lat": 35.7, "label": "イランで大熱狂", "sub": "街から人が消えた！", "color": "#FFDA4D", "dx": 28, "dy": 50, "beat": 1}
+          ],
+          "chips": [
+            {"text": "60以上の国と地域で大ブーム", "color": "#38BDF8", "beat": 0},
+            {"text": "日本の心を世界へ伝えた名作", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "drm-prison-break-tattoo": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "brush",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "全身タトゥー",
+        "rightBadge": "刑務所の設計図",
+        "stat": "伝説の脱獄劇"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "職業", "icon": "building", "title": "建築設計技師のマイケル", "sub": "兄が入る刑務所の設計に関与", "color": "#38BDF8", "beat": 0},
+            {"badge": "決意", "icon": "person", "title": "無実の兄を救うため収監", "sub": "死刑執行前に脱獄させるため潜入", "color": "#FB7185", "beat": 0},
+            {"badge": "切り札", "icon": "brush", "title": "図面を自分の体に彫る！", "sub": "看守に没収されない究極の持ち込み", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "没収されない設計図を肌に刻む神設定！"
+        }
+      },
+      {
+        "visual": "prison_break_blueprint"
+      },
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "clocks",
+          "clocks": [
+            {"label": "特殊メイク作業", "hour": 4, "min": 0, "timeText": "毎回 約4時間", "sub": "全身タトゥーを手作業で再現", "color": "#FB7185", "beat": 0},
+            {"label": "撮影現場の工夫", "hour": 8, "min": 0, "timeText": "長袖シーン増", "sub": "メイク負担を減らす裏テク！", "color": "#38BDF8", "beat": 1}
+          ],
+          "diffBadge": "4h作業",
+          "footer": "本編で長袖が多いのは壮絶メイクへの工夫！"
+        }
+      }
+    ]
+  },
+  "drm-kaseifu-mita-rating": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "2011年『家政婦のミタ』歴史的快挙",
+        "bigScore": "40.0%",
+        "scoreSub": "21世紀の民放連ドラ初！驚異の最終回視聴率",
+        "color": "#FFDA4D",
+        "rows": [
+          {"k": "初回からの推移", "v": "19.5% → 40.0%へ倍増！", "color": "#38BDF8", "beat": 0},
+          {"k": "瞬間最高視聴率", "v": "圧巻の 42.8%", "color": "#FB7185", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": "mita_rating_rocket"
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "person",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "家政婦・三田灯",
+          "callouts": [
+            {"title": "徹底した無表情", "sub": "松嶋菜々子の鮮烈な怪演", "color": "#38BDF8", "beat": 0},
+            {"title": "遊川和彦の脚本", "sub": "謎が深まるオリジナル作", "color": "#C084FC", "beat": 0},
+            {"title": "「承知しました」", "sub": "子どもも真似＆衣装流行", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "40%超",
+          "left": {"badge": "2011年", "icon": "tv", "title": "家政婦のミタ", "big": "40.0%", "desc": "11年ぶりに40%の壁突破", "color": "#38BDF8", "meter": 0.90, "beat": 0},
+          "right": {"badge": "2013年", "icon": "trophy", "title": "半沢直樹", "big": "42.2%", "desc": "21世紀40%クラブ双璧！", "color": "#FFDA4D", "meter": 0.96, "beat": 1},
+          "footer": "多チャンネル時代にテレビの底力を見せた2大名作"
+        }
+      }
+    ]
+  },
+  "drm-dokuganryu-rating": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "moon",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "大河歴代1位",
+        "rightBadge": "最高 47.8%",
+        "stat": "年間平均 39.7%"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "gauge",
+          "value": "39.7%",
+          "ratio": 0.88,
+          "minLabel": "0%",
+          "maxLabel": "最高47.8%",
+          "label": "全50話の平均＆最高とも大河60年超の歴代1位！",
+          "sub": "1年間ずっと約4割の世帯が見続けた不滅の記録",
+          "color": "#FFDA4D"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [140.9, 38.3],
+          "scale": 3500,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [140.87, 38.27],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {"name": "宮城県", "color": "#FFDA4D"}
+          ],
+          "zones": [
+            {"lon": 140.87, "lat": 38.27, "radiusPx": 38, "color": "#FB7185", "beat": 1}
+          ],
+          "pins": [
+            {"lon": 140.87, "lat": 38.27, "label": "宮城県・仙台", "sub": "伊達政宗の城下町", "color": "#FFDA4D", "dx": 82, "dy": -24, "beat": 0}
+          ],
+          "chips": [
+            {"text": "主演・渡辺謙（当時27歳）大抜擢", "color": "#38BDF8", "beat": 0},
+            {"text": "「梵天丸もかくありたい」仙台観光ブーム", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "名勝負",
+          "left": {"badge": "隻眼の若武者", "icon": "moon", "title": "伊達政宗", "big": "渡辺謙", "desc": "苦悩と愛憎を熱演", "color": "#38BDF8", "meter": 0.92, "beat": 0},
+          "right": {"badge": "天下人の貫禄", "icon": "sun", "title": "豊臣秀吉", "big": "勝新太郎", "desc": "語り継がれる名対峙！", "color": "#FFDA4D", "meter": 0.96, "beat": 1},
+          "footer": "ジェームス三木脚本が戦国大河の型を一新した"
+        }
+      }
+    ]
+  },
+  "drm-999-rate": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "TBS日曜劇場『99.9』数字の正体",
+        "bigScore": "99.9%",
+        "scoreSub": "日本の刑事裁判における圧倒的な「有罪率」",
+        "color": "#FFDA4D",
+        "rows": [
+          {"k": "挑む領域", "v": "残り 0.1% の隠れた事実", "color": "#38BDF8", "beat": 0},
+          {"k": "主演", "v": "松本潤（刑事専門弁護士）", "color": "#34D399", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "捜査段階", "icon": "microscope", "title": "検察が証拠を厳しく精査", "sub": "証拠不十分な事件は不起訴処分へ", "color": "#38BDF8", "beat": 0},
+            {"badge": "厳選起訴", "icon": "check", "title": "確証ある事件だけを起訴", "sub": "有罪を確信できる案件を厳選", "color": "#2DD4BF", "beat": 0},
+            {"badge": "裁判結果", "icon": "warning", "title": "起訴後の有罪率が99.9%に！", "sub": "一度起訴されると覆らない壁の正体", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "高有罪率の裏にある「厳選起訴」という仕組み"
+        }
+      },
+      {
+        "visual": "drama_999_pie_ring"
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "2016年", "icon": "tv", "title": "第1期が大反響", "sub": "日曜劇場で斬新な", "sub2": "法廷エンタメ誕生", "color": "#38BDF8", "beat": 0},
+            {"year": "2018年", "icon": "trophy", "title": "第2期 21.0%超", "sub": "最終回で堂々の", "sub2": "20%台を突破！", "color": "#34D399", "beat": 0},
+            {"year": "2021年", "icon": "film", "title": "劇場版を公開", "sub": "硬派な刑事事件を", "sub2": "身近な名作へ昇華", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "全2期＋映画まで愛された日曜劇場の代表作"
+        }
+      }
+    ]
+  },
+  "drm-vivant-beppan": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "F",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "compass",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "乃木憂助の正体",
+        "rightBadge": "秘密部隊・別班",
+        "stat": "空前の考察ブーム"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "fromTag": "フランス語の意味",
+          "fromText": "VIVANT",
+          "fromSub": "「生きている」",
+          "toTag": "劇中の真の意味",
+          "toText": "別班",
+          "toSub": "聞き間違いの伏線！",
+          "explainTitle": "タイトル自体が最大の伏線だった！",
+          "explainSub": "平凡な商社マン→実は自衛隊の精鋭秘密部隊"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "3年前", "icon": "soundwave", "title": "カーラジオで別班を知る", "sub": "福澤克雄監督の偶然の着想が原点", "color": "#38BDF8", "beat": 0},
+            {"badge": "異例戦略", "icon": "warning", "title": "あらすじ・役柄を完全非公開", "sub": "初回放送までネタバレ一切封印！", "color": "#FB7185", "beat": 1},
+            {"badge": "社会現象", "icon": "spark", "title": "日本中で空前の考察ブーム", "sub": "毎週SNSで熱狂的な推理戦が展開", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "ラジオ発想×完全秘匿宣伝が生んだ怪物ドラマ"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [120.0, 41.5],
+          "scale": 520,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [103.8, 46.8],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {"name": "Mongolia", "color": "#F59E0B"},
+            {"name": "Japan", "color": "#38BDF8"}
+          ],
+          "routes": [
+            {
+              "points": [[139.7, 35.7], [122.0, 42.5], [105.0, 46.0]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "2か月半ロケ",
+              "labelAt": [122.5, 43.2],
+              "dx": 0,
+              "dy": -16,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {"lon": 105.0, "lat": 46.0, "label": "モンゴル砂漠", "sub": "バルカ共和国を撮影", "color": "#FFDA4D", "dx": 16, "dy": -46, "beat": 0},
+            {"lon": 139.7, "lat": 35.7, "label": "日本", "sub": "主役級キャスト集結", "color": "#38BDF8", "dx": -22, "dy": 48, "beat": 1}
+          ],
+          "chips": [
+            {"text": "映画級のモンゴル長期ロケ敢行", "color": "#FFDA4D", "beat": 0},
+            {"text": "堺雅人×役所広司ら豪華共演", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "drm-brush-up-life": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "G",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [-90.2, 16.0],
+        "scale": 980,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [-90.2, 15.5],
+        "insetPos": "tr",
+        "highlightCountries": [
+          {"name": "Guatemala", "color": "#FFDA4D"},
+          {"name": "Mexico", "color": "#2DD4BF"}
+        ],
+        "labels": [
+          {"lon": -99.5, "lat": 20.5, "text": "メキシコ", "color": "#A7F3D0", "size": 17},
+          {"lon": -84.0, "lat": 16.8, "text": "カリブ海", "color": "#94A3B8", "size": 14}
+        ],
+        "zones": [
+          {"lon": -89.8, "lat": 14.5, "radiusPx": 34, "color": "#FB7185"}
+        ],
+        "pins": [
+          {"lon": -89.8, "lat": 14.5, "label": "グアテマラ南東部", "sub": "オオアリクイの生息地", "color": "#FFDA4D", "dx": -56, "dy": 50}
+        ],
+        "chips": [
+          {"text": "1周目の来世をピンポイント指定！", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": "brush_up_life_loop"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {"icon": "clock", "title": "タイムリープSF", "sub": "人生やり直し設定", "color": "#38BDF8", "beat": 0},
+            {"icon": "mic", "title": "リアルな女子雑談", "sub": "平成あるある満載", "color": "#FB7185", "beat": 0},
+            {"icon": "spark", "title": "圧巻の伏線回収へ！", "sub": "小道具と会話が繋がるバカリズム脚本美", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "国内外で絶賛！", "sub": "令和ドラマの傑作", "icon": "trophy"},
+          "nodes": [
+            {"tag": "国内グランプリ", "title": "東京ドラマ賞", "sub": "最高栄誉を獲得", "color": "#FFDA4D", "beat": 0},
+            {"tag": "放送界の権威", "title": "ギャラクシー賞", "sub": "国内主要賞を席巻", "color": "#38BDF8", "beat": 0},
+            {"tag": "海外でも話題", "title": "英題 Rebooting", "sub": "世界中で高評価！", "color": "#34D399", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "drm-futehodo-bus": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "A",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "clock_diff",
+        "mode": "calendar",
+        "left": {"month": "昭和61年", "day": "1986", "sub": "葛飾の帰宅バス", "note": "昭和の常識", "color": "#FB923C"},
+        "right": {"month": "令和6年", "day": "2024", "sub": "38年後へワープ", "note": "令和のコンプラ", "color": "#38BDF8"},
+        "jumpLabel": "路線バス",
+        "footer": "いつもの路線バスが38年後の令和へ直結！"
+      }
+    },
+    "insights": [
+      {
+        "visual": "futehodo_bus_warp"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {"icon": "music", "title": "突然ミュージカル", "sub": "本音を歌と踊りで爆発", "color": "#FB7185", "beat": 0},
+            {"icon": "clapper", "title": "クドカン×阿部", "sub": "脚本と熱演の化学反応", "color": "#38BDF8", "beat": 1},
+            {"icon": "heart", "title": "涙を誘う「家族愛」へ！", "sub": "笑いを超えた温かな着地が感動を呼ぶ", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "2024年を象徴する社会現象",
+          "bigScore": "ふてほど",
+          "scoreSub": "2024年 新語・流行語大賞 年間大賞 受賞！",
+          "color": "#FFDA4D",
+          "rows": [
+            {"k": "毎回の名物", "v": "不適切テロップが大バズり", "color": "#FB7185", "beat": 0},
+            {"k": "社会的反響", "v": "昭和×令和のコンプラ議論", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "drm-hero-bar": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bottle",
+        "color": "#FFDA4D",
+        "secondary": "#FB923C",
+        "leftBadge": "マスターの口癖",
+        "rightBadge": "何でも出てくる",
+        "stat": "「あるよ。」"
+      }
+    },
+    "insights": [
+      {
+        "visual": "drama_hero_bar_aruyo"
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {"badge": "異色の前職", "icon": "train", "title": "元・国鉄/JR職員", "sub": "鉄道マンからの転身", "note": "田中要次さんの原点", "color": "#38BDF8"},
+          "after": {"badge": "一躍ブレイク", "icon": "star", "title": "伝説の名脇役へ", "sub": "「あるよ」の一言で爪痕", "note": "圧倒的な存在感！", "color": "#FFDA4D"},
+          "footer": "わずか3文字の口癖が名脇役ブレイクの原点！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "全11話 すべての回", "val": "30%超え", "num": 30.8, "sub": "民放連ドラ史上唯一の完全記録", "color": "#38BDF8", "beat": 0},
+            {"label": "2001年 第1期 全話平均", "val": "34.3%", "num": 34.3, "sub": "型破りな検事像がドラマ史の象徴", "color": "#FFDA4D", "highlight": true, "beat": 1}
+          ],
+          "footer": "ジーンズ＆ダウン姿で刻んだ月9史上最強の伝説"
+        }
+      }
+    ]
+  },
+  "drm-taiyou-gpan": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "star",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "新人・柴田純",
+        "rightBadge": "松田優作23歳",
+        "stat": "愛称：ジーパン"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "第53話", "icon": "person", "title": "ジーンズ初出勤", "sub": "型破りな服装で", "sub2": "七曲署へ颯爽登場", "color": "#38BDF8", "beat": 0},
+            {"year": "命名瞬間", "icon": "bolt", "title": "ジーパン野郎！", "sub": "先輩ゴリさんの一喝", "sub2": "そのまま愛称に定着", "color": "#FB7185", "beat": 0},
+            {"year": "当時23歳", "icon": "trophy", "title": "時代の寵児へ", "sub": "無名だった松田優作", "sub2": "一躍トップスターに", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "初出勤の服装から生まれた昭和刑事ドラマの伝説"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {"badge": "当初の台本", "icon": "scroll", "title": "セリフ記載なし", "sub": "第111話・衝撃の殉職回", "note": "予定外だった一言", "color": "#94A3B8"},
+          "after": {"badge": "伝説アドリブ", "icon": "flame", "title": "なんじゃこりゃあ!!", "sub": "血のついた手を見て絶叫", "note": "ドラマ史屈指の名場面", "color": "#FB7185"},
+          "footer": "台本を超えた松田優作のアドリブが永遠の名台詞に"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "七曲署のボス", "sub": "石原裕次郎・全718話", "icon": "building"},
+          "nodes": [
+            {"tag": "初代新人", "title": "マカロニ", "sub": "愛称文化の幕開け", "color": "#38BDF8", "beat": 0},
+            {"tag": "2代目新人", "title": "ジーパン", "sub": "約1年の強烈な輝き", "color": "#FFDA4D", "beat": 1},
+            {"tag": "3代目新人", "title": "テキサス", "sub": "14年続いた長寿作", "color": "#34D399", "beat": 0}
+          ]
+        }
+      }
+    ]
+  },
+  "drm-yoshihiko-tagline": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "coin",
+        "color": "#FFDA4D",
+        "secondary": "#34D399",
+        "leftBadge": "予算の少ない",
+        "rightBadge": "冒険活劇！",
+        "stat": "公式キャッチコピー"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "逆転",
+          "left": {"badge": "通常の弱点", "icon": "warning", "title": "少ない制作費", "big": "低予算の壁", "desc": "ハリボテ＆段ボール風", "color": "#94A3B8", "meter": 0.25, "beat": 0},
+          "right": {"badge": "ヨシヒコ流", "icon": "spark", "title": "OPで堂々明記", "big": "笑いの武器！", "desc": "RPGパロディ面白さ倍増", "color": "#FFDA4D", "meter": 0.96, "beat": 1},
+          "footer": "予算の乏しさを逆手に取った最高の自虐ユーモア"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "勇者ヨシヒコ", "sub": "山田孝之が大真面目！", "icon": "star"},
+          "nodes": [
+            {"tag": "クセ強魔法使い", "title": "メレブ（ムロ）", "sub": "使えない呪文が絶妙", "color": "#38BDF8", "beat": 0},
+            {"tag": "ゆるい案内役", "title": "仏（佐藤二朗）", "sub": "脱力アドリブが爆笑", "color": "#FFDA4D", "beat": 1},
+            {"tag": "意外な出演", "title": "豪華ゲスト陣", "sub": "実力派が本気で遊ぶ", "color": "#FB7185", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "2011年 第1期", "icon": "tv", "title": "魔王の城", "sub": "深夜枠から口コミで", "sub2": "カルト人気が爆発！", "color": "#38BDF8", "beat": 0},
+            {"year": "2012年 第2期", "icon": "spark", "title": "悪霊の鍵", "sub": "熱狂に応え続編制作", "sub2": "名物シリーズへ定着", "color": "#34D399", "beat": 0},
+            {"year": "2016年 第3期", "icon": "trophy", "title": "導かれし七人", "sub": "アイデアと演技力で", "sub2": "福田雄一監督代表作", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "低予算から全3期の看板作へ！深夜ドラマの革命"
+        }
+      }
+    ]
+  },
+  "drm-toranitsubasa-model": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "book",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "2024年朝ドラ",
+        "rightBadge": "初の女性弁護士",
+        "stat": "モデル：三淵嘉子"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1938年", "icon": "book", "title": "初の女性弁護士", "sub": "司法試験に合格し", "sub2": "同期2名と歴史刻む", "color": "#38BDF8", "beat": 0},
+            {"year": "戦後", "icon": "medal", "title": "初の女性裁判官", "sub": "新憲法のもと法曹界", "sub2": "新たな扉を切り開く", "color": "#FB7185", "beat": 1},
+            {"year": "1972年", "icon": "trophy", "title": "初の家裁所長", "sub": "日本初を重ね続けた", "sub2": "偉大な先駆者の歩み", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "「日本初」を次々切り開いた三淵嘉子の偉業"
+        }
+      },
+      {
+        "visual": "drama_toranitsubasa_scales"
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {"label": "口癖「はて？」が大共感！", "sub": "社会の「当たり前」へ等身大の疑問を投げる", "depth": "令和の反響", "color": "#E11D48", "beat": 0},
+            {"label": "戦前→戦後の法改正の歴史", "sub": "時代が変わるうねりを丁寧に描き切る", "depth": "歴史の軸", "color": "#0369A1", "beat": 1},
+            {"label": "NHK連続テレビ小説 第110作", "sub": "現代にも響く社会派朝ドラの傑作！", "depth": "2024年放送", "color": "#6D28D9", "beat": 1}
+          ],
+          "footer": "「はて？」の一言が時代を超えて視聴者の心へ響いた"
+        }
+      }
+    ]
+  },
+  "drm-hitotsu-yane-siblings": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "F",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "heart",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "1993年 月9",
+        "rightBadge": "最高 37.8%",
+        "stat": "柏木家 6人兄弟"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "柏木家 6人", "sub": "奇跡の豪華キャスト", "icon": "heart"},
+          "nodes": [
+            {"tag": "長男・あんちゃん", "title": "江口洋介", "sub": "家族を束ねる大黒柱", "color": "#FFDA4D", "beat": 0},
+            {"tag": "次男・チイ兄ちゃん", "title": "福山雅治", "sub": "クールなエリート医師", "color": "#38BDF8", "beat": 0},
+            {"tag": "長女・小雪", "title": "酒井法子", "sub": "優しい一家の支え", "color": "#FB7185", "beat": 0},
+            {"tag": "四男ほか豪華陣", "title": "山本耕史（16歳）", "sub": "いしだ壱成・大路恵美", "color": "#34D399", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "gauge",
+          "value": "37.8%",
+          "ratio": 0.84,
+          "minLabel": "0%",
+          "maxLabel": "45%",
+          "label": "第11話で1990年代の民放ドラマ最高記録！",
+          "sub": "恋愛ドラマ全盛の月9枠で「家族愛」が日本中を涙に",
+          "color": "#FFDA4D"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {"icon": "mic", "title": "そこに愛はあるんかい？", "sub": "30年超えて愛される名台詞", "color": "#FB7185", "beat": 0},
+            {"icon": "music", "title": "主題歌『サボテンの花』", "sub": "財津和夫の名曲が響く", "color": "#38BDF8", "beat": 1},
+            {"icon": "heart", "title": "平成ホームドラマの原点！", "sub": "時代を超えて輝き続ける家族愛の金字塔", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1290 @@
+{
+  "spg-oly-1960-abebe": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "runner",
+        "color": "#FFDA4D",
+        "secondary": "#34D399",
+        "leftBadge": "1960 ローマ五輪",
+        "rightBadge": "裸足で金メダル",
+        "stat": "伝説のマラソン2連覇"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "急きょ出場",
+            "icon": "warning",
+            "title": "支給靴が合わない",
+            "sub": "マメができる懸念",
+            "note": "本番直前の大ピンチ",
+            "color": "#FB7185"
+          },
+          "after": {
+            "badge": "逆転の決断",
+            "icon": "medal",
+            "title": "慣れた裸足！",
+            "sub": "石畳を駆け抜け金",
+            "note": "当時の世界最高記録！",
+            "color": "#FFDA4D"
+          },
+          "footer": "練習と同じ裸足を選びローマの石畳を完全制覇！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [72.0, 31.0],
+          "scale": 255,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [38.75, 9.03],
+          "insetPos": "br",
+          "highlightCountries": [
+            {"name": "Ethiopia", "color": "#34D399"},
+            {"name": "Italy", "color": "#38BDF8"},
+            {"name": "Japan", "color": "#FFDA4D"}
+          ],
+          "routes": [
+            {
+              "points": [[38.75, 9.03], [12.5, 41.9]],
+              "color": "#38BDF8",
+              "style": "current",
+              "animated": true,
+              "label": "1960 裸足で金",
+              "labelAt": [25.6, 26.5],
+              "dx": -12,
+              "dy": -16,
+              "beat": 0
+            },
+            {
+              "points": [[12.5, 41.9], [78.0, 44.0], [139.7, 35.7]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "1964 靴で2連覇!",
+              "labelAt": [78.0, 44.0],
+              "dx": 0,
+              "dy": -20,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {"lon": 38.75, "lat": 9.03, "label": "エチオピア", "sub": "標高2400mの故郷", "color": "#34D399", "dx": 92, "dy": -10, "beat": 0},
+            {"lon": 12.5, "lat": 41.9, "label": "1960 ローマ", "sub": "裸足で世界最高", "color": "#38BDF8", "dx": 42, "dy": -40, "beat": 0},
+            {"lon": 139.7, "lat": 35.7, "label": "1964 東京五輪", "sub": "手術40日後で連覇!", "color": "#FFDA4D", "dx": -56, "dy": -42, "beat": 1}
+          ],
+          "chips": [
+            {"text": "史上初の五輪マラソン2連覇", "color": "#FFDA4D", "beat": 0},
+            {"text": "ゴール後に整理体操の余裕！", "color": "#34D399", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "高地トレーニング", "icon": "mountain", "title": "標高2400mのエチオピア", "sub": "薄い空気で圧倒的な心肺能力を養成", "color": "#34D399", "beat": 0},
+            {"badge": "歴史的快挙", "icon": "trophy", "title": "アフリカ黒人初の五輪金", "sub": "世界の長距離勢力図を一変させた", "color": "#38BDF8", "beat": 0},
+            {"badge": "永遠の原点", "icon": "star", "title": "アフリカ長距離王国の扉へ", "sub": "逆境を跳ね返した不屈のパイオニア", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "不屈の走りは五輪史に永遠の伝説として刻まれた"
+        }
+      }
+    ]
+  },
+  "spg-oly-1968-fosbury": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "1968 メキシコ五輪 男子走高跳",
+        "bigScore": "2m 24",
+        "scoreSub": "「背面跳び」で樹立した五輪新記録＆金メダル",
+        "color": "#FFDA4D",
+        "rows": [
+          {"k": "革命的跳法", "v": "フォスベリー・フロップ", "color": "#38BDF8", "beat": 0},
+          {"k": "世界の現在", "v": "ほぼ全選手が背面跳び！", "color": "#34D399", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "革命",
+          "left": {
+            "badge": "当時の常識",
+            "icon": "runner",
+            "title": "ベリーロール",
+            "big": "腹ばい跳び",
+            "desc": "正面からバーを越える",
+            "color": "#94A3B8",
+            "meter": 0.58,
+            "beat": 0
+          },
+          "right": {
+            "badge": "常識破り！",
+            "icon": "spark",
+            "title": "背面跳び",
+            "big": "2m24 五輪新",
+            "desc": "笑われても結果で証明",
+            "color": "#FFDA4D",
+            "meter": 0.98,
+            "beat": 1
+          },
+          "footer": "高校時代に独自考案！後ろ向き跳法が世界標準へ"
+        }
+      },
+      {
+        "visual": "fosbury_flop_com"
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "昔の着地場",
+            "icon": "warning",
+            "title": "硬い砂場着地",
+            "sub": "背中落ちは危険で不可",
+            "note": "足や手から降りる制約",
+            "color": "#FB7185"
+          },
+          "after": {
+            "badge": "環境の進化",
+            "icon": "lightbulb",
+            "title": "厚いマット登場",
+            "sub": "安全に背中から着地！",
+            "note": "背面跳びが可能になった",
+            "color": "#34D399"
+          },
+          "footer": "スポンジマットの進化を活かした見事な革命！"
+        }
+      }
+    ]
+  },
+  "spg-oly-2020-barshim-tamberi": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "medal",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "2m37 完全同成績",
+        "rightBadge": "109年ぶりのW金",
+        "stat": "友情の金メダル"
+      }
+    },
+    "insights": [
+      {
+        "visual": "barshim_tamberi_dual_gold"
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "選択",
+          "left": {
+            "badge": "通常ルール",
+            "icon": "flame",
+            "title": "延長ジャンプオフ",
+            "big": "勝者は1人",
+            "desc": "決着まで跳び続ける",
+            "color": "#94A3B8",
+            "meter": 0.5,
+            "beat": 0
+          },
+          "right": {
+            "badge": "109年ぶり！",
+            "icon": "heart",
+            "title": "2人で金を共有",
+            "big": "1912年以来",
+            "desc": "スポーツマンシップ象徴",
+            "color": "#FFDA4D",
+            "meter": 1.0,
+            "beat": 1
+          },
+          "footer": "延長戦より友情を選んだ歴史的決断に世界が拍手！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "2016 リオ", "icon": "cross", "title": "足首の大ケガ", "sub": "選手生命の危機", "sub2": "2人とも手術経験", "color": "#FB7185", "beat": 0},
+            {"year": "親友の絆", "icon": "heart", "title": "苦境を支え合う", "sub": "リハビリの苦痛を", "sub2": "励まし合い復活", "color": "#38BDF8", "beat": 0},
+            {"year": "2020 東京", "icon": "trophy", "title": "ギプスとW金", "sub": "リオ時のギプス持参", "sub2": "涙の金メダル共有", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "苦しみを知る親友だからこそ分かち合えた金メダル"
+        }
+      }
+    ]
+  },
+  "spg-oly-2008-bolt": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "bgmKey": "F",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bolt",
+        "color": "#FFDA4D",
+        "secondary": "#34D399",
+        "leftBadge": "五輪 100・200m",
+        "rightBadge": "前人未到の3連覇",
+        "stat": "人類最速 9秒58"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "ウサイン・ボルト 不滅の世界新",
+          "bigScore": "9.58 秒",
+          "scoreSub": "2009年 ベルリン世界陸上 男子100m",
+          "color": "#FFDA4D",
+          "rows": [
+            {"k": "200m 世界記録", "v": "19.19 秒（今も不滅）", "color": "#38BDF8", "beat": 0},
+            {"k": "五輪 100・200m", "v": "北京・倫敦・リオ 3連覇", "color": "#34D399", "beat": 1},
+            {"k": "五輪 通算金", "v": "計 8個（絶対王者）", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": "bolt_41_steps"
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "runner",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#34D399",
+          "subjectLabel": "稲妻の走りとスター性",
+          "callouts": [
+            {"title": "195cmの超長身", "sub": "規格外のストライド", "color": "#38BDF8", "ax": 240, "ay": 140, "beat": 0},
+            {"title": "側弯症を克服", "sub": "体幹強化で独自走法", "color": "#34D399", "ax": 218, "ay": 200, "beat": 0},
+            {"title": "稲妻ポーズ！", "sub": "世界を笑顔にした象徴", "color": "#FFDA4D", "ax": 250, "ay": 255, "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "spj-oly-1928-oda": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "bgmKey": "A",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [6.5, 51.4],
+        "scale": 780,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [4.9, 52.37],
+        "insetPos": "tr",
+        "highlightCountries": [
+          {"name": "Netherlands", "color": "#FFDA4D"},
+          {"name": "Germany", "color": "#1E3A5F"},
+          {"name": "France", "color": "#1E3A5F"},
+          {"name": "United Kingdom", "color": "#1E3A5F"}
+        ],
+        "labels": [
+          {"lon": 10.5, "lat": 51.0, "text": "ドイツ", "color": "#94A3B8", "size": 16},
+          {"lon": 2.4, "lat": 47.2, "text": "フランス", "color": "#94A3B8", "size": 16},
+          {"lon": -1.5, "lat": 52.8, "text": "イギリス", "color": "#94A3B8", "size": 16}
+        ],
+        "pins": [
+          {"lon": 4.9, "lat": 52.37, "label": "アムステルダム", "sub": "1928五輪・日本初の金!", "color": "#FFDA4D", "dx": -18, "dy": -44}
+        ],
+        "chips": [
+          {"text": "男子三段跳 15m21で優勝", "color": "#FFDA4D"},
+          {"text": "アジア人初の五輪金メダル！", "color": "#38BDF8"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {"icon": "spark", "title": "リズムと跳躍技術", "sub": "欧米勢との体格差を克服", "color": "#38BDF8", "beat": 0},
+            {"icon": "runner", "title": "広島出身・15m21", "sub": "日本人＆アジア初の金！", "color": "#34D399", "beat": 0},
+            {"icon": "trophy", "title": "1931年には世界新記録樹立！", "sub": "日本跳躍陣の黄金時代を切り拓いた", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1928 蘭", "icon": "medal", "title": "織田幹雄", "sub": "15m21 金メダル", "sub2": "日本＆アジア初", "color": "#38BDF8", "beat": 0},
+            {"year": "1932 米", "icon": "medal", "title": "南部忠平", "sub": "15m72 世界新！", "sub2": "ロス五輪で連覇", "color": "#34D399", "beat": 0},
+            {"year": "1936 独", "icon": "trophy", "title": "田島直人", "sub": "16m00 世界新！", "sub2": "五輪3連覇達成", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "日本男子三段跳・驚異の五輪3連覇の幕開け！"
+        }
+      },
+      {
+        "visual": "oda_pole_15m21"
+      }
+    ]
+  },
+  "spj-soccer-2022-mitoma-1mm": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "bgmKey": "G",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "2022 W杯 日本 vs スペイン",
+        "bigScore": "1.88 mm",
+        "scoreSub": "ライン上に残っていた奇跡のミリ単位判定",
+        "color": "#FFDA4D",
+        "rows": [
+          {"k": "判定結果", "v": "IN PLAY → 逆転ゴール!", "color": "#34D399", "beat": 0},
+          {"k": "判定技術", "v": "VAR ＆ ゴールライン映像", "color": "#38BDF8", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": "mitoma_var_topdown"
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "gauge",
+          "value": "1.88 mm",
+          "ratio": 0.08,
+          "minLabel": "0mm (OUT)",
+          "maxLabel": "直径22cm",
+          "label": "ボール直径の1%未満がライン上！",
+          "sub": "1円玉の厚さ（1.5mm）とほぼ同じ奇跡の幅",
+          "color": "#34D399"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "小学生時代", "icon": "ball", "title": "川崎の幼馴染", "sub": "三笘薫 ＆ 田中碧", "sub2": "同じ小学校・さぎぬまSC", "color": "#38BDF8", "beat": 0},
+            {"year": "後半6分", "icon": "runner", "title": "渾身の折返し", "sub": "諦めずに伸ばした左足", "sub2": "1.88mmを残すクロス", "color": "#34D399", "beat": 1},
+            {"year": "歴史的勝利", "icon": "trophy", "title": "スペイン撃破", "sub": "田中碧が押し込み逆転", "sub2": "死の組を首位突破！", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "サッカーのルールと2人の絆が生んだ伝説のシーン"
+        }
+      }
+    ]
+  },
+  "spg-mlb-ohtani-5050": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "2024 MLB 140年超で史上初",
+        "bigScore": "50 - 50",
+        "scoreSub": "最終成績 54本塁打・59盗塁の異次元記録！",
+        "color": "#FFDA4D",
+        "rows": [
+          {"k": "達成選手", "v": "大谷翔平（ドジャース）", "color": "#38BDF8", "beat": 0},
+          {"k": "歴史的快挙", "v": "MLB140年超で初の偉業", "color": "#34D399", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "gauge",
+          "value": "93.7%",
+          "ratio": 0.94,
+          "minLabel": "0%",
+          "maxLabel": "100%",
+          "label": "59盗塁で失敗わずか4回！",
+          "sub": "54本塁打の長打力 × 驚異の盗塁成功率",
+          "color": "#38BDF8"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "9月19日 神試合",
+            "sub": "マーリンズ戦",
+            "icon": "flame"
+          },
+          "nodes": [
+            {"tag": "全打席安打", "title": "6打数6安打", "sub": "驚異の打率10割", "color": "#38BDF8", "beat": 0},
+            {"tag": "衝撃のアーチ", "title": "3本塁打", "sub": "1試合10打点！", "color": "#FB7185", "beat": 0},
+            {"tag": "電光石火", "title": "2盗塁", "sub": "一気に50-50到達", "color": "#34D399", "beat": 0},
+            {"tag": "40-40も劇的", "title": "サヨナラ満塁", "sub": "漫画超えの演出", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "世界一", "icon": "trophy", "title": "WS制覇貢献", "sub": "移籍1年目で", "sub2": "悲願の頂点へ", "color": "#38BDF8", "beat": 0},
+            {"year": "史上初", "icon": "star", "title": "DH専任MVP", "sub": "指名打者専任で", "sub2": "初のMVP受賞！", "color": "#34D399", "beat": 0},
+            {"year": "史上唯一", "icon": "medal", "title": "3度目満票", "sub": "通算3度の満票", "sub2": "野球の常識を更新", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "50-50・世界一・満票MVP…歴史を塗り替えた1年！"
+        }
+      }
+    ]
+  },
+  "spg-oly-1968-beamon": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [-99.5, 22.0],
+        "scale": 700,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [-99.13, 19.43],
+        "insetPos": "tr",
+        "highlightCountries": [
+          {"name": "Mexico", "color": "#34D399"},
+          {"name": "United States of America", "color": "#0284C7"}
+        ],
+        "labels": [
+          {"lon": -103.2, "lat": 24.8, "text": "メキシコ", "color": "#A7F3D0", "size": 19},
+          {"lon": -99.8, "lat": 30.8, "text": "アメリカ", "color": "#BAE6FD", "size": 17}
+        ],
+        "pins": [
+          {"lon": -99.13, "lat": 19.43, "label": "メキシコシティ", "sub": "1968五輪・8m90誕生!", "color": "#FFDA4D", "dx": 56, "dy": 42}
+        ],
+        "chips": [
+          {"text": "標高2240mのメキシコ五輪", "color": "#34D399"},
+          {"text": "「21世紀のジャンプ」8m90", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "通常の世界記録更新幅", "val": "+2〜5 cm", "num": 5, "color": "#94A3B8", "beat": 0},
+            {"label": "1960〜67年の8年間合計", "val": "+22 cm", "num": 22, "sub": "8年分の進化", "color": "#38BDF8", "beat": 0},
+            {"label": "ビーモン1本での更新幅", "val": "+55 cm !!", "num": 55, "sub": "8m35→8m90（23年間不滅）", "color": "#FFDA4D", "highlight": true, "beat": 1}
+          ],
+          "footer": "数cm刻みの常識を破壊した「21世紀のジャンプ」！"
+        }
+      },
+      {
+        "visual": "beamon_8m90_leap"
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "記録",
+          "left": {
+            "badge": "世界記録",
+            "icon": "clock",
+            "title": "23年間保持",
+            "big": "1991年更新",
+            "desc": "東京世界陸上で8m95",
+            "color": "#38BDF8",
+            "meter": 0.62,
+            "beat": 0
+          },
+          "right": {
+            "badge": "五輪記録",
+            "icon": "trophy",
+            "title": "半世紀超・現役",
+            "big": "55年以上不滅",
+            "desc": "五輪では今も破られず",
+            "color": "#FFDA4D",
+            "meter": 1.0,
+            "beat": 1
+          },
+          "footer": "計測器の想定を超えた1本は今も五輪記録！"
+        }
+      }
+    ]
+  },
+  "spg-oly-1952-zatopek": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [20.5, 55.4],
+        "scale": 760,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [24.94, 60.17],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "Czechia", "color": "#38BDF8"},
+          {"name": "Finland", "color": "#FFDA4D"}
+        ],
+        "routes": [
+          {
+            "points": [[14.43, 50.08], [24.94, 60.17]],
+            "color": "#FFDA4D",
+            "style": "current",
+            "animated": true,
+            "label": "伝説の3冠へ",
+            "labelAt": [19.6, 55.2],
+            "dx": 56,
+            "dy": 4,
+            "beat": 0
+          }
+        ],
+        "pins": [
+          {"lon": 14.43, "lat": 50.08, "label": "チェコ出身", "sub": "ザトペックの故郷", "color": "#38BDF8", "dx": -102, "dy": -8},
+          {"lon": 24.94, "lat": 60.17, "label": "ヘルシンキ", "sub": "1952五輪・長距離3冠!", "color": "#FFDA4D", "dx": 42, "dy": -36}
+        ],
+        "chips": [
+          {"text": "5000m・10000m・初マラソン制覇", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "train",
+          "iconColor": "#FB7185",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "異名「人間機関車」",
+          "callouts": [
+            {"title": "独特の苦悶走法", "sub": "首を振り全力で激走", "color": "#FB7185", "ax": 245, "ay": 145, "beat": 0},
+            {"title": "華麗さより実力", "sub": "常識外の反復猛練習", "color": "#38BDF8", "ax": 245, "ay": 200, "beat": 0},
+            {"title": "圧倒的スタミナ", "sub": "ライバルを次々撃破", "color": "#FFDA4D", "ax": 245, "ay": 255, "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "7月20日", "icon": "medal", "title": "10000m 金", "sub": "29分17秒0", "sub2": "五輪新記録！", "color": "#38BDF8", "beat": 0},
+            {"year": "7月24日", "icon": "medal", "title": "5000m 金", "sub": "14分06秒6", "sub2": "連続の五輪新！", "color": "#34D399", "beat": 0},
+            {"year": "7月27日", "icon": "trophy", "title": "初マラソン 金", "sub": "人生初42.195km", "sub2": "ぶっちぎり3冠", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "わずか8日間で長距離3種目すべて五輪新＆金！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "異次元",
+          "left": {
+            "badge": "現代の陸上",
+            "icon": "gear",
+            "title": "種目の専門化",
+            "big": "1〜2種目特化",
+            "desc": "トラックとマラソン別",
+            "color": "#94A3B8",
+            "meter": 0.45,
+            "beat": 0
+          },
+          "right": {
+            "badge": "1952 伝説",
+            "icon": "flame",
+            "title": "70年以上不滅",
+            "big": "全3種目制覇",
+            "desc": "初マラソン含め全勝！",
+            "color": "#FFDA4D",
+            "meter": 1.0,
+            "beat": 1
+          },
+          "footer": "二度と並ばれないと言われる究極の鉄人伝説"
+        }
+      }
+    ]
+  },
+  "spg-oly-1976-comaneci": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "star",
+        "color": "#FFDA4D",
+        "secondary": "#F472B6",
+        "leftBadge": "1976 モントリオール",
+        "rightBadge": "当時わずか14歳！",
+        "stat": "史上初の10.00"
+      }
+    },
+    "insights": [
+      {
+        "visual": "comaneci_scoreboard_100"
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "1976 モントリオール五輪 成績",
+          "bigScore": "10.00 × 7回",
+          "scoreSub": "同大会で計7度の10点満点を叩き出した！",
+          "color": "#FFDA4D",
+          "rows": [
+            {"k": "年齢・代表", "v": "14歳・ルーマニア代表", "color": "#F472B6", "beat": 0},
+            {"k": "獲得金メダル", "v": "個人総合など計 3個！", "color": "#FFDA4D", "beat": 1},
+            {"k": "銀・銅メダル", "v": "団体銀・ゆか銅（計5個）", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "想定外", "icon": "warning", "title": "電光掲示板の仕様を変えた", "sub": "以降は4桁表示（10.00）へ進化", "color": "#FB7185", "beat": 0},
+            {"badge": "新時代", "icon": "spark", "title": "女子体操の技術と美の基準を一新", "sub": "高度な技と芸術性の時代を開幕", "color": "#38BDF8", "beat": 0},
+            {"badge": "ロマン", "icon": "heart", "title": "機械の限界を超えた「1.00」", "sub": "五輪史に残る最高の伝説的瞬間", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "14歳の「白い妖精」が世界の体操史を塗り替えた"
+        }
+      }
+    ]
+  },
+  "spg-oly-2008-phelps": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "bgmKey": "F",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "五輪史上最多メダリスト",
+        "bigScore": "金23・計28",
+        "scoreSub": "全競技ダントツ歴代1位の異次元記録",
+        "color": "#FFDA4D",
+        "rows": [
+          {"k": "2008 北京五輪", "v": "史上初の1大会 8冠！", "color": "#38BDF8", "beat": 0},
+          {"k": "通算メダル内訳", "v": "金23 ・ 銀3 ・ 銅2", "color": "#34D399", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "world",
+          "center": [20.0, 20.0],
+          "scale": 122,
+          "zoomFrom": 0.92,
+          "zoomTo": 1.0,
+          "highlightCountries": [
+            {"name": "United States of America", "color": "#0284C7"},
+            {"name": "Greece", "color": "#38BDF8"},
+            {"name": "China", "color": "#FFDA4D"},
+            {"name": "United Kingdom", "color": "#34D399"},
+            {"name": "Brazil", "color": "#FB7185"}
+          ],
+          "routes": [
+            {
+              "points": [[23.73, 37.98], [116.4, 39.9], [-0.13, 51.51], [-43.17, -22.91]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {"lon": 23.73, "lat": 37.98, "label": "04 アテネ", "sub": "金6・銅2", "color": "#38BDF8", "dx": 16, "dy": 42, "beat": 0},
+            {"lon": 116.4, "lat": 39.9, "label": "08 北京", "sub": "史上初8冠!", "color": "#FFDA4D", "dx": 10, "dy": -40, "beat": 0},
+            {"lon": -0.13, "lat": 51.51, "label": "12 ロンドン", "sub": "金4・銀2", "color": "#34D399", "dx": -42, "dy": -38, "beat": 1},
+            {"lon": -43.17, "lat": -22.91, "label": "16 リオ", "sub": "金5・銀1", "color": "#FB7185", "dx": 56, "dy": 20, "beat": 1}
+          ],
+          "chips": [
+            {"text": "4大会で計28メダル獲得", "color": "#FFDA4D", "beat": 0},
+            {"text": "1人で国レベルの獲得数！", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1972 独", "icon": "medal", "title": "スピッツ7冠", "sub": "36年間不滅の壁", "sub2": "水泳界の大記録", "color": "#94A3B8", "beat": 0},
+            {"year": "2008 北京", "icon": "flame", "title": "史上初の8冠", "sub": "36年ぶりに更新", "sub2": "7種目で世界新！", "color": "#38BDF8", "beat": 0},
+            {"year": "2012 倫敦", "icon": "trophy", "title": "通算最多へ", "sub": "ラチニナ18個超", "sub2": "最終的に計28個", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "不滅の大記録を次々と更新した黄金の軌跡！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "歴代2位タイ（ラチニナ他）", "val": "金 9個", "num": 9, "sub": "伝説クラス", "color": "#94A3B8", "beat": 0},
+            {"label": "ウサイン・ボルト（参考）", "val": "金 8個", "num": 8, "sub": "短距離王者", "color": "#38BDF8", "beat": 0},
+            {"label": "マイケル・フェルプス", "val": "金 23個 (2.5倍超!)", "num": 23, "sub": "自由形・バタフライ・メドレー制覇", "color": "#FFDA4D", "highlight": true, "beat": 1}
+          ],
+          "footer": "歴代2位以下とダブルスコア超えの水泳界の怪物！"
+        }
+      }
+    ]
+  },
+  "spg-oly-1992-dream-team": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "bgmKey": "A",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [-1.2, 41.0],
+        "scale": 880,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [2.17, 41.39],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "Spain", "color": "#FFDA4D"},
+          {"name": "France", "color": "#1E3A5F"},
+          {"name": "Portugal", "color": "#1E3A5F"}
+        ],
+        "labels": [
+          {"lon": -4.2, "lat": 40.0, "text": "スペイン", "color": "#FEF08A", "size": 19},
+          {"lon": 2.3, "lat": 46.2, "text": "フランス", "color": "#94A3B8", "size": 16},
+          {"lon": 5.8, "lat": 39.2, "text": "地中海", "color": "#7DD3FC", "size": 15}
+        ],
+        "pins": [
+          {"lon": 2.17, "lat": 41.39, "label": "バルセロナ", "sub": "1992五輪・NBA初解禁!", "color": "#FB7185", "dx": 56, "dy": -38}
+        ],
+        "chips": [
+          {"text": "1992年 バルセロナ五輪", "color": "#FFDA4D"},
+          {"text": "米国バスケ最強軍団", "color": "#38BDF8"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "1992 バルセロナ五輪 全8戦データ",
+          "bigScore": "+43.8 点差",
+          "scoreSub": "全8試合の平均得点差（全戦ぶっちぎり圧勝！）",
+          "color": "#FFDA4D",
+          "rows": [
+            {"k": "大会通算戦績", "v": "8戦 8勝 0敗（金メダル）", "color": "#34D399", "beat": 0},
+            {"k": "平均得点", "v": "117.3 得点 / 試合", "color": "#38BDF8", "beat": 0},
+            {"k": "タイムアウト", "v": "大会通じて まさかの 0回！", "color": "#FB7185", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "ドリームチーム",
+            "sub": "NBA現役初解禁",
+            "icon": "ball"
+          },
+          "nodes": [
+            {"tag": "バスケの神様", "title": "M・ジョーダン", "sub": "絶対的エース", "color": "#FB7185", "beat": 0},
+            {"tag": "伝説の司令塔", "title": "M・ジョンソン", "sub": "華麗なパスで牽引", "color": "#FFDA4D", "beat": 0},
+            {"tag": "名シューター", "title": "ラリー・バード", "sub": "無敵の勝負強さ", "color": "#34D399", "beat": 0},
+            {"tag": "世界が熱狂", "title": "相手も記念撮影", "sub": "試合後にサイン行列", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 0,
+          "fromTag": "1992年 米国代表の愛称",
+          "fromText": "USA '92",
+          "fromSub": "バルセロナ五輪の最強軍団",
+          "toTag": "世界共通の定番語へ",
+          "toText": "Dream Team",
+          "toSub": "最強編成の代名詞",
+          "explainTitle": "「ドリームチーム」がスポーツ界の定番語に！",
+          "explainSub": "バスケを世界的人気競技へ押し上げた歴史的転換点"
+        }
+      }
+    ]
+  },
+  "spg-oly-2018-ledecka": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [72.0, 50.0],
+        "scale": 255,
+        "zoomFrom": 0.9,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [128.39, 37.37],
+        "insetPos": "bl",
+        "highlightCountries": [
+          {"name": "Czechia", "color": "#38BDF8"},
+          {"name": "South Korea", "color": "#FFDA4D"}
+        ],
+        "routes": [
+          {
+            "points": [[14.43, 50.08], [72.0, 54.0], [128.39, 37.37]],
+            "color": "#FFDA4D",
+            "style": "current",
+            "animated": true,
+            "label": "異種2冠への挑戦",
+            "labelAt": [72.0, 54.0],
+            "dx": 0,
+            "dy": -20,
+            "beat": 0
+          }
+        ],
+        "pins": [
+          {"lon": 14.43, "lat": 50.08, "label": "チェコ出身", "sub": "レデツカの母国", "color": "#38BDF8", "dx": 44, "dy": -36},
+          {"lon": 128.39, "lat": 37.37, "label": "2018 平昌", "sub": "スキー＆スノボ2冠!", "color": "#FFDA4D", "dx": -56, "dy": -40}
+        ],
+        "chips": [
+          {"text": "冬季五輪女子史上初の異種2冠", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "2018 平昌 アルペン女子スーパーG",
+          "bigScore": "-0.01 秒差",
+          "scoreSub": "借り物のスキー板で大金星の金メダル！",
+          "color": "#FFDA4D",
+          "rows": [
+            {"k": "1位 レデツカ", "v": "1分21秒11（借り物の板）", "color": "#FFDA4D", "beat": 0},
+            {"k": "2位 ファイト", "v": "1分21秒12（＋0.01秒）", "color": "#38BDF8", "beat": 0},
+            {"k": "本人の反応", "v": "「掲示板の間違いでしょ？」", "color": "#FB7185", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "2冠",
+          "left": {
+            "badge": "2月17日 金",
+            "icon": "ice",
+            "title": "アルペンスキー",
+            "big": "2本板で金",
+            "desc": "借り物板で0.01秒差",
+            "color": "#38BDF8",
+            "meter": 1.0,
+            "beat": 0
+          },
+          "right": {
+            "badge": "2月24日 金",
+            "icon": "trophy",
+            "title": "スノーボード",
+            "big": "1本板も金",
+            "desc": "本職パラレル大回転",
+            "color": "#FFDA4D",
+            "meter": 1.0,
+            "beat": 1
+          },
+          "footer": "全く別競技を同大会制覇・冬季五輪女子史上初！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {"icon": "ice", "title": "スキーも本気", "sub": "1つに絞る助言を断る", "color": "#38BDF8", "beat": 0},
+            {"icon": "spark", "title": "スノボも極める", "sub": "両方好きだから両方やる", "color": "#34D399", "beat": 0},
+            {"icon": "medal", "title": "「どっちも金メダリスト」", "sub": "競技の枠を壊したチェコの二刀流女王！", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "spg-oly-2024-mijain-lopez": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "trophy",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "北京〜パリ 16年間",
+        "rightBadge": "41歳・キューバの巨人",
+        "stat": "史上初の5連覇！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "world",
+          "center": [18.0, 20.0],
+          "scale": 118,
+          "zoomFrom": 0.92,
+          "zoomTo": 1.0,
+          "highlightCountries": [
+            {"name": "Cuba", "color": "#FB7185"},
+            {"name": "China", "color": "#38BDF8"},
+            {"name": "United Kingdom", "color": "#34D399"},
+            {"name": "Brazil", "color": "#A78BFA"},
+            {"name": "Japan", "color": "#F59E0B"},
+            {"name": "France", "color": "#FFDA4D"}
+          ],
+          "routes": [
+            {
+              "points": [[-82.36, 23.11], [116.4, 39.9], [-0.13, 51.51], [-43.17, -22.91], [139.7, 35.7], [2.35, 48.86]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {"lon": -82.36, "lat": 23.11, "label": "キューバ", "sub": "王者の故郷", "color": "#FB7185", "dx": -12, "dy": -40, "beat": 0},
+            {"lon": 116.4, "lat": 39.9, "label": "08 北京", "color": "#38BDF8", "dx": -40, "dy": -30, "beat": 0},
+            {"lon": -0.13, "lat": 51.51, "label": "12 倫敦", "color": "#34D399", "dx": -56, "dy": -26, "beat": 0},
+            {"lon": -43.17, "lat": -22.91, "label": "16 リオ", "color": "#A78BFA", "dx": 42, "dy": 32, "beat": 0},
+            {"lon": 139.7, "lat": 35.7, "label": "20 東京", "color": "#F59E0B", "dx": 40, "dy": 34, "beat": 0},
+            {"lon": 2.35, "lat": 48.86, "label": "24 パリ 5連覇!", "sub": "41歳で壁を突破", "color": "#FFDA4D", "dx": 62, "dy": 42, "beat": 1}
+          ],
+          "chips": [
+            {"text": "グレコローマン130kg級 5大会連続金", "color": "#FFDA4D", "beat": 0},
+            {"text": "4連覇の壁を41歳で突破！", "color": "#FB7185", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "カール・ルイス（走幅跳）", "val": "4連覇", "num": 4, "sub": "歴史的偉業", "color": "#38BDF8", "beat": 0},
+            {"label": "伊調馨（女子レスリング）", "val": "4連覇", "num": 4, "sub": "女子史上初", "color": "#34D399", "beat": 0},
+            {"label": "フェルプス（200m個メ）", "val": "4連覇", "num": 4, "sub": "競泳の伝説", "color": "#A78BFA", "beat": 0},
+            {"label": "ミハイン・ロペス（130kg級）", "val": "5連覇（史上初!）", "num": 5, "sub": "夏冬全五輪競技で唯一", "color": "#FFDA4D", "highlight": true, "beat": 1}
+          ],
+          "footer": "16年間世界の頂点・全五輪競技で唯一の個人5連覇！"
+        }
+      },
+      {
+        "visual": "lopez_shoes_mat"
+      }
+    ]
+  },
+  "spg-oly-1988-steffi-graf": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "trophy",
+        "color": "#FFDA4D",
+        "secondary": "#34D399",
+        "leftBadge": "1988年・当時19歳",
+        "rightBadge": "4大大会＋五輪金",
+        "stat": "史上唯一の年間5冠"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "world",
+          "center": [26.0, 16.0],
+          "scale": 116,
+          "zoomFrom": 0.92,
+          "zoomTo": 1.0,
+          "highlightCountries": [
+            {"name": "Germany", "color": "#F472B6"},
+            {"name": "Australia", "color": "#38BDF8"},
+            {"name": "France", "color": "#FB923C"},
+            {"name": "United Kingdom", "color": "#34D399"},
+            {"name": "United States of America", "color": "#A78BFA"},
+            {"name": "South Korea", "color": "#FFDA4D"}
+          ],
+          "routes": [
+            {
+              "points": [[144.96, -37.81], [2.35, 48.86], [-0.13, 51.51], [-73.85, 40.75], [126.98, 37.57]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {"lon": 144.96, "lat": -37.81, "label": "① 全豪", "sub": "1月 ハード", "color": "#38BDF8", "dx": -36, "dy": -36, "beat": 0},
+            {"lon": 2.35, "lat": 48.86, "label": "② 全仏", "sub": "6月 赤土", "color": "#FB923C", "dx": 56, "dy": 44, "beat": 0},
+            {"lon": -0.13, "lat": 51.51, "label": "③ 全英", "sub": "7月 天然芝", "color": "#34D399", "dx": -20, "dy": -42, "beat": 0},
+            {"lon": -73.85, "lat": 40.75, "label": "④ 全米", "sub": "9月 ハード", "color": "#A78BFA", "dx": -20, "dy": 50, "beat": 0},
+            {"lon": 126.98, "lat": 37.57, "label": "⑤ ソウル五輪", "sub": "10月 金メダル!", "color": "#FFDA4D", "dx": -18, "dy": -46, "beat": 1}
+          ],
+          "chips": [
+            {"text": "19歳で世界を巡り全5冠制覇！", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {"label": "ハードコート（全豪・全米・五輪）", "sub": "高速＆強靭な体力勝負", "depth": "3大会", "color": "#0369A1", "ratio": 1, "beat": 0},
+            {"label": "クレーコート（全仏オープン）", "sub": "球足が遅い赤土の持久戦", "depth": "赤土", "color": "#B45309", "ratio": 1, "beat": 0},
+            {"label": "グラスコート（ウィンブルドン）", "sub": "球足最速の天然芝コート", "depth": "天然芝", "color": "#15803D", "ratio": 1, "beat": 0},
+            {"label": "4年に1度の五輪と同一年完結", "sub": "生涯達成でも5人・年間は史上1人！", "depth": "史上唯一", "color": "#7E22CE", "ratio": 1.25, "beat": 1}
+          ],
+          "footer": "3種のコート×五輪イヤーを1年で制した神業！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "夫婦",
+          "left": {
+            "badge": "妻・史上唯一",
+            "icon": "trophy",
+            "title": "S・グラフ",
+            "big": "年間Gスラム",
+            "desc": "88年19歳で完全制覇",
+            "color": "#FFDA4D",
+            "meter": 1.0,
+            "beat": 0
+          },
+          "right": {
+            "badge": "夫・全冠制覇",
+            "icon": "medal",
+            "title": "A・アガシ",
+            "big": "生涯Gスラム",
+            "desc": "96年五輪金で全冠達成",
+            "color": "#38BDF8",
+            "meter": 0.92,
+            "beat": 1
+          },
+          "footer": "夫婦そろってテニス全冠制覇の世界最強ペア！"
+        }
+      }
+    ]
+  },
+  "spg-nhl-gretzky-99": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "NHL 全球団 永久欠番",
+        "bigScore": "# 99",
+        "scoreSub": "「ザ・グレート・ワン」ウェイン・グレツキー",
+        "color": "#FFDA4D",
+        "rows": [
+          {"k": "通算ポイント", "v": "2,857（歴代ぶっちぎり1位）", "color": "#38BDF8", "beat": 0},
+          {"k": "MVP / 優勝", "v": "MVP 9度 ・ カップ4度制覇", "color": "#34D399", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "グレツキー（通算総ポイント）", "val": "2,857 pt", "num": 2857, "sub": "894ゴール＋1963アシスト", "color": "#FFDA4D", "highlight": true, "beat": 0},
+            {"label": "歴代2位（ヤガー・総ポイント）", "val": "1,921 pt", "num": 1921, "sub": "ゴール＋アシスト合計", "color": "#94A3B8", "beat": 0},
+            {"label": "グレツキー（アシストのみ！）", "val": "1,963 pt !", "num": 1963, "sub": "0ゴールでも歴代2位超え！", "color": "#38BDF8", "beat": 1}
+          ],
+          "footer": "なんとゴール0本でも歴代1位という異次元の記録！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "通常の永久欠番",
+            "icon": "building",
+            "title": "所属球団のみ",
+            "sub": "功績を残したチーム限定",
+            "note": "他球団では着用できる",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "別格の敬意",
+            "icon": "star",
+            "title": "NHL全球団封印",
+            "sub": "背番号99は全チーム欠番",
+            "note": "競技の顔・偉大なる男",
+            "color": "#FFDA4D"
+          },
+          "footer": "競技そのものの顔として全チームで背番号99を封印"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 0,
+          "fromTag": "憧れの背番号",
+          "fromText": "#9",
+          "fromSub": "すでに埋まっていた…",
+          "toTag": "9を2つ並べた！",
+          "toText": "#99",
+          "toSub": "リーグ全球団の永久欠番",
+          "explainTitle": "空き番号の苦肉の策が「最強の背番号」へ！",
+          "explainSub": "偶然の選択がホッケー史の象徴になった伝説秘話"
+        }
+      }
+    ]
+  },
+  "spj-oly-1988-suzuki-daichi": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "bgmKey": "G",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [133.2, 36.6],
+        "scale": 1320,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [126.98, 37.57],
+        "insetPos": "tr",
+        "highlightCountries": [
+          {"name": "South Korea", "color": "#FFDA4D"},
+          {"name": "Japan", "color": "#38BDF8"}
+        ],
+        "routes": [
+          {
+            "points": [[140.12, 35.61], [126.98, 37.57]],
+            "color": "#34D399",
+            "style": "current",
+            "animated": true,
+            "label": "バサロで金へ!",
+            "labelAt": [133.6, 36.8],
+            "dx": 0,
+            "dy": -20,
+            "beat": 0
+          }
+        ],
+        "pins": [
+          {"lon": 140.12, "lat": 35.61, "label": "千葉県出身", "sub": "鈴木大地の故郷", "color": "#38BDF8", "dx": -14, "dy": 42},
+          {"lon": 126.98, "lat": 37.57, "label": "1988 ソウル", "sub": "100m背泳ぎ金メダル!", "color": "#FFDA4D", "dx": 8, "dy": -44}
+        ],
+        "chips": [
+          {"text": "1988年ソウル五輪 100m背泳ぎ", "color": "#FFDA4D"},
+          {"text": "30m超のバサロ潜水で金！", "color": "#34D399"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": "suzuki_basaro_30m"
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "勝負",
+          "left": {
+            "badge": "欧米ライバル",
+            "icon": "person",
+            "title": "圧倒的な体格差",
+            "big": "長身パワー型",
+            "desc": "水面での大きな推進力",
+            "color": "#94A3B8",
+            "meter": 0.86,
+            "beat": 0
+          },
+          "right": {
+            "badge": "鈴木大地の秘策",
+            "icon": "wave",
+            "title": "知恵と猛特訓",
+            "big": "16年ぶりの金",
+            "desc": "酸欠を越えたバサロ蹴り",
+            "color": "#FFDA4D",
+            "meter": 1.0,
+            "beat": 1
+          },
+          "footer": "体格差を知恵と工夫で覆し日本競泳16年ぶりの金！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1988 ソウル", "icon": "medal", "title": "世界を驚愕", "sub": "30m超バサロで金", "sub2": "国際ルール改正へ", "color": "#38BDF8", "beat": 0},
+            {"year": "引退後", "icon": "book", "title": "指導・研究者", "sub": "スポーツ科学を探究", "sub2": "次世代育成に尽力", "color": "#34D399", "beat": 0},
+            {"year": "2015年", "icon": "building", "title": "初代長官就任", "sub": "スポーツ庁の初代長官", "sub2": "日本スポーツ界牽引", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "世界のルールを書き換えた挑戦心は日本の誇り"
+        }
+      }
+    ]
+  }
+}

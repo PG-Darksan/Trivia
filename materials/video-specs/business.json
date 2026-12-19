@@ -1,0 +1,2175 @@
+{
+  "biz-uniqlo-fast-retailing": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "etymology",
+        "mode": "split",
+        "op": "＋",
+        "parts": [
+          {
+            "icon": "bolt",
+            "word": "FAST",
+            "meaning": "速い（スピード）",
+            "lang": "企画〜販売を高速化",
+            "color": "#FB7185",
+            "beat": 0
+          },
+          {
+            "icon": "building",
+            "word": "RETAILING",
+            "meaning": "小売り（店舗展開）",
+            "lang": "ユニクロ＆GUを傘下に",
+            "color": "#38BDF8",
+            "beat": 0
+          }
+        ],
+        "resultTag": "ユニクロ・GUを率いる親会社",
+        "result": "ファーストリテイリング",
+        "resultSub": "世界有数のアパレル持株会社"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [131.95, 34.25],
+          "scale": 5600,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [132.45, 34.39],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {"name": "山口県", "color": "#38BDF8"},
+            {"name": "広島県", "color": "#F59E0B"}
+          ],
+          "routes": [
+            {
+              "points": [[131.247, 33.952], [131.85, 34.18], [132.455, 34.396]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "巨大グループへ",
+              "labelAt": [131.85, 34.18],
+              "dx": 6,
+              "dy": 24,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {
+              "lon": 131.247,
+              "lat": 33.952,
+              "label": "山口・宇部市",
+              "sub": "前身：小郡商事",
+              "color": "#38BDF8",
+              "dx": -18,
+              "dy": 50,
+              "beat": 0
+            },
+            {
+              "lon": 132.455,
+              "lat": 34.396,
+              "label": "1984 広島1号店",
+              "sub": "柳井正氏が開業",
+              "color": "#FFDA4D",
+              "dx": 22,
+              "dy": -52,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {"text": "山口の紳士服店から広島1号店へ", "color": "#38BDF8", "beat": 0},
+            {"text": "「速い小売り」で世界展開", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": "biz_uniqlo_c_to_q"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "素材革命",
+              "icon": "lightbulb",
+              "title": "自社で企画・素材開発",
+              "sub": "フリースやヒートテックを次々創出",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "SPA一貫",
+              "icon": "gear",
+              "title": "製造から販売まで直結",
+              "sub": "中間コストを省き高品質＆低価格",
+              "color": "#2DD4BF",
+              "beat": 0
+            },
+            {
+              "badge": "世界ブランド",
+              "icon": "globe",
+              "title": "地方の店から世界一級へ",
+              "sub": "挑戦と偶然が生んだドラマチックな歩み",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "自社一貫SPAモデルがアパレルの常識を変えた！"
+        }
+      }
+    ]
+  },
+  "biz-muji-ryohin-keikaku": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "building",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "1980年 西友PB",
+        "rightBadge": "社名：良品計画",
+        "stat": "40品目 → 世界へ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1980年",
+              "icon": "bowl",
+              "title": "西友PBで誕生",
+              "sub": "食品と日用品",
+              "sub2": "わずか40品目",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "支持拡大",
+              "icon": "heart",
+              "title": "簡素の魅力",
+              "sub": "飾らない実用性が",
+              "sub2": "大きな共感を呼ぶ",
+              "color": "#2DD4BF",
+              "beat": 0
+            },
+            {
+              "year": "1989年",
+              "icon": "building",
+              "title": "良品計画が独立",
+              "sub": "上場企業として",
+              "sub2": "本格展開へ飛躍",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "スーパーの一角・40品目から独立企業へ成長！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "fromTag": "英語の原案",
+          "fromText": "No Brand",
+          "fromSub": "ノーブランドグッズ",
+          "toTag": "田中一光氏が和訳",
+          "toText": "「無印良品」",
+          "toSub": "印はないが良い品",
+          "explainTitle": "名コピー「わけあって、安い。」",
+          "explainSub": "安売りではなく、理由ある工夫で手頃さを実現"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "ratio",
+          "items": [
+            {
+              "label": "1980年 誕生時",
+              "val": "40品目",
+              "num": 1200,
+              "sub": "割れシイタケ・無漂白紙",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "label": "現在の世界MUJI",
+              "val": "約7000",
+              "num": 7000,
+              "sub": "約175倍の品揃えへ！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "省いても質を落とさない発想が世界で愛される理由！"
+        }
+      }
+    ]
+  },
+  "biz-lawson-milk-shop": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "1939年 原点",
+          "icon": "bottle",
+          "title": "米国の牛乳販売店",
+          "sub": "J・J・ローソン氏",
+          "note": "オハイオ州の酪農工場",
+          "color": "#38BDF8"
+        },
+        "after": {
+          "badge": "現在の象徴",
+          "icon": "building",
+          "title": "青い看板コンビニ",
+          "sub": "イラストはミルク缶",
+          "note": "日本の街のインフラへ",
+          "color": "#FFDA4D"
+        },
+        "footer": "ローソンの看板は1939年の牛乳屋さんがルーツ！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [-162, 54],
+          "scale": 215,
+          "zoomFrom": 0.90,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [-81.52, 41.08],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {"name": "United States of America", "color": "#0284C7"},
+            {"name": "Japan", "color": "#F59E0B"}
+          ],
+          "routes": [
+            {
+              "points": [[-81.52, 41.08], [-162, 48], [135.47, 34.78]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "太平洋を越え上陸",
+              "labelAt": [-162, 48],
+              "dx": 0,
+              "dy": -20,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {
+              "lon": -81.52,
+              "lat": 41.08,
+              "label": "米・オハイオ州",
+              "sub": "1939 牛乳販売店",
+              "color": "#38BDF8",
+              "dx": -18,
+              "dy": 52,
+              "beat": 0
+            },
+            {
+              "lon": 135.47,
+              "lat": 34.78,
+              "label": "大阪・豊中市",
+              "sub": "1975 日本1号店",
+              "color": "#FFDA4D",
+              "dx": 18,
+              "dy": 50,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {"text": "米オハイオ州の牛乳店から創業", "color": "#38BDF8", "beat": 0},
+            {"text": "1975年 大阪府豊中市に1号店", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": "biz_lawson_milk_can"
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "現在",
+          "left": {
+            "badge": "発祥・アメリカ",
+            "icon": "cross",
+            "title": "本家では消滅",
+            "big": "店舗なし",
+            "desc": "ローソン名の店は現存せず",
+            "color": "#FB7185",
+            "meter": 0.08,
+            "beat": 0
+          },
+          "right": {
+            "badge": "進化・日本",
+            "icon": "star",
+            "title": "ダイエーが導入",
+            "big": "街のインフラ",
+            "desc": "日本独自の進化で大成長",
+            "color": "#38BDF8",
+            "meter": 0.95,
+            "beat": 1
+          },
+          "footer": "米国生まれのブランドが日本で大きく花開いた！"
+        }
+      }
+    ]
+  },
+  "biz-sharp-mechanical-pencil": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "F",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "brush",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "1915年 早川徳次",
+        "rightBadge": "早川式繰出鉛筆",
+        "stat": "文具 → 電機大手"
+      }
+    },
+    "insights": [
+      {
+        "visual": "biz_sharp_pencil_mechanism"
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [137.55, 35.12],
+          "scale": 4400,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [135.50, 34.69],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {"name": "東京都", "color": "#FB7185"},
+            {"name": "大阪府", "color": "#FFDA4D"}
+          ],
+          "routes": [
+            {
+              "points": [[139.77, 35.68], [137.6, 35.02], [135.50, 34.69]],
+              "color": "#38BDF8",
+              "style": "current",
+              "animated": true,
+              "label": "大阪へ移転し再起",
+              "labelAt": [137.6, 35.02],
+              "dx": 0,
+              "dy": -24,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": 139.77,
+              "lat": 35.68,
+              "label": "東京（1923）",
+              "sub": "関東大震災で工場焼失",
+              "color": "#FB7185",
+              "dx": -14,
+              "dy": -52,
+              "beat": 0
+            },
+            {
+              "lon": 135.50,
+              "lat": 34.69,
+              "label": "大阪（1925）",
+              "sub": "国産初の鉱石ラジオ",
+              "color": "#FFDA4D",
+              "dx": -10,
+              "dy": 52,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {"text": "震災後に大阪へ移りラジオ時代を予見", "color": "#38BDF8", "beat": 0},
+            {"text": "1925年 国産初ラジオで電機大手へ", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "呼び名",
+          "left": {
+            "badge": "日本（和製英語）",
+            "icon": "letter",
+            "title": "シャープペンシル",
+            "big": "商品名が定着",
+            "desc": "早川氏の発明品が語源",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          "right": {
+            "badge": "英語圏",
+            "icon": "globe",
+            "title": "メカニカルペンシル",
+            "big": "Mechanical",
+            "desc": "直訳で「機械式鉛筆」",
+            "color": "#38BDF8",
+            "beat": 1
+          },
+          "footer": "1人の発明が「社名」も「日常語」も残した！"
+        }
+      }
+    ]
+  },
+  "biz-colonel-sanders-title": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "G",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "よくある誤解",
+          "icon": "cross",
+          "title": "陸軍の大佐だった？",
+          "sub": "実際の階級は一兵卒",
+          "note": "軍人としての大佐ではない",
+          "color": "#FB7185"
+        },
+        "after": {
+          "badge": "本当の正体",
+          "icon": "medal",
+          "title": "州の名誉称号",
+          "sub": "ケンタッキー・カーネル",
+          "note": "本名ハーランド・サンダーズ",
+          "color": "#FFDA4D"
+        },
+        "footer": "「カーネル」はケンタッキー州知事が贈る名誉大佐！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [-86.5, 38.0],
+          "scale": 560,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [-84.8, 37.8],
+          "insetPos": "tr",
+          "highlightCountries": [
+            {"name": "United States of America", "color": "#0369A1"}
+          ],
+          "labels": [
+            {"lon": -96.5, "lat": 39.8, "text": "アメリカ合衆国", "color": "#BAE6FD", "size": 17}
+          ],
+          "zones": [
+            {"lon": -84.6, "lat": 37.7, "radiusPx": 40, "color": "#FFDA4D", "beat": 1}
+          ],
+          "pins": [
+            {
+              "lon": -84.10,
+              "lat": 36.95,
+              "label": "ケンタッキー州",
+              "sub": "本名ハーランド（一兵卒）",
+              "color": "#38BDF8",
+              "dx": 20,
+              "dy": 52,
+              "beat": 0
+            },
+            {
+              "lon": -84.87,
+              "lat": 38.20,
+              "label": "1935 名誉大佐",
+              "sub": "州知事より称号授与",
+              "color": "#FFDA4D",
+              "dx": -24,
+              "dy": -52,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {"text": "陸軍では一兵卒だった", "color": "#38BDF8", "beat": 0},
+            {"text": "州への貢献で名誉大佐を受章", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {
+              "icon": "flame",
+              "title": "圧力鍋調理法",
+              "sub": "短時間でジューシーに",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "leaf",
+              "title": "11種スパイス",
+              "sub": "1940年 秘伝レシピ完成",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "icon": "trophy",
+              "title": "奇跡のフライドチキン誕生！",
+              "sub": "スピードと風味を両立し大評判に",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "65歳で危機",
+              "icon": "warning",
+              "title": "店を手放す",
+              "sub": "新高速道路開通で",
+              "sub2": "客が激減し再出発",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "year": "全米行脚",
+              "icon": "compass",
+              "title": "車に圧力鍋",
+              "sub": "全米の店を回り",
+              "sub2": "レシピを実演提案",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "year": "世界企業へ",
+              "icon": "globe",
+              "title": "KFC誕生",
+              "sub": "65歳からの挑戦で",
+              "sub2": "世界ブランドを築く",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "65歳からの不屈の挑戦が世界のKFCを生み出した！"
+        }
+      }
+    ]
+  },
+  "biz-mos-burger-sun": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "A",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "etymology",
+        "mode": "split",
+        "op": "＋",
+        "parts": [
+          {
+            "icon": "mountain",
+            "word": "M",
+            "meaning": "Mountain（山）",
+            "lang": "気高く",
+            "color": "#34D399",
+            "beat": 0
+          },
+          {
+            "icon": "wave",
+            "word": "O",
+            "meaning": "Ocean（海）",
+            "lang": "広く深く",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          {
+            "icon": "sun",
+            "word": "S",
+            "meaning": "Sun（太陽）",
+            "lang": "燃える情熱",
+            "color": "#FB923C",
+            "beat": 0
+          }
+        ],
+        "resultTag": "3文字に込めた創業の願い",
+        "result": "MOS BURGER",
+        "resultSub": "自然への愛情と太陽のような情熱の頭文字！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "MOS理念",
+            "sub": "自然への愛",
+            "icon": "heart"
+          },
+          "nodes": [
+            {
+              "tag": "M = Mountain",
+              "title": "山のように気高く",
+              "sub": "揺るがぬ品質の誇り",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "tag": "O = Ocean",
+              "title": "海のように広く",
+              "sub": "おおらかな包容力",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "S = Sun",
+              "title": "太陽の燃える情熱",
+              "sub": "3文字に想いを凝縮",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [139.65, 35.72],
+          "scale": 7800,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [139.63, 35.78],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {"name": "東京都", "color": "#F59E0B"}
+          ],
+          "zones": [
+            {"lon": 139.632, "lat": 35.776, "radiusPx": 28, "color": "#FB923C", "beat": 0}
+          ],
+          "pins": [
+            {
+              "lon": 139.632,
+              "lat": 35.776,
+              "label": "東京・板橋成増",
+              "sub": "1972 八百屋の倉庫",
+              "color": "#FFDA4D",
+              "dx": 22,
+              "dy": -52,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {"text": "わずか2.8坪の小さな実験店", "color": "#FB923C", "beat": 0},
+            {"text": "米国の味を日本人向けに改良", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "bowl",
+              "title": "米国ハンバーガー",
+              "sub": "本場のジューシーな肉",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "drop",
+              "title": "醤油＆味噌の和味",
+              "sub": "日本の調味料を融合",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "icon": "spark",
+              "title": "1973 日本初テリヤキ誕生！",
+              "sub": "チェーン初の独創メニューが大ヒット",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "biz-canon-kannon": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "etymology",
+        "mode": "morph",
+        "fromTag": "1934年 試作カメラ",
+        "fromText": "KWANON",
+        "fromSub": "観音菩薩（カンノン）",
+        "toTag": "1935年 世界商標",
+        "toText": "「Canon」",
+        "toSub": "聖典・規範の意味",
+        "explainTitle": "社名の原型は仏教の「観音菩薩」！",
+        "explainSub": "慈悲の心で世界一のカメラを作る願いが原点"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "eye",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#38BDF8",
+          "subjectLabel": "1934 試作機 KWANON",
+          "callouts": [
+            {
+              "title": "本体：カンノン",
+              "sub": "観音菩薩の慈悲から命名",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "レンズ：カシャパ",
+              "sub": "釈迦の弟子・大迦葉由来",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "精機光学研究所",
+              "sub": "世界一を目指した前身",
+              "color": "#FB923C",
+              "beat": 0
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1934年",
+              "icon": "temple",
+              "title": "KWANON",
+              "sub": "試作カメラ誕生",
+              "sub2": "観音様にあやかる",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "1935年",
+              "icon": "book",
+              "title": "Canon採用",
+              "sub": "英語で聖典・規範",
+              "sub2": "世界展開を見据える",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "音の妙",
+              "icon": "spark",
+              "title": "響きも基準も一致",
+              "sub": "カンノンに近い発音",
+              "sub2": "精密機器の規範に",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "仏教の祈りと英語「規範」が重なった見事な進化！"
+        }
+      },
+      {
+        "visual": "biz_canon_ya_alignment"
+      }
+    ]
+  },
+  "biz-suntory-sun-torii": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "etymology",
+        "mode": "split",
+        "op": "＋",
+        "parts": [
+          {
+            "icon": "sun",
+            "word": "Sun",
+            "meaning": "赤玉の太陽",
+            "lang": "赤玉ポートワイン",
+            "color": "#FB7185",
+            "beat": 0
+          },
+          {
+            "icon": "person",
+            "word": "Torii",
+            "meaning": "創業者・鳥井",
+            "lang": "鳥井信治郎の姓",
+            "color": "#FFDA4D",
+            "beat": 0
+          }
+        ],
+        "resultTag": "太陽 × 創業者の姓が合体！",
+        "result": "SUNTORY（サントリー）",
+        "resultSub": "主力商品「赤玉ポートワイン」の赤丸が原点"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "bottle",
+              "title": "赤玉ポートワイン",
+              "sub": "1907年 赤丸＝太陽",
+              "color": "#EF4444",
+              "beat": 0
+            },
+            {
+              "icon": "person",
+              "title": "創業者・鳥井信治郎",
+              "sub": "姓「トリー」を結合",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "icon": "sun",
+              "title": "「サントリー」が誕生！",
+              "sub": "原点への感謝を社名に刻み込んだ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "よくある俗説✕",
+            "icon": "cross",
+            "title": "「鳥井さん」逆さ説",
+            "sub": "息子3人説もすべて誤り",
+            "note": "敬称の「さん」ではない！",
+            "color": "#FB7185"
+          },
+          "after": {
+            "badge": "公式の正解◎",
+            "icon": "sun",
+            "title": "太陽「Sun」＋鳥井",
+            "sub": "赤玉を太陽に見立てた",
+            "note": "英語のSunが正式由来",
+            "color": "#FFDA4D"
+          },
+          "footer": "敬称の「さん」ではなく英語の「Sun（太陽）」！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "創業期",
+              "icon": "building",
+              "title": "旧社名・寿屋",
+              "sub": "1907年 赤玉発売",
+              "sub2": "洋酒文化を切り拓く",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "1929年",
+              "icon": "bottle",
+              "title": "ウイスキー白札",
+              "sub": "国産第1号で初めて",
+              "sub2": "サントリーを名乗る",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "1963年",
+              "icon": "star",
+              "title": "社名変更",
+              "sub": "寿屋→サントリーへ",
+              "sub2": "赤玉の太陽が今も輝く",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "最初は国産初ウイスキー白札の商品名だった！"
+        }
+      }
+    ]
+  },
+  "biz-sega-service-games": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "etymology",
+        "mode": "split",
+        "op": "＋",
+        "parts": [
+          {
+            "icon": "spark",
+            "word": "SE",
+            "meaning": "Service（サービス）",
+            "lang": "頭2文字",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          {
+            "icon": "star",
+            "word": "GA",
+            "meaning": "Games（ゲームズ）",
+            "lang": "頭2文字",
+            "color": "#FFDA4D",
+            "beat": 0
+          }
+        ],
+        "resultTag": "前身企業の英語名称から誕生",
+        "result": "SEGA（セガ）",
+        "resultSub": "Service Games Japan の頭2文字ずつの略！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "1950年代",
+              "icon": "building",
+              "title": "Service Games Japan",
+              "sub": "在日米軍基地向けに娯楽機器を提供",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "明快法則",
+              "icon": "letter",
+              "title": "頭2文字ずつ SE ＋ GA",
+              "sub": "英語名称をぎゅっと短縮し結合",
+              "color": "#2DD4BF",
+              "beat": 1
+            },
+            {
+              "badge": "誕生",
+              "icon": "star",
+              "title": "「セガ」ブランドが始動",
+              "sub": "覚えやすく力強い4文字に",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "SE＋GAの明快すぎる頭文字ルールがルーツ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "1960年 初の製品",
+            "icon": "vinyl",
+            "title": "ジュークボックス",
+            "sub": "国産初「セガ1000」",
+            "note": "最初は音楽機器だった！",
+            "color": "#A855F7"
+          },
+          "after": {
+            "badge": "1965年 社名採用",
+            "icon": "tv",
+            "title": "セガ社名が誕生",
+            "sub": "合併で社名に正式採用",
+            "note": "セガ・エンタープライゼスへ",
+            "color": "#38BDF8"
+          },
+          "footer": "最初はゲーム機ではなく国産初ジュークボックス！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "SEGA魂",
+            "sub": "遊びの原点",
+            "icon": "music"
+          },
+          "nodes": [
+            {
+              "tag": "出発点",
+              "title": "音楽・娯楽機器",
+              "sub": "ジュークボックス発",
+              "color": "#A855F7",
+              "beat": 0
+            },
+            {
+              "tag": "世界を牽引",
+              "title": "ゲーム＆キャラ",
+              "sub": "革新ハードとキャラ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "4文字の魂",
+              "title": "サービスの原点",
+              "sub": "楽しむ精神が今も",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "biz-nintendo-hanafuda": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "1889年 創業時",
+          "icon": "flower",
+          "title": "老舗の花札メーカー",
+          "sub": "京都「任天堂骨牌」",
+          "note": "明治のカードゲーム工房",
+          "color": "#FB7185"
+        },
+        "after": {
+          "badge": "現在の姿",
+          "icon": "tv",
+          "title": "世界のゲーム巨人",
+          "sub": "デジタル娯楽の頂点",
+          "note": "今も花札を製造販売中！",
+          "color": "#FFDA4D"
+        },
+        "footer": "世界的ゲーム企業の原点は1889年京都の花札屋！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [135.75, 35.12],
+          "scale": 6000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [135.77, 34.99],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {"name": "京都府", "color": "#FB7185"}
+          ],
+          "zones": [
+            {"lon": 135.768, "lat": 34.992, "radiusPx": 30, "color": "#FB7185", "beat": 0}
+          ],
+          "pins": [
+            {
+              "lon": 135.768,
+              "lat": 34.992,
+              "label": "1889 京都市創業",
+              "sub": "山内房治郎・任天堂骨牌",
+              "color": "#FFDA4D",
+              "dx": 34,
+              "dy": -50,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {"text": "1889年9月23日 京都で創業", "color": "#FB7185", "beat": 0},
+            {"text": "花札→トランプ→玩具へ発展", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "fromTag": "創業時の屋号",
+          "fromText": "骨牌",
+          "fromSub": "読み方＝「かるた」",
+          "toTag": "130年超の信念",
+          "toText": "「遊び一筋」",
+          "toSub": "カード→玩具→ゲーム",
+          "explainTitle": "「任天堂骨牌」はカードゲーム専門店の証！",
+          "explainSub": "明治から令和まで、人々を楽しませるDNAは一貫"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1889年",
+              "icon": "flower",
+              "title": "花札づくり",
+              "sub": "京都の老舗として",
+              "sub2": "娯楽の精神を磨く",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "year": "ゲーム時代",
+              "icon": "star",
+              "title": "世界を席巻",
+              "sub": "家庭用ゲーム機で",
+              "sub2": "デジタル革命を起こす",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "現在も継続",
+              "icon": "trophy",
+              "title": "伝統と最先端",
+              "sub": "創業来の花札・トランプ",
+              "sub2": "今も製造販売を継続！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "最先端デジタルと明治の伝統が同居する老舗の誇り！"
+        }
+      }
+    ]
+  },
+  "biz-toyota-automatic-loom": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "F",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [137.05, 35.06],
+        "scale": 6800,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [137.00, 34.99],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {"name": "愛知県", "color": "#F59E0B"}
+        ],
+        "zones": [
+          {"lon": 137.002, "lat": 34.989, "radiusPx": 28, "color": "#FFDA4D", "beat": 0}
+        ],
+        "pins": [
+          {
+            "lon": 137.002,
+            "lat": 34.989,
+            "label": "愛知県刈谷市",
+            "sub": "母体：豊田自動織機製作所",
+            "color": "#FFDA4D",
+            "dx": 28,
+            "dy": -52,
+            "beat": 0
+          }
+        ],
+        "chips": [
+          {"text": "発明王・豊田佐吉の織機会社が原点！", "color": "#FFDA4D", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "父・佐吉",
+              "icon": "gear",
+              "title": "自動織機を発明",
+              "sub": "豊田自動織機を興し",
+              "sub2": "精密製造技術を確立",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "1933年",
+              "icon": "lightbulb",
+              "title": "自動車部を開設",
+              "sub": "息子・豊田喜一郎らが",
+              "sub2": "社内で車づくり開始",
+              "color": "#2DD4BF",
+              "beat": 0
+            },
+            {
+              "year": "1937年",
+              "icon": "trophy",
+              "title": "トヨタ独立",
+              "sub": "織機技術を土台に",
+              "sub2": "トヨタ自動車工業設立",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "父の織機づくりから息子の自動車づくりへバトン！"
+        }
+      },
+      {
+        "visual": "biz_toyota_8_strokes"
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "豊田織機",
+            "sub": "源流企業",
+            "icon": "gear"
+          },
+          "nodes": [
+            {
+              "tag": "今もトップ級",
+              "title": "母体企業が健在",
+              "sub": "グループを支える源流",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "世界一の車へ",
+              "title": "トヨタ自動車",
+              "sub": "織機から世界一へ飛躍",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "tag": "世代を超える",
+              "title": "ものづくり魂",
+              "sub": "父から子へ技術継承",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "biz-marugame-toridoll": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "G",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bowl",
+        "color": "#FFDA4D",
+        "secondary": "#FB923C",
+        "leftBadge": "親会社：トリドール",
+        "rightBadge": "兵庫発祥の焼鳥店",
+        "stat": "香川発祥じゃない！？"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [134.32, 34.52],
+          "scale": 7600,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [134.84, 34.76],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {"name": "兵庫県", "color": "#FFDA4D"},
+            {"name": "香川県", "color": "#38BDF8"}
+          ],
+          "routes": [
+            {
+              "points": [[133.798, 34.289], [134.32, 34.48], [134.841, 34.757]],
+              "color": "#38BDF8",
+              "style": "dashed",
+              "animated": true,
+              "label": "父の故郷に由来",
+              "labelAt": [134.32, 34.48],
+              "dx": 0,
+              "dy": -22,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {
+              "lon": 134.841,
+              "lat": 34.757,
+              "label": "◎ 兵庫・加古川",
+              "sub": "会社の本物の発祥地",
+              "color": "#FFDA4D",
+              "dx": 22,
+              "dy": -50,
+              "beat": 0
+            },
+            {
+              "lon": 133.798,
+              "lat": 34.289,
+              "label": "香川・丸亀市",
+              "sub": "父の故郷・讃岐地方",
+              "color": "#38BDF8",
+              "dx": -18,
+              "dy": 50,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {"text": "発祥地は香川ではなく兵庫県加古川市", "color": "#FFDA4D", "beat": 0},
+            {"text": "父の故郷・讃岐にちなんで命名", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "1985年 原点",
+            "icon": "flame",
+            "title": "焼鳥居酒屋",
+            "sub": "トリドール三番館",
+            "note": "社名の「トリ」は焼鳥由来！",
+            "color": "#FB923C"
+          },
+          "after": {
+            "badge": "大躍進業態",
+            "icon": "bowl",
+            "title": "丸亀製麺（うどん）",
+            "sub": "業態を広げ全国・海外へ",
+            "note": "焼鳥屋からうどん王者へ",
+            "color": "#FFDA4D"
+          },
+          "footer": "親会社名に「トリ」が入るのは焼鳥居酒屋が原点だから！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {
+              "icon": "flame",
+              "title": "焼鳥店のライブ感",
+              "sub": "目の前で作る臨場感",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "bowl",
+              "title": "讃岐の店内製麺",
+              "sub": "打ち立て・茹で立て",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "globe",
+              "title": "世界的人気うどん店へ！",
+              "sub": "発想の転換と融合が生んだ大ヒット",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "biz-misdo-duskin": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "A",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "versus",
+        "center": "同じ会社",
+        "left": {
+          "badge": "清掃レンタル",
+          "icon": "spark",
+          "title": "ダスキンモップ",
+          "big": "清掃大手",
+          "desc": "家庭・店舗の衛生のプロ",
+          "color": "#38BDF8",
+          "beat": 0
+        },
+        "right": {
+          "badge": "外食フード",
+          "icon": "heart",
+          "title": "ミスタードーナツ",
+          "big": "日本運営",
+          "desc": "実はダスキンの看板事業！",
+          "color": "#FB923C",
+          "beat": 0
+        },
+        "footer": "モップとドーナツを展開する意外すぎる二刀流企業！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "spark",
+              "word": "Dust",
+              "meaning": "ホコリ（ダスト）",
+              "lang": "英語",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "drop",
+              "word": "ぞうきん",
+              "meaning": "雑巾（キン）",
+              "lang": "日本語",
+              "color": "#34D399",
+              "beat": 0
+            }
+          ],
+          "resultTag": "英語と日本語のユニーク合体！",
+          "result": "ダスキン（DUSKIN）",
+          "resultSub": "「ホコリを取るぞうきん」で家庭へ一気に浸透"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [135.50, 34.78],
+          "scale": 7200,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [135.47, 34.83],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {"name": "大阪府", "color": "#FB923C"}
+          ],
+          "zones": [
+            {"lon": 135.471, "lat": 34.827, "radiusPx": 28, "color": "#FB923C", "beat": 0}
+          ],
+          "pins": [
+            {
+              "lon": 135.471,
+              "lat": 34.827,
+              "label": "大阪・箕面市",
+              "sub": "1971 日本1号店開業",
+              "color": "#FFDA4D",
+              "dx": 32,
+              "dy": -50,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {"text": "1970年米社と提携→71年箕面開業", "color": "#FB923C", "beat": 0},
+            {"text": "日本のFC展開を切り拓いた先駆け", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "FC基盤",
+            "sub": "暮らしの喜び",
+            "icon": "building"
+          },
+          "nodes": [
+            {
+              "tag": "清潔の喜び",
+              "title": "ダスキン清掃",
+              "sub": "全国フランチャイズ網",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "美味しさの喜び",
+              "title": "ミスタードーナツ",
+              "sub": "半世紀超続く二刀流の柱",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "biz-yamato-allied-van": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "paw",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "1957年 米国着想",
+        "rightBadge": "アライド社から許可",
+        "stat": "親子猫マークの秘話"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [-162, 54],
+          "scale": 215,
+          "zoomFrom": 0.90,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [-87.63, 41.88],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {"name": "United States of America", "color": "#0284C7"},
+            {"name": "Japan", "color": "#FFDA4D"}
+          ],
+          "routes": [
+            {
+              "points": [[-87.63, 41.88], [-162, 48], [139.77, 35.68]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "正式許可を取得",
+              "labelAt": [-162, 48],
+              "dx": 0,
+              "dy": -20,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {
+              "lon": -87.63,
+              "lat": 41.88,
+              "label": "米アライド社",
+              "sub": "1957 親子猫に共鳴",
+              "color": "#38BDF8",
+              "dx": -18,
+              "dy": 52,
+              "beat": 0
+            },
+            {
+              "lon": 139.77,
+              "lat": 35.68,
+              "label": "ヤマト運輸",
+              "sub": "自社版ロゴを制作",
+              "color": "#FFDA4D",
+              "dx": 18,
+              "dy": 50,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {"text": "初代社長が米運送大手の猫に感動", "color": "#38BDF8", "beat": 0},
+            {"text": "正式に許可を得てロゴ制作開始", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": "biz_yamato_cat_sketch"
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "paw",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#FFFFFF",
+          "subjectLabel": "親子猫に込めた哲学",
+          "callouts": [
+            {
+              "title": "子猫をそっと咥える",
+              "sub": "傷つけずに優しく運ぶ姿",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "丁寧な配送の誓い",
+              "sub": "荷物を家族のように大切に",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "title": "海を越えた出会い",
+              "sub": "米国着想×6歳女児の温もり",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "biz-31-baskin-robbins": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "日本の呼び名",
+          "icon": "spark",
+          "title": "サーティワン",
+          "sub": "31アイスクリーム",
+          "note": "実は海外だと通じにくい！",
+          "color": "#F472B6"
+        },
+        "after": {
+          "badge": "米国本来の名",
+          "icon": "globe",
+          "title": "バスキン・ロビンス",
+          "sub": "Baskin-Robbins",
+          "note": "日本法人名にもB-Rあり",
+          "color": "#38BDF8"
+        },
+        "footer": "サーティワンのアメリカ本名は「バスキン・ロビンス」！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "person",
+              "word": "Baskin",
+              "meaning": "バート・バスキン",
+              "lang": "創業者（義兄弟）",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "person",
+              "word": "Robbins",
+              "meaning": "アーヴ・ロビンス",
+              "lang": "創業者（義兄弟）",
+              "color": "#F472B6",
+              "beat": 0
+            }
+          ],
+          "resultTag": "日本の会社名にもイニシャルが！",
+          "result": "B-R サーティワン",
+          "resultSub": "2人の創業者の頭文字「B」と「R」を受け継ぐ"
+        }
+      },
+      {
+        "visual": "biz_baskin_robbins_31"
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "呼び方",
+          "left": {
+            "badge": "海外（本国）",
+            "icon": "globe",
+            "title": "Baskin-Robbins",
+            "big": "人名で呼ぶ",
+            "desc": "「サーティワン」は通じない",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "日本",
+            "icon": "calendar",
+            "title": "サーティワン",
+            "big": "1か月毎日違う味",
+            "desc": "親しみやすい31が定着",
+            "color": "#F472B6",
+            "beat": 1
+          },
+          "footer": "日本では「毎日違う味を楽しむ」31の理念が定着！"
+        }
+      }
+    ]
+  },
+  "biz-bridgestone-ishibashi": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "etymology",
+        "mode": "morph",
+        "fromTag": "創業者の姓",
+        "fromText": "石橋",
+        "fromSub": "石(Stone)＋橋(Bridge)",
+        "toTag": "英訳して逆順に！",
+        "toText": "ブリヂストン",
+        "toSub": "BRIDGESTONE",
+        "explainTitle": "「ストーンブリッジ」をひっくり返した！",
+        "explainSub": "語呂の良さから逆転させたユニークな社名由来"
+      }
+    },
+    "insights": [
+      {
+        "visual": "biz_bridgestone_flip"
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [130.55, 33.42],
+          "scale": 6400,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [130.51, 33.32],
+          "insetPos": "tr",
+          "highlightPrefectures": [
+            {"name": "福岡県", "color": "#F59E0B"}
+          ],
+          "zones": [
+            {"lon": 130.508, "lat": 33.319, "radiusPx": 28, "color": "#38BDF8", "beat": 1}
+          ],
+          "pins": [
+            {
+              "lon": 130.508,
+              "lat": 33.319,
+              "label": "福岡・久留米市",
+              "sub": "原点：日本足袋（地下足袋）",
+              "color": "#FFDA4D",
+              "dx": -18,
+              "dy": -54,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {"text": "地下足袋のゴム加工技術が原点", "color": "#38BDF8", "beat": 0},
+            {"text": "1931年 独立し国産タイヤに挑戦", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "よくある印象",
+            "icon": "globe",
+            "title": "外国メーカーっぽい？",
+            "sub": "洗練された英語ロゴ",
+            "note": "海外企業に間違われるほど",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "本当のルーツ",
+            "icon": "trophy",
+            "title": "九州・久留米発祥",
+            "sub": "生粋の日本企業！",
+            "note": "最初から世界を見据えた名",
+            "color": "#FFDA4D"
+          },
+          "footer": "創業時から世界市場を見据えた石橋氏の先見の明！"
+        }
+      }
+    ]
+  },
+  "biz-glico-glycogen": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "etymology",
+        "mode": "morph",
+        "fromTag": "牡蠣の煮汁の成分",
+        "fromText": "グリコーゲン",
+        "fromSub": "豊かな栄養エネルギー",
+        "toTag": "前半を縮めて命名",
+        "toText": "グリコ",
+        "toSub": "栄養菓子＆社名に",
+        "explainTitle": "捨てていた「牡蠣の煮汁」が大企業を生んだ！",
+        "explainSub": "1919年、有明海での発見が国民的お菓子の原点"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [132.65, 33.85],
+          "scale": 3400,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [130.30, 33.15],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {"name": "佐賀県", "color": "#38BDF8"},
+            {"name": "大阪府", "color": "#FFDA4D"}
+          ],
+          "zones": [
+            {"lon": 130.32, "lat": 33.04, "radiusPx": 26, "color": "#38BDF8", "label": "有明海", "labelDy": 38, "beat": 0}
+          ],
+          "routes": [
+            {
+              "points": [[130.30, 33.24], [132.8, 34.0], [135.50, 34.69]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "キャラメル配合へ",
+              "labelAt": [132.8, 34.0],
+              "dx": 0,
+              "dy": 22,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {
+              "lon": 130.30,
+              "lat": 33.24,
+              "label": "佐賀・有明海",
+              "sub": "1919 牡蠣の煮汁に着目",
+              "color": "#38BDF8",
+              "dx": 14,
+              "dy": -50,
+              "beat": 0
+            },
+            {
+              "lon": 135.50,
+              "lat": 34.69,
+              "label": "大阪で展開",
+              "sub": "栄養菓子グリコ誕生",
+              "color": "#FFDA4D",
+              "dx": -18,
+              "dy": -52,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {"text": "有明海の牡蠣の煮汁から発見", "color": "#38BDF8", "beat": 0},
+            {"text": "子どもに美味しく栄養を届ける工夫", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": "biz_glico_300m_energy"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "発見の目",
+              "icon": "drop",
+              "title": "捨てられていた牡蠣の煮汁",
+              "sub": "豊富なグリコーゲンに宝を見出す",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "優しい工夫",
+              "icon": "heart",
+              "title": "お菓子に健康を込める",
+              "sub": "子どもが喜ぶキャラメルに配合",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "badge": "100年企業",
+              "icon": "trophy",
+              "title": "総合食品大手へ成長",
+              "sub": "創業者の想いが社名に刻まれ続ける",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "海の恵みと子どもへの愛情が100年続く礎に！"
+        }
+      }
+    ]
+  },
+  "biz-yakult-esperanto": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "F",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bottle",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "人工言語エスペラント",
+        "rightBadge": "Jahurto → Yakult",
+        "stat": "意味＝ヨーグルト"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "fromTag": "エスペラント語",
+          "fromText": "Jahurto",
+          "fromSub": "ヤフルト（ヨーグルト）",
+          "toTag": "言いやすく造語",
+          "toText": "Yakult",
+          "toSub": "ヤクルト",
+          "explainTitle": "1887年考案の世界共通語「エスペラント」",
+          "explainSub": "ザメンホフ博士の人工言語から世界に届く名前へ"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [130.55, 33.55],
+          "scale": 6000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [130.40, 33.59],
+          "insetPos": "tr",
+          "highlightPrefectures": [
+            {"name": "福岡県", "color": "#FB7185"}
+          ],
+          "zones": [
+            {"lon": 130.402, "lat": 33.590, "radiusPx": 28, "color": "#FB7185", "beat": 0}
+          ],
+          "pins": [
+            {
+              "lon": 130.402,
+              "lat": 33.590,
+              "label": "1935 福岡市発売",
+              "sub": "代田博士・シロタ株",
+              "color": "#FFDA4D",
+              "dx": 14,
+              "dy": -54,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {"text": "1930年 強い乳酸菌シロタ株を培養", "color": "#FB7185", "beat": 0},
+            {"text": "1935年 福岡市から予防医学を普及", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "名前と理念",
+              "icon": "globe",
+              "title": "世界共通語を選ぶ",
+              "sub": "英語ではなく",
+              "sub2": "国境を越える人工言語",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "1935年",
+              "icon": "microscope",
+              "title": "福岡から出発",
+              "sub": "代田博士の予防医学",
+              "sub2": "誰もが飲める1本へ",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "year": "世界へ",
+              "icon": "heart",
+              "title": "海を越え愛飲",
+              "sub": "名前の願いそのまま",
+              "sub2": "世界ブランドへ成長",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "「世界中の健康」を願う理念と名前が見事に一致！"
+        }
+      }
+    ]
+  },
+  "biz-komeda-rice-shop": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "G",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "よくある勘違い",
+          "icon": "cross",
+          "title": "創業者＝米田さん？",
+          "sub": "苗字由来と思われがち",
+          "note": "実は苗字は「加藤」さん！",
+          "color": "#94A3B8"
+        },
+        "after": {
+          "badge": "本当の由来",
+          "icon": "bowl",
+          "title": "実家が「米屋」",
+          "sub": "創業者・加藤太郎氏",
+          "note": "「コメ屋の太郎」を短縮",
+          "color": "#FFDA4D"
+        },
+        "footer": "コメダ珈琲店の店名は創業者の実家「米屋」が由来！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "bowl",
+              "word": "コメ屋",
+              "meaning": "実家の家業",
+              "lang": "お米屋さん",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "icon": "person",
+              "word": "太郎",
+              "meaning": "創業者・加藤太郎",
+              "lang": "タ→ダに短縮",
+              "color": "#FB923C",
+              "beat": 0
+            }
+          ],
+          "resultTag": "ぎゅっと縮めて名付けた！",
+          "result": "コメダ珈琲店",
+          "resultSub": "「コメ屋の太郎」が親しみやすい店名の正体！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [136.92, 35.15],
+          "scale": 6600,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [136.89, 35.19],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {"name": "愛知県", "color": "#FB923C"}
+          ],
+          "zones": [
+            {"lon": 136.885, "lat": 35.195, "radiusPx": 28, "color": "#FB923C", "beat": 1}
+          ],
+          "pins": [
+            {
+              "lon": 136.885,
+              "lat": 35.195,
+              "label": "名古屋市西区",
+              "sub": "1968年 1号店開業",
+              "color": "#FFDA4D",
+              "dx": 34,
+              "dy": -50,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {"text": "1968年 名古屋の街の喫茶店から", "color": "#FB923C", "beat": 0},
+            {"text": "モーニング文化ごと全国へ拡大！", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "heart",
+          "iconColor": "#FB923C",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "愛される名古屋流",
+          "callouts": [
+            {
+              "title": "街のリビング空間",
+              "sub": "誰でも長居できる居心地",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "手厚いおもてなし",
+              "sub": "世代を問わず圧倒的支持",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "title": "カフェ文化の定番",
+              "sub": "米屋の太郎から全国展開",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

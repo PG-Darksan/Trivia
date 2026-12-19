@@ -1,0 +1,1296 @@
+{
+  "sci-diamond-graphite": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": "carbon_hero"
+    },
+    "insights": [
+      {
+        "visual": "carbon_structure"
+      },
+      {
+        "visual": "carbon_mantle"
+      },
+      {
+        "visual": "carbon_graphene"
+      }
+    ]
+  },
+  "sci-mercury-liquid": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "drop",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "唯一の液体金属",
+        "rightBadge": "融点 −38.8℃",
+        "stat": "元素記号 Hg"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "orbit",
+          "mode": "orbit",
+          "centerBody": {"label": "水銀核", "r": 34, "color": "#FFDA4D"},
+          "rings": [
+            {"rx": 92, "ry": 54, "speed": 3.2, "r": 12, "color": "#38BDF8", "label": "超高速電子", "startDeg": 20, "beat": 0},
+            {"rx": 150, "ry": 86, "speed": 2.4, "r": 12, "color": "#FB7185", "label": "内側に収縮", "startDeg": 210, "beat": 1}
+          ],
+          "badges": [
+            {"k": "電子のスピード", "v": "光速に近い超高速！", "color": "#38BDF8", "beat": 0},
+            {"k": "相対性理論の効果", "v": "隣と結びつきにくい", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "電子が内側に強く引かれ、常温でも固まらず液体のまま！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "水（基準の密度）", "val": "1.0 g/cm³", "num": 1.0, "color": "#38BDF8", "beat": 0},
+            {"label": "鉄（重い金属）", "val": "7.87 g/cm³", "num": 7.87, "color": "#94A3B8", "sub": "水銀よりずっと軽い", "beat": 1},
+            {"label": "水銀（液体金属）", "val": "13.5 g/cm³", "num": 13.5, "highlight": true, "color": "#FFDA4D", "sub": "水の約13.5倍の超高密度！", "beat": 0}
+          ],
+          "footer": "鉄より圧倒的に重いため、重い鉄球もぷかぷか浮く！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [133.4, 33.8],
+          "scale": 2900,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [135.84, 34.69],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {"name": "奈良県", "color": "#FFDA4D"},
+            {"name": "熊本県", "color": "#FB7185"}
+          ],
+          "pins": [
+            {"lon": 135.84, "lat": 34.69, "label": "奈良の大仏", "sub": "金メッキに水銀利用", "color": "#FFDA4D", "dx": 22, "dy": -46, "beat": 0},
+            {"lon": 130.40, "lat": 32.21, "label": "水俣（水俣条約）", "sub": "強い毒性で国際規制", "color": "#FB7185", "dx": -18, "dy": 46, "beat": 1}
+          ],
+          "chips": [
+            {"text": "歴史の金メッキ技術", "color": "#FFDA4D", "beat": 0},
+            {"text": "現在は水俣条約で規制", "color": "#FB7185", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "sci-skytree-optical-clock": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [139.81, 35.71],
+        "scale": 7200,
+        "zoomFrom": 0.86,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [139.81, 35.71],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {"name": "東京都", "color": "#FFDA4D"}
+        ],
+        "labels": [
+          {"lon": 139.42, "lat": 35.68, "text": "東京都", "color": "#FEF08A", "size": 18}
+        ],
+        "pins": [
+          {"lon": 139.8107, "lat": 35.7101, "label": "東京スカイツリー", "sub": "地上 vs 450m展望台", "color": "#FFDA4D", "dx": -22, "dy": -52}
+        ],
+        "chips": [
+          {"text": "2020年 時間の進み差を実証", "color": "#38BDF8"},
+          {"text": "展望台の方が速く進む！", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": "skytree_optical_clock"
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "日本発・超高精度「光格子時計」",
+          "bigScore": "300億年に1秒",
+          "scoreSub": "宇宙の年齢を超える驚異の18桁精度！",
+          "color": "#38BDF8",
+          "rows": [
+            {"k": "計測精度", "v": "18桁精度（10⁻¹⁸秒）", "color": "#FFDA4D", "beat": 0},
+            {"k": "実証場所", "v": "宇宙ではなく街中で成功！", "color": "#34D399", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "時間のズレ活用", "sub": "相対論が日常へ", "icon": "clock"},
+          "nodes": [
+            {"tag": "現在活躍中", "title": "スマホのGPS", "sub": "毎日ズレを計算補正", "color": "#38BDF8", "beat": 0},
+            {"tag": "未来の計測", "title": "標高を測る", "sub": "時計の速さ＝高さ", "color": "#FFDA4D", "beat": 1},
+            {"tag": "防災技術", "title": "地殻変動監視", "sub": "地震・火山予測に期待", "color": "#34D399", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "sci-earth-magnetic-field": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "F",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {"badge": "よくある誤解", "icon": "compass", "title": "北極は磁気のN極？", "sub": "北＝Nだから同じ極", "note": "✕ 実は真逆の極！", "color": "#38BDF8"},
+        "after": {"badge": "地球科学の事実", "icon": "magnet", "title": "北極側は「S極」", "sub": "磁針のN極を引き寄せる", "note": "✓ 南極側が磁気のN極", "color": "#FFDA4D"},
+        "footer": "方位磁針のN極が北を指すからこそ、北極側はS極！"
+      }
+    },
+    "insights": [
+      {
+        "visual": "earth_magnetic_poles"
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {"label": "磁気圏（太陽風バリア）", "sub": "宇宙の有害な太陽風を弾く", "depth": "宇宙空間", "color": "#0284C7", "ratio": 1.0, "beat": 1},
+            {"label": "地殻・マントル", "sub": "地球を覆う岩石の層", "depth": "〜2,900km", "color": "#7C2D12", "ratio": 0.9, "beat": 0},
+            {"label": "外核（高温の溶けた鉄）", "sub": "対流＋自転で電流＆磁場発生!", "depth": "約5,000km", "color": "#EA580C", "ratio": 1.25, "beat": 0},
+            {"label": "内核（固体の鉄）", "sub": "超高圧の地球の中心", "depth": "6,371km", "color": "#FFDA4D", "textColor": "#0F172A", "ratio": 0.8, "beat": 0}
+          ],
+          "footer": "地下の溶けた鉄と自転が地球を守る磁気バリアを生む！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "過去の地球", "icon": "magnet", "title": "何度も逆転", "sub": "N極とS極が", "sub2": "入れ替わってきた", "color": "#38BDF8", "beat": 0},
+            {"year": "約77万年前", "icon": "compass", "title": "最後の逆転", "sub": "現在の磁極の", "sub2": "向きへ反転！", "color": "#FB7185", "beat": 1},
+            {"year": "2020年認定", "icon": "pin", "title": "チバニアン", "sub": "千葉の地層に", "sub2": "証拠を精密記録", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "地球の磁石は固定ではなく、過去に何度も逆転している"
+        }
+      }
+    ]
+  },
+  "sci-rayleigh-scattering": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "G",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "prism",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "昼の空は青い！",
+        "rightBadge": "夕焼けは赤い！",
+        "stat": "レイリー散乱"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "wave",
+          "mode": "spectrum",
+          "bands": [
+            {"label": "青い光（波長が短い）", "color": "#38BDF8", "freq": 0.098, "amp": 14, "note": "激しく四方へ散乱！", "reach": 0.56, "beat": 0},
+            {"label": "緑の光（中間の波長）", "color": "#34D399", "freq": 0.068, "amp": 15, "note": "中くらいに散乱", "reach": 0.78, "beat": 0},
+            {"label": "赤い光（波長が長い）", "color": "#FB7185", "freq": 0.040, "amp": 16, "note": "散りにくく直進！", "reach": 1.0, "beat": 1}
+          ],
+          "footer": "空気分子での散乱は「波長の4乗」に反比例する！"
+        }
+      },
+      {
+        "visual": "rayleigh_sky_sunset"
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "散乱差",
+          "left": {"badge": "青空の原因", "icon": "sun", "title": "レイリー散乱", "big": "空気の分子", "desc": "粒が小さく青い光だけ散乱", "color": "#38BDF8", "meter": 0.35, "beat": 0},
+          "right": {"badge": "雲が白い理由", "icon": "drop", "title": "ミー散乱", "big": "大きな水滴", "desc": "すべての色を均等に散らす", "color": "#FFDA4D", "meter": 0.95, "beat": 0},
+          "footer": "名付け親レイリー卿はアルゴン発見でノーベル賞受賞！"
+        }
+      }
+    ]
+  },
+  "sci-bluetooth-name-origin": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "A",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "soundwave",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "10世紀の北欧王",
+        "rightBadge": "あだ名は青歯王",
+        "stat": "ハーラル1世"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [10.8, 58.8],
+          "scale": 1350,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [10.8, 58.0],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {"name": "Denmark", "color": "#38BDF8"},
+            {"name": "Norway", "color": "#FFDA4D"}
+          ],
+          "routes": [
+            {"points": [[10.2, 56.1], [10.75, 59.9]], "color": "#FFDA4D", "style": "current", "animated": true, "label": "北欧を統一！", "labelAt": [10.5, 58.0], "dx": 72, "dy": 0, "beat": 1}
+          ],
+          "pins": [
+            {"lon": 10.2, "lat": 56.1, "label": "デンマーク", "sub": "青歯王の拠点", "color": "#38BDF8", "dx": 52, "dy": 42, "beat": 0},
+            {"lon": 10.75, "lat": 59.9, "label": "ノルウェー", "sub": "統一された王国", "color": "#FFDA4D", "dx": 54, "dy": -44, "beat": 0}
+          ],
+          "chips": [
+            {"text": "国々をまとめた青歯王に由来", "color": "#38BDF8", "beat": 0},
+            {"text": "無線規格を統一する願い！", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": "sci_bluetooth_rune_merge"
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1996年", "icon": "person", "title": "仮コード名", "sub": "Intelカーダック", "sub2": "仮の名前で提案", "color": "#38BDF8", "beat": 0},
+            {"year": "商標審査", "icon": "warning", "title": "正式名難航", "sub": "別の本命候補が", "sub2": "期限に間に合わず", "color": "#FB7185", "beat": 1},
+            {"year": "そのまま決定", "icon": "globe", "title": "世界標準へ", "sub": "仮コードネームが", "sub2": "そのまま定着！", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "仮のコードネームがそのまま世界標準ブランドに！"
+        }
+      }
+    ]
+  },
+  "sci-computer-bug-moth": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bug",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "1947年 計算機停止",
+        "rightBadge": "リレーに挟まる",
+        "stat": "正体は本物の蛾！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "gear",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FB7185",
+          "subjectLabel": "ハーバード・マークII",
+          "callouts": [
+            {"title": "部屋サイズの巨体", "sub": "リレー式計算機", "color": "#38BDF8", "beat": 0},
+            {"title": "1947年9月9日", "sub": "リレーに本物の蛾!", "color": "#FB7185", "beat": 1},
+            {"title": "作業記録簿に貼付", "sub": "テープで貼って報告", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {"badge": "よくある誤解", "icon": "bug", "title": "蛾がバグの語源？", "sub": "1947年に初めて誕生", "note": "✕ 19世紀から使用", "color": "#94A3B8"},
+          "after": {"badge": "本当の史実", "icon": "scroll", "title": "言葉通りの実例！", "sub": "「本当に虫がいた！」", "note": "✓ 技術者の洒落で記入", "color": "#FFDA4D"},
+          "footer": "機械の不具合を「バグ」と呼ぶ習慣は19世紀から存在！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [-74.0, 40.6],
+          "scale": 2400,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [-74.0, 40.6],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {"name": "United States of America", "color": "#1D4ED8"}
+          ],
+          "routes": [
+            {"points": [[-71.12, 42.37], [-77.03, 38.89]], "color": "#FFDA4D", "style": "current", "animated": true, "label": "歴史の証拠を保存", "labelAt": [-74.0, 40.8], "dx": -14, "dy": -24, "beat": 1}
+          ],
+          "pins": [
+            {"lon": -71.12, "lat": 42.37, "label": "ハーバード大学", "sub": "1947年 蛾を発見", "color": "#38BDF8", "dx": -16, "dy": -46, "beat": 0},
+            {"lon": -77.03, "lat": 38.89, "label": "スミソニアン協会", "sub": "実物の記録簿を所蔵", "color": "#FFDA4D", "dx": 22, "dy": 46, "beat": 1}
+          ],
+          "chips": [
+            {"text": "ホッパーらが逸話を広めた", "color": "#38BDF8", "beat": 0},
+            {"text": "「デバッグ」の語も定着", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "sci-gallium-melts-in-hand": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {"badge": "常温（約20℃）", "icon": "crystal", "title": "硬い銀色の金属", "sub": "見た目は普通の金属", "note": "スプーンも作れる！", "color": "#94A3B8"},
+        "after": {"badge": "手のひら（約36℃）", "icon": "drop", "title": "とろりと液体に！", "sub": "融点は約29.8℃", "note": "✓ 体温だけで溶ける！", "color": "#38BDF8"},
+        "footer": "常温で固体なのに手のひらで溶ける金属「ガリウム」"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "温度差",
+          "left": {"badge": "溶ける温度", "icon": "hand", "title": "融点 約29.8℃", "big": "体温で液体", "desc": "手の中で銀色の液体になる", "color": "#38BDF8", "meter": 0.10, "beat": 0},
+          "right": {"badge": "沸騰する温度", "icon": "flame", "title": "沸点 2200℃超", "big": "超高温に耐える", "desc": "液体の温度幅が極めて広い！", "color": "#FB7185", "meter": 0.98, "beat": 1},
+          "footer": "すぐ溶けるのに2200℃まで沸騰しない極端なギャップ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "ガリウム（お湯で溶けるスプーン実験！）", "val": "約 29.8℃", "num": 29.8, "highlight": true, "color": "#FFDA4D", "beat": 1},
+            {"label": "リチウム", "val": "約 180.5℃", "num": 180.5, "color": "#38BDF8", "sub": "ガリウムの約6倍", "beat": 0},
+            {"label": "スズ", "val": "約 232℃", "num": 232, "color": "#2DD4BF", "sub": "桁違いの高さ！", "beat": 0}
+          ],
+          "footer": "他の低融点金属と比べても圧倒的に溶けやすい！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "➔",
+          "parts": [
+            {"icon": "globe", "word": "Gallia", "meaning": "フランスの古名", "lang": "1875年に発見", "color": "#38BDF8", "beat": 0},
+            {"icon": "lightbulb", "word": "GaN", "meaning": "窒化ガリウム", "lang": "青色LED・半導体", "color": "#FFDA4D", "beat": 1}
+          ],
+          "resultTag": "歴史ある名前と最先端の活躍",
+          "result": "ガリウム（元素記号 Ga）",
+          "resultSub": "青色LEDや高速半導体で現代社会を支える！"
+        }
+      }
+    ]
+  },
+  "sci-active-noise-canceling": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "F",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "soundwave",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "音 ＋ 音 ＝ 無音！？",
+        "rightBadge": "逆位相の魔法",
+        "stat": "波で波を消す技術"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "wave",
+          "mode": "cancel",
+          "waveALabel": "① 周囲の騒音（元の音波）",
+          "waveBLabel": "② 逆位相の音（山と谷が真逆）",
+          "resultLabel": "③ 2つを重ねると波が相殺される！",
+          "resultSub": "プラス（山）＋ マイナス（谷）＝ ゼロ"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "得意・苦手",
+          "left": {"badge": "超得意◎", "icon": "train", "title": "一定の低い騒音", "big": "飛行機の轟音", "desc": "波形が規則的で予測しやすい", "color": "#34D399", "meter": 0.92, "beat": 0},
+          "right": {"badge": "やや苦手△", "icon": "mic", "title": "突発的な高い音", "big": "人の話し声", "desc": "不規則で瞬時の再現が難しい", "color": "#FB7185", "meter": 0.35, "beat": 1},
+          "footer": "エンジン音や空調音がスッと消える理由！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1978年", "icon": "soundwave", "title": "機内の騒音", "sub": "BOSE創業者ボーズ博士", "sub2": "うるさくて音楽が聴けない", "color": "#38BDF8", "beat": 0},
+            {"year": "機上で計算", "icon": "lightbulb", "title": "ナプキンに数式", "sub": "飛行中に逆位相回路を", "sub2": "その場で設計開始！", "color": "#2DD4BF", "beat": 0},
+            {"year": "現在", "icon": "spark", "title": "日常の定番へ", "sub": "航空機パイロット用から", "sub2": "イヤホンへ世界普及", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "「うるさい！」という不満から生まれた世紀の発明"
+        }
+      }
+    ]
+  },
+  "sci-precipitation-probability": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "気象庁「降水確率」の正式基準",
+        "bigScore": "1 mm 以上",
+        "scoreSub": "6時間以内に1mm以上の雨・雪が降る統計割合",
+        "color": "#38BDF8",
+        "rows": [
+          {"k": "発表の刻み", "v": "10%刻み（0%〜100%）", "color": "#FFDA4D", "beat": 0},
+          {"k": "日本の開始", "v": "1980年 東京地方から", "color": "#34D399", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "6時間ごと", "icon": "clock", "title": "予報区内で1mm以上を判定", "sub": "統計割合を10%刻みで発表", "color": "#38BDF8", "beat": 0},
+            {"badge": "雪も同じ", "icon": "drop", "title": "溶かした水量で1mm以上", "sub": "雨も雪も水換算の基準で統一", "color": "#2DD4BF", "beat": 1},
+            {"badge": "1980年〜", "icon": "calendar", "title": "東京地方から予報が開始", "sub": "今や毎日の外出の必須指標に", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "誤解注意",
+          "left": {"badge": "10%でも油断禁物", "icon": "warning", "title": "強さとは無関係", "big": "10%で大雨も", "desc": "100回中約10回降る統計目安", "color": "#FB7185", "meter": 0.15, "beat": 0},
+          "right": {"badge": "100%でも小雨", "icon": "drop", "title": "量とは無関係", "big": "100%で小雨も", "desc": "1mm以上降る可能性が極めて高", "color": "#38BDF8", "meter": 1.0, "beat": 1},
+          "footer": "降水確率は雨の「強さ・量」ではなく「降る割合」！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {"badge": "降水確率 0%", "icon": "sun", "title": "絶対降らない？", "sub": "傘は完全に不要", "note": "✕ 2つの落とし穴あり", "color": "#94A3B8"},
+          "after": {"badge": "実際のルール", "icon": "drop", "title": "0%でも濡れる！", "sub": "①四捨五入で5%未満も0%", "note": "②1mm未満の霧雨は対象外", "color": "#FFDA4D"},
+          "footer": "「絶対降らない保証」ではないのが天気予報の豆知識！"
+        }
+      }
+    ]
+  },
+  "sci-chibanian-geomagnetic": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [140.15, 35.30],
+        "scale": 7200,
+        "zoomFrom": 0.86,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [140.15, 35.30],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {"name": "千葉県", "color": "#FFDA4D"},
+          {"name": "東京都", "color": "#0284C7"}
+        ],
+        "labels": [
+          {"lon": 140.25, "lat": 35.62, "text": "千葉県", "color": "#FEF08A", "size": 19}
+        ],
+        "pins": [
+          {"lon": 140.145, "lat": 35.294, "label": "市原市・養老川", "sub": "地磁気逆転の国際基準地", "color": "#FFDA4D", "dx": -18, "dy": 50}
+        ],
+        "chips": [
+          {"text": "日本初の地質時代名チバニアン", "color": "#FFDA4D"},
+          {"text": "約77万年前の地磁気逆転", "color": "#38BDF8"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {"badge": "77.4万年前以前", "icon": "compass", "title": "今と磁極が逆！", "sub": "北極側がN・南極側がS", "note": "何度も逆転してきた", "color": "#FB7185"},
+          "after": {"badge": "逆転後〜現在", "icon": "magnet", "title": "現在の向きへ反転", "sub": "北極側がS・南極側がN", "note": "✓ 千葉の地層が証拠", "color": "#38BDF8"},
+          "footer": "地球最後の「地磁気逆転」の瞬間が千葉に刻まれた！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {"label": "上層（逆転後の地層）", "sub": "磁性鉱物が「現在の向き」を記録", "depth": "〜12.9万年前", "color": "#0284C7", "ratio": 1.1, "beat": 0},
+            {"label": "火山灰層（年代の目印）", "sub": "厚い堆積＋火山灰で精密測定！", "depth": "約77.4万年前", "color": "#FFDA4D", "textColor": "#0F172A", "ratio": 0.75, "beat": 1},
+            {"label": "下層（逆転前の地層）", "sub": "磁性鉱物が「逆向き」を記録", "depth": "77.4万年前〜", "color": "#9F1239", "ratio": 1.1, "beat": 0}
+          ],
+          "footer": "市原市の地層は世界最高水準の精密な地球の記録！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {"icon": "pin", "word": "Chiba", "meaning": "千葉県市原市", "lang": "イタリア候補に勝利", "color": "#38BDF8", "beat": 0},
+            {"icon": "scroll", "word": "-ian", "meaning": "〜の時代", "lang": "ラテン語接尾辞", "color": "#2DD4BF", "beat": 1}
+          ],
+          "resultTag": "2020年1月 国際基準地に正式決定",
+          "result": "Chibanian（千葉時代）",
+          "resultSub": "約77万4千年前〜約12万9千年前の地球史！"
+        }
+      }
+    ]
+  },
+  "sci-four-color-theorem": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "G",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [7.5, 48.2],
+        "scale": 1200,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [7.5, 48.2],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "France", "color": "#38BDF8"},
+          {"name": "Spain", "color": "#FFDA4D"},
+          {"name": "Portugal", "color": "#EF4444"},
+          {"name": "Belgium", "color": "#EF4444"},
+          {"name": "Netherlands", "color": "#34D399"},
+          {"name": "Luxembourg", "color": "#34D399"},
+          {"name": "Germany", "color": "#FFDA4D"},
+          {"name": "Denmark", "color": "#38BDF8"},
+          {"name": "Switzerland", "color": "#EF4444"},
+          {"name": "Italy", "color": "#34D399"},
+          {"name": "Austria", "color": "#38BDF8"},
+          {"name": "Czechia", "color": "#EF4444"},
+          {"name": "Poland", "color": "#34D399"},
+          {"name": "United Kingdom", "color": "#FFDA4D"}
+        ],
+        "pins": [
+          {"lon": 10.4, "lat": 51.1, "label": "たった4色でOK！", "sub": "隣り合う国はすべて別色", "color": "#FFDA4D", "dx": 28, "dy": -46}
+        ],
+        "chips": [
+          {"text": "どんな平面地図も最大4色", "color": "#FFDA4D"},
+          {"text": "1976年 PCで史上初証明", "color": "#38BDF8"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "中心領域（色①）", "sub": "3色では塗れない!", "icon": "pin"},
+          "nodes": [
+            {"tag": "隣接 A", "title": "色②（青）", "sub": "中心と別色", "color": "#38BDF8", "beat": 0},
+            {"tag": "隣接 B", "title": "色③（緑）", "sub": "中心・Aと別色", "color": "#34D399", "beat": 0},
+            {"tag": "奇数個で包囲", "title": "色④（赤）が必要", "sub": "1852年ガスリー提起", "color": "#FB7185", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "1色の壁",
+          "left": {"badge": "1890年解決", "icon": "check", "title": "五色定理", "big": "人手で証明", "desc": "ヒーウッドが比較的早く解決", "color": "#34D399", "meter": 0.30, "beat": 0},
+          "right": {"badge": "124年越し", "icon": "warning", "title": "四色定理", "big": "120年以上難航", "desc": "たった1色減らすだけで超難問", "color": "#FB7185", "meter": 1.0, "beat": 1},
+          "footer": "5色から4色へ減らすだけで世界の数学者が120年超苦戦！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "1976年 史上初のPC証明",
+          "bigScore": "1,000時間超",
+          "scoreSub": "アッペル＆ハーケンが全ケースを総当たり計算",
+          "color": "#FFDA4D",
+          "rows": [
+            {"k": "提起から解決", "v": "1852年 ➔ 1976年（124年）", "color": "#38BDF8", "beat": 0},
+            {"k": "数学界の論争", "v": "「人が検算できない証明は有効か？」", "color": "#FB7185", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "sci-cherenkov-radiation-speed": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "A",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bolt",
+        "color": "#38BDF8",
+        "secondary": "#E0F2FE",
+        "leftBadge": "水中で光を追い越す",
+        "rightBadge": "青白い衝撃波！",
+        "stat": "チェレンコフ光"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "真空中の光速（上限）", "val": "100%", "num": 100, "color": "#FFDA4D", "sub": "絶対に超えられない宇宙の上限", "beat": 0},
+            {"label": "高エネルギー電子", "val": "約 95%", "num": 95, "highlight": true, "color": "#FB7185", "sub": "水中なら光を追い越せる！", "beat": 1},
+            {"label": "水中の光速", "val": "約 75%", "num": 75, "color": "#38BDF8", "sub": "水に入ると大きく減速", "beat": 0}
+          ],
+          "footer": "相対性理論と矛盾せず「水中の光」を追い越す！"
+        }
+      },
+      {
+        "visual": "cherenkov_shock_cone"
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [137.31, 36.42],
+          "scale": 5200,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [137.31, 36.42],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {"name": "岐阜県", "color": "#38BDF8"}
+          ],
+          "labels": [
+            {"lon": 137.05, "lat": 35.85, "text": "岐阜県", "color": "#BAE6FD", "size": 18}
+          ],
+          "pins": [
+            {"lon": 137.310, "lat": 36.426, "label": "スーパーカミオカンデ", "sub": "地下でニュートリノ観測", "color": "#FFDA4D", "dx": 22, "dy": -46, "beat": 1}
+          ],
+          "chips": [
+            {"text": "1958年 ノーベル物理学賞", "color": "#FFDA4D", "beat": 0},
+            {"text": "宇宙ニュートリノ観測に活躍", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "sci-gps-relativity": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "satellite",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "補正しないと…",
+        "rightBadge": "1日10km狂う！",
+        "stat": "相対性理論"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {"icon": "rocket", "title": "高速移動（遅れる）", "sub": "1日 約−7μs 遅れる", "color": "#38BDF8", "beat": 0},
+            {"icon": "globe", "title": "弱い重力（速まる）", "sub": "1日 約＋45μs 速くなる", "color": "#34D399", "beat": 0},
+            {"icon": "clock", "title": "合計：＋38マイクロ秒／日", "sub": "宇宙の時計は地上より毎日速く進む！", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "clocks",
+          "clocks": [
+            {"label": "地上のスマホ時計", "hour": 12, "min": 0, "timeText": "基準 0 μs", "sub": "電波の時間差で測距", "color": "#38BDF8", "beat": 0},
+            {"label": "GPS衛星の原子時計", "hour": 12, "min": 1, "timeText": "＋38 μs／日", "sub": "放置すると大誤差！", "color": "#FB7185", "beat": 1}
+          ],
+          "diffBadge": "1日10km狂う",
+          "footer": "光速の電波計算では100万分の38秒が10km超の誤差に！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "orbit",
+          "mode": "orbit",
+          "centerBody": {"label": "地球", "r": 38, "color": "#38BDF8"},
+          "rings": [
+            {"rx": 150, "ry": 86, "speed": 1.1, "r": 15, "color": "#FFDA4D", "label": "GPS衛星①", "startDeg": 25, "beat": 0},
+            {"rx": 208, "ry": 116, "speed": 0.85, "r": 15, "color": "#34D399", "label": "GPS衛星②", "startDeg": 210, "beat": 1}
+          ],
+          "badges": [
+            {"k": "打ち上げ前の調整", "v": "進み分だけ遅く設計", "color": "#FFDA4D", "beat": 0},
+            {"k": "日常の宇宙物理", "v": "毎日手のひらで稼働中", "color": "#38BDF8", "beat": 1}
+          ],
+          "footer": "100年前の大理論が毎日スマホの地図を守っている！"
+        }
+      }
+    ]
+  },
+  "sci-flight-recorder-color": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {"badge": "名前のイメージ", "icon": "building", "title": "真っ黒な箱？", "sub": "ブラックボックスと呼ぶ", "note": "✕ 実物は黒くない！", "color": "#64748B"},
+        "after": {"badge": "実際の外装", "icon": "spark", "title": "明るいオレンジ色", "sub": "蛍光オレンジ＋反射材", "note": "✓ 発見しやすさ最優先", "color": "#FB923C"},
+        "footer": "事故後の残骸や暗い海底で見つけやすい超目立つ色！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "spark",
+          "iconColor": "#FB923C",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "フライトレコーダー",
+          "callouts": [
+            {"title": "国際規格オレンジ", "sub": "焼け跡や海で目立つ", "color": "#FB923C", "beat": 0},
+            {"title": "高輝度反射テープ", "sub": "ライトで光って発見!", "color": "#FFDA4D", "beat": 1},
+            {"title": "夜間・深海対応", "sub": "視認性を徹底強化", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "ブラックボックス", "sub": "密封装置の俗称", "icon": "gear"},
+          "nodes": [
+            {"tag": "尾翼側の装置①", "title": "飛行データ記録", "sub": "高度・速度・計器を保存", "color": "#38BDF8", "beat": 1},
+            {"tag": "尾翼側の装置②", "title": "操縦室音声記録", "sub": "会話や警報音を録音", "color": "#FB923C", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "空の安全を守る最強の耐久スペック",
+          "bigScore": "1,100℃／6km",
+          "scoreSub": "猛火にも深海の水圧にも耐え抜く頑丈な金属殻",
+          "color": "#FB923C",
+          "rows": [
+            {"k": "耐火性能", "v": "1,100℃の炎に耐える設計", "color": "#FB7185", "beat": 0},
+            {"k": "耐水圧性能", "v": "水深6,000mの深海でも無事", "color": "#38BDF8", "beat": 0},
+            {"k": "水没時機能", "v": "自動で超音波を発信し続ける！", "color": "#34D399", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "sci-corundum-ruby-sapphire": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "versus",
+        "center": "同一鉱物",
+        "left": {"badge": "情熱の赤", "icon": "crystal", "title": "ルビー", "big": "＋微量クロム", "desc": "酸化アルミニウムの結晶", "color": "#FB7185", "beat": 0},
+        "right": {"badge": "深い青など", "icon": "crystal", "title": "サファイア", "big": "＋鉄・チタン", "desc": "赤以外のすべての色！", "color": "#38BDF8", "beat": 0},
+        "footer": "2大宝石の正体はまったく同じ鉱物「コランダム」！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "純粋結晶", "icon": "crystal", "title": "本来は「無色透明」の鉱物", "sub": "主成分は酸化アルミニウム", "color": "#CBD5E1", "beat": 0},
+            {"badge": "＋クロム", "icon": "spark", "title": "1%未満で赤くなると「ルビー」", "sub": "微量元素が鮮やかな赤を生む", "color": "#FB7185", "beat": 1},
+            {"badge": "＋鉄・チタン", "icon": "drop", "title": "青色に染まると「サファイア」", "sub": "わずかな不純物で宝石が一変！", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "コランダム", "sub": "赤以外はサファイア", "icon": "crystal"},
+          "nodes": [
+            {"tag": "赤色のみ限定", "title": "ルビー", "sub": "クロムで濃い赤色", "color": "#FB7185", "beat": 0},
+            {"tag": "定番の青", "title": "ブルーサファイア", "sub": "鉄とチタンが発色", "color": "#38BDF8", "beat": 0},
+            {"tag": "薄い赤色", "title": "ピンクサファイア", "sub": "同じクロムでも別名!", "color": "#F472B6", "beat": 1},
+            {"tag": "その他の色", "title": "黄・橙・緑も", "sub": "すべてサファイア分類", "color": "#FFDA4D", "beat": 0}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "ダイヤモンド", "val": "モース硬度 10", "num": 10, "color": "#E0F2FE", "sub": "自然界トップの硬さ", "beat": 0},
+            {"label": "コランダム（ルビー等）", "val": "モース硬度 9", "num": 9, "highlight": true, "color": "#FFDA4D", "sub": "腕時計風防・世界初レーザー!", "beat": 1},
+            {"label": "水晶（クォーツ）", "val": "モース硬度 7", "num": 7, "color": "#38BDF8", "sub": "一般的なガラスより硬い", "beat": 0}
+          ],
+          "footer": "ダイヤに次ぐ圧倒的硬さで時計やレーザーでも活躍！"
+        }
+      }
+    ]
+  },
+  "sci-pyramid-muon-imaging": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [31.13, 29.5],
+        "scale": 1300,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [31.13, 29.98],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "Egypt", "color": "#F59E0B"}
+        ],
+        "labels": [
+          {"lon": 29.2, "lat": 26.8, "text": "エジプト", "color": "#FEF08A", "size": 19}
+        ],
+        "pins": [
+          {"lon": 31.1342, "lat": 29.9792, "label": "クフ王ピラミッド", "sub": "ギザ・4500年前の巨大遺跡", "color": "#FFDA4D", "dx": 28, "dy": -46}
+        ],
+        "chips": [
+          {"text": "石を壊さず宇宙線で透視", "color": "#38BDF8"},
+          {"text": "未知の30m超空間を発見！", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": "pyramid_muon_xray"
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "2017年 科学誌Nature掲載の大発見",
+          "bigScore": "全長 30m 超",
+          "scoreSub": "大回廊の真上に隠されていた未知の巨大空間",
+          "color": "#FFDA4D",
+          "rows": [
+            {"k": "国際研究チーム", "v": "名古屋大・KEKなど日本勢が大活躍", "color": "#38BDF8", "beat": 0},
+            {"k": "科学的検証", "v": "写真フィルム等3種検出器で独立確認", "color": "#34D399", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "ミューオン透視", "sub": "日本が世界をリード", "icon": "atom"},
+          "nodes": [
+            {"tag": "防災観測", "title": "活火山のマグマ", "sub": "噴火前の内部を透視", "color": "#FB7185", "beat": 0},
+            {"tag": "産業安全", "title": "原子炉の内部", "sub": "遠隔から状態を確認", "color": "#38BDF8", "beat": 0},
+            {"tag": "古代の謎", "title": "ピラミッド空間", "sub": "用途は今も未解明！", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "sci-leidenfrost-effect": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "F",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "drop",
+        "color": "#38BDF8",
+        "secondary": "#FB923C",
+        "leftBadge": "激アツ200℃鉄板",
+        "rightBadge": "なぜか長持ち！？",
+        "stat": "ライデンフロスト"
+      }
+    },
+    "insights": [
+      {
+        "visual": "leidenfrost_droplet"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "ホバー浮遊", "icon": "flame", "title": "蒸気のクッションで宙に浮く", "sub": "水滴が鉄板からわずかに浮上", "color": "#FB923C", "beat": 0},
+            {"badge": "摩擦ほぼゼロ", "icon": "drop", "title": "玉のままスーッと滑り回る", "sub": "摩擦が激減し自在に転がる", "color": "#38BDF8", "beat": 0},
+            {"badge": "1756年論文", "icon": "scroll", "title": "独医師ライデンフロストが解明", "sub": "現象を詳述した医師が名の由来", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "同じ原理",
+          "left": {"badge": "料理の知恵", "icon": "bowl", "title": "ステンレス鍋の予熱", "big": "水滴が玉になる", "desc": "焦げずに焼ける予熱完了の合図", "color": "#FB923C", "beat": 0},
+          "right": {"badge": "極低温でも!", "icon": "ice", "title": "液体窒素（−196℃）", "big": "床の上を滑走", "desc": "常温の床が超高温になり気化膜!", "color": "#38BDF8", "beat": 1},
+          "footer": "極端な温度差が「蒸気の膜」を生む共通の物理現象！"
+        }
+      }
+    ]
+  },
+  "sci-dilatancy-starch": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "G",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {"badge": "ゆっくり触る", "icon": "drop", "title": "ドロドロの液体", "sub": "指がすーっと沈む", "note": "手を開くとトロリ溶ける", "color": "#38BDF8"},
+        "after": {"badge": "強く叩く", "icon": "bolt", "title": "一瞬でカチカチ", "sub": "パンチを弾き返す硬さ", "note": "✓ 力を抜くとすぐ液体", "color": "#FFDA4D"},
+        "footer": "力の速さで固体に豹変する流体「ダイラタンシー」"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "力の速さ",
+          "left": {"badge": "ゆっくり", "icon": "hand", "title": "そっと指を入れる", "big": "液体のまま", "desc": "手を開いた途端にトロリ溶け出す", "color": "#38BDF8", "meter": 0.25, "beat": 0},
+          "right": {"badge": "素早く強く", "icon": "bolt", "title": "叩く・ギュッと握る", "big": "固体に豹変", "desc": "弾き返したりお団子状に固まる", "color": "#FFDA4D", "meter": 0.95, "beat": 1},
+          "footer": "同じ水溶き片栗粉なのに力の加え方で正反対の性質に！"
+        }
+      },
+      {
+        "visual": "dilatancy_particles"
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "ダイラタンシー", "sub": "自然からハイテクへ", "icon": "spark"},
+          "nodes": [
+            {"tag": "海辺で体感", "title": "濡れた砂浜", "sub": "踏むと周囲が白く乾く", "color": "#38BDF8", "beat": 0},
+            {"tag": "最先端応用", "title": "衝撃吸収ギア", "sub": "衝撃時だけ硬化する防護服", "color": "#34D399", "beat": 1},
+            {"tag": "身近な実験", "title": "水溶き片栗粉", "sub": "キッチンで即体験可能", "color": "#FFDA4D", "beat": 0}
+          ]
+        }
+      }
+    ]
+  },
+  "sci-shirakawa-conductive-polymer": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "A",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "2000年 ノーベル化学賞・白川英樹",
+        "bigScore": "配合ミス1000倍",
+        "scoreSub": "偶然の失敗から誕生「電気を通すプラスチック」",
+        "color": "#FFDA4D",
+        "rows": [
+          {"k": "常識の突破", "v": "プラ＝電気を通さないを覆す！", "color": "#38BDF8", "beat": 0},
+          {"k": "奇跡の原点", "v": "1967年 触媒濃度の入れ間違い", "color": "#34D399", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {"badge": "通常のレシピ", "icon": "flask", "title": "ただの黒い粉", "sub": "触媒：標準濃度（1倍）", "note": "電気は通さない", "color": "#64748B"},
+          "after": {"badge": "1000倍のミス！", "icon": "spark", "title": "輝く銀色の薄膜", "sub": "単位の見間違いで発生", "note": "✓ 白川が原因を徹底追究", "color": "#FFDA4D"},
+          "footer": "失敗を捨てず観察した研究者魂がノーベル賞を生んだ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {"icon": "crystal", "title": "銀色の高分子薄膜", "sub": "1000倍ミスで誕生", "color": "#CBD5E1", "beat": 0},
+            {"icon": "atom", "title": "微量のヨウ素添加", "sub": "日米共同ドーピング", "color": "#A78BFA", "beat": 0},
+            {"icon": "bolt", "title": "金属並みに電気が走った！", "sub": "プラスチックの常識を根底から覆す", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "導電性高分子", "sub": "あなたのスマホにも!", "icon": "bolt"},
+          "nodes": [
+            {"tag": "画面操作", "title": "タッチパネル", "sub": "スマホ画面で活躍", "color": "#38BDF8", "beat": 0},
+            {"tag": "薄型表示", "title": "有機ELパネル", "sub": "鮮やかな発光素子", "color": "#A78BFA", "beat": 0},
+            {"tag": "電子部品", "title": "コンデンサー", "sub": "電池や回路の心臓部", "color": "#34D399", "beat": 0},
+            {"tag": "科学の教訓", "title": "セレンディピティ", "sub": "失敗の中にも宝がある", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "sci-aqua-regia-gold": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flask",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "濃塩酸3：濃硝酸1",
+        "rightBadge": "金を溶かす液体",
+        "stat": "王水（おうすい）"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "3:1",
+          "steps": [
+            {"icon": "flask", "title": "濃塩酸（HCl）×3", "sub": "金の成分を囲い込む", "color": "#38BDF8", "beat": 0},
+            {"icon": "flame", "title": "濃硝酸（HNO₃）×1", "sub": "金をわずかに酸化", "color": "#FB7185", "beat": 0},
+            {"icon": "coin", "title": "連係プレーで金を完全溶解！", "sub": "ラテン語「王の水」の名の通り最強タッグ", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1940年", "icon": "medal", "title": "没収の危機", "sub": "ナチス侵攻迫り", "sub2": "金メダル2個隠匿", "color": "#FB7185", "beat": 0},
+            {"year": "天才奇策", "icon": "flask", "title": "王水に溶かす", "sub": "化学者ヘヴェシー", "sub2": "液体にして棚に保管", "color": "#FFDA4D", "beat": 0},
+            {"year": "終戦後", "icon": "trophy", "title": "メダル復活！", "sub": "液体から金を回収", "sub2": "見事に再鋳造！", "color": "#34D399", "beat": 1}
+          ],
+          "footer": "ノーベル賞金メダルを化学の知恵で守り抜いた実話！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "耐酸性",
+          "left": {"badge": "王水でも無理", "icon": "crystal", "title": "イリジウム等", "big": "ほぼ溶けない", "desc": "タンタル等さらに強固な耐酸王者", "color": "#38BDF8", "meter": 0.12, "beat": 0},
+          "right": {"badge": "繊細な劇薬", "icon": "warning", "title": "混ぜると即劣化", "big": "直前調合が必須", "desc": "作り置きできない特殊な混合酸", "color": "#FB7185", "meter": 0.88, "beat": 1},
+          "footer": "最強に見える王水にも弱点と繊細な性質がある！"
+        }
+      }
+    ]
+  },
+  "sci-kairo-iron-powder": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flame",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "温かさの正体は",
+        "rightBadge": "鉄の高速サビ！",
+        "stat": "鉄粉の酸化熱"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {"badge": "ふつうの鉄釘", "icon": "clock", "title": "ゆっくりさびる", "sub": "表面積が小さく緩やか", "note": "温かさは感じない", "color": "#94A3B8"},
+          "after": {"badge": "カイロの鉄粉", "icon": "flame", "title": "一気に高速酸化！", "sub": "粉にして表面積が激増", "note": "✓ 数時間でポカポカ発熱", "color": "#FB923C"},
+          "footer": "鉄が酸素と結びつく「酸化熱」を粉の力でスピードアップ"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "thermometer",
+          "iconColor": "#FB923C",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "カイロの名脇役たち",
+          "callouts": [
+            {"title": "主役：鉄粉", "sub": "酸素と反応し発熱", "color": "#FB923C", "beat": 0},
+            {"title": "加速：水と食塩", "sub": "さびを強力ブースト", "color": "#38BDF8", "beat": 0},
+            {"title": "調整：活性炭＆穴", "sub": "空気量制御し長持ち", "color": "#34D399", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "cycle",
+          "centerLabel": "酸素制御",
+          "steps": [
+            {"icon": "flame", "title": "酸素で発熱", "sub": "極小穴から吸気", "color": "#FB923C", "beat": 0},
+            {"icon": "ice", "title": "密閉で停止", "sub": "空気抜けば再利用", "color": "#38BDF8", "beat": 0},
+            {"icon": "spark", "title": "軽く振る！", "sub": "もむと穴詰まり", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "酸素を遮断すれば一時停止でき、振るのが正解！"
+        }
+      }
+    ]
+  },
+  "sci-einstein-nobel": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {"badge": "よくある誤解", "icon": "planet", "title": "相対性理論で受賞？", "sub": "最も有名な大理論", "note": "✕ 実は授賞対象外！", "color": "#94A3B8"},
+        "after": {"badge": "1921年ノーベル賞", "icon": "medal", "title": "光電効果の法則", "sub": "光の粒子性を証明", "note": "✓ 量子力学の礎を築く", "color": "#FFDA4D"},
+        "footer": "アインシュタインのノーベル賞理由は「光電効果」！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "審査判断",
+          "left": {"badge": "相対性理論", "icon": "telescope", "title": "先進的すぎた", "big": "慎重・反対論", "desc": "当時の物理学界で異論が根強い", "color": "#FB7185", "meter": 0.35, "beat": 0},
+          "right": {"badge": "光電効果", "icon": "check", "title": "実験で完全証明", "big": "揺るぎない法則", "desc": "1921年分の授賞理由に選出！", "color": "#34D399", "meter": 0.98, "beat": 1},
+          "footer": "実験で確立されていた「光電効果」が受賞の決め手に！"
+        }
+      },
+      {
+        "visual": "sci_photoelectric_effect"
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1922年", "icon": "ship", "title": "日本行きの船上", "sub": "訪日クルーズ中に", "sub2": "受賞決定の電報！", "color": "#38BDF8", "beat": 0},
+            {"year": "発電技術", "icon": "sun", "title": "太陽電池の原点", "sub": "光を電気に変える", "sub2": "クリーン発電へ", "color": "#FFDA4D", "beat": 1},
+            {"year": "身近な機器", "icon": "eye", "title": "スマホ・自動ドア", "sub": "カメラやセンサーが", "sub2": "毎日暮らしを支える", "color": "#34D399", "beat": 1}
+          ],
+          "footer": "100年前の大発見が今日のスマホと太陽電池の原点！"
+        }
+      }
+    ]
+  },
+  "sci-tsunami-speed-deep-sea": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "水深5,000m 深海を進む津波の速度",
+        "bigScore": "時速 約800 km",
+        "scoreSub": "国際線のジェット旅客機と同じ驚異のスピード！",
+        "color": "#38BDF8",
+        "rows": [
+          {"k": "水深 5,000m（深海）", "v": "時速 約800 km（ジェット機並み）", "color": "#38BDF8", "beat": 0},
+          {"k": "水深 10m（沿岸）", "v": "時速 約36 km（全力疾走超え）", "color": "#FB7185", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "水深 5,000m（深海）", "val": "時速 約800km", "num": 800, "highlight": true, "color": "#38BDF8", "sub": "ジェット旅客機と同じ速さ！", "beat": 1},
+            {"label": "水深 1,000m（沖合）", "val": "時速 約360km", "num": 360, "color": "#2DD4BF", "sub": "新幹線より速い", "beat": 0},
+            {"label": "水深 100m（大陸棚・車並み）", "val": "時速 約113km", "num": 113, "color": "#FFDA4D", "beat": 1},
+            {"label": "水深 10m（沿岸・全力疾走超え）", "val": "時速 約36km", "num": 36, "color": "#FB7185", "beat": 1}
+          ],
+          "footer": "海底から海面まで動く「長波」なので深いほど超高速！"
+        }
+      },
+      {
+        "visual": "tsunami_shoaling"
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {"badge": "普通の風波", "icon": "wave", "title": "海面だけが揺れる", "sub": "波がすぐ引き下がる", "note": "表層だけの動き", "color": "#38BDF8"},
+          "after": {"badge": "津波の正体", "icon": "warning", "title": "海の塊が押し寄せる", "sub": "見えてからでは遅い！", "note": "✓ 警報が出たら即・高台", "color": "#FB7185"},
+          "footer": "命を守る鉄則：警報が出たら迷わずすぐ高台へ避難！"
+        }
+      }
+    ]
+  }
+}

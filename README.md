@@ -80,24 +80,27 @@ node tools/make-question-art.cjs && node prepare.cjs
 
 ## 背景知識つき雑学ショート動画の作成・埋め込み
 
-- 全18ジャンル・**計373本**（6言語共通244本＋日本語限定129本。生き物・科学・体・食と生活・言葉と文化・歴史 各24本／天文・地理・植物 各22本／音楽 20本／アニメ・有名曲・企業・人物 各19本／ドラマ 18本／映画・声優・スポーツ・五輪・お笑い・賞レース 各17本）の縦型ショート解説動画（9:16・720×1280 HD・30fps・MP4［H.264 / AAC 128kbps 48kHz ステレオ］・自然な日本語ナレーション・オリジナル合成BGM・効果音・字幕付き）を収録し、クイズ回答後の解説・結果の振り返り・復習・問題一覧にインライン埋め込みで再生できます。
+- 全18ジャンル・**計373本**（6言語共通244本＋日本語限定129本。生き物・科学・体・食と生活・言葉と文化・歴史 各24本／天文・地理・植物 各22本／音楽 20本／アニメ・有名曲・企業・人物 各19本／ドラマ 18本／映画・声優・スポーツ・五輪・お笑い・賞レース 各17本）の縦型ショート解説動画（9:16・720×1280 HD・30fps・MP4［H.264 / AAC 128kbps 48kHz ステレオ］・男女2声の日本語ナレーション・ジャンル別7種のオリジナル合成BGM・効果音・字幕付き）を収録し、クイズ回答後の解説・結果の振り返り・復習・問題一覧にインライン埋め込みで再生できます。
+  - **話題ごとの専用図解・アニメーション＆正確な地図表示（v2エンジン）**: 373本すべてを単調なテキストカードではなく、ナレーションの各文に同期して動く専用ビジュアルで構成しています。**198種の描き下ろしアニメーションSVG**・**15種超の図解エンジン**（仕組みフロー・断面図・波形・軌道・時差時計・比率バー・語源変化・ビフォーアフター・関係図・ストーリーボード等）・**8種のジャンル別ビジュアルスキン**に加え、ダイオミード諸島や北山村など聞き慣れない地名・場所が登場する **169本（計173シーン）** では `d3-geo` と Natural Earth / 日本都道府県データによる正確な世界地図・日本地図（全体位置を示す広域ミニマップ付き）を描画しています。
   - **YouTube Shorts / TikTok / Instagram Reels 対応**: 9:16 HD（720×1280）・30fps・著作権フリー音源に加え、上部バー・下部キャプション欄（下約27%）・右端アクションボタンと重ならないセーフゾーン設計を採用しているため、`dist/videos/*.mp4` をそのまま各ショート動画プラットフォームへ投稿できます。
   - アプリで回答済みの解説欄から視聴する前提のため、動画内の出題・シンキングタイムは省き、冒頭からすぐ答えと背景知識の深掘り解説に入る構成です。動画末尾（約3.5秒）には音声読み上げなしの HisatorNotebook 案内カード（アプリアイコン・広告バッジ・文面のみのすっきりしたレイアウト）を収録しています。
   - 再生ボタンを押すまで動画本体は読み込まない遅延読み込み方式で、問題一覧・復習一覧では「動画解説」ボタンからワンクリックで直接視聴でき、`動画解説` キーワードでの絞り込み検索にも対応しています。
-- 台本とメタデータは `materials/explainer-videos.json`、動画レンダリング用テンプレートは `tools/video-template.html`、生成スクリプトは `tools/generate-videos.py` です。新しい問題を追加・更新した後は以下で MP4・サムネイル（`.jpg`）・WebVTT 字幕（`.vtt`）を書き出して `dist/` を再生成します:
+- 台本とメタデータは `materials/explainer-videos.json`（ジャンル別ビジュアル仕様は `materials/video-specs/*.json`）、動画レンダリング用テンプレート・エンジンは `tools/video-template.html`・`tools/engines/`（地図・図解・アイコン）・`tools/scenes/`（198種の専用アニメSVG）・`tools/vendor/`（オフライン地図データ）、生成スクリプトは `tools/generate-videos.py` です。仕様を編集した後は検証・マージのうえ、MP4・サムネイル（`.jpg`）・WebVTT 字幕（`.vtt`）を書き出して `dist/` を再生成します:
 
 ```bash
 pip install edge-tts numpy playwright
-python3 tools/generate-videos.py                 # 全本生成（--id octopus 等で単体指定、--skip-existing / --skip-hd で差分生成、--fhd で 1080x1920 書き出しも可能）
+python3 tools/validate-v2-specs.py --all          # 373本分のビジュアル仕様・地図・登録SVGを検証
+python3 tools/merge-video-specs.py                # materials/video-specs/*.json を explainer-videos.json へ反映
+python3 tools/generate-videos.py --only-v2 --skip-existing --workers 4   # 差分生成（--id で単体指定、--limit でバッチ指定、--fhd で 1080x1920 対応）
 node prepare.cjs
 ```
 
 ## ディレクトリ構成
 
-- `materials/`: 全3,000問の原本 (`questions.json`、日本語限定900問には `jaOnly: true` を付与)、問題ごとの挿絵の割り当て (`question-images.json`)、雑学ショート動画の台本・設定 (`explainer-videos.json`)、翻訳データ (`i18n/ui/`, `i18n/questions/`)、ジャンル挿絵18種 (`art/`)、`favicon.svg`
+- `materials/`: 全3,000問の原本 (`questions.json`、日本語限定900問には `jaOnly: true` を付与)、問題ごとの挿絵の割り当て (`question-images.json`)、雑学ショート動画の台本・メタデータ (`explainer-videos.json`) とジャンル別ビジュアル仕様 (`video-specs/`)、翻訳データ (`i18n/ui/`, `i18n/questions/`)、ジャンル挿絵18種 (`art/`)、`favicon.svg`
 - `reference/`: 画面を構成する HTML / CSS の原本 (`index.html`, `style.css`)
 - `prepare.cjs`: `materials/` から `dist/questions.js`・`dist/i18n-strings.js`・`dist/i18n/questions.<言語>.js` を生成するスクリプト
-- `tools/`: 繁體中文生成スクリプト、問題ごとの挿絵の書き出しスクリプト (`make-question-art.cjs`)、雑学ショート動画生成スクリプト (`generate-videos.py`, `video-template.html`)
+- `tools/`: 繁體中文生成スクリプト、問題ごとの挿絵の書き出しスクリプト (`make-question-art.cjs`)、雑学ショート動画 v2 生成パイプライン (`generate-videos.py`, `video-template.html`, `engines/`, `scenes/`, `vendor/`, `validate-v2-specs.py`, `merge-video-specs.py`, `export-category-briefs.py`)
 - `dist/`: 実行用静的ファイル一式 (`index.html`, `style.css`, `favicon.svg`, `og-image.png`, `robots.txt`, `sitemap.xml`, `art/`（`art/q/` は問題ごとの挿絵とそのライセンス）, `videos/`（解説ショート動画 MP4・サムネイル・字幕）, `questions.js`, `i18n-strings.js`, `i18n.js`, `i18n/`, `players.js`, `license.js`, `app.js`)
 
 ## ローカル起動

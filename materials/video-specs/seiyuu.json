@@ -1,0 +1,943 @@
+{
+  "sey-nozawa-goku-guinness": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "mic",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "親子3役を1人で！",
+        "rightBadge": "2017 ギネス2冠",
+        "stat": "野沢雅子の神技"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "2017 ギネス世界記録 W認定",
+          "bigScore": "2冠同時受賞",
+          "scoreSub": "ゲーム『ドラゴンボール』孫悟空役で達成",
+          "color": "#FFDA4D",
+          "rows": [
+            {"k": "認定年", "v": "2017年 ギネス世界記録", "color": "#34D399", "beat": 0},
+            {"k": "記録①", "v": "同一キャラ最長担当期間", "color": "#FB923C", "beat": 1},
+            {"k": "記録②", "v": "ゲーム声優 最長活動期間", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": "nozawa_three_voices"
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1968年", "icon": "star", "title": "初代・鬼太郎", "sub": "ゲゲゲの鬼太郎", "sub2": "名作の主役①", "color": "#38BDF8", "beat": 0},
+            {"year": "1978年", "icon": "train", "title": "星野鉄郎", "sub": "銀河鉄道999", "sub2": "名作の主役②", "color": "#2DD4BF", "beat": 0},
+            {"year": "1986年〜", "icon": "globe", "title": "孫悟空", "sub": "オッス！オラ悟空", "sub2": "世界中で愛される", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "子役出身から日本アニメ史そのものを支える存在へ"
+        }
+      }
+    ]
+  },
+  "sey-kato-midori-sazae": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "1969年〜 半世紀超の伝説",
+        "bigScore": "50年以上",
+        "scoreSub": "初回放送からフグ田サザエ一筋",
+        "color": "#FFDA4D",
+        "rows": [
+          {"k": "初回放送", "v": "1969年10月5日〜現役", "color": "#38BDF8", "beat": 0},
+          {"k": "世界記録", "v": "2019年 ギネス世界記録認定", "color": "#34D399", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {"month": "1969年10月", "day": "5", "sub": "第1回放送開始", "note": "サザエ役スタート", "color": "#38BDF8"},
+          "right": {"month": "2019年11月", "day": "50年", "sub": "ギネス世界記録", "note": "同一キャラ最長", "color": "#FFDA4D"},
+          "jumpLabel": "50年超！",
+          "footer": "半世紀以上日曜の夕方を支え続けるギネス記録の声"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "ギャップ",
+          "left": {"badge": "国民的アニメ", "icon": "tv", "title": "フグ田サザエ", "big": "元気いっぱい", "desc": "明るくコミカルな主婦ボイス", "color": "#FB923C", "meter": 0.94, "beat": 1},
+          "right": {"badge": "名ナレーター", "icon": "building", "title": "ビフォーアフター", "big": "落ち着いた語り", "desc": "「なんということでしょう」", "color": "#38BDF8", "meter": 0.88, "beat": 0},
+          "footer": "陽気なサザエさんと品格ある語り口の見事なギャップ"
+        }
+      },
+      {
+        "visual": "kato_sazae_eras"
+      }
+    ]
+  },
+  "sey-hayashibara-megumi-kitty": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "mic",
+        "color": "#F472B6",
+        "secondary": "#FFDA4D",
+        "leftBadge": "4代目キティ",
+        "rightBadge": "なんと33年間！",
+        "stat": "林原めぐみの秘密"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "gauge",
+          "value": "33年間",
+          "ratio": 0.86,
+          "minLabel": "1990 開園",
+          "maxLabel": "2023.11.1",
+          "label": "4代目キティに寄り添い続けた歳月",
+          "sub": "誕生日の2023年11月1日にブログで卒業公表",
+          "color": "#F472B6"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {"badge": "担当中の矜持", "icon": "heart", "title": "声優名は非公表", "sub": "キャラの夢を最優先", "note": "裏方に徹するプロ意識", "color": "#38BDF8"},
+          "after": {"badge": "ラジオでの表現", "icon": "spark", "title": "白い猫さんの付き人", "sub": "粋で優しい呼び名", "note": "ファンに愛された言葉", "color": "#FFDA4D"},
+          "footer": "夢を守り抜いた「白い猫さんの付き人」という名言"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "林原めぐみ", "sub": "90年代声優の象徴", "icon": "music"},
+          "nodes": [
+            {"tag": "静かな少女", "title": "綾波レイ", "sub": "エヴァンゲリオン", "color": "#38BDF8", "beat": 0},
+            {"tag": "元気な魔道士", "title": "リナ", "sub": "スレイヤーズ", "color": "#FB923C", "beat": 0},
+            {"tag": "愛され悪役", "title": "ムサシ", "sub": "ロケット団", "color": "#FB7185", "beat": 0},
+            {"tag": "歌手＆ラジオ", "title": "ハローキティ", "sub": "先駆者として活躍", "color": "#F472B6", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "sey-wakamoto-norio-police": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "F",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {"badge": "意外すぎる前職", "icon": "building", "title": "警視庁の警察官", "sub": "早稲田大学法学部卒", "note": "蔵前・浅草の交番勤務", "color": "#38BDF8"},
+        "after": {"badge": "声優界の怪優", "icon": "mic", "title": "若本規夫", "sub": "アナゴさん＆セル", "note": "唯一無二の重厚ボイス", "color": "#FFDA4D"},
+        "footer": "お巡りさんから国民的アニメの怪優へ異色の転身！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [139.65, 35.70],
+          "scale": 12500,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [139.75, 35.70],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {"name": "東京都", "color": "#F59E0B"},
+            {"name": "埼玉県", "color": "#1E3A5F"},
+            {"name": "千葉県", "color": "#1E3A5F"},
+            {"name": "神奈川県", "color": "#1E3A5F"}
+          ],
+          "zones": [
+            {"lon": 139.796, "lat": 35.708, "radiusPx": 26, "color": "#FFDA4D", "beat": 0}
+          ],
+          "pins": [
+            {"lon": 139.796, "lat": 35.708, "label": "台東区 蔵前・浅草", "sub": "交番勤務エリア", "color": "#FFDA4D", "dx": 120, "dy": -56, "beat": 0},
+            {"lon": 139.719, "lat": 35.709, "label": "早稲田大学", "sub": "法学部卒業・少林寺", "color": "#38BDF8", "dx": -108, "dy": 76, "beat": 0},
+            {"lon": 139.752, "lat": 35.677, "label": "警視庁 機動予備隊", "sub": "特別機動予備隊も経験", "color": "#FB7185", "dx": 122, "dy": 64, "beat": 1}
+          ],
+          "chips": [
+            {"text": "東京都 台東区 蔵前・浅草交番", "color": "#FFDA4D", "beat": 0},
+            {"text": "少林寺拳法＆機動予備隊", "color": "#FB7185", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "約1年で退職", "icon": "compass", "title": "警察官 → 日本消費者協会", "sub": "異色のキャリアを経て転機へ", "color": "#38BDF8", "beat": 0},
+            {"badge": "声優養成所", "icon": "mic", "title": "黒沢良の養成所で開眼", "sub": "演技の才能が一気に花開く", "color": "#FB923C", "beat": 0},
+            {"badge": "声の土台", "icon": "soundwave", "title": "武道の腹式発声 × 経験", "sub": "唯一無二の重厚ボイス誕生", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "異色の経歴と腹式発声が「若本ボイス」の土台になった"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "若本規夫", "sub": "忘れられない声", "icon": "soundwave"},
+          "nodes": [
+            {"tag": "威厳の悪役", "title": "セル", "sub": "ドラゴンボールZ", "color": "#34D399", "beat": 0},
+            {"tag": "親しみやすさ", "title": "アナゴさん", "sub": "サザエさん2代目", "color": "#38BDF8", "beat": 0},
+            {"tag": "名ナレーション", "title": "すべらない話", "sub": "独特の語りが代名詞", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "sey-takayama-minami-ursula": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "G",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "brush",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "キキ＆ウルスラ",
+        "rightBadge": "驚異の一人二役",
+        "stat": "高山みなみの神技"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "一人二役",
+          "left": {"badge": "森の画家", "icon": "brush", "title": "ウルスラ", "big": "励ます姉貴肌", "desc": "飛べないキキを優しく支える", "color": "#34D399", "meter": 0.88, "beat": 0},
+          "right": {"badge": "13歳の魔女", "icon": "star", "title": "キキ", "big": "声色チェンジ", "desc": "語り合う名場面も1人で熱演", "color": "#FB7185", "meter": 0.94, "beat": 1},
+          "footer": "2人が語り合う名シーンも声色を変え1人で演じ切った"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "急遽決定", "icon": "warning", "title": "新人時代の重圧", "sub": "責任の重さから", "sub2": "一度は辞退を決意", "color": "#FB7185", "beat": 0},
+            {"year": "熱い一言", "icon": "heart", "title": "宮崎駿監督", "sub": "「責任は自分が持つ」", "sub2": "迷う背中を後押し", "color": "#FFDA4D", "beat": 1},
+            {"year": "1989年公開", "icon": "clapper", "title": "伝説の一人二役", "sub": "キキ＆ウルスラを", "sub2": "見事に演じ切る！", "color": "#34D399", "beat": 1}
+          ],
+          "footer": "宮崎監督の熱い一言がジブリ史に残る名演を実現した"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "高山みなみ", "sub": "少女から少年まで自在", "icon": "mic"},
+          "nodes": [
+            {"tag": "1989年 原点", "title": "キキ＆ウルスラ", "sub": "魔女の宅急便", "color": "#FB7185", "beat": 1},
+            {"tag": "国民的少年①", "title": "乱太郎", "sub": "忍たま乱太郎", "color": "#34D399", "beat": 0},
+            {"tag": "国民的少年②", "title": "江戸川コナン", "sub": "名探偵コナン", "color": "#38BDF8", "beat": 0}
+          ]
+        }
+      }
+    ]
+  },
+  "sey-matsuoka-yoshitsugu-guinness": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "A",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "2019年 ギネス世界記録認定",
+        "bigScore": "10,175語",
+        "scoreSub": "1つのゲームアプリに収録した最多ワード数",
+        "color": "#FFDA4D",
+        "rows": [
+          {"k": "認定声優", "v": "松岡禎丞（まつおか よしつぐ）", "color": "#38BDF8", "beat": 0},
+          {"k": "代表作", "v": "キリト ／ 嘴平伊之助", "color": "#FB923C", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "通常アニメ 1クール", "val": "約5,000語", "num": 5000, "sub": "全12話クラスの目安", "color": "#38BDF8", "beat": 1},
+            {"label": "通常アニメ 2クール", "val": "約10,000語", "num": 10000, "sub": "約半年間の放送分相当", "color": "#2DD4BF", "beat": 1},
+            {"label": "『ダンメモ』松岡禎丞", "val": "10,175語", "num": 10175, "sub": "2019年6月ギネス世界記録！", "color": "#FFDA4D", "highlight": true, "beat": 0}
+          ],
+          "footer": "季節イベントまで全編フルボイスで通常アニメ2クール相当"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "松岡禎丞", "sub": "圧倒的な表現の振り幅", "icon": "flame"},
+          "nodes": [
+            {"tag": "冷静な剣士", "title": "キリト", "sub": "SAOシリーズ", "color": "#38BDF8", "beat": 0},
+            {"tag": "獣の叫び", "title": "嘴平伊之助", "sub": "鬼滅の刃", "color": "#FB7185", "beat": 0},
+            {"tag": "秀才な家庭教師", "title": "上杉風太郎", "sub": "五等分の花嫁", "color": "#34D399", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": "matsuoka_10175_words"
+      }
+    ]
+  },
+  "sey-mitsuishi-kotono-roles": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "network",
+        "hub": {"title": "三石琴乃", "sub": "圧巻の声の七変化", "icon": "star"},
+        "nodes": [
+          {"tag": "1992年 主役", "title": "月野うさぎ", "sub": "セーラームーン", "color": "#F472B6", "beat": 0},
+          {"tag": "1995年 指揮官", "title": "葛城ミサト", "sub": "エヴァンゲリオン", "color": "#A78BFA", "beat": 0},
+          {"tag": "2005年〜 母親", "title": "のび太のママ", "sub": "ドラえもん", "color": "#FFDA4D", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1992年", "icon": "moon", "title": "月野うさぎ", "sub": "セーラームーン主演", "sub2": "一躍トップ声優へ", "color": "#F472B6", "beat": 0},
+            {"year": "1995年", "icon": "bolt", "title": "葛城ミサト", "sub": "エヴァンゲリオン", "sub2": "大人の女性で新境地", "color": "#A78BFA", "beat": 0},
+            {"year": "2005年〜", "icon": "heart", "title": "のび太のママ", "sub": "テレ朝版ドラえもん", "sub2": "国民的母を長年担当", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "90年代から令和まで国民的アニメを股にかける歩み"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "わずか3年",
+          "left": {"badge": "1992年", "icon": "moon", "title": "月野うさぎ", "big": "ドジな中学生", "desc": "明るく等身大な少女ボイス", "color": "#F472B6", "meter": 0.84, "beat": 1},
+          "right": {"badge": "1995年", "icon": "star", "title": "葛城ミサト", "big": "頼れる指揮官", "desc": "大人の女性へ見事な新境地", "color": "#A78BFA", "meter": 0.95, "beat": 0},
+          "footer": "中学生から指揮官へ！わずか3年で魅せた声の七変化"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "mic",
+          "iconColor": "#F472B6",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "姉御肌も光る名優",
+          "callouts": [
+            {"title": "ボア・ハンコック", "sub": "ONE PIECEの美しき女帝", "color": "#FB7185", "beat": 0},
+            {"title": "冥冥（めいめい）", "sub": "呪術廻戦のクールな強者", "color": "#38BDF8", "beat": 0},
+            {"title": "親も子も聴く声", "sub": "世代を超える国民的レジェンド", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "sey-doraemon-first-voice": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {"badge": "よくある誤解", "icon": "tv", "title": "大山のぶ代が初代？", "sub": "1979年テレ朝版", "note": "実は6年前に別アニメが！", "color": "#38BDF8"},
+        "after": {"badge": "本当の初代声優", "icon": "star", "title": "富田耕生", "sub": "1973年 日本テレビ版", "note": "最初に命を吹き込んだ名優", "color": "#FFDA4D"},
+        "footer": "初代ドラえもんは1973年日テレ版の富田耕生だった！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {"month": "1973年4月", "day": "初代", "sub": "日本テレビ版", "note": "富田耕生が担当", "color": "#FFDA4D"},
+          "right": {"month": "1979年4月", "day": "6年後", "sub": "テレビ朝日版", "note": "大山のぶ代スタート", "color": "#38BDF8"},
+          "jumpLabel": "6年前！",
+          "footer": "テレ朝版の6年前、日テレ版で富田耕生が初代を担当"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "cycle",
+          "centerLabel": "4代の系譜",
+          "steps": [
+            {"icon": "star", "title": "① 富田耕生", "sub": "1973前半（日テレ）", "color": "#38BDF8", "beat": 0},
+            {"icon": "flame", "title": "② 野沢雅子", "sub": "1973後半（日テレ）", "color": "#FB923C", "beat": 0},
+            {"icon": "heart", "title": "③ 大山のぶ代", "sub": "1979〜（テレ朝）", "color": "#F472B6", "beat": 1},
+            {"icon": "spark", "title": "④ 水田わさび", "sub": "2005〜（現在）", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "2代目はまさかの野沢雅子！4人の名優が繋いだリレー"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {"icon": "mic", "word": "あらよっと", "meaning": "富田耕生のアドリブ", "lang": "ひみつ道具の掛け声", "color": "#38BDF8", "beat": 0},
+            {"icon": "heart", "word": "4人の愛", "meaning": "初代から現在へ継承", "lang": "50年以上の系譜", "color": "#FB7185", "beat": 1}
+          ],
+          "resultTag": "初代から受け継がれた温かさ",
+          "result": "世界中で愛される国民的キャラ",
+          "resultSub": "富田さんの名アドリブから4人の愛が重なり今へ！"
+        }
+      }
+    ]
+  },
+  "sey-kurita-kanichi-lupin": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "mic",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "ものまね四天王",
+        "rightBadge": "2代目ルパンへ",
+        "stat": "栗田貫一 奇跡の継承"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {"icon": "tv", "title": "ものまね四天王の技", "sub": "山田康雄の声真似が持ちネタ", "color": "#38BDF8", "beat": 0},
+            {"icon": "heart", "title": "再現度とリスペクト", "sub": "憧れの声への深い敬意", "color": "#FB7185", "beat": 1},
+            {"icon": "star", "title": "運命の扉が開く！", "sub": "持ちネタが本物の後継者を生む", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1995年 緊急", "icon": "warning", "title": "収録直前の急病", "sub": "初代・山田康雄が", "sub2": "収録困難に", "color": "#FB7185", "beat": 0},
+            {"year": "劇場版 代役", "icon": "film", "title": "ノストラダムス", "sub": "栗田貫一が緊急起用", "sub2": "渾身の代役を熱演", "color": "#38BDF8", "beat": 0},
+            {"year": "正式継承", "icon": "trophy", "title": "2代目ルパン", "sub": "逝去後に正式就任", "sub2": "軽妙な魅力を守り継ぐ", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "1995年劇場版の緊急代役を経て正式に2代目を継承"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {"badge": "就任当初の重圧", "icon": "mic", "title": "声優経験ゼロ", "sub": "大きなプレッシャー", "note": "真似から始まる挑戦", "color": "#94A3B8"},
+          "after": {"badge": "揺るぎない絆", "icon": "spark", "title": "自分のルパンへ", "sub": "真摯な芝居で信頼獲得", "note": "名作の灯を現代へ繋ぐ", "color": "#FFDA4D"},
+          "footer": "憧れへの敬意が名作シリーズの灯を現代まで繋いだ"
+        }
+      }
+    ]
+  },
+  "sey-kimura-subaru-gian": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "2005年 驚異の声優デビュー",
+        "bigScore": "14歳（中3）",
+        "scoreSub": "2代目ジャイアン役に大抜擢された木村昴！",
+        "color": "#FB923C",
+        "rows": [
+          {"k": "前任者", "v": "初代・たてかべ和也から継承", "color": "#38BDF8", "beat": 0},
+          {"k": "異色経歴", "v": "ドイツ出身のフレッシュな挑戦", "color": "#34D399", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [74.0, 58.0],
+          "scale": 255,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [11.62, 52.13],
+          "insetPos": "tr",
+          "highlightCountries": [
+            {"name": "Germany", "color": "#38BDF8"},
+            {"name": "Japan", "color": "#FFDA4D"}
+          ],
+          "routes": [
+            {
+              "points": [[11.62, 52.13], [76.0, 60.0], [139.69, 35.69]],
+              "color": "#FB923C",
+              "style": "current",
+              "animated": true,
+              "label": "ドイツ出身 → 東京へ",
+              "labelAt": [76.0, 60.0],
+              "dy": -24,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {"lon": 11.62, "lat": 52.13, "label": "ドイツ出身", "sub": "欧州で生まれ育つ", "color": "#38BDF8", "dx": 0, "dy": 52, "beat": 0},
+            {"lon": 139.69, "lat": 35.69, "label": "東京・14歳抜擢", "sub": "2代目ジャイアン就任", "color": "#FFDA4D", "dx": -45, "dy": 56, "beat": 1}
+          ],
+          "chips": [
+            {"text": "ドイツ出身 → 14歳で大役", "color": "#38BDF8", "beat": 0},
+            {"text": "たてかべ和也の後任を継承", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "ギャップ",
+          "left": {"badge": "ジャイアン", "icon": "soundwave", "title": "豪快な音痴キャラ", "big": "ボエ〜♪", "desc": "名物リサイタルで大暴れ", "color": "#FB923C", "meter": 0.25, "beat": 0},
+          "right": {"badge": "木村昴 本人", "icon": "music", "title": "本格ラッパー", "big": "超絶ラップ", "desc": "『ヒプマイ』山田一郎で魅了", "color": "#38BDF8", "meter": 0.96, "beat": 1},
+          "footer": "音痴キャラとは真逆！実はラップ＆音楽の達人だった"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "木村昴", "sub": "14歳から驚異の成長", "icon": "star"},
+          "nodes": [
+            {"tag": "原点の大役", "title": "ジャイアン", "sub": "ドラえもん2代目", "color": "#FB923C", "beat": 0},
+            {"tag": "名作アニメ", "title": "高倉冠葉", "sub": "輪るピングドラム", "color": "#F472B6", "beat": 0},
+            {"tag": "大人気熱血役", "title": "東堂葵", "sub": "呪術廻戦", "color": "#38BDF8", "beat": 0},
+            {"tag": "司会業も！", "title": "朝の番組MC", "sub": "マルチな大活躍", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "sey-otani-ikue-pikachu": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "F",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bolt",
+        "color": "#FFDA4D",
+        "secondary": "#FB923C",
+        "leftBadge": "海外でも吹替なし",
+        "rightBadge": "世界共通の原音",
+        "stat": "大谷育江のピカチュウ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "world",
+          "center": [165.0, 0.0],
+          "scale": 105,
+          "zoomFrom": 0.90,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [139.7, 35.7],
+          "insetPos": "bl",
+          "highlightCountries": [
+            {"name": "Japan", "color": "#FFDA4D"},
+            {"name": "United States of America", "color": "#38BDF8"},
+            {"name": "France", "color": "#F472B6"},
+            {"name": "United Kingdom", "color": "#F472B6"},
+            {"name": "Brazil", "color": "#34D399"},
+            {"name": "Thailand", "color": "#2DD4BF"}
+          ],
+          "routes": [
+            {"points": [[139.7, 35.7], [-98.0, 39.5]], "color": "#38BDF8", "style": "current", "animated": true, "beat": 0},
+            {"points": [[139.7, 35.7], [2.35, 48.85]], "color": "#F472B6", "style": "current", "animated": true, "beat": 0},
+            {"points": [[139.7, 35.7], [100.5, 13.75]], "color": "#2DD4BF", "style": "current", "animated": true, "beat": 1},
+            {"points": [[139.7, 35.7], [-55.0, -14.2]], "color": "#34D399", "style": "current", "animated": true, "beat": 1}
+          ],
+          "pins": [
+            {"lon": 139.7, "lat": 35.7, "label": "日本（原音）", "sub": "大谷育江 1997〜", "color": "#FFDA4D", "dx": 0, "dy": -46, "beat": 0},
+            {"lon": -98.0, "lat": 39.5, "label": "北米", "sub": "英語でも原音！", "color": "#38BDF8", "dx": 10, "dy": -46, "beat": 0},
+            {"lon": 2.35, "lat": 48.85, "label": "欧州", "sub": "仏語版も吹替なし", "color": "#F472B6", "dx": 28, "dy": -42, "beat": 0},
+            {"lon": 100.5, "lat": 13.75, "label": "アジア", "sub": "そのまま放送", "color": "#2DD4BF", "dx": -24, "dy": 46, "beat": 1},
+            {"lon": -55.0, "lat": -14.2, "label": "南米", "sub": "世界共通ボイス", "color": "#34D399", "dx": -42, "dy": 46, "beat": 1}
+          ],
+          "chips": [
+            {"text": "1997年〜全人類が同じ大谷育江の声で育つ", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": "otani_pikachu_emotions"
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "大谷育江", "sub": "可愛さ×芯の強さ", "icon": "bolt"},
+          "nodes": [
+            {"tag": "世界共通ボイス", "title": "ピカチュウ", "sub": "ポケモン", "color": "#FFDA4D", "beat": 1},
+            {"tag": "愛され船医", "title": "チョッパー", "sub": "ONE PIECE", "color": "#F472B6", "beat": 0},
+            {"tag": "少年探偵団", "title": "円谷光彦", "sub": "名探偵コナン", "color": "#38BDF8", "beat": 0}
+          ]
+        }
+      }
+    ]
+  },
+  "sey-nakao-ryusei-villains": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "G",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "versus",
+        "center": "同一声優",
+        "left": {"badge": "2大悪役", "icon": "flame", "title": "フリーザ＆ばいきんまん", "big": "最恐＆愛嬌", "desc": "甲高く迫力ある名悪役", "color": "#C084FC", "meter": 0.96, "beat": 0},
+        "right": {"badge": "優しいねずみ", "icon": "heart", "title": "ぽろり", "big": "癒やしの優しさ", "desc": "NHK『にこにこぷん』", "color": "#34D399", "meter": 0.88, "beat": 0},
+        "footer": "最恐の悪役と優しいねずみを操る中尾隆聖の振り幅！"
+      }
+    },
+    "insights": [
+      {
+        "visual": "nakao_voice_contrast"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {"icon": "soundwave", "title": "特徴的な甲高い声", "sub": "一度聴いたら忘れない音色", "color": "#C084FC", "beat": 0},
+            {"icon": "spark", "title": "丁寧な口調 × 迫力", "sub": "恐怖と愛嬌を自在に調整", "color": "#FB7185", "beat": 0},
+            {"icon": "trophy", "title": "唯一無二の悪役像を確立", "sub": "フリーザの恐怖＆ばいきんまんの愛嬌", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "mic",
+          "iconColor": "#C084FC",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "名優・中尾隆聖の怪演",
+          "callouts": [
+            {"title": "『BLEACH』涅マユリ", "sub": "強烈な個性派キャラで存在感", "color": "#C084FC", "beat": 0},
+            {"title": "忘れられない声", "sub": "怖さと愛嬌が同居する魔力", "color": "#FB7185", "beat": 0},
+            {"title": "名作を支える悪役", "sub": "長いキャリアで証明し続ける", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "sey-yamadera-koichi-jam": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "A",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "prism",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "七色の声を持つ男",
+        "rightBadge": "2代目ジャム継承",
+        "stat": "山寺宏一の神技"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "第1話〜", "icon": "paw", "title": "めいけんチーズ", "sub": "かまめしどん等も", "sub2": "複数役をずっと兼任", "color": "#FB923C", "beat": 0},
+            {"year": "2019年8月", "icon": "heart", "title": "増岡弘から継承", "sub": "卒業した先代より", "sub2": "バトンを受け継ぐ", "color": "#38BDF8", "beat": 1},
+            {"year": "現在も兼任", "icon": "star", "title": "2代目ジャム", "sub": "パン工場でチーズと", "sub2": "奇跡の同時熱演！", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "第1話からの功労者が2代目ジャムおじさんも継承！"
+        }
+      },
+      {
+        "visual": "yamadera_seven_voices"
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "歌唱力（ジーニー）", "val": "超絶◎", "num": 98, "sub": "『アラジン』圧巻の表現力", "color": "#38BDF8", "beat": 0},
+            {"label": "超難役（ドナルド）", "val": "完璧◎", "num": 96, "sub": "独特な声も自在に操る", "color": "#FB923C", "beat": 0},
+            {"label": "シリアス＆モノマネ", "val": "至宝級", "num": 100, "sub": "あらゆる分野で隙のない実力", "color": "#FFDA4D", "highlight": true, "beat": 1}
+          ],
+          "footer": "アニメからディズニー吹き替えまで制する声優界の至宝"
+        }
+      }
+    ]
+  },
+  "sey-ikeda-shuichi-akai": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "star",
+        "color": "#EF4444",
+        "secondary": "#FFDA4D",
+        "leftBadge": "シャア・シャンクス",
+        "rightBadge": "赤井秀一の元ネタ",
+        "stat": "赤に愛された池田秀一"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {"icon": "flame", "word": "赤い彗星", "meaning": "シャアの異名", "lang": "ガンダムの伝説", "color": "#EF4444", "beat": 0},
+            {"icon": "mic", "word": "池田秀一", "meaning": "声優本人の名前", "lang": "最高のオマージュ", "color": "#38BDF8", "beat": 0}
+          ],
+          "resultTag": "しかも本人をキャスティング！",
+          "result": "FBI捜査官・赤井秀一",
+          "resultSub": "ファンが鳥肌を立てた『名探偵コナン』奇跡の配役"
+        }
+      },
+      {
+        "visual": "ikeda_red_trinity"
+      },
+      {
+        "visual": {
+          "kind": "wave",
+          "mode": "pulse",
+          "cx": 205,
+          "pulseColor": "#EF4444",
+          "coreColor": "#FFDA4D",
+          "coreLabel": "たった一言",
+          "callouts": [
+            {"val": "クールな知性", "label": "画面の空気を一変", "color": "#FB7185", "beat": 0},
+            {"val": "大人の色気", "label": "威厳と哀愁の響き", "color": "#FFDA4D", "beat": 0},
+            {"val": "3大超大作", "label": "赤のカリスマで繋ぐ", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "sey-inoue-kikuko-17": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "声優イベントの名物カルチャー",
+        "bigScore": "永遠の17歳",
+        "scoreSub": "「17歳です♪」→「おいおい！」の創始者",
+        "color": "#F472B6",
+        "rows": [
+          {"k": "創始者", "v": "井上喜久子（いのうえ きくこ）", "color": "#FFDA4D", "beat": 0},
+          {"k": "名物文化", "v": "客席一体の『17歳教』コール", "color": "#38BDF8", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": "inoue_17_call_response"
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "井上喜久子", "sub": "優しいお姉さん役の名手", "icon": "flower"},
+          "nodes": [
+            {"tag": "優しさの原点", "title": "天道かすみ", "sub": "らんま1/2", "color": "#F472B6", "beat": 0},
+            {"tag": "包容力の象徴", "title": "ベルダンディー", "sub": "ああっ女神さまっ", "color": "#38BDF8", "beat": 0},
+            {"tag": "癒やし×迫力", "title": "マクロファージ", "sub": "はたらく細胞", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "魅力の秘密",
+          "left": {"badge": "本業の演技", "icon": "flower", "title": "上品なお姉さん", "big": "圧倒的包容力", "desc": "優雅で癒やしあふれる名演", "color": "#F472B6", "meter": 0.95, "beat": 0},
+          "right": {"badge": "イベント素顔", "icon": "spark", "title": "茶目っ気トーク", "big": "瑞々しい心", "desc": "年齢を超え楽しむ温かい伝統", "color": "#FFDA4D", "meter": 0.92, "beat": 1},
+          "footer": "優雅な役柄とユーモアのギャップが世代を超え愛される"
+        }
+      }
+    ]
+  },
+  "sey-tanezaki-atsumi-double": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "第17回 声優アワード 歴史的快挙",
+        "bigScore": "主演・助演 W受賞",
+        "scoreSub": "史上初の2冠を達成した実力派・種﨑敦美！",
+        "color": "#FFDA4D",
+        "rows": [
+          {"k": "達成年", "v": "2023年（男女区分廃止の年）", "color": "#38BDF8", "beat": 0},
+          {"k": "代表作", "v": "アーニャ ／ フリーレン", "color": "#F472B6", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": "tanezaki_double_award"
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "種﨑敦美", "sub": "年齢も性別も超える声", "icon": "trophy"},
+          "nodes": [
+            {"tag": "無邪気な幼女", "title": "アーニャ", "sub": "SPY×FAMILY", "color": "#F472B6", "beat": 0},
+            {"tag": "静かなエルフ", "title": "フリーレン", "sub": "葬送のフリーレン", "color": "#38BDF8", "beat": 0},
+            {"tag": "熱血少年", "title": "ダイ", "sub": "ダイの大冒険", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "wave",
+          "mode": "spectrum",
+          "bands": [
+            {"label": "幼女ボイス（高音・弾む息）", "color": "#F472B6", "freq": 0.095, "amp": 14, "note": "アーニャ", "reach": 0.92, "beat": 0},
+            {"label": "エルフボイス（静謐な呼吸）", "color": "#38BDF8", "freq": 0.042, "amp": 11, "note": "フリーレン", "reach": 0.96, "beat": 0},
+            {"label": "少年ボイス（芯のある力強さ）", "color": "#FFDA4D", "freq": 0.068, "amp": 16, "note": "ダイ", "reach": 1.0, "beat": 1}
+          ],
+          "footer": "声色も呼吸も別人に！エンドロールで驚く次世代エース"
+        }
+      }
+    ]
+  },
+  "sey-morikawa-toshiyuki-cruise": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "film",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "トム本人公認！",
+        "rightBadge": "2代目・野原ひろし",
+        "stat": "「帝王」森川智之"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "転機の1作", "icon": "ear", "title": "トム本人が絶賛", "sub": "アイズ ワイド シャット", "sub2": "吹き替えを高評価", "color": "#38BDF8", "beat": 0},
+            {"year": "2003年 公認", "icon": "medal", "title": "専属声優に決定", "sub": "『ラストサムライ』で", "sub2": "本人公認の専属へ", "color": "#FFDA4D", "beat": 0},
+            {"year": "20年以上", "icon": "film", "title": "大作を支え続ける", "sub": "M:I・トップガンなど", "sub2": "スターの声を担当", "color": "#FB923C", "beat": 1}
+          ],
+          "footer": "トム・クルーズ本人絶賛から20年以上専属を務める！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "自在に操る",
+          "left": {"badge": "愛され父ちゃん", "icon": "heart", "title": "2代目・野原ひろし", "big": "温かいコミカル", "desc": "2016年〜『クレしん』の父", "color": "#FFDA4D", "meter": 0.92, "beat": 0},
+          "right": {"badge": "クール＆二枚目", "icon": "star", "title": "セフィロス＆キアヌ", "big": "圧倒的色気", "desc": "FFVIIやハリウッド名優も", "color": "#38BDF8", "meter": 0.96, "beat": 1},
+          "footer": "最強スパイから愛され父ちゃんまで完璧にハマる表現力"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [-170.0, 46.0],
+          "scale": 265,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [180.0, 36.0],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {"name": "United States of America", "color": "#38BDF8"},
+            {"name": "Japan", "color": "#FFDA4D"}
+          ],
+          "routes": [
+            {
+              "points": [[-118.33, 34.09], [-170.0, 48.0], [139.69, 35.69]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "日米スターの信頼関係",
+              "labelAt": [-170.0, 48.0],
+              "dy": -24,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {"lon": -118.33, "lat": 34.09, "label": "ハリウッド", "sub": "トム・クルーズ", "color": "#38BDF8", "dx": -16, "dy": 54, "beat": 0},
+            {"lon": 139.69, "lat": 35.69, "label": "東京・来日共演", "sub": "森川智之（帝王）", "color": "#FFDA4D", "dx": 16, "dy": 54, "beat": 1}
+          ],
+          "chips": [
+            {"text": "来日イベントでも度々共演", "color": "#FFDA4D", "beat": 0},
+            {"text": "吹替×アニメの頼れるリーダー", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      }
+    ]
+  }
+}

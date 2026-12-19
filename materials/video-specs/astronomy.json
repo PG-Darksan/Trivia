@@ -1,0 +1,2235 @@
+{
+  "moon-cycle": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": "moon_hero"
+    },
+    "insights": [
+      {
+        "visual": "moon_orbit"
+      },
+      {
+        "visual": "moon_calendar"
+      },
+      {
+        "visual": "moon_variation"
+      }
+    ]
+  },
+  "sun-light-time": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "sun",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "距離 1.5億km",
+        "rightBadge": "秒速 30万km",
+        "stat": "到着 約8分19秒"
+      }
+    },
+    "insights": [
+      {
+        "visual": "sun_light_journey"
+      },
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "clocks",
+          "clocks": [
+            {
+              "label": "1月（最も近い）",
+              "hour": 8,
+              "min": 11,
+              "timeText": "約 8分11秒",
+              "sub": "太陽との距離 約1.47億km",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "label": "7月（最も遠い）",
+              "hour": 8,
+              "min": 27,
+              "timeText": "約 8分27秒",
+              "sub": "太陽との距離 約1.52億km",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ],
+          "diffBadge": "16秒差！",
+          "footer": "地球の軌道は楕円のため、1月と7月で約16秒の差！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "太陽からの光",
+              "val": "約8分19秒前",
+              "num": 22,
+              "sub": "常に約8分前の姿を見ている",
+              "color": "#FFDA4D",
+              "highlight": true,
+              "beat": 0
+            },
+            {
+              "label": "シリウス（恒星）",
+              "val": "約8.6年前",
+              "num": 58,
+              "sub": "8.6光年先から届いた光",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "label": "遠くの夜空の星",
+              "val": "何十〜数百年",
+              "num": 100,
+              "sub": "宇宙を見上げるのは過去への旅",
+              "color": "#A78BFA",
+              "beat": 1
+            }
+          ],
+          "footer": "夜空の星を見ることは、宇宙の「過去」を見ること！"
+        }
+      }
+    ]
+  },
+  "supp-090-moon-tidal-locking": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "よくある誤解",
+          "icon": "cross",
+          "title": "月は自転しない？",
+          "sub": "止まったまま回ってる",
+          "note": "✕ 実は大間違い！",
+          "color": "#94A3B8"
+        },
+        "after": {
+          "badge": "宇宙の真実",
+          "icon": "moon",
+          "title": "公転と自転が一致",
+          "sub": "どちらも約27.3日！",
+          "note": "✓ 常に同じ面が地球向き",
+          "color": "#FFDA4D"
+        },
+        "footer": "地球を1周する間に、月もきっかり1回転している！"
+      }
+    },
+    "insights": [
+      {
+        "visual": "tidal_locking_moon"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "太古の月",
+              "icon": "moon",
+              "title": "昔はもっと速く自転していた",
+              "sub": "地球との距離も現在よりずっと近い",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "重力ブレーキ",
+              "icon": "magnet",
+              "title": "地球の強い重力がブレーキ",
+              "sub": "潮汐の力で月の自転が徐々に減速",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "badge": "同期完了",
+              "icon": "check",
+              "title": "公転と自転がピタリと同期！",
+              "sub": "偶然ではなく「潮汐ロック」の結果",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "地球の重力が月の回転をロックした必然の現象！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "gauge",
+          "value": "約 59%",
+          "ratio": 0.59,
+          "minLabel": "50%（半分）",
+          "maxLabel": "100%（全面）",
+          "label": "軌道の傾きで首を振り、合計59%見える！",
+          "sub": "残りの裏側は1959年、探査機「ルナ3号」が初撮影",
+          "color": "#FFDA4D"
+        }
+      }
+    ]
+  },
+  "ast-iss-altitude": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "bgmKey": "F",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "satellite",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "高度 約400km",
+        "rightBadge": "秒速 7.7km",
+        "stat": "1日16周の宇宙基地"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [137.6, 35.25],
+          "scale": 4400,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [137.6, 35.25],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {"name": "東京都", "color": "#38BDF8"},
+            {"name": "大阪府", "color": "#FFDA4D"}
+          ],
+          "routes": [
+            {
+              "points": [[139.69, 35.69], [135.50, 34.69]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "直線 約400km",
+              "labelAt": [137.6, 35.25],
+              "dx": 0,
+              "dy": -26,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": 139.69,
+              "lat": 35.69,
+              "label": "東京",
+              "sub": "旅客機の約40倍上空",
+              "color": "#38BDF8",
+              "dx": 22,
+              "dy": -46,
+              "beat": 0
+            },
+            {
+              "lon": 135.50,
+              "lat": 34.69,
+              "label": "大阪",
+              "sub": "この距離の真上を飛行",
+              "color": "#FFDA4D",
+              "dx": -12,
+              "dy": 46,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {"text": "東京〜大阪ほどの距離がそのまま上空に", "color": "#FFDA4D", "beat": 0},
+            {"text": "サッカー場大で地上から肉眼でも光る", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "orbit",
+          "mode": "orbit",
+          "cx": 300,
+          "cy": 204,
+          "centerBody": {"label": "地球", "r": 42, "color": "#0EA5E9"},
+          "rings": [
+            {
+              "rx": 152,
+              "ry": 82,
+              "r": 15,
+              "color": "#FFDA4D",
+              "orbitColor": "#38BDF8",
+              "label": "ISS",
+              "speed": 2.2,
+              "startDeg": -40,
+              "beat": 0
+            }
+          ],
+          "badges": [
+            {"k": "飛行スピード", "v": "秒速 約7.7km", "color": "#38BDF8", "beat": 0},
+            {"k": "地球1周の時間", "v": "わずか 約90分", "color": "#2DD4BF", "beat": 0},
+            {"k": "1日の周回数", "v": "毎日 約16周", "color": "#FFDA4D", "beat": 1},
+            {"k": "1日の日の出", "v": "なんと 約16回！", "color": "#FB7185", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": "iss_freefall_orbit"
+      }
+    ]
+  },
+  "ast-ingenuity-wright-fabric": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "bgmKey": "G",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "storyboard",
+        "panels": [
+          {
+            "year": "1903年",
+            "icon": "bird",
+            "title": "ライト兄弟",
+            "sub": "人類初の動力飛行",
+            "sub2": "フライヤー号の翼",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          {
+            "year": "118年後",
+            "icon": "rocket",
+            "title": "翼の布を搭載",
+            "sub": "切手サイズの布片",
+            "sub2": "火星へ夢を継承",
+            "color": "#2DD4BF",
+            "beat": 0
+          },
+          {
+            "year": "2021年",
+            "icon": "planet",
+            "title": "火星で初飛行",
+            "sub": "地球外初の動力",
+            "sub2": "インジェニュイティ",
+            "color": "#FFDA4D",
+            "beat": 0
+          }
+        ],
+        "footer": "118年の時を超え、ライト兄弟の布が火星の空へ！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "satellite",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#FB7185",
+          "subjectLabel": "火星ヘリ・インジェニュイティ",
+          "callouts": [
+            {
+              "title": "2021年4月19日",
+              "sub": "地球外で初の動力制御飛行",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "切手サイズの布",
+              "sub": "1903年フライヤー号の翼",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "title": "機体内部に装着",
+              "sub": "人類の飛行史を受け継ぐ証",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "攻略",
+          "left": {
+            "badge": "火星の難関",
+            "icon": "warning",
+            "title": "極薄の大気",
+            "big": "地球の約1%",
+            "desc": "羽根で空気をつかめない",
+            "color": "#FB7185",
+            "meter": 0.08,
+            "beat": 0
+          },
+          "right": {
+            "badge": "秘密の設計",
+            "icon": "gear",
+            "title": "超軽量＆猛回転",
+            "big": "約 1.8 kg",
+            "desc": "2枚の羽根を高速回転！",
+            "color": "#34D399",
+            "meter": 0.94,
+            "beat": 1
+          },
+          "footer": "徹底的な軽量化と猛回転で、1%の大気を制覇！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "当初の予定回数",
+              "val": "最大 5回",
+              "num": 5,
+              "sub": "実験機としての目標",
+              "color": "#94A3B8",
+              "beat": 0
+            },
+            {
+              "label": "実際の飛行回数",
+              "val": "なんと 72回！",
+              "num": 72,
+              "sub": "約3年間で予定の14倍超",
+              "color": "#FFDA4D",
+              "highlight": true,
+              "beat": 0
+            },
+            {
+              "label": "総飛行距離",
+              "val": "約 17 km",
+              "num": 56,
+              "sub": "空から探査車を導く名相棒",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ],
+          "footer": "予定5回が72回へ！火星の空を駆けた偉大な相棒"
+        }
+      }
+    ]
+  },
+  "ast-olbers-paradox": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "bgmKey": "A",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "無限・永遠の宇宙なら",
+          "icon": "sun",
+          "title": "夜空は真っ白！？",
+          "sub": "全方向が星の表面に",
+          "note": "太陽みたいに眩しいはず",
+          "color": "#FB923C"
+        },
+        "after": {
+          "badge": "実際の夜空",
+          "icon": "star",
+          "title": "静かな真っ暗闇",
+          "sub": "オルバースのパラドックス",
+          "note": "宇宙誕生の動かぬ証拠！",
+          "color": "#818CF8"
+        },
+        "footer": "「夜が暗い」こと自体が、宇宙に始まりがある証明！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "近くの星々の層",
+              "sub": "まばらだが明るく輝く",
+              "depth": "少数・明",
+              "color": "#1E3A8A",
+              "ratio": 1,
+              "beat": 0
+            },
+            {
+              "label": "中距離の無数の星々",
+              "sub": "暗くても星の数が急増して隙間を埋める",
+              "depth": "星が急増",
+              "color": "#4338CA",
+              "ratio": 1.2,
+              "beat": 0
+            },
+            {
+              "label": "無限の彼方の星々",
+              "sub": "どの方向を見ても必ず星の表面に当たる",
+              "depth": "全面が光！",
+              "color": "#D97706",
+              "ratio": 1.3,
+              "beat": 1
+            }
+          ],
+          "rays": [
+            {
+              "x": 380,
+              "y1": 24,
+              "y2": 312,
+              "color": "#FFDA4D",
+              "label": "視線が必ず命中",
+              "beat": 1
+            }
+          ],
+          "footer": "無限で永遠の宇宙なら、夜空一面が太陽並みに眩しい矛盾！"
+        }
+      },
+      {
+        "visual": "olbers_paradox_horizon"
+      },
+      {
+        "visual": {
+          "kind": "wave",
+          "mode": "spectrum",
+          "bands": [
+            {
+              "label": "宇宙誕生直後の光",
+              "color": "#FFDA4D",
+              "freq": 0.105,
+              "amp": 14,
+              "note": "ビッグバンの閃光",
+              "reach": 0.85,
+              "beat": 0
+            },
+            {
+              "label": "宇宙膨張で伸びた光",
+              "color": "#FB7185",
+              "freq": 0.054,
+              "amp": 15,
+              "note": "波長がどんどん伸長",
+              "reach": 0.94,
+              "beat": 1
+            },
+            {
+              "label": "現在のマイクロ波（残光）",
+              "color": "#818CF8",
+              "freq": 0.024,
+              "amp": 16,
+              "note": "人間の目には暗い闇",
+              "reach": 1.0,
+              "beat": 1
+            }
+          ],
+          "footer": "実は全天にビッグバンの「見えない最古の光」が満ちている"
+        }
+      }
+    ]
+  },
+  "ast-apollo-15-falcon-feather": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bird",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "ハンマー1.3kg",
+        "rightBadge": "ハヤブサの羽根",
+        "stat": "月面で同時着地！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "約400年前",
+              "icon": "lightbulb",
+              "title": "ガリレオの法則",
+              "sub": "真空なら重さ無関係",
+              "sub2": "同じ速さで落ちる",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "year": "1971年",
+              "icon": "rocket",
+              "title": "着陸船ファルコン",
+              "sub": "愛称にちなんで",
+              "sub2": "ハヤブサの羽根持参",
+              "color": "#2DD4BF",
+              "beat": 0
+            },
+            {
+              "year": "月面生中継",
+              "icon": "tv",
+              "title": "世界中へ実証",
+              "sub": "スコット船長が月で",
+              "sub2": "歴史的実験を披露！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "着陸船「ファルコン」にちなむ羽根で400年越しに証明！"
+        }
+      },
+      {
+        "visual": "apollo15_vacuum_drop"
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "APOLLO 15 MISSION LOG (1971)",
+          "bigScore": "同時着地！",
+          "scoreSub": "「ガリレオさんは正しかった！」スコット船長の名言",
+          "color": "#FFDA4D",
+          "rows": [
+            {"k": "落下物の重さ差", "v": "1.3kg vs 約30g（約43倍）", "color": "#38BDF8", "beat": 0},
+            {"k": "アポロ15号の初記録", "v": "人類初の「月面車」を走行", "color": "#34D399", "beat": 1},
+            {"k": "科学史での評価", "v": "宇宙探査の象徴的な金字塔", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "ast-polaris-second-magnitude": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "よくある誤解",
+          "icon": "star",
+          "title": "夜空で一番明るい？",
+          "sub": "堂々の1等星のイメージ",
+          "note": "✕ 実は圏外！",
+          "color": "#94A3B8"
+        },
+        "after": {
+          "badge": "意外な真実",
+          "icon": "compass",
+          "title": "実は「2等星」",
+          "sub": "全天でおよそ50番目",
+          "note": "✓ 控えめだけど超重要",
+          "color": "#FFDA4D"
+        },
+        "footer": "現在の北極星ポラリスは、全天21個の1等星に入らない！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "1位 シリウス（冬）",
+              "val": "-1.46等",
+              "num": 100,
+              "sub": "夜空で一番明るい恒星",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "label": "全天21個の1等星",
+              "val": "〜1.5等",
+              "num": 72,
+              "sub": "ベガやベテルギウスなど",
+              "color": "#A78BFA",
+              "beat": 1
+            },
+            {
+              "label": "約50位 北極星ポラリス",
+              "val": "約 2.0等",
+              "num": 32,
+              "sub": "2等星で都会では控えめ",
+              "color": "#FFDA4D",
+              "highlight": true,
+              "beat": 0
+            }
+          ],
+          "footer": "一番明るい恒星は冬のシリウス！北極星は約50番目"
+        }
+      },
+      {
+        "visual": {
+          "kind": "orbit",
+          "mode": "orbit",
+          "cx": 300,
+          "cy": 236,
+          "centerBody": {"label": "北極星", "r": 28, "color": "#FFDA4D"},
+          "rings": [
+            {
+              "rx": 78,
+              "ry": 78,
+              "r": 10,
+              "color": "#38BDF8",
+              "orbitColor": "rgba(56,189,248,0.45)",
+              "label": "北斗七星",
+              "speed": 0.9,
+              "startDeg": 30,
+              "beat": 0
+            },
+            {
+              "rx": 124,
+              "ry": 124,
+              "r": 10,
+              "color": "#A78BFA",
+              "orbitColor": "rgba(167,139,250,0.42)",
+              "label": "周囲の星",
+              "speed": 0.9,
+              "startDeg": 200,
+              "beat": 1
+            }
+          ],
+          "badges": [
+            {"k": "動かない秘密", "v": "地球の自転軸の真上", "color": "#38BDF8", "beat": 0},
+            {"k": "航海の目印", "v": "真北を指す天然コンパス", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "現在",
+              "icon": "compass",
+              "title": "ポラリス（2等）",
+              "sub": "今の天の北極付近",
+              "sub2": "こぐま座の星",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "2.58万年周期",
+              "icon": "globe",
+              "title": "歳差運動で移動",
+              "sub": "コマのように揺れる",
+              "sub2": "地球の自転軸",
+              "color": "#2DD4BF",
+              "beat": 0
+            },
+            {
+              "year": "約1.2万年後",
+              "icon": "star",
+              "title": "織姫星「ベガ」",
+              "sub": "豪華な1等星へ交代",
+              "sub2": "未来の主役！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "北極星は永久指名じゃない！約1.2万年後はベガへ交代"
+        }
+      }
+    ]
+  },
+  "ast-pluto-heart-tombaugh": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "heart",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "2015年初撮影",
+        "rightBadge": "幅 約1,590km",
+        "stat": "冥王星の巨大ハート"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1930年",
+              "icon": "telescope",
+              "title": "冥王星を発見",
+              "sub": "クライド・トンボー",
+              "sub2": "歴史的大発見",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "year": "2006年発",
+              "icon": "rocket",
+              "title": "9年半の宇宙旅",
+              "sub": "ニュー・ホライズンズ",
+              "sub2": "太陽系最果てへ接近",
+              "color": "#2DD4BF",
+              "beat": 0
+            },
+            {
+              "year": "2015年到達",
+              "icon": "heart",
+              "title": "トンボー領域",
+              "sub": "真っ白なハート発見",
+              "sub2": "発見者の名で命名！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "9年半の旅で見つけた、発見者の名を冠する白いハート！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "規模比較",
+          "left": {
+            "badge": "日本の本州",
+            "icon": "island",
+            "title": "本州の全長",
+            "big": "約 1,300 km",
+            "desc": "ハートにすっぽり収まる",
+            "color": "#38BDF8",
+            "meter": 0.80,
+            "beat": 0
+          },
+          "right": {
+            "badge": "トンボー領域",
+            "icon": "ice",
+            "title": "巨大ハート氷原",
+            "big": "幅 1,590 km",
+            "desc": "西側は真っ白な窒素の氷",
+            "color": "#FFDA4D",
+            "meter": 1.0,
+            "beat": 1
+          },
+          "footer": "西側の「スプートニク平原」は太陽光を反射し白く輝く！"
+        }
+      },
+      {
+        "visual": "ast_pluto_heart"
+      }
+    ]
+  },
+  "ast-uranus-moons-shakespeare": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "book",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "神話じゃない",
+        "rightBadge": "文学キャラ名",
+        "stat": "シェイクスピア由来"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "命名則",
+          "left": {
+            "badge": "他の惑星の衛星",
+            "icon": "temple",
+            "title": "ギリシャ・ローマ神話",
+            "big": "イオ・タイタン",
+            "desc": "木星・土星などは神話由来",
+            "color": "#94A3B8",
+            "meter": 0.88,
+            "beat": 0
+          },
+          "right": {
+            "badge": "天王星だけ異色",
+            "icon": "book",
+            "title": "イギリス文学作品",
+            "big": "文豪のキャラ",
+            "desc": "シェイクスピア＆ポープ作",
+            "color": "#FFDA4D",
+            "meter": 1.0,
+            "beat": 1
+          },
+          "footer": "太陽系で天王星だけ「文学作品の登場人物」から命名！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "天王星の衛星",
+            "sub": "夜空の文学劇場",
+            "icon": "planet"
+          },
+          "nodes": [
+            {
+              "tag": "夏の夜の夢",
+              "title": "オベロン",
+              "sub": "妖精の王",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "夏の夜の夢",
+              "title": "ティタニア",
+              "sub": "妖精の女王",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "tag": "テンペスト",
+              "title": "ミランダ・アリエル",
+              "sub": "娘と大気の精霊",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "tag": "ハムレット",
+              "title": "オフィーリア",
+              "sub": "悲劇のヒロイン",
+              "color": "#F472B6",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "1852年",
+              "icon": "person",
+              "title": "ジョン・ハーシェルが命名提案",
+              "sub": "天王星発見者の息子による粋な発想",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "天空の神",
+              "icon": "spark",
+              "title": "ウラヌスに合う「空の精霊」",
+              "sub": "イギリス文学から精霊や妖精を選出",
+              "color": "#2DD4BF",
+              "beat": 1
+            },
+            {
+              "badge": "伝統定着",
+              "icon": "check",
+              "title": "今も続く宇宙×文学のルール",
+              "sub": "新発見の衛星も文豪キャラから命名",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "発見者の息子の遊び心が、170年以上続く粋な伝統に！"
+        }
+      }
+    ]
+  },
+  "ast-oumuamua-interstellar": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "bgmKey": "F",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "etymology",
+        "mode": "split",
+        "op": "＋",
+        "parts": [
+          {
+            "icon": "compass",
+            "word": "ʻOu",
+            "meaning": "遠方から手を伸ばす",
+            "lang": "ハワイ語",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          {
+            "icon": "star",
+            "word": "mua mua",
+            "meaning": "最初に・先駆けて",
+            "lang": "ハワイ語",
+            "color": "#FFDA4D",
+            "beat": 0
+          }
+        ],
+        "resultTag": "太陽系の外から初飛来した恒星間天体",
+        "result": "オウムアムア",
+        "resultSub": "ハワイ語で「遠方から最初にやって来た使者」"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [-156.9, 20.65],
+          "scale": 3900,
+          "zoomFrom": 0.86,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [-156.26, 20.71],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {"name": "United States of America", "color": "#059669"}
+          ],
+          "zones": [
+            {"lon": -156.256, "lat": 20.708, "radiusPx": 34, "color": "#FFDA4D", "beat": 0}
+          ],
+          "labels": [
+            {"lon": -157.95, "lat": 21.46, "text": "オアフ島", "color": "#CBD5E1", "size": 14, "beat": 0},
+            {"lon": -155.50, "lat": 19.62, "text": "ハワイ島", "color": "#CBD5E1", "size": 14, "beat": 0}
+          ],
+          "pins": [
+            {
+              "lon": -156.256,
+              "lat": 20.708,
+              "label": "ハレアカラ天文台",
+              "sub": "パンスターズ望遠鏡",
+              "color": "#FFDA4D",
+              "dx": 62,
+              "dy": -52,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {"text": "2017年 ハワイ・マウイ島で大発見", "color": "#38BDF8", "beat": 0},
+            {"text": "ハワイ語＝遠方からの最初の使者", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "rocket",
+          "iconColor": "#FB7185",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "恒星間天体オウムアムア",
+          "callouts": [
+            {
+              "title": "時速 約31万km",
+              "sub": "太陽重力を振り切り通過",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "葉巻型・円盤型",
+              "sub": "明るさ激変から細長と推測",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "title": "太陽系の外へ脱出",
+              "sub": "二度と戻らぬ異星間の旅",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "一時は大騒ぎ",
+            "icon": "satellite",
+            "title": "宇宙船説が浮上！？",
+            "sub": "尾がないのに謎の加速",
+            "note": "重力だけでは説明不能",
+            "color": "#A78BFA"
+          },
+          "after": {
+            "badge": "現在の有力説",
+            "icon": "flask",
+            "title": "見えないガス放出",
+            "sub": "微弱なガス噴出で加速",
+            "note": "自然な天体現象が有力",
+            "color": "#34D399"
+          },
+          "footer": "宇宙船説まで沸かせた謎の加速は、自然現象説が有力！"
+        }
+      }
+    ]
+  },
+  "supp-094-venus-rotation-vs-orbit": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "bgmKey": "G",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "versus",
+        "center": "逆転",
+        "left": {
+          "badge": "金星の1年（公転）",
+          "icon": "sun",
+          "title": "太陽を1周",
+          "big": "約 225日",
+          "desc": "なんと先に1年が終わる！",
+          "color": "#38BDF8",
+          "meter": 0.85,
+          "beat": 0
+        },
+        "right": {
+          "badge": "金星の1自転",
+          "icon": "planet",
+          "title": "自ら1回転",
+          "big": "約 243日",
+          "desc": "1年より18日も長い！",
+          "color": "#FFDA4D",
+          "meter": 1.0,
+          "beat": 0
+        },
+        "footer": "1回転し終わる前に1年が終わってしまう不思議な惑星！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "地球の自転（1日）",
+              "val": "1 地球日",
+              "num": 6,
+              "sub": "地球は24時間で1回転",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "label": "金星の公転（1年）",
+              "val": "約 225地球日",
+              "num": 88,
+              "sub": "太陽の周りを1周する時間",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "label": "金星の自転（1回転）",
+              "val": "約 243地球日",
+              "num": 100,
+              "sub": "1年より長い驚異の逆転！",
+              "color": "#FFDA4D",
+              "highlight": true,
+              "beat": 1
+            }
+          ],
+          "footer": "自分がクルッと1回転する前に、1年の公転が終了！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "orbit",
+          "mode": "tilt",
+          "bodies": [
+            {
+              "name": "地球（通常の自転）",
+              "tilt": 23,
+              "color": "#38BDF8",
+              "badge": "太陽は東から昇る",
+              "reverse": false,
+              "beat": 0
+            },
+            {
+              "name": "金星（逆行自転）",
+              "tilt": 177,
+              "color": "#F59E0B",
+              "badge": "太陽は西から昇る！",
+              "reverse": true,
+              "beat": 1
+            }
+          ],
+          "footer": "逆回転×公転で、日の出から次の日の出は約117地球日"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "flame",
+              "title": "太古の巨大衝突説",
+              "sub": "激しい衝突で回転が逆転",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "icon": "wave",
+              "title": "超厚大気の潮汐作用",
+              "sub": "分厚い大気が自転を減速",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "planet",
+              "title": "双子惑星なのに全く別世界！",
+              "sub": "地球と大きさは似ても時間と方角が真逆",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "ast-mars-blue-sunset": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "bgmKey": "A",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "sun",
+        "color": "#38BDF8",
+        "secondary": "#FB7185",
+        "leftBadge": "昼は赤茶色",
+        "rightBadge": "夕方は青色！",
+        "stat": "火星の青い夕焼け"
+      }
+    },
+    "insights": [
+      {
+        "visual": "ast_mars_blue_sunset_sky"
+      },
+      {
+        "visual": {
+          "kind": "wave",
+          "mode": "spectrum",
+          "bands": [
+            {
+              "label": "赤い光（赤いチリで散乱）",
+              "color": "#FB7185",
+              "freq": 0.044,
+              "amp": 16,
+              "note": "空全体へ広く拡散",
+              "reach": 0.56,
+              "beat": 0
+            },
+            {
+              "label": "青い光（太陽付近を通過）",
+              "color": "#38BDF8",
+              "freq": 0.095,
+              "amp": 14,
+              "note": "まっすぐ目に届く！",
+              "reach": 1.0,
+              "beat": 1
+            }
+          ],
+          "footer": "大気1%の空に漂う細かい赤いチリが青い光を通す！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "2015年",
+              "icon": "rocket",
+              "title": "キュリオシティ",
+              "sub": "NASAの火星探査車",
+              "sub2": "火星地表から撮影",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "鮮明な写真",
+              "icon": "eye",
+              "title": "静かな青い夕日",
+              "sub": "沈む太陽の周囲が",
+              "sub2": "幻想的な青白さに",
+              "color": "#60A5FA",
+              "beat": 0
+            },
+            {
+              "year": "日没の後",
+              "icon": "moon",
+              "title": "長い青い薄明",
+              "sub": "上空のチリが反射",
+              "sub2": "地球より長く続く",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "探査車キュリオシティが捉えた、火星のリアルな青い夕暮れ"
+        }
+      }
+    ]
+  },
+  "ast-saturn-density-water": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "planet",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "密度 約0.69",
+        "rightBadge": "水は 1.00",
+        "stat": "海に浮かぶ惑星！"
+      }
+    },
+    "insights": [
+      {
+        "visual": "saturn_float_ocean"
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "土星の体積（地球比）",
+              "val": "約 760倍",
+              "num": 100,
+              "sub": "圧倒的に巨大なガス惑星",
+              "color": "#FFDA4D",
+              "highlight": true,
+              "beat": 0
+            },
+            {
+              "label": "土星の重さ（地球比）",
+              "val": "約 95倍",
+              "num": 15,
+              "sub": "大きさの割に驚きの軽さ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "label": "主成分（水素・ヘリウム）",
+              "val": "超軽量ガス",
+              "num": 84,
+              "sub": "木星ほど潰されず低密度",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ],
+          "footer": "体積760倍に対し重さは95倍！だから超低密度"
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "外層：水素・ヘリウムのガス",
+              "sub": "現実の海に入れるとガスは散ってしまう",
+              "depth": "超軽量ガス",
+              "color": "#B45309",
+              "ratio": 1.5,
+              "beat": 0
+            },
+            {
+              "label": "中層：液体金属水素の層",
+              "sub": "内部の高圧で圧縮された層",
+              "depth": "高圧層",
+              "color": "#7C2D12",
+              "ratio": 1.0,
+              "beat": 1
+            },
+            {
+              "label": "中心：重い岩石と氷の核",
+              "sub": "実はこの核だけは海へ沈んでしまう！",
+              "depth": "ここは沈む",
+              "color": "#334155",
+              "ratio": 0.9,
+              "beat": 0
+            }
+          ],
+          "footer": "核は沈むが、平均密度0.69はフワフワ構造の証！"
+        }
+      }
+    ]
+  },
+  "ast-uranus-axial-tilt": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "planet",
+        "color": "#2DD4BF",
+        "secondary": "#FFDA4D",
+        "leftBadge": "自転軸 約98度",
+        "rightBadge": "リングも縦",
+        "stat": "横倒しで転がる星"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "orbit",
+          "mode": "tilt",
+          "bodies": [
+            {
+              "name": "地球（コマ型）",
+              "tilt": 23.4,
+              "color": "#38BDF8",
+              "badge": "傾き 約23.4度",
+              "beat": 0
+            },
+            {
+              "name": "天王星（横倒し）",
+              "tilt": 98,
+              "color": "#2DD4BF",
+              "badge": "傾き 約98度！",
+              "beat": 1
+            }
+          ],
+          "footer": "ボウリング球のように転がり、リングも縦向きに回る！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "84年周期",
+          "left": {
+            "badge": "極の夏（白夜）",
+            "icon": "sun",
+            "title": "ずっと太陽が正面",
+            "big": "約 42年間",
+            "desc": "終わらない極端な昼の季節",
+            "color": "#FFDA4D",
+            "meter": 1.0,
+            "beat": 0
+          },
+          "right": {
+            "badge": "極の冬（極夜）",
+            "icon": "moon",
+            "title": "ずっと真っ暗な夜",
+            "big": "約 42年間",
+            "desc": "太陽が昇らない長い冬！",
+            "color": "#818CF8",
+            "meter": 1.0,
+            "beat": 1
+          },
+          "footer": "公転約84年の半分ずつ、42年の昼と42年の夜が巡る！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "太陽系誕生期",
+              "icon": "planet",
+              "title": "原始の天王星",
+              "sub": "最初は他の惑星と",
+              "sub2": "同じように直立自転",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "太古の激突",
+              "icon": "flame",
+              "title": "地球サイズ衝突",
+              "sub": "巨大天体の衝撃で",
+              "sub2": "軸が約98度も横倒し",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "year": "現在の姿",
+              "icon": "ice",
+              "title": "青白い星の記憶",
+              "sub": "穏やかな外見の裏に",
+              "sub2": "壮絶な衝突の歴史",
+              "color": "#2DD4BF",
+              "beat": 1
+            }
+          ],
+          "footer": "穏やかな青白い見た目に刻まれた、太古の巨大衝突説！"
+        }
+      }
+    ]
+  },
+  "ast-ganymede-largest-moon": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "moon",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "直径5,268km",
+        "rightBadge": "水星より大！",
+        "stat": "太陽系最大の衛星"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "ratio",
+          "items": [
+            {
+              "label": "地球の月",
+              "val": "3,474km",
+              "num": 3474,
+              "sub": "衛星（参考）",
+              "color": "#94A3B8",
+              "beat": 0
+            },
+            {
+              "label": "惑星・水星",
+              "val": "4,879km",
+              "num": 4879,
+              "sub": "太陽系の立派な惑星",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "label": "衛星ガニメデ",
+              "val": "5,268km",
+              "num": 5268,
+              "sub": "水星超えの巨人！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "太陽を回っていれば文句なしで「惑星」に分類される巨体！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "magnet",
+          "iconColor": "#34D399",
+          "iconAccent": "#38BDF8",
+          "subjectLabel": "唯一の磁場衛星ガニメデ",
+          "callouts": [
+            {
+              "title": "衛星唯一の磁場",
+              "sub": "数百個の衛星でオンリーワン",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "液体の鉄の核",
+              "sub": "中心の対流が固有磁場を生む",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "title": "極にオーロラ！",
+              "sub": "地球と同じく光のカーテン",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "分厚い氷の地殻",
+              "sub": "極寒の宇宙で分厚い氷に覆われる",
+              "depth": "氷の外殻",
+              "color": "#38BDF8",
+              "ratio": 1.0,
+              "beat": 0
+            },
+            {
+              "label": "広大な液体の地下海",
+              "sub": "地球の海を超える水量があると推定！",
+              "depth": "生命候補",
+              "color": "#0369A1",
+              "ratio": 1.4,
+              "beat": 0
+            },
+            {
+              "label": "岩石層＆液体の鉄の核",
+              "sub": "独自磁場を生む熱い中心部",
+              "depth": "鉄のコア",
+              "color": "#9A3412",
+              "ratio": 1.0,
+              "beat": 1
+            }
+          ],
+          "movers": [
+            {
+              "icon": "satellite",
+              "x": 456,
+              "fromY": 26,
+              "toY": 88,
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "2023年発・欧州探査機JUICEが2030年代に調査へ！"
+        }
+      }
+    ]
+  },
+  "ast-moon-receding-rate": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "scale_chart",
+        "mode": "gauge",
+        "value": "+3.8 cm/年",
+        "ratio": 0.68,
+        "minLabel": "0 cm",
+        "maxLabel": "年5 cm",
+        "label": "人の爪が伸びる速さと同じペース！",
+        "sub": "月は毎年少しずつ地球から遠ざかり続けている",
+        "color": "#FFDA4D"
+      }
+    },
+    "insights": [
+      {
+        "visual": "ast_moon_laser_mirror"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "cycle",
+          "centerLabel": "潮汐の連鎖",
+          "steps": [
+            {
+              "icon": "wave",
+              "title": "海の潮汐",
+              "sub": "引力で海が膨らむ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "globe",
+              "title": "前へズレる",
+              "sub": "地球の自転が先行",
+              "color": "#2DD4BF",
+              "beat": 0
+            },
+            {
+              "icon": "moon",
+              "title": "月を加速！",
+              "sub": "軌道が外側へ拡大",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "icon": "clock",
+              "title": "自転が減速",
+              "sub": "地球にブレーキ",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ],
+          "footer": "海の満ち引きが月を押し出し、地球の自転を遅くする！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "現在（奇跡の時代）",
+            "icon": "sun",
+            "title": "皆既日食が見える",
+            "sub": "太陽と月の見かけが一致",
+            "note": "太陽がすっぽり隠れる！",
+            "color": "#FFDA4D"
+          },
+          "after": {
+            "badge": "数億年後の未来",
+            "icon": "moon",
+            "title": "皆既日食が消滅",
+            "sub": "月が離れ小さく見える",
+            "note": "太陽を隠しきれない空へ",
+            "color": "#818CF8"
+          },
+          "footer": "皆既日食を見られるのは、今だけの宇宙の奇跡！"
+        }
+      }
+    ]
+  },
+  "ast-crab-nebula-1054": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "bgmKey": "F",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "storyboard",
+        "panels": [
+          {
+            "year": "1054年",
+            "icon": "flame",
+            "title": "超新星爆発",
+            "sub": "おうし座の方向で",
+            "sub2": "昼間も23日間輝く",
+            "color": "#FB7185",
+            "beat": 0
+          },
+          {
+            "year": "鎌倉時代",
+            "icon": "scroll",
+            "title": "定家『明月記』",
+            "sub": "平安の客星記録を",
+            "sub2": "克明に書き残した",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          {
+            "year": "現在の宇宙",
+            "icon": "spark",
+            "title": "かに星雲 M1",
+            "sub": "約1000年後の今も",
+            "sub2": "爆発ガスが広がる",
+            "color": "#38BDF8",
+            "beat": 0
+          }
+        ],
+        "footer": "百人一首の選者・藤原定家の日記が宇宙史を証明！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [135.75, 35.15],
+          "scale": 5200,
+          "zoomFrom": 0.86,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [135.77, 35.01],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {"name": "京都府", "color": "#FFDA4D"}
+          ],
+          "zones": [
+            {"lon": 135.768, "lat": 35.012, "radiusPx": 38, "color": "#FB7185", "beat": 0}
+          ],
+          "pins": [
+            {
+              "lon": 135.768,
+              "lat": 35.012,
+              "label": "京都（平安京）",
+              "sub": "藤原定家『明月記』",
+              "color": "#FFDA4D",
+              "dx": 82,
+              "dy": -44,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {"text": "1054年 平安京の空におうし座超新星が出現", "color": "#FB7185", "beat": 0},
+            {"text": "藤原定家が古記録を調べ『明月記』に記載", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "wave",
+          "mode": "pulse",
+          "cx": 190,
+          "pulseColor": "#38BDF8",
+          "coreColor": "#FFDA4D",
+          "coreLabel": "パルサー",
+          "callouts": [
+            {
+              "val": "昼間 23日間",
+              "label": "金星並みに肉眼で見えた",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "val": "約6,500光年",
+              "label": "遥か彼方の超パワー爆発",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "val": "毎秒 約30回転",
+              "label": "中心で超高速回転し続ける",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "MESSIER CATALOG NO.1",
+          "bigScore": "M1 かに星雲",
+          "scoreSub": "19世紀の望遠鏡スケッチがカニの姿に見えたことが由来",
+          "color": "#38BDF8",
+          "rows": [
+            {"k": "メシエ番号", "v": "記念すべき第1号「M1」", "color": "#FFDA4D", "beat": 0},
+            {"k": "爆発の年代", "v": "1054年（平安時代）", "color": "#FB7185", "beat": 1},
+            {"k": "歴史のロマン", "v": "歌人の日記が爆発日を特定！", "color": "#34D399", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "ast-ophiuchus-ecliptic": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "bgmKey": "G",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "star",
+        "color": "#FFDA4D",
+        "secondary": "#A78BFA",
+        "leftBadge": "占いは12星座",
+        "rightBadge": "実は13星座！",
+        "stat": "13番目へびつかい座"
+      }
+    },
+    "insights": [
+      {
+        "visual": "ophiuchus_13_zodiac"
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "仕組み",
+          "left": {
+            "badge": "占星術（12宮）",
+            "icon": "calendar",
+            "title": "360°÷12＝30°",
+            "big": "均等な12枠",
+            "desc": "古代バビロニアの12か月暦",
+            "color": "#38BDF8",
+            "meter": 0.92,
+            "beat": 0
+          },
+          "right": {
+            "badge": "天文学（実境界）",
+            "icon": "telescope",
+            "title": "実際の星座の広さ",
+            "big": "大小13星座",
+            "desc": "へびつかい座も黄道上に！",
+            "color": "#FFDA4D",
+            "meter": 1.0,
+            "beat": 1
+          },
+          "footer": "星占いは実際の形ではなく「12等分の枠」を使う伝統！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "ギリシャ神話",
+              "icon": "temple",
+              "title": "医術の神の姿",
+              "sub": "アスクレピオスが",
+              "sub2": "蛇を抱えた夏の星座",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "year": "1928年",
+              "icon": "border",
+              "title": "全88星座を確定",
+              "sub": "国際天文学連合が",
+              "sub2": "星座の境界線を決定",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "year": "13番目注目",
+              "icon": "star",
+              "title": "黄道13星座へ",
+              "sub": "太陽が18日間通る",
+              "sub2": "隠れた黄道星座！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "1928年の境界確定で「13番目の黄道星座」として脚光！"
+        }
+      }
+    ]
+  },
+  "ast-neutron-star-pulsar": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "bgmKey": "A",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "1967年・発見当初",
+          "icon": "soundwave",
+          "title": "宇宙人の信号！？",
+          "sub": "あだ名はLGM-1",
+          "note": "小さな緑の宇宙人説",
+          "color": "#34D399"
+        },
+        "after": {
+          "badge": "衝撃の正体",
+          "icon": "star",
+          "title": "高速星パルサー",
+          "sub": "規則的に電波を放つ",
+          "note": "超高密度の中性子星！",
+          "color": "#FFDA4D"
+        },
+        "footer": "規則正しすぎる宇宙電波の正体は「宇宙の灯台」！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "1967 CAMBRIDGE RADIO SIGNAL",
+          "bigScore": "1.337 秒周期",
+          "scoreSub": "大学院生ジョスリン・ベルが捉えた謎の精密電波",
+          "color": "#34D399",
+          "rows": [
+            {"k": "正確さのレベル", "v": "人工時計並みの一定間隔", "color": "#38BDF8", "beat": 0},
+            {"k": "当時のあだ名", "v": "リトル・グリーン・メン", "color": "#FFDA4D", "beat": 1},
+            {"k": "研究チームの反応", "v": "宇宙人からの信号説も検討！", "color": "#A78BFA", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": "pulsar_lighthouse"
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "超圧縮",
+          "left": {
+            "badge": "サイズ",
+            "icon": "globe",
+            "title": "太陽以上の質量を",
+            "big": "直径 約20km",
+            "desc": "都市1つ分の極小サイズ！",
+            "color": "#38BDF8",
+            "meter": 0.16,
+            "beat": 0
+          },
+          "right": {
+            "badge": "桁違いの密度",
+            "icon": "crystal",
+            "title": "角砂糖1個分で",
+            "big": "数億トン級！",
+            "desc": "超質量が正確な回転を保つ",
+            "color": "#FFDA4D",
+            "meter": 1.0,
+            "beat": 1
+          },
+          "footer": "角砂糖1個で数億トン！宇宙の精密時計のような星"
+        }
+      }
+    ]
+  },
+  "ast-widmanstatten-meteorite": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "crystal",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "酸処理で出現",
+        "rightBadge": "地球で再現不可",
+        "stat": "数百万年の宇宙模様"
+      }
+    },
+    "insights": [
+      {
+        "visual": "ast_widmanstatten_crystal"
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "地球の工場・実験室",
+            "icon": "cross",
+            "title": "人工再現はほぼ無理",
+            "sub": "何百万年も冷やせない",
+            "note": "急冷では網目が出ない",
+            "color": "#FB7185"
+          },
+          "after": {
+            "badge": "宇宙由来の決定打",
+            "icon": "check",
+            "title": "本物の鉄隕石と確定",
+            "sub": "偽造不能の天然模様",
+            "note": "宇宙生まれの証明書！",
+            "color": "#34D399"
+          },
+          "footer": "この網目模様が出れば、宇宙から来た本物の鉄隕石！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "約45億年前",
+              "icon": "flame",
+              "title": "太古の小惑星が衝突・粉砕",
+              "sub": "中心にあった金属コアのかけらが誕生",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "badge": "数百万年",
+              "icon": "ice",
+              "title": "宇宙空間で途方もなく徐冷",
+              "sub": "二つと同じ柄のない神秘模様が刻まれる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "現代の地球",
+              "icon": "clock",
+              "title": "博物館や高級腕時計の文字盤に！",
+              "sub": "45億年前の宇宙アートを腕元で楽しむ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "砕け散った小惑星の「金属コア」が地球のアートに！"
+        }
+      }
+    ]
+  },
+  "ast-sun-galactic-orbit": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "spark",
+        "color": "#FFDA4D",
+        "secondary": "#A78BFA",
+        "leftBadge": "秒速 約240km",
+        "rightBadge": "2.6万光年先",
+        "stat": "銀河1周 約2億年"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "orbit",
+          "mode": "orbit",
+          "cx": 300,
+          "cy": 212,
+          "centerBody": {"label": "銀河中心", "r": 34, "color": "#A78BFA"},
+          "rings": [
+            {
+              "rx": 106,
+              "ry": 56,
+              "r": 8,
+              "color": "#60A5FA",
+              "orbitColor": "rgba(167,139,250,0.34)",
+              "speed": 0.9,
+              "startDeg": 150,
+              "beat": 0
+            },
+            {
+              "rx": 174,
+              "ry": 90,
+              "r": 16,
+              "color": "#FFDA4D",
+              "orbitColor": "#FFDA4D",
+              "label": "太陽系",
+              "speed": 1.35,
+              "startDeg": -25,
+              "beat": 0
+            }
+          ],
+          "badges": [
+            {"k": "銀河中心からの距離", "v": "約 2万6,100光年", "color": "#A78BFA", "beat": 0},
+            {"k": "爆速の公転速度", "v": "秒速240km（時速86万km）", "color": "#38BDF8", "beat": 0}
+          ],
+          "footer": "爆速でも銀河が巨大すぎて、1周（銀河年）は約2億年！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "約2億年前",
+              "icon": "paw",
+              "title": "恐竜の登場期",
+              "sub": "三畳紀〜ジュラ紀",
+              "sub2": "1周前の地球の姿！",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "year": "歴史46億年",
+              "icon": "sun",
+              "title": "まだ約20周前後",
+              "sub": "46億年 ÷ 約2億年",
+              "sub2": "太陽系の銀河周回数",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "year": "現在",
+              "icon": "globe",
+              "title": "壮大な1周完了",
+              "sub": "恐竜時代から現代へ",
+              "sub2": "気の遠くなる銀河旅",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ],
+          "footer": "誕生46億年の太陽系も、銀河時計ではまだ約20周！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [134.0, 31.8],
+          "scale": 1050,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [136.0, 35.0],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {"name": "岩手県", "color": "#38BDF8"},
+            {"name": "鹿児島県", "color": "#34D399"},
+            {"name": "東京都", "color": "#FB7185"},
+            {"name": "沖縄県", "color": "#FFDA4D"}
+          ],
+          "routes": [
+            {
+              "points": [
+                [141.132, 39.134],
+                [130.440, 31.748],
+                [124.171, 24.412],
+                [142.217, 27.092],
+                [141.132, 39.134]
+              ],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "beat": 1
+            },
+            {
+              "points": [[141.132, 39.134], [124.171, 24.412]],
+              "color": "#38BDF8",
+              "style": "dashed",
+              "animated": true,
+              "label": "最大2,300km",
+              "labelAt": [134.5, 31.5],
+              "dx": 78,
+              "dy": -14,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {
+              "lon": 141.132,
+              "lat": 39.134,
+              "label": "水沢局（岩手）",
+              "color": "#38BDF8",
+              "dx": -82,
+              "dy": 0,
+              "beat": 0
+            },
+            {
+              "lon": 130.440,
+              "lat": 31.748,
+              "label": "入来局（鹿児島）",
+              "color": "#34D399",
+              "dx": -92,
+              "dy": -18,
+              "beat": 0
+            },
+            {
+              "lon": 142.217,
+              "lat": 27.092,
+              "label": "小笠原局（東京）",
+              "color": "#FB7185",
+              "dx": 56,
+              "dy": -26,
+              "beat": 1
+            },
+            {
+              "lon": 124.171,
+              "lat": 24.412,
+              "label": "石垣島局（沖縄）",
+              "color": "#FFDA4D",
+              "dx": 82,
+              "dy": -18,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {"text": "国立天文台「VERA」4局の電波望遠鏡網", "color": "#38BDF8", "beat": 0},
+            {"text": "日本列島サイズの巨大な眼で銀河を立体測量！", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  }
+}

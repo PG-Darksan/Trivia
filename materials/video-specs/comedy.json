@@ -1,0 +1,1533 @@
+{
+  "cmd-r1-2002-daita": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "trophy",
+        "color": "#FFDA4D",
+        "secondary": "#FB923C",
+        "leftBadge": "2002年 第1回",
+        "rightBadge": "351人の頂点",
+        "stat": "初代王者 だいたひかる"
+      }
+    },
+    "insights": [
+      {
+        "visual": "r1_zabuton_stage"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "当時の立場",
+              "icon": "person",
+              "title": "事務所無所属のフリー芸人",
+              "sub": "大手勢を相手に単身で決勝へ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "圧巻の武器",
+              "icon": "scroll",
+              "title": "淡々としたフリップ芸で圧倒",
+              "sub": "審査員を驚かせ初代王座を獲得",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "badge": "全国ブレイク",
+              "icon": "spark",
+              "title": "「どうでもいいですよ」大流行",
+              "sub": "ピン芸人の夢を大きく切り開いた",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "フリーから一夜でスターへ駆け上がった伝説の夜"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "2002年 第1回（関西発）",
+              "val": "351人",
+              "num": 351,
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "label": "現在のR-1（全国大会）",
+              "val": "5,000人超",
+              "num": 5200,
+              "sub": "規模はなんと約15倍以上に拡大！",
+              "color": "#FFDA4D",
+              "highlight": true,
+              "beat": 1
+            }
+          ],
+          "footer": "座布団1枚から始まったピン芸の祭典！"
+        }
+      }
+    ]
+  },
+  "cmd-r1-2007-2008-nadagi": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "R-1グランプリ 史上唯一の2連覇",
+        "bigScore": "2007 & 2008",
+        "scoreSub": "今も破られない不滅の連覇記録",
+        "color": "#FFDA4D",
+        "rows": [
+          { "k": "2連覇王者", "v": "なだぎ武（なだぎ たけし）", "color": "#FB923C", "beat": 0 },
+          { "k": "伝説のキャラ", "v": "ディラン・マッケイ", "color": "#38BDF8", "beat": 0 }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "tv",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "ディラン・マッケイ",
+          "callouts": [
+            { "title": "吹き替え風口調", "sub": "絶妙な海外ドラマ節", "color": "#FFDA4D", "beat": 0 },
+            { "title": "大げさな身振り", "sub": "表情と動きの再現度", "color": "#FB923C", "beat": 1 },
+            { "title": "1人で世界観構築", "sub": "アメリカンドラマ再現", "color": "#38BDF8", "beat": 1 }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "2007年 第5回",
+              "icon": "trophy",
+              "title": "堂々の初優勝",
+              "sub": "ディラン旋風で",
+              "sub2": "一気に頂点へ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "2008年 第6回",
+              "icon": "star",
+              "title": "重圧破りV2",
+              "sub": "守りに入らず",
+              "sub2": "再び挑戦し連覇",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "20年超の現在",
+              "icon": "medal",
+              "title": "史上唯一の記録",
+              "sub": "誰にも破られぬ",
+              "sub2": "不滅の金字塔",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "R-1の歴史で2連覇を達成したのはなだぎ武だけ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": { "title": "なだぎ武", "sub": "圧倒的表現力", "icon": "person" },
+          "nodes": [
+            { "tag": "出身ユニット", "title": "ザ・プラン9", "sub": "ピン5人の精鋭", "color": "#38BDF8", "beat": 0 },
+            { "tag": "磨いた土台", "title": "コント演技力", "sub": "緻密なキャラ造形", "color": "#FB923C", "beat": 0 },
+            { "tag": "現在の活躍", "title": "ドラマ＆舞台", "sub": "名バイプレイヤー", "color": "#F472B6", "beat": 1 }
+          ]
+        }
+      }
+    ]
+  },
+  "cmd-r1-letter-rakugo": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "etymology",
+        "mode": "morph",
+        "rotateDeg": 0,
+        "fromTag": "頭文字の由来",
+        "fromText": "落語",
+        "fromSub": "Rakugo（1人話芸）",
+        "toTag": "大会名へ",
+        "toText": "R-1",
+        "toSub": "ピン芸人日本一戦",
+        "explainTitle": "「R」は落語（Rakugo）の頭文字！",
+        "explainSub": "1人で笑わせる話芸の日本一を目指した原点"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "由来",
+          "left": {
+            "badge": "コンビ漫才",
+            "icon": "mic",
+            "title": "M-1グランプリ",
+            "big": "漫才の M",
+            "desc": "2人以上の掛け合い日本一",
+            "color": "#38BDF8",
+            "meter": 0.9,
+            "beat": 0
+          },
+          "right": {
+            "badge": "1人話芸",
+            "icon": "person",
+            "title": "R-1グランプリ",
+            "big": "落語の R",
+            "desc": "1人で笑わせるピン芸王座",
+            "color": "#FFDA4D",
+            "meter": 0.9,
+            "beat": 1
+          },
+          "footer": "落語家に限らず全ピン芸人が挑める王座戦！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "2002年 第1回",
+            "icon": "scroll",
+            "title": "座布団の上限定",
+            "sub": "落語の名残ルール",
+            "note": "座布団の上でネタ披露",
+            "color": "#FB923C"
+          },
+          "after": {
+            "badge": "第2回〜自由化",
+            "icon": "spark",
+            "title": "表現が一気に開花",
+            "sub": "コント・歌ネタもOK",
+            "note": "多彩なピン芸へ進化！",
+            "color": "#FFDA4D"
+          },
+          "footer": "ルール自由化がピン芸のバリエーションを広げた！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "2021年",
+              "icon": "letter",
+              "title": "表記＆規約刷新",
+              "sub": "カタカナ表記へ",
+              "sub2": "芸歴10年制限導入",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "2024年",
+              "icon": "bolt",
+              "title": "芸歴制限を撤廃",
+              "sub": "ベテラン勢も",
+              "sub2": "再び参戦可能に",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "year": "現在",
+              "icon": "trophy",
+              "title": "全世代の頂上戦",
+              "sub": "若手×ベテラン",
+              "sub2": "熱い戦いが続く",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "時代に合わせて進化し続けるピン芸の祭典"
+        }
+      }
+    ]
+  },
+  "cmd-m1-2007-2015-haishafukkatsu": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "F",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": "m1_repechage_climb"
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [139.74, 35.63],
+          "scale": 16500,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [139.74, 35.60],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            { "name": "東京都", "color": "#F59E0B" },
+            { "name": "神奈川県", "color": "#1E3A5F" },
+            { "name": "千葉県", "color": "#1E3A5F" }
+          ],
+          "routes": [
+            {
+              "points": [[139.741, 35.593], [139.730, 35.659]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "width": 4.5,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": 139.741,
+              "lat": 35.593,
+              "label": "大井競馬場",
+              "sub": "2007 サンド逆転の起点",
+              "color": "#FB923C",
+              "dx": 116,
+              "dy": 46,
+              "beat": 0
+            },
+            {
+              "lon": 139.730,
+              "lat": 35.659,
+              "label": "六本木・決勝舞台",
+              "sub": "2015 トレンディ6票V",
+              "color": "#FFDA4D",
+              "dx": -110,
+              "dy": -52,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            { "text": "2007 サンドウィッチマン史上初V", "color": "#FB923C", "beat": 0 },
+            { "text": "2015 トレンディエンジェル6票V", "color": "#FFDA4D", "beat": 1 }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "2008年 オードリー敗者復活の衝撃",
+          "bigScore": "1st 1位 → 準V",
+          "scoreSub": "敗者復活組が巻き起こした大旋風",
+          "color": "#38BDF8",
+          "rows": [
+            { "k": "ファーストラウンド", "v": "堂々の1位通過！", "color": "#FFDA4D", "beat": 0 },
+            { "k": "最終決戦", "v": "惜しくも準優勝", "color": "#FB923C", "beat": 1 },
+            { "k": "その一夜で", "v": "国民的スターへ躍進！", "color": "#34D399", "beat": 1 }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "flame",
+              "title": "当日の爆笑の勢い",
+              "sub": "大舞台でウケた直後に参戦",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "spark",
+              "title": "未知のサプライズ",
+              "sub": "誰が来るか分からない興奮",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "icon": "trophy",
+              "title": "M-1屈指の下剋上ドラマ！",
+              "sub": "決勝の空気を一瞬で塗り替える魔法",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "cmd-kanji-2024-kin-5times": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "G",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "scale_chart",
+        "mode": "bars",
+        "items": [
+          {
+            "label": "「金」（五輪イヤー）",
+            "val": "5回",
+            "num": 5,
+            "sub": "全5回が夏季五輪イヤー！",
+            "color": "#FFDA4D",
+            "highlight": true,
+            "beat": 0
+          },
+          { "label": "「戦」（2001・2022）", "val": "2回", "num": 2, "color": "#38BDF8", "beat": 0 },
+          { "label": "「災」（2004・2018）", "val": "2回", "num": 2, "color": "#FB7185", "beat": 0 },
+          { "label": "「税」（2014・2023）", "val": "2回", "num": 2, "color": "#A78BFA", "beat": 0 }
+        ],
+        "footer": "1995年開始『今年の漢字』ダントツ最多は「金」！"
+      }
+    },
+    "insights": [
+      {
+        "visual": "kanji_kin_5times"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "medal",
+              "title": "「きん」の明るい話題",
+              "sub": "五輪の金メダルラッシュ",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "icon": "coin",
+              "title": "「かね」の身近な話題",
+              "sub": "物価高やお金ニュース",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "star",
+              "title": "明暗の票が同じ1字に集中！",
+              "sub": "二刀流の読みが五輪年に無類の強さ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [135.78, 35.02],
+          "scale": 7200,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [135.785, 34.995],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            { "name": "京都府", "color": "#F59E0B" },
+            { "name": "滋賀県", "color": "#0284C7" },
+            { "name": "大阪府", "color": "#059669" }
+          ],
+          "labels": [
+            { "lon": 135.42, "lat": 35.25, "text": "京都府", "color": "#FEF08A", "size": 18 },
+            { "lon": 135.46, "lat": 34.62, "text": "大阪府", "color": "#A7F3D0", "size": 16 }
+          ],
+          "pins": [
+            {
+              "lon": 135.785,
+              "lat": 34.995,
+              "label": "京都・清水寺",
+              "sub": "毎年12月12日頃に大筆揮毫",
+              "color": "#FFDA4D",
+              "dx": 106,
+              "dy": -46,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            { "text": "例外 2004「災」地震・台風", "color": "#FB7185", "beat": 0 },
+            { "text": "例外 2008「変」金融危機", "color": "#38BDF8", "beat": 0 }
+          ]
+        }
+      }
+    ]
+  },
+  "cmd-m1-top-batter-winners": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "A",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "trophy",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "1番手は不利？",
+        "rightBadge": "史上初2連覇",
+        "stat": "中川家 ＆ 令和ロマン"
+      }
+    },
+    "insights": [
+      {
+        "visual": "m1_top_batter_jinx"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "審査の罠",
+              "icon": "warning",
+              "title": "審査員にとっての「基準点」",
+              "sub": "後続を見据え高得点がつきにくい",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "badge": "会場の空気",
+              "icon": "thermometer",
+              "title": "会場がまだ温まり切る前",
+              "sub": "全10組で最も難しい出番条件",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "badge": "実力で突破",
+              "icon": "spark",
+              "title": "堂々の爆笑でジンクス粉砕",
+              "sub": "令和ロマンが圧巻の漫才を披露",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "不利すぎる「基準点の罠」を実力で跳ね返した！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "gauge",
+          "value": "1 / 100",
+          "ratio": 0.08,
+          "minLabel": "1% (奇跡)",
+          "maxLabel": "100%",
+          "label": "笑神籤で2年連続1番手を引く確率！",
+          "sub": "10,330組を制しM-1史上初の2連覇を達成！",
+          "color": "#FFDA4D"
+        }
+      }
+    ]
+  },
+  "cmd-ryukogo-2013-4winners": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "tv",
+        "color": "#FFDA4D",
+        "secondary": "#F472B6",
+        "leftBadge": "2013年 流行語",
+        "rightBadge": "史上最多 4語",
+        "stat": "半沢直樹『倍返し』"
+      }
+    },
+    "insights": [
+      {
+        "visual": "comedy_ryukogo_2013_quad"
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "日曜劇場『半沢直樹』空前の社会現象",
+          "bigScore": "42.2%",
+          "scoreSub": "最終回視聴率（関東地区・平成連ドラ1位）",
+          "color": "#FFDA4D",
+          "rows": [
+            { "k": "主演・決め台詞", "v": "堺雅人「倍返しだ！」", "color": "#FB923C", "beat": 0 },
+            { "k": "年間大賞の枠", "v": "通常1〜2語 → 異例の4語", "color": "#38BDF8", "beat": 1 }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "2012年",
+              "icon": "spark",
+              "title": "ワイルドだろぉ",
+              "sub": "スギちゃん旋風",
+              "sub2": "単独で大賞受賞",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "2013年",
+              "icon": "trophy",
+              "title": "奇跡の4語大賞",
+              "sub": "誰もが言える",
+              "sub2": "史上屈指の豊作",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "year": "2014年",
+              "icon": "star",
+              "title": "ダメよ〜ダメダメ",
+              "sub": "日本エレキテル",
+              "sub2": "連年名フレーズ",
+              "color": "#F472B6",
+              "beat": 0
+            }
+          ],
+          "footer": "今も全員が言える4語が並んだ伝説の当たり年！"
+        }
+      }
+    ]
+  },
+  "cmd-m1-2019-milkboy": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "mic",
+        "color": "#FFDA4D",
+        "secondary": "#FB923C",
+        "leftBadge": "2019年 M-1",
+        "rightBadge": "コーンフレーク",
+        "stat": "史上最高 681点"
+      }
+    },
+    "insights": [
+      {
+        "visual": "milkboy_681_score"
+      },
+      {
+        "visual": "comedy_milkboy_pendulum"
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "最終決戦",
+              "icon": "mic",
+              "title": "「モナカ」でV",
+              "sub": "駒場＆内海が",
+              "sub2": "圧巻の完全勝利",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "決勝翌日",
+              "icon": "bowl",
+              "title": "スーパー品薄",
+              "sub": "コーンフレーク",
+              "sub2": "全国で話題騒然",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "一夜で激変",
+              "icon": "trophy",
+              "title": "M-1ドリーム",
+              "sub": "無名から一気に",
+              "sub2": "国民的スターへ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "面白い漫才1本で人生が変わるM-1ドリーム！"
+        }
+      }
+    ]
+  },
+  "cmd-m1-2021-nishikigoi": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "2021年 M-1 史上最年長優勝",
+        "bigScore": "50歳 王者",
+        "scoreSub": "長谷川雅紀（50）＆ 渡辺隆（43）",
+        "color": "#FFDA4D",
+        "rows": [
+          { "k": "優勝コンビ", "v": "錦鯉（SMA所属初のM-1制覇）", "color": "#FB923C", "beat": 0 },
+          { "k": "涙の名叫び", "v": "ライフ・イズ・ビューティフル!", "color": "#F472B6", "beat": 0 }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "錦鯉",
+          "left": {
+            "badge": "ボケ担当",
+            "icon": "person",
+            "title": "長谷川雅紀",
+            "big": "50歳",
+            "desc": "史上初の50代M-1王者！",
+            "color": "#FFDA4D",
+            "meter": 1.0,
+            "beat": 0
+          },
+          "right": {
+            "badge": "ツッコミ担当",
+            "icon": "mic",
+            "title": "渡辺隆",
+            "big": "43歳",
+            "desc": "40代結成の遅咲き実力派",
+            "color": "#38BDF8",
+            "meter": 0.86,
+            "beat": 1
+          },
+          "footer": "結成15年以内規定のもと若い強豪を堂々撃破！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "長い下積み",
+              "icon": "clock",
+              "title": "バイト暮らし",
+              "sub": "苦節の日々も",
+              "sub2": "漫才を貫いた",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "2020年",
+              "icon": "runner",
+              "title": "初決勝で4位",
+              "sub": "一気に注目浴び",
+              "sub2": "頂点へ王手",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "2021年",
+              "icon": "heart",
+              "title": "悲願の号泣V",
+              "sub": "2人が抱き合い",
+              "sub2": "日本中が涙！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "審査員も視聴者ももらい泣きした感動の夜"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "spark",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#F472B6",
+          "subjectLabel": "全力バカ漫才の希望",
+          "callouts": [
+            { "title": "歴史的名言", "sub": "ライフ・イズ・ビューティフル!", "color": "#FFDA4D", "beat": 0 },
+            { "title": "諦めない勇気", "sub": "50歳でも夢は叶う！", "color": "#FB923C", "beat": 1 },
+            { "title": "日本中へ笑顔", "sub": "温かい希望を届けた", "color": "#34D399", "beat": 1 }
+          ]
+        }
+      }
+    ]
+  },
+  "cmd-m1-2010-waraimeshi": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "M-1グランプリ 不滅の鉄人記録",
+        "bigScore": "9年連続決勝",
+        "scoreSub": "2002〜2010 笑い飯（西田・哲夫）",
+        "color": "#FFDA4D",
+        "rows": [
+          { "k": "悲願の初V", "v": "2010年 第1期M-1有終の美", "color": "#FB923C", "beat": 0 },
+          { "k": "漫才の発明", "v": "革命的「Wボケ」スタイル", "color": "#38BDF8", "beat": 0 }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "gauge",
+          "value": "9年連続",
+          "ratio": 0.9,
+          "minLabel": "2002 第2回",
+          "maxLabel": "2010 第10回",
+          "label": "第1期全10回中 9年連続で決勝進出！",
+          "sub": "悔し涙を越え第1期最終回で悲願の初V！",
+          "color": "#FFDA4D"
+        }
+      },
+      {
+        "visual": "waraimeshi_w_boke"
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": { "title": "M-1の申し子", "sub": "笑い飯の軌跡", "icon": "trophy" },
+          "nodes": [
+            { "tag": "2009年 伝説", "title": "名作「鳥人」", "sub": "歴史に残る爆笑", "color": "#FB923C", "beat": 0 },
+            { "tag": "現在の立場", "title": "M-1審査員", "sub": "漫才界の羅針盤", "color": "#38BDF8", "beat": 0 },
+            { "tag": "不滅の金字塔", "title": "9年連続決勝", "sub": "漫才への情熱", "color": "#FFDA4D", "beat": 1 }
+          ]
+        }
+      }
+    ]
+  },
+  "cmd-r1-double-m1-noda-soshina": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "F",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "network",
+        "hub": { "title": "M-1＆R-1 2冠", "sub": "史上たった2人", "icon": "trophy" },
+        "nodes": [
+          { "tag": "史上初の2冠", "title": "粗品（霜降り）", "sub": "18年M-1・19年R-1", "color": "#38BDF8", "beat": 0 },
+          { "tag": "同一年2冠", "title": "野田クリスタル", "sub": "2020年R-1＆M-1", "color": "#FFDA4D", "beat": 0 }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {
+            "month": "史上初の2冠",
+            "day": "2019",
+            "sub": "粗品（霜降り明星）",
+            "note": "18年M-1→3か月後R-1",
+            "color": "#38BDF8"
+          },
+          "right": {
+            "month": "同一年2冠",
+            "day": "2020",
+            "sub": "野田クリスタル",
+            "note": "3月R-1＆12月M-1制覇",
+            "color": "#FFDA4D"
+          },
+          "jumpLabel": "2年連続",
+          "footer": "異なる天才2人が前人未到の2冠を連続達成！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "ピン芸",
+          "left": {
+            "badge": "霜降り明星",
+            "icon": "scroll",
+            "title": "粗品",
+            "big": "フリップ神技",
+            "desc": "超速キレ味ツッコミ芸",
+            "color": "#38BDF8",
+            "meter": 0.96,
+            "beat": 0
+          },
+          "right": {
+            "badge": "マヂラブ",
+            "icon": "gear",
+            "title": "野田クリスタル",
+            "big": "自作野田ゲー",
+            "desc": "独創的プログラミング実況",
+            "color": "#FFDA4D",
+            "meter": 0.96,
+            "beat": 1
+          },
+          "footer": "2人のM-1と1人のR-1、別競技で両方日本一！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {
+              "icon": "mic",
+              "title": "コンビの掛け合い力",
+              "sub": "M-1グランプリ制覇",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "lightbulb",
+              "title": "個人の発想力",
+              "sub": "R-1グランプリ制覇",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "medal",
+              "title": "お笑い界最強の二刀流偉業！",
+              "sub": "3人目の2冠王者はいつ誕生する？",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "cmd-r1-2024-machiura": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "G",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "mic",
+        "color": "#F472B6",
+        "secondary": "#FFDA4D",
+        "leftBadge": "芸歴20年目",
+        "rightBadge": "5,457人の頂点",
+        "stat": "2024 R-1 街裏ぴんく"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "2021〜2023年",
+            "icon": "cross",
+            "title": "芸歴10年以内",
+            "sub": "ベテランは出場不可",
+            "note": "一度は出場権を喪失",
+            "color": "#FB7185"
+          },
+          "after": {
+            "badge": "2024年 撤廃！",
+            "icon": "check",
+            "title": "芸歴制限を撤廃",
+            "sub": "芸歴20年目で参戦",
+            "note": "見事チャンスを掴んだ！",
+            "color": "#FFDA4D"
+          },
+          "footer": "ルール改正が生んだベテラン大逆転の物語！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "soundwave",
+          "iconColor": "#F472B6",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "独自芸「ウソ漫談」",
+          "callouts": [
+            { "title": "実話風の熱演", "sub": "壮大な作り話を大真面目に", "color": "#F472B6", "beat": 0 },
+            { "title": "マイク1本の魔力", "sub": "観客をファンタジーへ誘う", "color": "#38BDF8", "beat": 1 },
+            { "title": "審査員も絶賛", "sub": "圧倒的話芸で高評価獲得", "color": "#FFDA4D", "beat": 1 }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "2002年 第1回 R-1",
+              "val": "351人",
+              "num": 351,
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "label": "2024年 第22回（制限撤廃）",
+              "val": "5,457人",
+              "num": 5457,
+              "sub": "当時過去最多の激戦を芸歴20年目でV！",
+              "color": "#FFDA4D",
+              "highlight": true,
+              "beat": 1
+            }
+          ],
+          "footer": "自分の芸を信じ抜き20年目に花開いた歴史的V"
+        }
+      }
+    ]
+  },
+  "cmd-koc-2012-viking": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "A",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "2012 キングオブコント 完全優勝",
+        "bigScore": "両ステージ1位",
+        "scoreSub": "バイきんぐ（小峠英二・西村瑞樹）",
+        "color": "#FFDA4D",
+        "rows": [
+          { "k": "1stコント", "v": "「自動車教習所」1位", "color": "#38BDF8", "beat": 0 },
+          { "k": "2ndコント", "v": "「帰宅」＆ なんて日だ!", "color": "#FB923C", "beat": 0 }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1stステージ",
+              "icon": "train",
+              "title": "自動車教習所",
+              "sub": "独創的設定で",
+              "sub2": "堂々の1位通過",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "2ndステージ",
+              "icon": "building",
+              "title": "名作「帰宅」",
+              "sub": "魂のツッコミ",
+              "sub2": "「なんて日だ!」",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "year": "完全優勝",
+              "icon": "trophy",
+              "title": "全国大ブレイク",
+              "sub": "両ステージ1位",
+              "sub2": "圧倒的な圧勝V",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "2本とも1位を独占したキングオブコント伝説の夜！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": { "title": "SMA無双", "sub": "ソニー賞レース快進撃", "icon": "star" },
+          "nodes": [
+            { "tag": "2012 KOC初V", "title": "バイきんぐ", "sub": "結成16年目の戴冠", "color": "#FFDA4D", "beat": 0 },
+            { "tag": "2016 R-1王者", "title": "ザコシショウ", "sub": "快進撃を継承", "color": "#FB923C", "beat": 1 },
+            { "tag": "2021 M-1王者", "title": "錦鯉", "sub": "SMA黄金時代へ", "color": "#38BDF8", "beat": 1 }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {
+              "icon": "person",
+              "title": "西村の異様なボケ",
+              "sub": "絶妙な不気味さと間",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "bolt",
+              "title": "小峠の絶叫ツッコミ",
+              "sub": "魂の叫びで一気に爆発",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "trophy",
+              "title": "コント史に残る黄金比！",
+              "sub": "小峠は今もKOC審査員として活躍中",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "cmd-koc-2021-kukikaidan": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flame",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "2021年 KOC",
+        "rightBadge": "コント「火事」",
+        "stat": "1st歴代最高 486点"
+      }
+    },
+    "insights": [
+      {
+        "visual": "comedy_koc_486_stage"
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "2020年まで",
+            "icon": "building",
+            "title": "正規コンビ限定",
+            "sub": "従来の出場ルール",
+            "note": "審査員も固定体制",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "2021年 神回",
+            "icon": "spark",
+            "title": "即席ユニット解禁",
+            "sub": "審査員も大幅刷新",
+            "note": "大激戦を486点で制覇！",
+            "color": "#FFDA4D"
+          },
+          "footer": "レベルが跳ね上がった「神回」での歴史的勝利！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {
+              "icon": "person",
+              "title": "もぐらの人間味",
+              "sub": "愛すべきクズ芸の存在感",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "book",
+              "title": "かたまりの繊細脚本",
+              "sub": "笑えて切ない世界観",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "mic",
+              "title": "『踊り場』から全国スターへ！",
+              "sub": "ラジオ人気とコント美学が一気に開花",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "cmd-thew-2018-asagaya": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "そっくり衣装",
+          "icon": "person",
+          "title": "実の姉妹に見える",
+          "sub": "ピンクドレス＆眼鏡",
+          "note": "✕ 実は姉妹じゃない！",
+          "color": "#F472B6"
+        },
+        "after": {
+          "badge": "意外な真実",
+          "icon": "spark",
+          "title": "劇団同期のコンビ",
+          "sub": "渡辺江里子＆木村美穂",
+          "note": "✓ THE W 2代目女王",
+          "color": "#FFDA4D"
+        },
+        "footer": "血縁はないのに息ぴったりな愛されコンビ！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "別人",
+          "left": {
+            "badge": "姉役",
+            "icon": "person",
+            "title": "渡辺江里子",
+            "big": "苗字：渡辺",
+            "desc": "出身地も血縁も別々",
+            "color": "#F472B6",
+            "meter": 0.9,
+            "beat": 0
+          },
+          "right": {
+            "badge": "妹役",
+            "icon": "person",
+            "title": "木村美穂",
+            "big": "苗字：木村",
+            "desc": "「姉妹みたい」が原点",
+            "color": "#FFDA4D",
+            "meter": 0.9,
+            "beat": 1
+          },
+          "footer": "雰囲気が似すぎて周囲に「姉妹」と呼ばれた！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "clapper",
+              "title": "劇団東京乾電池",
+              "sub": "名優・柄本明の研究所で出会う",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "music",
+              "title": "美しいコーラス",
+              "sub": "劇団仕込みの演技力×歌唱力",
+              "color": "#F472B6",
+              "beat": 1
+            },
+            {
+              "icon": "heart",
+              "title": "完成度抜群のおばさんネタ！",
+              "sub": "確かな実力が愛されキャラを支える",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [139.636, 35.705],
+          "scale": 13500,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [139.636, 35.705],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            { "name": "東京都", "color": "#F472B6" },
+            { "name": "埼玉県", "color": "#1E3A5F" },
+            { "name": "神奈川県", "color": "#1E3A5F" }
+          ],
+          "pins": [
+            {
+              "lon": 139.636,
+              "lat": 35.705,
+              "label": "東京・阿佐ヶ谷",
+              "sub": "2人の暮らしが生んだ絆",
+              "color": "#FFDA4D",
+              "dx": -88,
+              "dy": -52,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            { "text": "2018 THE W 初決勝で女王", "color": "#FFDA4D", "beat": 0 },
+            { "text": "血縁を超えた阿佐ヶ谷の絆", "color": "#F472B6", "beat": 1 }
+          ]
+        }
+      }
+    ]
+  },
+  "cmd-thew-2024-niboshiiwashi": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "2024年 THE W 8代目女王",
+        "bigScore": "22年ぶり快挙",
+        "scoreSub": "事務所無所属フリー・にぼしいわし",
+        "color": "#FFDA4D",
+        "rows": [
+          { "k": "前回フリーV", "v": "2002年 R-1 だいたひかる", "color": "#38BDF8", "beat": 0 },
+          { "k": "歴史的偉業", "v": "主要賞レース史上2組目！", "color": "#FB923C", "beat": 0 }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {
+            "month": "フリー1組目",
+            "day": "2002",
+            "sub": "だいたひかる",
+            "note": "第1回 R-1 初代王者",
+            "color": "#38BDF8"
+          },
+          "right": {
+            "month": "フリー2組目",
+            "day": "2024",
+            "sub": "にぼしいわし",
+            "note": "THE W 8代目女王！",
+            "color": "#FFDA4D"
+          },
+          "jumpLabel": "22年ぶり",
+          "footer": "主要お笑い賞レースでフリー優勝は史上2組のみ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [137.6, 35.2],
+          "scale": 4200,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [135.502, 34.694],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            { "name": "大阪府", "color": "#FB923C" },
+            { "name": "東京都", "color": "#FFDA4D" }
+          ],
+          "routes": [
+            {
+              "points": [[135.502, 34.694], [137.6, 35.3], [139.692, 35.689]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "インディーズ魂",
+              "labelAt": [137.6, 35.35],
+              "dy": -24,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {
+              "lon": 135.502,
+              "lat": 34.694,
+              "label": "大阪（拠点）",
+              "sub": "ライブ運営も告知も自力",
+              "color": "#FB923C",
+              "dx": -36,
+              "dy": 58,
+              "beat": 0
+            },
+            {
+              "lon": 139.692,
+              "lat": 35.689,
+              "label": "東京・THE W決勝",
+              "sub": "4度目の挑戦で8代目女王",
+              "color": "#FFDA4D",
+              "dx": -24,
+              "dy": -54,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            { "text": "独特の間とワードセンスを研鑽", "color": "#FFDA4D", "beat": 1 }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "フリーの誇り",
+              "icon": "person",
+              "title": "事務所に頼らずネタを磨く",
+              "sub": "インディーズ魂で実力を蓄積",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "痛快な証明",
+              "icon": "trophy",
+              "title": "面白さだけで日本一へ！",
+              "sub": "22年ぶりに賞レース史を動かす",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "badge": "新しい希望",
+              "icon": "spark",
+              "title": "お笑い界に新しい風を吹かせた",
+              "sub": "すべての挑戦者に勇気を与えるV",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "事務所なしでも頂点に行けることを証明した快挙！"
+        }
+      }
+    ]
+  },
+  "cmd-second-2023-gallop": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "trophy",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "結成16年以上",
+        "rightBadge": "2023年 第1回",
+        "stat": "初代王者 ギャロップ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "バトン",
+          "left": {
+            "badge": "若手〜中堅",
+            "icon": "mic",
+            "title": "M-1グランプリ",
+            "big": "結成15年以内",
+            "desc": "卒業組へ夢をバトンタッチ",
+            "color": "#38BDF8",
+            "meter": 0.78,
+            "beat": 0
+          },
+          "right": {
+            "badge": "ベテラン頂上戦",
+            "icon": "medal",
+            "title": "THE SECOND",
+            "big": "結成16年以上",
+            "desc": "1対1タイマンの職人勝負",
+            "color": "#FFDA4D",
+            "meter": 1.0,
+            "beat": 1
+          },
+          "footer": "M-1卒業組に生まれたセカンドチャンスの舞台！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "2003年 結成",
+              "icon": "building",
+              "title": "大阪の劇場",
+              "sub": "林健＆毛利大亮",
+              "sub2": "20年磨いた技",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "2018年 M-1",
+              "icon": "clock",
+              "title": "ラストイヤー",
+              "sub": "決勝の経験を",
+              "sub2": "糧にさらに研鑽",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "2023年 5月",
+              "icon": "trophy",
+              "title": "初代王者戴冠",
+              "sub": "マシンガンズと",
+              "sub2": "名決勝を制覇！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "大阪の劇場で磨いた20年の漫才がついに開花！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "mic",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#38BDF8",
+          "subjectLabel": "円熟のしゃべくり美学",
+          "callouts": [
+            { "title": "頭髪イジリ漫才", "sub": "絶妙な掛け合いの妙", "color": "#FFDA4D", "beat": 0 },
+            { "title": "長尺の安定感", "sub": "ベテラン職人の構成力", "color": "#38BDF8", "beat": 0 },
+            { "title": "続ける美学", "sub": "報われる舞台を証明！", "color": "#34D399", "beat": 1 }
+          ]
+        }
+      }
+    ]
+  }
+}

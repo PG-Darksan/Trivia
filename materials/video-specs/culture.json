@@ -1,0 +1,1828 @@
+{
+  "cul-randoseru-dutch": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "etymology",
+        "mode": "morph",
+        "fromTag": "オランダ語の語源",
+        "fromText": "ransel",
+        "fromSub": "軍隊の背嚢（バッグ）",
+        "toTag": "幕末になまって定着",
+        "toText": "ランドセル",
+        "toSub": "小学生の通学かばん",
+        "explainTitle": "「ランドセル」は軍用バックパックが語源！",
+        "explainSub": "オランダ語「ランセル」が日本の定番文化へ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [72.0, 48.0],
+          "scale": 240,
+          "zoomFrom": 0.90,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [138.2, 36.2],
+          "insetPos": "bl",
+          "highlightCountries": [
+            {"name": "Netherlands", "color": "#F59E0B"},
+            {"name": "Japan", "color": "#FB7185"}
+          ],
+          "routes": [
+            {
+              "points": [[4.9, 52.37], [68.0, 56.0], [129.88, 32.75], [139.7, 35.7]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "幕末の西洋軍制で伝来",
+              "labelAt": [68.0, 56.0],
+              "dy": -20,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {"lon": 4.9, "lat": 52.37, "label": "オランダ", "sub": "軍用背嚢「ransel」", "color": "#F59E0B", "dx": 42, "dy": -46, "beat": 0},
+            {"lon": 135.5, "lat": 35.0, "label": "幕末の日本", "sub": "なまってランドセル", "color": "#FB7185", "dx": -42, "dy": 48, "beat": 1}
+          ],
+          "chips": [
+            {"text": "兵士が背負う軍用バッグが原点", "color": "#FFDA4D", "beat": 0},
+            {"text": "ransel → ランドセル", "color": "#FB7185", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1885年", "icon": "building", "title": "学習院が導入", "sub": "自分で荷物を運ぶ", "sub2": "通学かばんを採用", "color": "#38BDF8", "beat": 0},
+            {"year": "1887年", "icon": "star", "title": "伊藤博文が献上", "sub": "入学祝いに贈った", "sub2": "箱型の革かばん", "color": "#FFDA4D", "beat": 1},
+            {"year": "明治〜現代", "icon": "heart", "title": "全国へ大普及", "sub": "学習院型が原型に", "sub2": "日本の小学生文化", "color": "#34D399", "beat": 1}
+          ],
+          "footer": "初代首相・伊藤博文の贈り物が今の箱型の原型！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "svgFragment": "<rect x='-48' y='-56' width='96' height='114' rx='18' fill='#DC2626' stroke='#FFFDF7' stroke-width='4'/><path d='M-48,-8 H48 V40 A14,14 0 0 1 34,54 H-34 A14,14 0 0 1 -48,40 Z' fill='#B91C1C' stroke='#FFDA4D' stroke-width='3'/><rect x='-12' y='28' width='24' height='16' rx='4' fill='#FFDA4D' stroke='#24231F' stroke-width='2.5'/><path d='M-36,-56 C-36,-76 36,-76 36,-56' fill='none' stroke='#FDE68A' stroke-width='7' stroke-linecap='round'/>",
+          "subjectLabel": "日本のランドセル",
+          "callouts": [
+            {"title": "100以上の部品", "sub": "熟練の職人技で縫製", "ax": 255, "ay": 148, "color": "#FFDA4D", "beat": 0},
+            {"title": "6年間壊れない", "sub": "頑丈な箱型の構造", "ax": 255, "ay": 198, "color": "#38BDF8", "beat": 0},
+            {"title": "安全＆海外人気", "sub": "転倒時に頭も保護！", "ax": 255, "ay": 244, "color": "#34D399", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+
+  "cul-robot-czech": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "gear",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "チェコ語語源",
+        "rightBadge": "強制労働！",
+        "stat": "robota → Robot"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [15.2, 49.8],
+          "scale": 1350,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [14.43, 50.08],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {"name": "Czechia", "color": "#F59E0B"}
+          ],
+          "labels": [
+            {"lon": 10.5, "lat": 51.0, "text": "ドイツ", "color": "#94A3B8", "size": 15},
+            {"lon": 19.2, "lat": 52.0, "text": "ポーランド", "color": "#94A3B8", "size": 15},
+            {"lon": 14.2, "lat": 47.4, "text": "オーストリア", "color": "#94A3B8", "size": 15}
+          ],
+          "pins": [
+            {"lon": 14.43, "lat": 50.08, "label": "チェコ・プラハ", "sub": "1920年 戯曲『R.U.R.』", "color": "#FFDA4D", "dx": 52, "dy": -46, "beat": 0}
+          ],
+          "chips": [
+            {"text": "カレル・チャペック作『R.U.R.』", "color": "#FFDA4D", "beat": 0},
+            {"text": "舞台ヒットで世界共通語に！", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "弟の初期案",
+            "icon": "scroll",
+            "title": "ラボリ (Labori)",
+            "sub": "ラテン語の「労働」",
+            "note": "✕ しっくり来ず却下",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "兄ヨゼフの提案",
+            "icon": "lightbulb",
+            "title": "ロボット (Robot)",
+            "sub": "チェコ語 robota",
+            "note": "✓ 見事採用で大普及！",
+            "color": "#FFDA4D"
+          },
+          "footer": "本当の名付け親は画家の兄ヨゼフ・チャペック！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "元の姿",
+          "left": {
+            "badge": "現代のイメージ",
+            "icon": "gear",
+            "title": "金属の機械",
+            "big": "鉄＆ギア",
+            "desc": "SF映画のメカ像",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "1920年 原作",
+            "icon": "dna",
+            "title": "生身の人造人間",
+            "big": "有機体！",
+            "desc": "効率偏重への警鐘",
+            "color": "#FB7185",
+            "beat": 1
+          },
+          "footer": "効率ばかり追う社会への問いはAI時代の今も新鮮"
+        }
+      }
+    ]
+  },
+
+  "cul-shampoo-hindi": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "etymology",
+        "mode": "morph",
+        "fromTag": "ヒンディー語の命令形",
+        "fromText": "chāmpo",
+        "fromSub": "「もみほぐせ！」",
+        "toTag": "英語に入って定着",
+        "toText": "shampoo",
+        "toSub": "髪を洗うこと・洗髪剤",
+        "explainTitle": "シャンプー本来の意味は「マッサージ」！",
+        "explainSub": "インドの言葉がイギリスで洗髪へと変化した"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [40.0, 38.0],
+          "scale": 340,
+          "zoomFrom": 0.90,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [78.9, 22.0],
+          "insetPos": "bl",
+          "highlightCountries": [
+            {"name": "India", "color": "#F59E0B"},
+            {"name": "United Kingdom", "color": "#38BDF8"}
+          ],
+          "routes": [
+            {
+              "points": [[77.2, 28.6], [38.0, 36.0], [-0.14, 50.82]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "18世紀 英国へ伝来",
+              "labelAt": [40.0, 39.5],
+              "dy": -20,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {"lon": 77.2, "lat": 24.0, "label": "インド", "sub": "語源 chāmpo", "color": "#F59E0B", "dx": -18, "dy": 46, "beat": 0},
+            {"lon": -0.14, "lat": 50.82, "label": "英国ブライトン", "sub": "当初は体マッサージ", "color": "#38BDF8", "dx": 42, "dy": -44, "beat": 1}
+          ],
+          "chips": [
+            {"text": "ヒンディー語「もみほぐす」が原点", "color": "#F59E0B", "beat": 0},
+            {"text": "英国へ伝わり浴場文化に", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "1815年 英国ブライトンの大成功",
+          "bigScore": "王室御用達",
+          "scoreSub": "インド出身マホメドの蒸気浴場が大評判に！",
+          "color": "#FFDA4D",
+          "rows": [
+            {"k": "開業者", "v": "サケ・ディーン・マホメド", "color": "#38BDF8", "beat": 0},
+            {"k": "人気施術", "v": "ハーブ蒸気浴＋マッサージ", "color": "#34D399", "beat": 0},
+            {"k": "栄誉称号", "v": "英国王ジョージ4世専属！", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "原点", "icon": "hand", "title": "体をもみほぐす施術", "sub": "インド伝統のマッサージ「チャンポー」", "color": "#F59E0B", "beat": 0},
+            {"badge": "変化", "icon": "drop", "title": "石けんで頭皮をもみ洗い", "sub": "英国浴場から洗髪の意味へ広がる", "color": "#38BDF8", "beat": 0},
+            {"badge": "現代", "icon": "bottle", "title": "洗髪剤そのものを指す語に", "sub": "指でもみ洗う動作にルーツが残る！", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "洗うときに頭皮をもむ動作こそ「チャンポー」の名残！"
+        }
+      }
+    ]
+  },
+
+  "cul-ampersand-latin-et": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "F",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "svgFragment": "<text x='0' y='44' text-anchor='middle' fill='#FFDA4D' font-size='126' font-weight='900' font-style='italic'>&amp;</text>",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "E ＋ t ＝ &",
+        "rightBadge": "27番目の字",
+        "stat": "ラテン語の合字"
+      }
+    },
+    "insights": [
+      {
+        "visual": "ampersand_et_ligature"
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {"icon": "letter", "word": "and", "meaning": "記号の読み", "lang": "27番目の字", "color": "#38BDF8", "beat": 0},
+            {"icon": "scroll", "word": "per se", "meaning": "それ自体で", "lang": "ラテン語", "color": "#2DD4BF", "beat": 1},
+            {"icon": "spark", "word": "and", "meaning": "アンド", "lang": "早口で暗唱", "color": "#FB7185", "beat": 1}
+          ],
+          "resultTag": "学校でZの次に唱えてなまった名前",
+          "result": "ampersand",
+          "resultSub": "かつて「&」は27番目のアルファベットだった！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "ラテン語 et", "sub": "「そして」の意味", "icon": "book"},
+          "nodes": [
+            {"tag": "おなじみの記号", "title": "&（合字）", "sub": "Eとtの続け書き", "color": "#FFDA4D", "beat": 0},
+            {"tag": "その他いろいろ", "title": "etc.", "sub": "et cetera の略", "color": "#38BDF8", "beat": 0},
+            {"tag": "昔の古書表記", "title": "&c.", "sub": "etc. の代わり！", "color": "#FB7185", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+
+  "cul-frankenstein-scientist": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "G",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "世間の大誤解",
+          "icon": "cross",
+          "title": "怪物の名前？",
+          "sub": "緑色の巨人の名",
+          "note": "✕ 映画で混同された",
+          "color": "#FB7185"
+        },
+        "after": {
+          "badge": "原作の真実",
+          "icon": "flask",
+          "title": "科学者の姓！",
+          "sub": "ヴィクター博士",
+          "note": "✓ 怪物には名がない",
+          "color": "#FFDA4D"
+        },
+        "footer": "タイトルは怪物を造り出した科学者の名前！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1818年", "icon": "book", "title": "原作小説出版", "sub": "博士の名が題名", "sub2": "怪物は名前なし", "color": "#38BDF8", "beat": 0},
+            {"year": "1931年", "icon": "film", "title": "映画大ヒット", "sub": "怪物の姿が強烈", "sub2": "名前の混同が拡大", "color": "#FB7185", "beat": 1},
+            {"year": "現代", "icon": "warning", "title": "誤解が定着", "sub": "怪物＝博士の名に", "sub2": "実はまったく別人", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "ハリウッド映画の大ヒットで博士と怪物が入れ替わった！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [7.4, 46.7],
+          "scale": 2100,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [6.18, 46.23],
+          "insetPos": "tr",
+          "highlightCountries": [
+            {"name": "Switzerland", "color": "#F59E0B"}
+          ],
+          "labels": [
+            {"lon": 4.2, "lat": 47.0, "text": "フランス", "color": "#94A3B8", "size": 15},
+            {"lon": 9.5, "lat": 45.4, "text": "イタリア", "color": "#94A3B8", "size": 15}
+          ],
+          "pins": [
+            {"lon": 6.18, "lat": 46.23, "label": "ジュネーヴ湖畔", "sub": "1816年 雨の怪談大会", "color": "#FFDA4D", "dx": 62, "dy": -44, "beat": 0}
+          ],
+          "chips": [
+            {"text": "18歳で着想 → 20歳で匿名出版", "color": "#FFDA4D", "beat": 1},
+            {"text": "現代SF小説の原点！", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "原作vs映画",
+          "left": {
+            "badge": "映画イメージ",
+            "icon": "film",
+            "title": "無口な大男",
+            "big": "唸るだけ",
+            "desc": "言葉を持たない怪物",
+            "color": "#94A3B8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "原作の怪物",
+            "icon": "brain",
+            "title": "知的な存在",
+            "big": "読書し語る",
+            "desc": "創造主の責任を問う",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "「生み出した責任」を問う物語はAI時代の今こそ響く！"
+        }
+      }
+    ]
+  },
+
+  "cul-othello-invented-japan": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "A",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "世界的ボードゲーム・オセロの誕生",
+        "bigScore": "1973年 日本",
+        "scoreSub": "西洋風の名前でも正真正銘の日本生まれ！",
+        "color": "#34D399",
+        "rows": [
+          {"k": "原型考案", "v": "1945年 茨城県水戸市", "color": "#FFDA4D", "beat": 0},
+          {"k": "考案者", "v": "長谷川五郎 氏", "color": "#38BDF8", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [139.9, 36.15],
+          "scale": 5400,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [140.47, 36.36],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {"name": "茨城県", "color": "#F59E0B"},
+            {"name": "東京都", "color": "#38BDF8"}
+          ],
+          "routes": [
+            {
+              "points": [[140.47, 36.36], [139.77, 35.71]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {"lon": 140.47, "lat": 36.36, "label": "茨城県・水戸市", "sub": "1945年 原型を考案", "color": "#FFDA4D", "dx": 56, "dy": -42, "beat": 0},
+            {"lon": 139.77, "lat": 35.71, "label": "東京で商品化", "sub": "1973年 全国発売！", "color": "#38BDF8", "dx": -62, "dy": 46, "beat": 1}
+          ],
+          "chips": [
+            {"text": "碁石や黒白の厚紙から改良", "color": "#34D399", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": "cul_othello_flip_board"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {"icon": "check", "title": "直感的なルール", "sub": "挟めば裏返る明快さ", "color": "#34D399", "beat": 0},
+            {"icon": "spark", "title": "大逆転のスリル", "sub": "終盤で黒白が一変！", "color": "#38BDF8", "beat": 0},
+            {"icon": "globe", "title": "半世紀愛される世界定番", "sub": "水戸発の名作が国境を越えた", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+
+  "cul-basketball-peach-basket": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "ball",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "1891年 誕生",
+        "rightBadge": "初代＝桃かご",
+        "stat": "高さ 3.05 m"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [-73.5, 41.8],
+          "scale": 1450,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [-72.59, 42.10],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {"name": "United States of America", "color": "#0284C7"}
+          ],
+          "pins": [
+            {"lon": -72.59, "lat": 42.10, "label": "米国マサチューセッツ", "sub": "1891年 冬の体育館", "color": "#FFDA4D", "dx": 18, "dy": -48, "beat": 0}
+          ],
+          "chips": [
+            {"text": "木箱がなく桃のかごで代用", "color": "#FB923C", "beat": 0},
+            {"text": "手すりに打ち付けて初代ゴール", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": "basketball_peach_basket"
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "1891年 体育館手すり", "val": "3.05 m", "num": 305, "sub": "偶然 10フィートだった！", "color": "#FB923C", "beat": 0},
+            {"label": "現代の公式リング", "val": "3.05 m", "num": 305, "sub": "130年以上まったく同じ", "color": "#FFDA4D", "highlight": true, "beat": 0},
+            {"label": "一般的な大人の身長", "val": "1.70 m", "num": 170, "sub": "参考比較", "color": "#38BDF8", "beat": 1}
+          ],
+          "footer": "箱が手に入っていたら「ボックスボール」だったかも？"
+        }
+      }
+    ]
+  },
+
+  "cul-trump-card-meaning": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "日本の呼び方",
+          "icon": "cross",
+          "title": "トランプ",
+          "sub": "カード1組全体のこと",
+          "note": "✕ 英語圏では通じない",
+          "color": "#FB7185"
+        },
+        "after": {
+          "badge": "英語の本来意味",
+          "icon": "trophy",
+          "title": "切り札（trump）",
+          "sub": "全体は Playing Cards",
+          "note": "✓ 勝負を決める強い札",
+          "color": "#FFDA4D"
+        },
+        "footer": "英語でカード1組は「playing cards」と呼ぶ！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "fromTag": "語源の英語",
+          "fromText": "triumph",
+          "fromSub": "勝利・凱旋",
+          "toTag": "変化した言葉",
+          "toText": "trump",
+          "toSub": "切り札・奥の手",
+          "explainTitle": "他マークに勝つ「最強の札」が本来の意味！",
+          "explainSub": "「勝利・凱旋」を意味するトライアンフが由来"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "明治時代", "icon": "person", "title": "外国人の遊び", "sub": "切り札を出すとき", "sub2": "「トランプ！」と叫ぶ", "color": "#38BDF8", "beat": 0},
+            {"year": "勘違い発生", "icon": "ear", "title": "日本人の誤解", "sub": "掛け声をそのまま", "sub2": "カード名と解釈！", "color": "#FB7185", "beat": 1},
+            {"year": "現代日本", "icon": "spark", "title": "独自の定着", "sub": "カード全体を指す", "sub2": "日本だけの名称へ", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "明治時代のほほえましい聞き間違いが定着説！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "カードの英語", "sub": "知ると通な用語", "icon": "star"},
+          "nodes": [
+            {"tag": "山札（1組）", "title": "Deck", "sub": "デックと呼ぶ", "color": "#38BDF8", "beat": 0},
+            {"tag": "J・Q・Kの札", "title": "Face Cards", "sub": "顔のある絵札", "color": "#34D399", "beat": 0},
+            {"tag": "19世紀米国発", "title": "Joker", "sub": "ユーカー用に追加", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+
+  "cul-salary-salt": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "etymology",
+        "mode": "morph",
+        "fromTag": "古代ローマの手当",
+        "fromText": "salarium",
+        "fromSub": "塩の購入費（sal＝塩）",
+        "toTag": "現代の英語",
+        "toText": "salary",
+        "toSub": "仕事への給料",
+        "explainTitle": "給料「サラリー」は古代ローマの塩手当！",
+        "explainSub": "命を支えた超貴重品「塩」が言葉のルーツ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "ラテン語 sal", "icon": "crystal", "title": "冷蔵庫のない時代の命綱", "sub": "肉や魚の保存に塩は超貴重品", "color": "#38BDF8", "beat": 0},
+            {"badge": "salarium", "icon": "coin", "title": "兵士へ「塩の購入手当」支給", "sub": "古代ローマで重要な生活保障に", "color": "#FFDA4D", "beat": 0},
+            {"badge": "英語 salary", "icon": "check", "title": "仕事への「給料全般」へ拡大", "sub": "サラリーマンの語源にもなった！", "color": "#34D399", "beat": 1}
+          ],
+          "footer": "「塩（sal）」が人類の経済と給料の原点だった！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [13.2, 42.3],
+          "scale": 2600,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [12.5, 41.9],
+          "insetPos": "bl",
+          "highlightCountries": [
+            {"name": "Italy", "color": "#F59E0B"}
+          ],
+          "routes": [
+            {
+              "points": [[12.49, 41.90], [13.15, 42.45], [13.91, 42.90]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "サラリア街道（塩の道）",
+              "labelAt": [13.15, 42.45],
+              "dx": 22,
+              "dy": -36,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {"lon": 12.49, "lat": 41.90, "label": "古代ローマ", "sub": "塩手当を支給", "color": "#FB7185", "dx": -56, "dy": 38, "beat": 0},
+            {"lon": 13.91, "lat": 42.90, "label": "アドリア海沿岸", "sub": "塩を運ぶ大動脈", "color": "#38BDF8", "dx": 52, "dy": -34, "beat": 1}
+          ],
+          "chips": [
+            {"text": "塩専用の幹線道路まで整備", "color": "#FFDA4D", "beat": 0},
+            {"text": "やがて「給料全般」の意味へ", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "sal（塩）", "sub": "同じ語源の仲間", "icon": "crystal"},
+          "nodes": [
+            {"tag": "給料", "title": "サラリー", "sub": "塩の購入手当", "color": "#FFDA4D", "beat": 0},
+            {"tag": "野菜料理", "title": "サラダ", "sub": "塩を振った野菜", "color": "#34D399", "beat": 0},
+            {"tag": "保存食", "title": "サラミ", "sub": "塩漬けの肉", "color": "#FB7185", "beat": 1},
+            {"tag": "調味料", "title": "ソース", "sub": "塩気のある汁", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+
+  "cul-sabotage-wooden-shoe": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "etymology",
+        "mode": "split",
+        "op": "➔",
+        "parts": [
+          {"icon": "tree", "word": "sabot", "meaning": "硬い木靴", "lang": "フランス語", "color": "#F59E0B", "beat": 0},
+          {"icon": "gear", "word": "sabotage", "meaning": "怠業・妨害", "lang": "仏→英語", "color": "#38BDF8", "beat": 0},
+          {"icon": "spark", "word": "サボる", "meaning": "ちょっと怠ける", "lang": "和製動詞", "color": "#FB7185", "beat": 1}
+        ],
+        "resultTag": "意外すぎるルーツの変身",
+        "result": "木靴 ➔ サボる！",
+        "resultSub": "フランスの農民の靴が日本の日常語になった"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "仏語 sabot", "icon": "tree", "title": "農民・労働者が履いた硬い木靴", "sub": "英語のクロッグ（木靴）に相当", "color": "#F59E0B", "beat": 0},
+            {"badge": "動詞 saboter", "icon": "runner", "title": "乱暴に歩く・雑な仕事をする", "sub": "木靴のドタドタした動きが語源", "color": "#38BDF8", "beat": 1},
+            {"badge": "sabotage", "icon": "warning", "title": "わざと手を抜く「怠業」へ発展", "sub": "労働運動の戦術名として世界へ", "color": "#FB7185", "beat": 1}
+          ],
+          "footer": "「木靴のように雑に働く」イメージから誕生！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [72.0, 46.0],
+          "scale": 235,
+          "zoomFrom": 0.90,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [135.19, 34.69],
+          "insetPos": "bl",
+          "highlightCountries": [
+            {"name": "France", "color": "#38BDF8"},
+            {"name": "Japan", "color": "#FB7185"}
+          ],
+          "routes": [
+            {
+              "points": [[2.35, 48.85], [68.0, 54.0], [135.19, 34.69]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "1919年 日本で流行！",
+              "labelAt": [68.0, 54.0],
+              "dy": -20,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {"lon": 2.35, "lat": 48.85, "label": "フランス", "sub": "木靴 sabot 発祥", "color": "#38BDF8", "dx": 36, "dy": -46, "beat": 0},
+            {"lon": 135.19, "lat": 34.69, "label": "兵庫県・神戸市", "sub": "1919年 川崎造船所", "color": "#FB7185", "dx": -46, "dy": 48, "beat": 1}
+          ],
+          "chips": [
+            {"text": "神戸の労働争議で「サボる」定着", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "重さの差",
+          "left": {
+            "badge": "欧米 sabotage",
+            "icon": "warning",
+            "title": "重たい言葉",
+            "big": "妨害・怠業",
+            "desc": "争議や破壊工作を指す",
+            "color": "#FB7185",
+            "meter": 0.92,
+            "beat": 0
+          },
+          "right": {
+            "badge": "日本 サボる",
+            "icon": "spark",
+            "title": "軽い日常語",
+            "big": "ちょっと怠ける",
+            "desc": "略して動詞化した和製語",
+            "color": "#FFDA4D",
+            "meter": 0.32,
+            "beat": 1
+          },
+          "footer": "同じ言葉でも日本と欧米でニュアンスが大違い！"
+        }
+      }
+    ]
+  },
+
+  "cul-rembrandt-night-watch-daytime": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "F",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "長年の誤解",
+          "icon": "moon",
+          "title": "夜の自警団？",
+          "sub": "暗い画面から『夜警』",
+          "note": "✕ 変色ワニスのせい",
+          "color": "#64748B"
+        },
+        "after": {
+          "badge": "本来の場面",
+          "icon": "sun",
+          "title": "明るい昼間！",
+          "sub": "光差す日中の出動図",
+          "note": "✓ 修復で真実が判明",
+          "color": "#FFDA4D"
+        },
+        "footer": "保護用ワニスや汚れの黒ずみが夜と誤解された！"
+      }
+    },
+    "insights": [
+      {
+        "visual": "night_watch_varnish"
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "svgFragment": "<rect x='-72' y='-56' width='144' height='112' rx='6' fill='rgba(251,113,133,0.22)' stroke='#FB7185' stroke-width='3' stroke-dasharray='7 5'/><rect x='-38' y='-46' width='102' height='92' rx='4' fill='#78350F' stroke='#FFDA4D' stroke-width='3.5'/><circle cx='-55' cy='-6' r='8' fill='#FDA4AF' opacity='0.75'/><circle cx='-55' cy='22' r='8' fill='#FDA4AF' opacity='0.75'/><text x='13' y='6' text-anchor='middle' fill='#FFDA4D' font-size='15' font-weight='900'>現存部分</text>",
+          "subjectLabel": "1715年 四辺の切断",
+          "callouts": [
+            {"title": "市庁舎の壁に入らず", "sub": "移設時にサイズ調整", "ax": 248, "ay": 146, "color": "#38BDF8", "beat": 0},
+            {"title": "四辺すべてを切断！", "sub": "特に左側を大きくカット", "ax": 176, "ay": 195, "color": "#FB7185", "beat": 0},
+            {"title": "消えた2人の人物", "sub": "模写から元の姿が判明", "ax": 162, "ay": 222, "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [5.2, 52.2],
+          "scale": 3000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [4.89, 52.37],
+          "insetPos": "tr",
+          "highlightCountries": [
+            {"name": "Netherlands", "color": "#F59E0B"}
+          ],
+          "pins": [
+            {"lon": 4.89, "lat": 52.37, "label": "アムステルダム", "sub": "1642年 レンブラント作", "color": "#FFDA4D", "dx": -54, "dy": -44, "beat": 0}
+          ],
+          "chips": [
+            {"text": "修復で昼の光が復活！", "color": "#FFDA4D", "beat": 0},
+            {"text": "通称『夜警』のまま今も愛される", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+
+  "cul-otoshidama-mochi-origin": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "G",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "本来の元祖",
+          "icon": "bowl",
+          "title": "丸いお餅（鏡餅）",
+          "sub": "年神様の魂が宿る",
+          "note": "家族で分け合った",
+          "color": "#F59E0B"
+        },
+        "after": {
+          "badge": "現代の定番",
+          "icon": "coin",
+          "title": "お金（ポチ袋）",
+          "sub": "江戸の商家から変化",
+          "note": "新年のご祝儀へ定着",
+          "color": "#FFDA4D"
+        },
+        "footer": "昔のお年玉はお金じゃなく「鏡餅」を配っていた！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "正月", "icon": "temple", "title": "年神様を家へお迎えする", "sub": "新年の幸せを運ぶ神様", "color": "#FB7185", "beat": 0},
+            {"badge": "御年魂", "icon": "spark", "title": "神様の魂が丸い鏡餅に宿る", "sub": "「年魂」だから丸い玉の形", "color": "#FFDA4D", "beat": 0},
+            {"badge": "分け合う", "icon": "heart", "title": "家族・使用人へ餅を配る", "sub": "食べて1年の無病息災を祈願", "color": "#34D399", "beat": 1}
+          ],
+          "footer": "漢字で「御年魂」と書く理由がここにある！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "中世〜", "icon": "bowl", "title": "鏡餅を配る", "sub": "年神様の魂を", "sub2": "分け合う風習", "color": "#F59E0B", "beat": 0},
+            {"year": "江戸時代", "icon": "scroll", "title": "扇子や品物も", "sub": "武家や町人の", "sub2": "新年のあいさつ", "color": "#38BDF8", "beat": 0},
+            {"year": "商家→現代", "icon": "coin", "title": "現金が定着", "sub": "江戸の商家から", "sub2": "今のお年玉へ！", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "お餅から扇子・品物を経て金銭を贈る習慣へ進化！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "svgFragment": "<rect x='-56' y='34' width='112' height='14' rx='4' fill='#D97706' stroke='#24231F' stroke-width='2.5'/><rect x='-26' y='48' width='52' height='24' rx='4' fill='#B45309' stroke='#24231F' stroke-width='2.5'/><ellipse cx='0' cy='18' rx='54' ry='22' fill='#FFFDF7' stroke='#CBD5E1' stroke-width='3'/><ellipse cx='0' cy='-10' rx='38' ry='17' fill='#FFFDF7' stroke='#CBD5E1' stroke-width='3'/><circle cx='0' cy='-36' r='16' fill='#FB923C' stroke='#EA580C' stroke-width='2.5'/><path d='M2,-52 Q18,-62 24,-48 Q10,-46 2,-52 Z' fill='#22C55E'/>",
+          "subjectLabel": "鏡餅の「橙」",
+          "callouts": [
+            {"title": "本来は「橙」", "sub": "みかんではない！", "ax": 225, "ay": 158, "color": "#FB923C", "beat": 0},
+            {"title": "実が落ちにくい", "sub": "数年木に残る性質", "ax": 236, "ay": 182, "color": "#34D399", "beat": 1},
+            {"title": "「代々」続く願い", "sub": "家系繁栄の縁起物", "ax": 250, "ay": 212, "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+
+  "cul-silhouette-finance-minister": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "A",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "person",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "1759年 仏大臣",
+        "rightBadge": "影絵の語源！",
+        "stat": "実在の政治家の姓"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [2.4, 46.8],
+          "scale": 1450,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [2.35, 48.85],
+          "insetPos": "bl",
+          "highlightCountries": [
+            {"name": "France", "color": "#F59E0B"}
+          ],
+          "pins": [
+            {"lon": 2.35, "lat": 48.85, "label": "フランス・パリ", "sub": "1759年 財務総監に就任", "color": "#FFDA4D", "dx": 56, "dy": -36, "beat": 0}
+          ],
+          "chips": [
+            {"text": "富裕層への増税と緊縮財政", "color": "#FB7185", "beat": 1},
+            {"text": "猛反発でわずか8か月で辞任！", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "価格差",
+          "left": {
+            "badge": "高価な油絵",
+            "icon": "brush",
+            "title": "貴族の肖像画",
+            "big": "超お高い！",
+            "desc": "費用も時間も莫大",
+            "color": "#FB7185",
+            "meter": 0.95,
+            "beat": 0
+          },
+          "right": {
+            "badge": "シルエット風",
+            "icon": "person",
+            "title": "黒紙の切り絵",
+            "big": "安上がり！",
+            "desc": "皮肉から名が定着",
+            "color": "#FFDA4D",
+            "meter": 0.22,
+            "beat": 1
+          },
+          "footer": "「けち・安上がり」の皮肉が黒紙切り絵の名前に！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1759年", "icon": "coin", "title": "からかいの的", "sub": "ポケット無ズボン", "sub2": "けちの代名詞に", "color": "#FB7185", "beat": 0},
+            {"year": "18〜19世紀", "icon": "brush", "title": "影絵が大流行", "sub": "安価な黒紙肖像が", "sub2": "欧州中へ広がる", "color": "#38BDF8", "beat": 1},
+            {"year": "現代", "icon": "spark", "title": "名誉の大逆転", "sub": "芸術・ファッション", "sub2": "洗練された言葉に", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "皮肉だった人名が、数百年後はおしゃれな世界共通語へ！"
+        }
+      }
+    ]
+  },
+
+  "cul-ok-oll-korrect": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "etymology",
+        "mode": "morph",
+        "fromTag": "正しい英語",
+        "fromText": "all correct",
+        "fromSub": "すべて正しい",
+        "toTag": "綴り崩しギャグ",
+        "toText": "O.K.",
+        "toSub": "oll korrect の略！",
+        "explainTitle": "「OK」の語源は1839年新聞のダジャレ！",
+        "explainSub": "わざとスペルを崩した言葉遊びが世界最強の2文字へ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [-72.5, 42.0],
+          "scale": 1450,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [-71.06, 42.36],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {"name": "United States of America", "color": "#0284C7"}
+          ],
+          "pins": [
+            {"lon": -71.06, "lat": 42.36, "label": "米国・ボストン", "sub": "1839年 新聞に初登場", "color": "#FFDA4D", "dx": 42, "dy": -46, "beat": 0}
+          ],
+          "chips": [
+            {"text": "1830年代に綴り崩し略語が流行", "color": "#38BDF8", "beat": 0},
+            {"text": "all correct → oll korrect (O.K.)", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {"icon": "star", "title": "1840年 大統領選", "sub": "愛称 Old Kinderhook", "color": "#38BDF8", "beat": 0},
+            {"icon": "bolt", "title": "電報で超便利", "sub": "2文字で打ちやすい！", "color": "#34D399", "beat": 1},
+            {"icon": "globe", "title": "全米から世界共通語へ！", "sub": "「O.K.クラブ」の連呼で大爆発", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "明暗",
+          "left": {
+            "badge": "ライバル略語",
+            "icon": "cross",
+            "title": "O.W. など",
+            "big": "ほぼ全滅",
+            "desc": "Oll Wright 等は消滅",
+            "color": "#94A3B8",
+            "meter": 0.12,
+            "beat": 0
+          },
+          "right": {
+            "badge": "奇跡の勝者",
+            "icon": "rocket",
+            "title": "O.K.",
+            "big": "世界最強！",
+            "desc": "月面着陸でも使用",
+            "color": "#FFDA4D",
+            "meter": 0.98,
+            "beat": 1
+          },
+          "footer": "新聞のスペルミスギャグが月まで届いた奇跡の2文字！"
+        }
+      }
+    ]
+  },
+
+  "cul-letter-a-aleph-ox": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "A",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "etymology",
+        "mode": "morph",
+        "fromTag": "3000年前の起源",
+        "fromText": "∀",
+        "fromSub": "牛の顔（アレフ）",
+        "toTag": "180°回転して誕生",
+        "toText": "A",
+        "toSub": "アルファベット先頭",
+        "explainTitle": "「A」は逆さまになった牛の頭！",
+        "explainSub": "2本の角と顔の形が文字として受け継がれた"
+      }
+    },
+    "insights": [
+      {
+        "visual": "aleph_ox_morph"
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [24.0, 37.5],
+          "scale": 820,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [24.0, 37.5],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {"name": "Lebanon", "color": "#FB7185"},
+            {"name": "Greece", "color": "#38BDF8"},
+            {"name": "Italy", "color": "#FFDA4D"}
+          ],
+          "routes": [
+            {"points": [[35.5, 33.9], [23.7, 38.0], [12.5, 41.9]], "color": "#FFDA4D", "style": "current", "animated": true, "label": "文字の伝播ルート", "labelAt": [24.0, 39.8], "dy": -16, "beat": 0}
+          ],
+          "pins": [
+            {"lon": 35.5, "lat": 33.9, "label": "① フェニキア", "sub": "アレフ（牛）", "color": "#FB7185", "dx": 0, "dy": 42, "beat": 0},
+            {"lon": 23.7, "lat": 38.0, "label": "② 古代ギリシャ", "sub": "アルファ（Α）", "color": "#38BDF8", "dx": 0, "dy": 48, "beat": 1},
+            {"lon": 12.5, "lat": 41.9, "label": "③ ローマ", "sub": "ラテン文字 A", "color": "#FFDA4D", "dx": -18, "dy": -46, "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {"icon": "letter", "word": "Aleph", "meaning": "牛（Aの起源）", "lang": "フェニキア語", "color": "#FB7185", "beat": 0},
+            {"icon": "building", "word": "Beth", "meaning": "家（Bの起源）", "lang": "フェニキア語", "color": "#38BDF8", "beat": 0}
+          ],
+          "resultTag": "2文字を並べて生まれた言葉",
+          "result": "Alpha ＋ Beta ＝ アルファベット",
+          "resultSub": "古代人の暮らしのイラストが世界の文字になった！"
+        }
+      }
+    ]
+  },
+
+  "cul-at-sign-danish-trunk": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "svgFragment": "<text x='0' y='38' text-anchor='middle' fill='#FFDA4D' font-size='114' font-weight='900'>@</text>",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "デンマーク語",
+        "rightBadge": "象の鼻のa！",
+        "stat": "世界は動物だらけ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [13.5, 48.5],
+          "scale": 640,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [13.5, 48.5],
+          "insetPos": "bl",
+          "highlightCountries": [
+            {"name": "Denmark", "color": "#FFDA4D"},
+            {"name": "Sweden", "color": "#F59E0B"},
+            {"name": "Netherlands", "color": "#34D399"},
+            {"name": "Italy", "color": "#38BDF8"},
+            {"name": "Greece", "color": "#FB7185"}
+          ],
+          "pins": [
+            {"lon": 10.2, "lat": 56.2, "label": "デンマーク", "sub": "象の鼻のa", "color": "#FFDA4D", "dx": 72, "dy": -34, "beat": 0},
+            {"lon": 5.2, "lat": 52.2, "label": "オランダ", "sub": "サルのしっぽ", "color": "#34D399", "dx": -82, "dy": -12, "beat": 1},
+            {"lon": 12.6, "lat": 42.5, "label": "イタリア", "sub": "カタツムリ", "color": "#38BDF8", "dx": -48, "dy": 42, "beat": 1},
+            {"lon": 22.9, "lat": 39.2, "label": "ギリシャ", "sub": "アヒルの子", "color": "#FB7185", "dx": 52, "dy": 32, "beat": 0}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "呼び方",
+          "left": {
+            "badge": "日本の呼び方",
+            "icon": "coin",
+            "title": "アットマーク",
+            "big": "和製英語！",
+            "desc": "単価記号「@100円」",
+            "color": "#FB7185",
+            "beat": 0
+          },
+          "right": {
+            "badge": "英語圏の呼び方",
+            "icon": "globe",
+            "title": "at sign / at",
+            "big": "場所を表す",
+            "desc": "「〜に居る」の意味",
+            "color": "#38BDF8",
+            "beat": 1
+          },
+          "footer": "「アットマーク」は日本独自の呼び方だった！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "@",
+          "parts": [
+            {"icon": "person", "word": "名前", "meaning": "誰なのか（人名）", "lang": "ユーザー名", "color": "#38BDF8", "beat": 0},
+            {"icon": "pin", "word": "場所", "meaning": "どこのサーバーか", "lang": "ホスト名", "color": "#34D399", "beat": 1}
+          ],
+          "resultTag": "1971年 トムリンソンが電子メールに抜擢",
+          "result": "人名 @ 場所",
+          "resultSub": "人名に出ない記号＋「〜の場所」の意味が完璧！"
+        }
+      }
+    ]
+  },
+
+  "cul-ragusa-quarantine-30": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "検疫「quarantine」の誕生史",
+        "bigScore": "30日 ➔ 40日",
+        "scoreSub": "1377年 アドリア海の港町ラグーザの英断！",
+        "color": "#FFDA4D",
+        "rows": [
+          {"k": "当初（30日）", "v": "trentino（トレンティーノ）", "color": "#38BDF8", "beat": 0},
+          {"k": "延長（40日）", "v": "quarantino → quarantine", "color": "#FB7185", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [16.6, 43.0],
+          "scale": 1750,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [18.09, 42.65],
+          "insetPos": "tr",
+          "highlightCountries": [
+            {"name": "Croatia", "color": "#F59E0B"},
+            {"name": "Italy", "color": "#38BDF8"}
+          ],
+          "labels": [
+            {"lon": 15.6, "lat": 42.2, "text": "アドリア海", "color": "#7DD3FC", "size": 16}
+          ],
+          "routes": [
+            {
+              "points": [[13.8, 41.2], [16.2, 42.0], [18.09, 42.65]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "貿易船の入港",
+              "labelAt": [15.5, 41.5],
+              "dy": 22,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {"lon": 18.09, "lat": 42.65, "label": "ラグーザ（クロアチア）", "sub": "沖合の島で30日待機", "color": "#FFDA4D", "dx": -28, "dy": -48, "beat": 0}
+          ],
+          "chips": [
+            {"text": "貿易と命を両立した世界最古級の検疫", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {
+            "month": "1377年 当初",
+            "day": "30",
+            "sub": "trentino",
+            "note": "イタリア語の30日",
+            "color": "#38BDF8"
+          },
+          "right": {
+            "month": "のちに延長",
+            "day": "40",
+            "sub": "quarantino",
+            "note": "quarantine の語源！",
+            "color": "#FFDA4D"
+          },
+          "jumpLabel": "＋10日延長",
+          "footer": "イタリア語の「40日間」がそのまま検疫の英単語に！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1377年", "icon": "ship", "title": "潜伏期間を見極め", "sub": "細菌発見の500年前", "sub2": "画期的な防疫発想", "color": "#38BDF8", "beat": 0},
+            {"year": "中世欧州", "icon": "island", "title": "各地へ波及", "sub": "40日間の隔離が", "sub2": "港町の標準ルールに", "color": "#34D399", "beat": 0},
+            {"year": "現代", "icon": "temple", "title": "ドゥブロヴニク", "sub": "世界遺産の絶景都市", "sub2": "公衆衛生の原点", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "中世の港町の知恵が現代の公衆衛生へ受け継がれた！"
+        }
+      }
+    ]
+  },
+
+  "cul-hat-trick-cricket": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "今のイメージ",
+          "icon": "ball",
+          "title": "サッカー3得点",
+          "sub": "点取り屋の代名詞",
+          "note": "スポーツ全般の用語",
+          "color": "#38BDF8"
+        },
+        "after": {
+          "badge": "本来の発祥",
+          "icon": "trophy",
+          "title": "クリケット！",
+          "sub": "1858年 3球連続アウト",
+          "note": "✓ 本物の帽子を贈呈",
+          "color": "#FFDA4D"
+        },
+        "footer": "「ハットトリック」は本当に帽子を贈った故事が由来！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [-1.8, 53.2],
+          "scale": 2200,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [-1.47, 53.38],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {"name": "United Kingdom", "color": "#F59E0B"}
+          ],
+          "pins": [
+            {"lon": -1.47, "lat": 53.38, "label": "英国シェフィールド", "sub": "1858年 3球連続アウト", "color": "#FFDA4D", "dx": 52, "dy": -40, "beat": 0}
+          ],
+          "chips": [
+            {"text": "熱狂したファンが寄付を集めた", "color": "#38BDF8", "beat": 0},
+            {"text": "功績を称え「帽子」を贈呈！", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "超レア記録", "icon": "star", "title": "クリケットで3球連続アウト", "sub": "打者1人倒すのも大変な競技での離れ業", "color": "#F59E0B", "beat": 0},
+            {"badge": "帽子贈呈", "icon": "medal", "title": "「帽子に値する妙技」と命名", "sub": "本物のハットを贈られたのが語源", "color": "#38BDF8", "beat": 0},
+            {"badge": "他競技へ", "icon": "ball", "title": "サッカー・ホッケーの3得点へ", "sub": "「3連続のすごい記録」の意味が拡大！", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "3球三振よりレアな快挙から世界のスポーツ語へ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "ハットトリック", "sub": "受け継がれる粋", "icon": "trophy"},
+          "nodes": [
+            {"tag": "1858年 発祥", "title": "クリケット", "sub": "3球連続アウト", "color": "#F59E0B", "beat": 0},
+            {"tag": "世界の定番", "title": "サッカー", "sub": "1試合で3得点", "color": "#34D399", "beat": 0},
+            {"tag": "北米の伝統", "title": "NHLホッケー", "sub": "氷上へ帽子を投込！", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+
+  "cul-emoji-moma": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "F",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "日本発・世界を変えた視覚アート",
+        "bigScore": "176個 ➔ MoMA",
+        "scoreSub": "ゴッホやピカソと並ぶNY近代美術館の永久収蔵品！",
+        "color": "#FFDA4D",
+        "rows": [
+          {"k": "誕生", "v": "1999年 NTTドコモ iモード", "color": "#FB7185", "beat": 0},
+          {"k": "解像度", "v": "縦横 12 × 12 ドット", "color": "#38BDF8", "beat": 0},
+          {"k": "収蔵年", "v": "2016年 MoMA 永久収蔵！", "color": "#FFDA4D", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": "emoji_docomo_12x12"
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [-148.0, 48.0],
+          "scale": 210,
+          "zoomFrom": 0.90,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [-74.0, 40.7],
+          "insetPos": "bl",
+          "highlightCountries": [
+            {"name": "Japan", "color": "#FB7185"},
+            {"name": "United States of America", "color": "#38BDF8"}
+          ],
+          "routes": [
+            {
+              "points": [[139.7, 35.7], [-152.0, 56.0], [-74.0, 40.7]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "Unicode採用 → 世界へ",
+              "labelAt": [-152.0, 56.0],
+              "dy": -20,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {"lon": 139.7, "lat": 35.7, "label": "東京（1999年）", "sub": "初代絵文字176個", "color": "#FB7185", "dx": 42, "dy": -46, "beat": 0},
+            {"lon": -74.0, "lat": 40.7, "label": "NY・MoMA", "sub": "2016年 永久収蔵！", "color": "#FFDA4D", "dx": -44, "dy": 48, "beat": 1}
+          ],
+          "chips": [
+            {"text": "日本語「Emoji」が世界共通語に", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {"icon": "lightbulb", "title": "日本のマンガ表現", "sub": "怒りマーク・ひらめき電球", "color": "#FB7185", "beat": 0},
+            {"icon": "spark", "title": "ピクトグラム文化", "sub": "一目で伝わる図記号の技", "color": "#38BDF8", "beat": 0},
+            {"icon": "globe", "title": "国境を越える「Emoji」", "sub": "現代アートとして世界中で大活躍", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+
+  "cul-gojuon-sanskrit-order": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "G",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "etymology",
+        "mode": "morph",
+        "fromTag": "古代インドの言語",
+        "fromText": "梵語・悉曇",
+        "fromSub": "サンスクリット音韻配列",
+        "toTag": "平安の日本で誕生",
+        "toText": "あいうえお",
+        "toSub": "日本語の五十音図",
+        "explainTitle": "「あいうえお」の並びはインドが手本！",
+        "explainSub": "仏典の音声学（悉曇学）が日本語の設計図になった"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [105.0, 31.0],
+          "scale": 420,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [78.9, 24.0],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {"name": "India", "color": "#F59E0B"},
+            {"name": "Japan", "color": "#FB7185"}
+          ],
+          "routes": [
+            {
+              "points": [[77.2, 28.6], [108.9, 34.3], [135.77, 35.01]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "仏典と悉曇学の伝来",
+              "labelAt": [108.0, 36.5],
+              "dy": -18,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {"lon": 77.2, "lat": 24.5, "label": "古代インド", "sub": "サンスクリット音声学", "color": "#F59E0B", "dx": 28, "dy": 48, "beat": 0},
+            {"lon": 135.77, "lat": 35.01, "label": "平安の日本", "sub": "五十音図の原型誕生", "color": "#FB7185", "dx": -34, "dy": 48, "beat": 1}
+          ],
+          "chips": [
+            {"text": "母音ア・イ・ウ・エ・オの順も梵語由来", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": "gojuon_mouth_order"
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "主役交代",
+          "left": {
+            "badge": "江戸まで主流",
+            "icon": "scroll",
+            "title": "いろは順",
+            "big": "歌で暗記",
+            "desc": "寺子屋・庶民の定番",
+            "color": "#94A3B8",
+            "meter": 0.45,
+            "beat": 0
+          },
+          "right": {
+            "badge": "明治以降",
+            "icon": "book",
+            "title": "五十音順",
+            "big": "標準配列！",
+            "desc": "学校教育・辞書で定着",
+            "color": "#FFDA4D",
+            "meter": 0.96,
+            "beat": 1
+          },
+          "footer": "毎日の辞書や名簿に古代インドの言語学が生きている！"
+        }
+      }
+    ]
+  },
+
+  "cul-nyobokotoba-court-ladies": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "A",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "scroll",
+        "color": "#FFDA4D",
+        "secondary": "#F472B6",
+        "leftBadge": "室町・宮中発",
+        "rightBadge": "今も現役語！",
+        "stat": "女官のオシャレ語"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {"icon": "bowl", "word": "杓子（しゃ）", "meaning": "頭文字だけ取る", "lang": "直接言わない", "color": "#F472B6", "beat": 0},
+            {"icon": "letter", "word": "文字（もじ）", "meaning": "上品にぼかす", "lang": "御所のセンス", "color": "#FFDA4D", "beat": 0}
+          ],
+          "resultTag": "室町御所の女官が生んだ言い換え",
+          "result": "しゃもじ（杓文字）",
+          "resultSub": "髪→かもじ・恥ずかしい→おもじも同じ法則！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "「お」の女房詞", "sub": "台所の定番語", "icon": "bowl"},
+          "nodes": [
+            {"tag": "冷たい水", "title": "おひや", "sub": "上品な言い換え", "color": "#38BDF8", "beat": 0},
+            {"tag": "かつお節", "title": "おかか", "sub": "削る「かか」由来", "color": "#F59E0B", "beat": 0},
+            {"tag": "田楽", "title": "おでん", "sub": "煮込み料理へ", "color": "#FB7185", "beat": 0},
+            {"tag": "日常語にも", "title": "おいしい・おかず", "sub": "おやつも仲間！", "color": "#34D399", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "室町時代", "icon": "temple", "title": "御所の内輪語", "sub": "宮中の女官が使う", "sub2": "優雅な言い換え", "color": "#F472B6", "beat": 0},
+            {"year": "江戸時代", "icon": "building", "title": "武家・町人へ", "sub": "大奥を通じ庶民も", "sub2": "憧れてマネする", "color": "#38BDF8", "beat": 0},
+            {"year": "現代", "icon": "heart", "title": "600年現役！", "sub": "毎日の食卓で", "sub2": "気づかず愛用中", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "600年前の宮中スラングが今の日本の食卓で現役！"
+        }
+      }
+    ]
+  },
+
+  "cul-udatsu-fire-wall": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "現代の慣用句",
+          "icon": "person",
+          "title": "出世できない",
+          "sub": "ぱっとしない様子",
+          "note": "うだつが上がらない",
+          "color": "#94A3B8"
+        },
+        "after": {
+          "badge": "本来の正体",
+          "icon": "building",
+          "title": "屋根の防火壁！",
+          "sub": "延焼を防ぐ小屋根壁",
+          "note": "✓ 豪商だけの象徴",
+          "color": "#FFDA4D"
+        },
+        "footer": "「うだつ」の正体は江戸町家の屋根にある防火壁！"
+      }
+    },
+    "insights": [
+      {
+        "visual": "udatsu_fire_wall"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "防災の知恵", "icon": "flame", "title": "隣家からの延焼を防ぐ防火壁", "sub": "木造町家が軒を接する江戸の必需品", "color": "#FB7185", "beat": 0},
+            {"badge": "高額な費用", "icon": "coin", "title": "裕福な豪商しか建てられない", "sub": "立派なうだつは財力の証に！", "color": "#FFDA4D", "beat": 0},
+            {"badge": "慣用句へ", "icon": "scroll", "title": "「うだつが上がらない」誕生", "sub": "成功・出世できない様子を表す言葉へ", "color": "#38BDF8", "beat": 1}
+          ],
+          "footer": "防災設備がいつしか「富のステータス」になった！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [135.5, 34.8],
+          "scale": 4000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [135.5, 34.8],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {"name": "岐阜県", "color": "#F59E0B"},
+            {"name": "徳島県", "color": "#38BDF8"}
+          ],
+          "pins": [
+            {"lon": 136.91, "lat": 35.55, "label": "岐阜県・美濃市", "sub": "うだつの上がる町並み", "color": "#FFDA4D", "dx": 42, "dy": -44, "beat": 0},
+            {"lon": 134.15, "lat": 34.07, "label": "徳島県・美馬市", "sub": "脇町うだつの町並み", "color": "#38BDF8", "dx": -42, "dy": 48, "beat": 1}
+          ],
+          "chips": [
+            {"text": "江戸商人の誇りと防災の知恵が今も現存", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+
+  "cul-yose-lettering-space": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "brush",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "余白を潰す！",
+        "rightBadge": "満員御礼の願",
+        "stat": "江戸の粋な書体"
+      }
+    },
+    "insights": [
+      {
+        "visual": "yose_lettering_bold"
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "svgFragment": "<rect x='-62' y='-62' width='124' height='124' rx='14' fill='#FFFDF7' stroke='#DC2626' stroke-width='4'/><path d='M-40,-18 L40,-38' stroke='#18181B' stroke-width='18' stroke-linecap='round'/><path d='M-36,24 C-14,44 26,44 32,12 C36,-6 14,-8 6,6' fill='none' stroke='#18181B' stroke-width='16' stroke-linecap='round'/><line x1='-42' y1='-42' x2='44' y2='-64' stroke='#FB7185' stroke-width='4'/><polygon points='50,-66 36,-68 42,-56' fill='#FB7185'/>",
+          "subjectLabel": "橘流・寄席文字の極意",
+          "callouts": [
+            {"title": "極太で余白ゼロ", "sub": "空席を作らない願掛け", "ax": 248, "ay": 146, "color": "#FFDA4D", "beat": 0},
+            {"title": "線が右上がり！", "sub": "客足・人気が伸びる", "ax": 250, "ay": 170, "color": "#FB7185", "beat": 0},
+            {"title": "内側へ巻き込む", "sub": "客が中へ入る筆遣い", "ax": 236, "ay": 220, "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "江戸の縁起文字", "sub": "満員を願う仲間", "icon": "brush"},
+          "nodes": [
+            {"tag": "落語・寄席", "title": "寄席文字", "sub": "橘流の極太書体", "color": "#FFDA4D", "beat": 0},
+            {"tag": "歌舞伎の看板", "title": "勘亭流", "sub": "うねりで大入祈願", "color": "#FB7185", "beat": 0},
+            {"tag": "大相撲の番付", "title": "相撲字", "sub": "余白なしの力強さ", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+
+  "cul-phantom-opera-palais-garnier-lake": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [2.35, 48.0],
+        "scale": 1500,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [2.33, 48.87],
+        "insetPos": "bl",
+        "highlightCountries": [
+          {"name": "France", "color": "#F59E0B"}
+        ],
+        "pins": [
+          {"lon": 2.332, "lat": 48.872, "label": "パリ・ガルニエ宮", "sub": "地下に巨大貯水池が実在", "color": "#FFDA4D", "dx": 56, "dy": -40, "beat": 0}
+        ],
+        "chips": [
+          {"text": "『オペラ座の怪人』の地下湖は実在！", "color": "#38BDF8", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": "cul_garnier_underground_lake"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {"icon": "wave", "title": "実在の地下貯水池", "sub": "パリの神秘的な都市伝説", "color": "#38BDF8", "beat": 0},
+            {"icon": "warning", "title": "シャンデリア事故", "sub": "実際に起きた重り落下", "color": "#FB7185", "beat": 1},
+            {"icon": "book", "title": "『オペラ座の怪人』誕生！", "sub": "作家ルルーが取材し不朽の名作に", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {"label": "地上：華麗なオペラ劇場", "sub": "世界中を魅了する豪華な客席", "depth": "地上階", "ratio": 1.0, "color": "#B45309", "beat": 0},
+            {"label": "地下層：レンガのアーチ基礎", "sub": "巨大な建物を支える重厚構造", "depth": "地下基礎", "ratio": 0.9, "color": "#78350F", "beat": 0},
+            {"label": "最深部：真っ暗な巨大貯水池", "sub": "パリ消防隊が暗闇潜水訓練を実施！", "depth": "150年現役", "ratio": 1.3, "color": "#0369A1", "beat": 1}
+          ],
+          "movers": [
+            {"x": 420, "fromY": 230, "toY": 295, "icon": "drop", "color": "#7DD3FC", "beat": 1}
+          ],
+          "footer": "一般非公開の地下湖が今もパリの安全を支え続ける！"
+        }
+      }
+    ]
+  }
+}

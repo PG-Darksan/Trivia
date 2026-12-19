@@ -1,0 +1,3000 @@
+{
+  "fod-umami-ikeda": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": "umami_hero"
+    },
+    "insights": [
+      {
+        "visual": "umami_five_tastes"
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1908年",
+              "icon": "flask",
+              "title": "池田博士発見",
+              "sub": "昆布だしから抽出",
+              "sub2": "グルタミン酸",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "year": "2000年",
+              "icon": "microscope",
+              "title": "舌の受容体",
+              "sub": "専用センサー実証",
+              "sub2": "欧米もついに認定",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "世界標準",
+              "icon": "globe",
+              "title": "第5の基本味",
+              "sub": "日本語のまま定着",
+              "sub2": "UMAMI",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "約100年越しに世界が認めた日本発の発見！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {
+              "icon": "leaf",
+              "title": "昆布のだし",
+              "sub": "グルタミン酸（1908年）",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "icon": "fish",
+              "title": "かつお節",
+              "sub": "イノシン酸（1913年）",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "icon": "spark",
+              "title": "うま味の相乗効果！",
+              "sub": "合わせだしで旨さが何倍にも強く！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "fod-tofu-nigari": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flask",
+        "color": "#34D399",
+        "secondary": "#38BDF8",
+        "leftBadge": "にがりの正体",
+        "rightBadge": "塩化マグネシウム",
+        "stat": "食卓の化学マジック"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "STEP 1",
+              "icon": "wave",
+              "title": "海水をじっくり煮詰める",
+              "sub": "水分を飛ばしてミネラルを濃縮",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "STEP 2",
+              "icon": "crystal",
+              "title": "食塩の結晶を取り出す",
+              "sub": "最後にミネラル豊富な液が残る",
+              "color": "#2DD4BF",
+              "beat": 0
+            },
+            {
+              "badge": "名前の由来",
+              "icon": "drop",
+              "title": "苦い残り汁 ＝「苦汁」",
+              "sub": "塩化マグネシウムの苦味が語源！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "海から塩を作ったあとの副産物が豆腐を生む！"
+        }
+      },
+      {
+        "visual": "tofu_nigari_coagulate"
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "製法の差",
+          "left": {
+            "badge": "木綿豆腐",
+            "icon": "gear",
+            "title": "布の型で圧搾",
+            "big": "ギュッと凝縮",
+            "desc": "一度崩し水分を絞る",
+            "color": "#38BDF8",
+            "meter": 0.85,
+            "beat": 0
+          },
+          "right": {
+            "badge": "絹ごし豆腐",
+            "icon": "drop",
+            "title": "濃い豆乳を凝固",
+            "big": "絹の滑らかさ",
+            "desc": "絞らずそのまま固める",
+            "color": "#FFDA4D",
+            "meter": 0.45,
+            "beat": 1
+          },
+          "footer": "「絹ごし」は絹布でこすのではなく食感の比喩！"
+        }
+      }
+    ]
+  },
+  "fod-yokan-sheep-soup": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "昔の中国",
+          "icon": "bowl",
+          "title": "羊肉のスープ",
+          "sub": "熱い汁物「羹」",
+          "note": "冷めると煮こごりに",
+          "color": "#FB7185"
+        },
+        "after": {
+          "badge": "日本の和菓子",
+          "icon": "spark",
+          "title": "甘い煉羊羹",
+          "sub": "小豆＋砂糖＋寒天",
+          "note": "肉ゼロの伝統甘味！",
+          "color": "#FFDA4D"
+        },
+        "footer": "なぜ和菓子に「羊」の字が付くのか？"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "paw",
+              "word": "羊",
+              "meaning": "ヒツジの肉",
+              "lang": "中国の伝統食材",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "icon": "bowl",
+              "word": "羹",
+              "meaning": "あつもの（汁物）",
+              "lang": "とろみのある熱い汁",
+              "color": "#38BDF8",
+              "beat": 0
+            }
+          ],
+          "resultTag": "もともとの意味",
+          "result": "羊羹 ＝ 羊肉のスープ",
+          "resultSub": "冷めると煮こごり状に固まる料理だった！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [128.5, 33.0],
+          "scale": 760,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [129.0, 33.5],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {
+              "name": "China",
+              "color": "#FB7185"
+            },
+            {
+              "name": "Japan",
+              "color": "#FFDA4D"
+            }
+          ],
+          "routes": [
+            {
+              "points": [
+                [120.15, 30.27],
+                [128.0, 31.5],
+                [135.76, 35.01],
+                [139.55, 35.32]
+              ],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "禅僧が日本へ伝来",
+              "labelAt": [127.5, 31.4],
+              "dx": 0,
+              "dy": 28,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": 120.15,
+              "lat": 30.27,
+              "label": "中国（宋・元）",
+              "sub": "羊肉の熱い汁物",
+              "color": "#FB7185",
+              "dx": 8,
+              "dy": -46,
+              "beat": 0
+            },
+            {
+              "lon": 135.76,
+              "lat": 35.01,
+              "label": "日本（京都・鎌倉）",
+              "sub": "肉禁→小豆で蒸し羊羹",
+              "color": "#34D399",
+              "dx": -14,
+              "dy": -52,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "鎌倉〜室町時代に禅僧が伝来",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "text": "砂糖普及で甘い和菓子へ！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "鎌倉〜室町",
+              "icon": "temple",
+              "title": "蒸し羊羹誕生",
+              "sub": "禅僧の精進料理",
+              "sub2": "小豆と小麦粉",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "江戸後期",
+              "icon": "crystal",
+              "title": "寒天革命！",
+              "sub": "日持ちする製法",
+              "sub2": "煉羊羹が主流に",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "year": "現代",
+              "icon": "runner",
+              "title": "保存・補給食",
+              "sub": "スポーツ現場でも",
+              "sub2": "幅広く大活躍！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "羊肉スープからスポーツ補給食への大進化！"
+        }
+      }
+    ]
+  },
+  "fod-velcro-burdock": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "F",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "paw",
+        "color": "#FFDA4D",
+        "secondary": "#34D399",
+        "leftBadge": "犬の毛のトゲ",
+        "rightBadge": "面ファスナー誕生",
+        "stat": "1941年 スイス"
+      }
+    },
+    "insights": [
+      {
+        "visual": "velcro_burdock_hooks"
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "leaf",
+              "word": "Velours",
+              "meaning": "ビロード（輪の面）",
+              "lang": "フランス語",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "gear",
+              "word": "Crochet",
+              "meaning": "かぎ針（フック）",
+              "lang": "フランス語",
+              "color": "#34D399",
+              "beat": 0
+            }
+          ],
+          "resultTag": "2つのフランス語が合体",
+          "result": "VELCRO（ベルクロ）",
+          "resultSub": "押し当てるだけで何度も付け外し可能！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "自然模倣技術",
+            "sub": "バイオミメティクス",
+            "icon": "leaf"
+          },
+          "nodes": [
+            {
+              "tag": "宇宙開発",
+              "title": "NASAが採用",
+              "sub": "無重力での物固定に",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "tag": "日用品",
+              "title": "靴・衣服に普及",
+              "sub": "片手でサッと着脱",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "tag": "医療現場",
+              "title": "血圧計・装具",
+              "sub": "世界中で大定番へ",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "fod-shrimp-astaxanthin": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "G",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "生のエビ・カニ",
+          "icon": "wave",
+          "title": "茶褐色・青黒",
+          "sub": "海で隠れる保護色",
+          "note": "赤色素が潜んでいる",
+          "color": "#64748B"
+        },
+        "after": {
+          "badge": "ゆでた後",
+          "icon": "flame",
+          "title": "鮮やかな赤色",
+          "sub": "アスタキサンチン",
+          "note": "熱で本来の色が出現",
+          "color": "#FB7185"
+        },
+        "footer": "赤が生まれたのではなく「隠れていた色が解放」！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "fish",
+          "iconColor": "#64748B",
+          "iconAccent": "#38BDF8",
+          "subjectLabel": "生の甲殻類の殻",
+          "callouts": [
+            {
+              "title": "赤色素を内蔵",
+              "sub": "最初から殻にたっぷり",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "title": "たんぱく質結合",
+              "sub": "包まれ青黒く見える",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "海での保護色",
+              "sub": "敵から身を守る迷彩",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": "shrimp_astaxanthin_heat"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "食物連鎖 ①",
+              "icon": "leaf",
+              "title": "海の藻類が赤い色素を生成",
+              "sub": "強い抗酸化作用を持つ天然色素",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "badge": "食物連鎖 ②",
+              "icon": "wave",
+              "title": "オキアミやエビが摂取",
+              "sub": "体内にアスタキサンチンを蓄積",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "実は白身魚！",
+              "icon": "fish",
+              "title": "サケも食べて身が赤く！",
+              "sub": "フラミンゴの赤も同じ色素の仲間",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ],
+          "footer": "海の食物連鎖が生き物を鮮やかな赤色に彩る！"
+        }
+      }
+    ]
+  },
+  "fod-bubble-wrap-wallpaper": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "A",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "1957年の試作",
+          "icon": "building",
+          "title": "立体的な壁紙",
+          "sub": "おしゃれ内装のつもりが",
+          "note": "✕ 全く売れず大不発",
+          "color": "#94A3B8"
+        },
+        "after": {
+          "badge": "1960年代逆転",
+          "icon": "spark",
+          "title": "最強の梱包材",
+          "sub": "世界の物流を支える",
+          "note": "✓ 発想転換で大ヒット",
+          "color": "#FFDA4D"
+        },
+        "footer": "シャワーカーテン2枚から始まった大逆転劇！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1957年",
+              "icon": "drop",
+              "title": "カーテン試作",
+              "sub": "2枚貼り合わせ",
+              "sub2": "空気の粒を封入",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "失敗 ①",
+              "icon": "cross",
+              "title": "壁紙は不発",
+              "sub": "内装材としては",
+              "sub2": "全く売れず…",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "year": "失敗 ②",
+              "icon": "leaf",
+              "title": "断熱材も不発",
+              "sub": "温室の保温用も",
+              "sub2": "ヒットならず",
+              "color": "#F59E0B",
+              "beat": 1
+            }
+          ],
+          "footer": "2度続けて不発に終わった謎の気泡シート"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {
+              "icon": "building",
+              "title": "IBMの輸送の悩み",
+              "sub": "新型大型計算機を傷なく運びたい",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "spark",
+              "title": "気泡シート採用",
+              "sub": "軽くて汚れない高衝撃吸収材",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "icon": "trophy",
+              "title": "梱包の革命児へ大躍進！",
+              "sub": "1960年の起業後、一気に世界の定番に",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "crystal",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "気泡緩衝材の秘密",
+          "callouts": [
+            {
+              "title": "最強クッション",
+              "sub": "箱の中でこそ真価を発揮",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "視点でお宝に",
+              "sub": "失敗作が物流インフラへ",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "title": "プチプチは商標",
+              "sub": "日本の川上産業が登録！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "fod-tenji-block-japan": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [134.1, 34.8],
+        "scale": 3400,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [133.92, 34.66],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {
+            "name": "岡山県",
+            "color": "#FFDA4D"
+          }
+        ],
+        "labels": [
+          {
+            "lon": 133.92,
+            "lat": 35.12,
+            "text": "岡山県",
+            "color": "#FFDA4D",
+            "size": 19
+          },
+          {
+            "lon": 135.5,
+            "lat": 34.7,
+            "text": "大阪",
+            "color": "#94A3B8",
+            "size": 15
+          },
+          {
+            "lon": 132.45,
+            "lat": 34.4,
+            "text": "広島",
+            "color": "#94A3B8",
+            "size": 15
+          }
+        ],
+        "pins": [
+          {
+            "lon": 133.9195,
+            "lat": 34.6555,
+            "label": "岡山市（世界初）",
+            "sub": "1967年 岡山盲学校前",
+            "color": "#FFDA4D",
+            "dx": 52,
+            "dy": 56
+          }
+        ],
+        "chips": [
+          {
+            "text": "1965年 三宅精一氏が考案",
+            "color": "#FFDA4D"
+          },
+          {
+            "text": "岡山から世界標準へ！",
+            "color": "#34D399"
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1965年",
+              "icon": "heart",
+              "title": "友人への想い",
+              "sub": "発明家・三宅精一",
+              "sub2": "安全歩行へ開発",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "1967.3.18",
+              "icon": "pin",
+              "title": "世界初の敷設",
+              "sub": "岡山盲学校前へ",
+              "sub2": "私費を投じ設置",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "year": "3月18日",
+              "icon": "calendar",
+              "title": "点字の日制定",
+              "sub": "優しい発明の原点",
+              "sub2": "世界へ広まる！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "たった1人の友人への思いやりが世界を変えた！"
+        }
+      },
+      {
+        "visual": "food_tenji_blocks_pattern"
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "日本発 → 世界基準の軌跡",
+          "bigScore": "ISO 23599",
+          "scoreSub": "2012年 日本のJISを基に国際規格制定！",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "日本のJIS規格",
+              "v": "世界標準の土台に",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "k": "定番の黄色",
+              "v": "弱視でも目立つ色！",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "k": "私たちの配慮",
+              "v": "上に物を置かない！",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "fod-post-it-glue": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "scroll",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "弱すぎる糊！？",
+        "rightBadge": "失敗作が大ヒット",
+        "stat": "1968年 米3M社"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "本来の目標",
+            "icon": "magnet",
+            "title": "超強力な接着剤",
+            "sub": "絶対に剥がれない糊",
+            "note": "米3M社で研究開発",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "1968年の偶然",
+            "icon": "lightbulb",
+            "title": "弱すぎる糊誕生",
+            "sub": "跡を残さず剥がれる",
+            "note": "当初は使い道ゼロ…",
+            "color": "#FFDA4D"
+          },
+          "footer": "「剥がせる糊」の価値に最初は誰も気づかなかった"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1968年",
+              "icon": "flask",
+              "title": "弱い糊を発見",
+              "sub": "シルバー博士が",
+              "sub2": "偶然作り出す",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "1974年",
+              "icon": "book",
+              "title": "教会の落ち栞",
+              "sub": "同僚アートフライ",
+              "sub2": "紙に塗る発想！",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "year": "1980年",
+              "icon": "trophy",
+              "title": "全米大ヒット",
+              "sub": "ポスト・イット",
+              "sub2": "世界の定番文具",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "6年越しの「ひらめきの連携」が生んだ名品！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "scroll",
+          "iconColor": "#FDE047",
+          "iconAccent": "#CA8A04",
+          "subjectLabel": "カナリアイエロー",
+          "callouts": [
+            {
+              "title": "計算外の色！",
+              "sub": "意図したデザインではない",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "title": "隣の余り紙",
+              "sub": "試作時に端切れ紙を流用",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "title": "偶然の大正解",
+              "sub": "書類上で目立つ定番色へ",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "fod-cutter-knife-chocolate": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "spark",
+        "color": "#FFDA4D",
+        "secondary": "#FB923C",
+        "leftBadge": "板チョコの溝",
+        "rightBadge": "割れたガラス片",
+        "stat": "1956年 日本発"
+      }
+    },
+    "insights": [
+      {
+        "visual": "cutter_snap_blade"
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "日本発・世界標準の黄金スペック",
+          "bigScore": "刃角 59°",
+          "scoreSub": "切れ味と強度を両立する絶妙な角度",
+          "color": "#38BDF8",
+          "rows": [
+            {
+              "k": "小型刃の標準幅",
+              "v": "9 mm（世界規格）",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "k": "大型刃の標準幅",
+              "v": "18 mm（世界規格）",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "k": "現在の地位",
+              "v": "世界中のメーカーが準拠",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 0,
+          "fromTag": "日本語そのままの原点",
+          "fromText": "折る刃",
+          "fromSub": "おるは（ORUHA）",
+          "toTag": "世界へ羽ばたく社名",
+          "toText": "OLFA",
+          "toSub": "オルファ（呼びやすく工夫）",
+          "explainTitle": "町工場の知恵がそのまま世界ブランドへ！",
+          "explainSub": "「折る刃」由来の社名とともに世界中で愛用"
+        }
+      }
+    ]
+  },
+  "fod-aluminum-foil-sides": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "よくある誤解",
+          "icon": "flame",
+          "title": "調理用の表裏？",
+          "sub": "熱効率が違う説",
+          "note": "✕ 調理目的ではない",
+          "color": "#94A3B8"
+        },
+        "after": {
+          "badge": "工場の真実",
+          "icon": "gear",
+          "title": "2枚重ね圧延",
+          "sub": "破れ防止の製法",
+          "note": "✓ 製造工程の自然な差",
+          "color": "#FFDA4D"
+        },
+        "footer": "光沢面とつや消し面は「作り方」から生まれる！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "コピー用紙の厚さ",
+              "val": "約 0.09 mm",
+              "num": 90,
+              "color": "#94A3B8",
+              "sub": "1枚でもしっかり丈夫",
+              "beat": 0
+            },
+            {
+              "label": "人間の髪の毛",
+              "val": "約 0.08 mm",
+              "num": 80,
+              "color": "#38BDF8",
+              "sub": "かなり細いサイズ",
+              "beat": 0
+            },
+            {
+              "label": "アルミホイル（極薄→2枚重ね圧延!）",
+              "val": "約 0.012 mm",
+              "num": 12,
+              "color": "#FFDA4D",
+              "highlight": true,
+              "beat": 1
+            }
+          ],
+          "footer": "1枚だとすぐ破れるため最終工程で2枚重ねる！"
+        }
+      },
+      {
+        "visual": "aluminum_foil_rollers"
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "使い分け",
+          "left": {
+            "badge": "通常のホイル",
+            "icon": "check",
+            "title": "表裏どっちもOK",
+            "big": "性能差ほぼなし",
+            "desc": "通常の調理は気にせずOK",
+            "color": "#34D399",
+            "meter": 0.5,
+            "beat": 0
+          },
+          "right": {
+            "badge": "くっつかない品",
+            "icon": "warning",
+            "title": "片面シリコーン",
+            "big": "向きを要確認！",
+            "desc": "加工された面に食材をのせる",
+            "color": "#FB7185",
+            "meter": 0.95,
+            "beat": 1
+          },
+          "footer": "通常品は表裏関係なし・専用加工品だけ注意！"
+        }
+      }
+    ]
+  },
+  "fod-doria-yokohama": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "F",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [139.65, 35.44],
+        "scale": 4200,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [139.65, 35.44],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {
+            "name": "神奈川県",
+            "color": "#FFDA4D"
+          }
+        ],
+        "labels": [
+          {
+            "lon": 139.75,
+            "lat": 35.72,
+            "text": "東京",
+            "color": "#94A3B8",
+            "size": 16
+          },
+          {
+            "lon": 139.18,
+            "lat": 35.38,
+            "text": "神奈川県",
+            "color": "#FFDA4D",
+            "size": 19
+          }
+        ],
+        "pins": [
+          {
+            "lon": 139.6503,
+            "lat": 35.4437,
+            "label": "横浜市（発祥地）",
+            "sub": "ホテルニューグランド",
+            "color": "#FFDA4D",
+            "dx": 72,
+            "dy": 52
+          }
+        ],
+        "chips": [
+          {
+            "text": "昭和初期に横浜で誕生",
+            "color": "#FFDA4D"
+          },
+          {
+            "text": "欧州料理ではなく日本発！",
+            "color": "#34D399"
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "昭和初期",
+              "icon": "person",
+              "title": "体調不良の客からの相談",
+              "sub": "喉ごしの良い料理を作ってほしい",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "即興の優しさ",
+              "icon": "bowl",
+              "title": "サリー・ワイル料理長が考案",
+              "sub": "バターライス＋海老のクリーム煮",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "badge": "原型誕生！",
+              "icon": "spark",
+              "title": "シュリンプドリアが大評判",
+              "sub": "チーズをのせオーブンで焼き上げ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "1人の客への思いやりが生んだ日本洋食の名作！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "×",
+          "parts": [
+            {
+              "icon": "temple",
+              "word": "Doria家",
+              "meaning": "伊ジェノバの貴族",
+              "lang": "名前の由来説",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "icon": "flame",
+              "word": "仏技×お米",
+              "meaning": "グラタンとご飯",
+              "lang": "横浜で融合！",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ],
+          "resultTag": "港町・横浜から全国へ",
+          "result": "日本独自の洋食「ドリア」",
+          "resultSub": "欧州の技法と日本のお米が出会って誕生！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "ニューグランド",
+            "sub": "横浜・洋食の聖地",
+            "icon": "building"
+          },
+          "nodes": [
+            {
+              "tag": "昭和初期",
+              "title": "ドリア",
+              "sub": "海老クリーム×ライス",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "tag": "超定番！",
+              "title": "ナポリタン",
+              "sub": "実はここが発祥地",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "tag": "名作甘味",
+              "title": "プリンアラモード",
+              "sub": "豪華スイーツも誕生",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "fod-milk-carton-notch": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "G",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "hand",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "屋根のくぼみ",
+        "rightBadge": "触るだけで分かる",
+        "stat": "優しい識別工夫"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "切欠き有無",
+          "left": {
+            "badge": "くぼみアリ ◎",
+            "icon": "check",
+            "title": "種類別「牛乳」",
+            "big": "生乳 100%",
+            "desc": "500mL以上の紙パックのみ",
+            "color": "#34D399",
+            "meter": 1.0,
+            "beat": 0
+          },
+          "right": {
+            "badge": "くぼみナシ ✕",
+            "icon": "bottle",
+            "title": "ジュース・低脂肪",
+            "big": "加工乳・飲料",
+            "desc": "冷蔵庫でも触ってすぐ判別",
+            "color": "#94A3B8",
+            "meter": 0.15,
+            "beat": 1
+          },
+          "footer": "指先ひとつで「生乳100%の牛乳」を見分けられる！"
+        }
+      },
+      {
+        "visual": "milk_carton_notch"
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "触覚の工夫",
+            "sub": "ユニバーサルデザイン",
+            "icon": "hand"
+          },
+          "nodes": [
+            {
+              "tag": "2001年〜普及",
+              "title": "牛乳の切欠き",
+              "sub": "識別＋開け口を案内",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "浴室の定番",
+              "title": "シャンプーギザ",
+              "sub": "リンスと触って区別",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "tag": "街の配慮",
+              "title": "誰にも優しく",
+              "sub": "日常に広がるデザイン",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "fod-corrugated-cardboard-hat": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "A",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "1856年・英国",
+          "icon": "person",
+          "title": "シルクハット用",
+          "sub": "汗取り・型崩れ防止",
+          "note": "紳士の帽子の内張り！",
+          "color": "#A78BFA"
+        },
+        "after": {
+          "badge": "現代の物流",
+          "icon": "ship",
+          "title": "世界標準の梱包",
+          "sub": "軽くて丈夫な箱",
+          "note": "荷物を守る段ボール",
+          "color": "#FFDA4D"
+        },
+        "footer": "英国紳士の帽子から始まった波形の紙！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "scroll",
+          "iconColor": "#F59E0B",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "1856年 特許の波紙",
+          "callouts": [
+            {
+              "title": "波形（フルート）",
+              "sub": "英ヒーリー＆アレンが特許",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "帽子の汗取り",
+              "sub": "シルクハットの内側に貼付",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "型崩れを防止",
+              "sub": "背の高い紳士帽を補強！",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "world",
+          "center": [15.0, 30.0],
+          "scale": 110,
+          "zoomFrom": 0.90,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [-0.12, 51.5],
+          "insetPos": "bl",
+          "highlightCountries": [
+            {
+              "name": "United Kingdom",
+              "color": "#A78BFA"
+            },
+            {
+              "name": "United States of America",
+              "color": "#38BDF8"
+            },
+            {
+              "name": "Japan",
+              "color": "#FFDA4D"
+            }
+          ],
+          "routes": [
+            {
+              "points": [
+                [-0.12, 51.5],
+                [-38.0, 50.0],
+                [-74.0, 40.7]
+              ],
+              "color": "#38BDF8",
+              "style": "current",
+              "animated": true,
+              "label": "15年後に梱包転用",
+              "labelAt": [-38.0, 52.0],
+              "dy": -16,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": -0.12,
+              "lat": 51.5,
+              "label": "① 1856年 英国",
+              "sub": "帽子用の波形紙特許",
+              "color": "#A78BFA",
+              "dx": 22,
+              "dy": -44,
+              "beat": 0
+            },
+            {
+              "lon": -74.0,
+              "lat": 40.7,
+              "label": "② 1871年 米国",
+              "sub": "ガラス瓶の保護材へ",
+              "color": "#38BDF8",
+              "dx": 0,
+              "dy": 50,
+              "beat": 0
+            },
+            {
+              "lon": 139.7,
+              "lat": 35.7,
+              "label": "③ 1909年 日本",
+              "sub": "国産化＆段ボール命名",
+              "color": "#FFDA4D",
+              "dx": -34,
+              "dy": -48,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "井上貞治郎が「段ボール」と命名",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": "food_corrugated_arch"
+      }
+    ]
+  },
+  "fod-can-opener-chisel": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "缶詰と缶切りの衝撃タイムラグ",
+        "bigScore": "空白の 48年",
+        "scoreSub": "缶詰誕生（1810年）→ 缶切り発明（1858年）",
+        "color": "#FB7185",
+        "rows": [
+          {
+            "k": "初期ラベル指示",
+            "v": "ノミとハンマーで開けろ",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          {
+            "k": "当時の実態",
+            "v": "銃剣や石まで総動員！",
+            "color": "#38BDF8",
+            "beat": 0
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "大違い",
+          "left": {
+            "badge": "1810年 初期缶",
+            "icon": "warning",
+            "title": "極厚の鉄板缶",
+            "big": "ノミ＆ハンマー",
+            "desc": "銃剣や石で切る大工仕事",
+            "color": "#FB7185",
+            "meter": 0.95,
+            "beat": 0
+          },
+          "right": {
+            "badge": "現代の缶詰",
+            "icon": "check",
+            "title": "薄く軽い金属缶",
+            "big": "道具いらず！",
+            "desc": "プルタブで指1本パカッ",
+            "color": "#34D399",
+            "meter": 0.2,
+            "beat": 1
+          },
+          "footer": "初期の缶詰は食べるだけで一苦労だった！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1810年",
+              "icon": "bottle",
+              "title": "ブリキ缶詰特許",
+              "sub": "英デュランド考案",
+              "sub2": "缶切りはまだ無し",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "year": "1858年",
+              "icon": "gear",
+              "title": "初の缶切り特許",
+              "sub": "48年後・米ワーナー",
+              "sub2": "薄い缶が契機に",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "1870年",
+              "icon": "spark",
+              "title": "回転刃が登場",
+              "sub": "現代に近い形へ",
+              "sub2": "家庭の身近な食へ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "缶が薄くなったことで専用道具がついに誕生！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "1810年 缶詰発明（軍用・保存性最優先）",
+              "val": "0年目",
+              "num": 10,
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "label": "1858年 缶切り誕生",
+              "val": "+48年後",
+              "num": 48,
+              "color": "#38BDF8",
+              "sub": "専用工具が登場",
+              "beat": 0
+            },
+            {
+              "label": "1960年代 プルタブ普及",
+              "val": "+約150年後",
+              "num": 150,
+              "color": "#FFDA4D",
+              "highlight": true,
+              "sub": "道具なしでパカッと開封！",
+              "beat": 1
+            }
+          ],
+          "footer": "「保存」から「開けやすさ」へ150年の工夫！"
+        }
+      }
+    ]
+  },
+  "fod-pet-bottle-petaloid": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bottle",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "5枚の花びら底",
+        "rightBadge": "炭酸ガス圧対策",
+        "stat": "ペタロイド形状"
+      }
+    },
+    "insights": [
+      {
+        "visual": "pet_bottle_petaloid"
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "真逆の圧",
+          "left": {
+            "badge": "炭酸ボトル",
+            "icon": "bolt",
+            "title": "外へ膨らむ力",
+            "big": "円柱＋5本足",
+            "desc": "高いガス内圧を均等分散",
+            "color": "#38BDF8",
+            "meter": 0.92,
+            "beat": 0
+          },
+          "right": {
+            "badge": "お茶ボトル",
+            "icon": "thermometer",
+            "title": "内へへこむ力",
+            "big": "四角＋溝設計",
+            "desc": "加熱冷却の減圧を吸収！",
+            "color": "#34D399",
+            "meter": 0.78,
+            "beat": 1
+          },
+          "footer": "炭酸とお茶ではボトルにかかる圧力の向きが真逆！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "昔の炭酸ボトル",
+            "icon": "bottle",
+            "title": "丸底＋黒い台座",
+            "sub": "2つの部品を合体",
+            "note": "分別しにくく手間大",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "現在の一体成形",
+            "icon": "leaf",
+            "title": "花びら1ピース",
+            "sub": "単一素材で自立！",
+            "note": "✓ リサイクルも超簡単",
+            "color": "#34D399"
+          },
+          "footer": "ペタロイド形状は耐圧性とエコを両立する進化！"
+        }
+      }
+    ]
+  },
+  "fod-bag-closure-name": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [178.0, 44.0],
+        "scale": 280,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [-120.51, 46.6],
+        "insetPos": "bl",
+        "highlightCountries": [
+          {
+            "name": "United States of America",
+            "color": "#38BDF8"
+          },
+          {
+            "name": "Japan",
+            "color": "#FFDA4D"
+          }
+        ],
+        "routes": [
+          {
+            "points": [
+              [-120.51, 46.6],
+              [178.0, 46.0],
+              [139.72, 35.81]
+            ],
+            "color": "#FFDA4D",
+            "style": "current",
+            "animated": true,
+            "label": "米国から日本へ！",
+            "labelAt": [178.0, 46.2],
+            "dy": -16
+          }
+        ],
+        "pins": [
+          {
+            "lon": -120.5059,
+            "lat": 46.6021,
+            "label": "米・ヤキマ",
+            "sub": "1952年 リンゴ袋用に誕生",
+            "color": "#38BDF8",
+            "dx": -30,
+            "dy": 50
+          },
+          {
+            "lon": 139.724,
+            "lat": 35.808,
+            "label": "埼玉県川口市",
+            "sub": "日本法人が国内製造",
+            "color": "#FFDA4D",
+            "dx": 32,
+            "dy": 46
+          }
+        ],
+        "chips": [
+          {
+            "text": "正式名：バッグ・クロージャー",
+            "color": "#FFDA4D"
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1952年",
+              "icon": "leaf",
+              "title": "リンゴ袋が原点",
+              "sub": "米パクストン氏",
+              "sub2": "パンではなく果物!",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "year": "飛行機内",
+              "icon": "lightbulb",
+              "title": "機内でひらめく",
+              "sub": "ピーナッツの袋を",
+              "sub2": "プラ片削り試作！",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "year": "世界普及",
+              "icon": "spark",
+              "title": "食パンの定番に",
+              "sub": "素早くパチンと",
+              "sub2": "閉じる名作発明",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "最初は食パンではなくリンゴ袋のために発明！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [137.5, 37.8],
+          "scale": 1460,
+          "zoomFrom": 0.90,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [139.72, 35.81],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {
+              "name": "埼玉県",
+              "color": "#FFDA4D"
+            }
+          ],
+          "routes": [
+            {
+              "points": [
+                [139.72, 35.81],
+                [141.35, 43.06]
+              ],
+              "color": "#38BDF8",
+              "style": "current",
+              "animated": true,
+              "beat": 1
+            },
+            {
+              "points": [
+                [139.72, 35.81],
+                [135.5, 34.69]
+              ],
+              "color": "#34D399",
+              "style": "current",
+              "animated": true,
+              "beat": 1
+            },
+            {
+              "points": [
+                [139.72, 35.81],
+                [130.4, 33.59]
+              ],
+              "color": "#FB7185",
+              "style": "current",
+              "animated": true,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {
+              "lon": 139.724,
+              "lat": 35.808,
+              "label": "埼玉県川口市",
+              "sub": "クイック・ロック日本工場",
+              "color": "#FFDA4D",
+              "dx": 72,
+              "dy": 40,
+              "beat": 0
+            }
+          ],
+          "labels": [
+            {
+              "lon": 141.35,
+              "lat": 42.6,
+              "text": "北海道へ",
+              "color": "#7DD3FC",
+              "size": 15,
+              "beat": 1
+            },
+            {
+              "lon": 135.5,
+              "lat": 34.0,
+              "text": "関西へ",
+              "color": "#A7F3D0",
+              "size": 15,
+              "beat": 1
+            },
+            {
+              "lon": 130.4,
+              "lat": 32.7,
+              "text": "九州へ",
+              "color": "#FDA4AF",
+              "size": 15,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "国内製造は埼玉県川口市！",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "text": "全国のパン工場へ一斉出荷",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "gear",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "計算されたくびれ",
+          "callouts": [
+            {
+              "title": "機械で高速装着",
+              "sub": "工場でパチンと自動密封",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "指でラクに開閉",
+              "sub": "人の手で簡単に外せる形",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "紙製タイプ登場",
+              "sub": "脱プラへ令和のエコ進化",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "fod-stapler-hotchkiss": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "日本での呼び名",
+          "icon": "letter",
+          "title": "ホッチキス",
+          "sub": "海外では全く通じない",
+          "note": "実はアメリカの会社名",
+          "color": "#FB7185"
+        },
+        "after": {
+          "badge": "英語圏の正解",
+          "icon": "globe",
+          "title": "ステープラー",
+          "sub": "Stapler（針＝Staple）",
+          "note": "✓ 世界共通の呼び方",
+          "color": "#34D399"
+        },
+        "footer": "明治に輸入された会社名がそのまま定番語に！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1903年",
+              "icon": "ship",
+              "title": "米国から輸入",
+              "sub": "伊藤喜商店が販売",
+              "sub2": "HOTCHKISS No.1",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "大きな刻印",
+              "icon": "eye",
+              "title": "本体に社名表示",
+              "sub": "道具の名前だと",
+              "sub2": "思われて広まる",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "year": "日本で定着",
+              "icon": "scroll",
+              "title": "一般名詞化！",
+              "sub": "「ホッチキス」が",
+              "sub2": "日本の標準語に",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "本体に大きく記された社名が道具名になった！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "⇄",
+          "parts": [
+            {
+              "icon": "gear",
+              "word": "Stapler",
+              "meaning": "英語圏の正式名",
+              "lang": "留め具＝Staple",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "bolt",
+              "word": "Hotchkiss",
+              "meaning": "創業一族の社名",
+              "lang": "機関銃の連射機構とも縁",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ],
+          "resultTag": "意外なメカニズムの縁",
+          "result": "弾を連続で送る機構と共通！",
+          "resultSub": "海外では「ステープラー」と呼ぶのが正解"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "商標の一般化",
+            "sub": "商品名が道具名に",
+            "icon": "star"
+          },
+          "nodes": [
+            {
+              "tag": "文具①",
+              "title": "ホッチキス",
+              "sub": "正：ステープラー",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "tag": "文具②",
+              "title": "マジック・セロテープ",
+              "sub": "実は有名企業の商標",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "日本発進化",
+              "title": "針なしタイプ",
+              "sub": "エコ文具が世界へ！",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "fod-caesar-salad-mexico": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "F",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "よくある誤解",
+          "icon": "temple",
+          "title": "古代ローマ発？",
+          "sub": "英雄カエサル由来",
+          "note": "✕ 全くの無関係！",
+          "color": "#FB7185"
+        },
+        "after": {
+          "badge": "1924年の真実",
+          "icon": "leaf",
+          "title": "メキシコ誕生！",
+          "sub": "料理人シーザー氏",
+          "note": "✓ 国境の町ティフアナ",
+          "color": "#34D399"
+        },
+        "footer": "名前の響きにだまされる意外なグルメ雑学！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [-116.8, 32.8],
+          "scale": 1750,
+          "zoomFrom": 0.86,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [-117.04, 32.51],
+          "insetPos": "tr",
+          "highlightCountries": [
+            {
+              "name": "Mexico",
+              "color": "#34D399"
+            },
+            {
+              "name": "United States of America",
+              "color": "#38BDF8"
+            }
+          ],
+          "routes": [
+            {
+              "points": [
+                [-118.24, 34.05],
+                [-117.16, 32.72],
+                [-117.04, 32.51]
+              ],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "国境を越えて来店",
+              "labelAt": [-117.65, 33.4],
+              "dx": -62,
+              "dy": 6,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {
+              "lon": -117.1611,
+              "lat": 32.7157,
+              "label": "サンディエゴ（米）",
+              "sub": "当時は禁酒法時代",
+              "color": "#38BDF8",
+              "dx": 82,
+              "dy": -36,
+              "beat": 1
+            },
+            {
+              "lon": -117.0382,
+              "lat": 32.5149,
+              "label": "ティフアナ（メキシコ）",
+              "sub": "1924年 シーザー氏創業",
+              "color": "#FFDA4D",
+              "dx": -56,
+              "dy": 56,
+              "beat": 0
+            }
+          ],
+          "labels": [
+            {
+              "lon": -115.2,
+              "lat": 34.1,
+              "text": "アメリカ",
+              "color": "#7DD3FC",
+              "size": 19
+            },
+            {
+              "lon": -115.2,
+              "lat": 30.8,
+              "text": "メキシコ",
+              "color": "#A7F3D0",
+              "size": 19
+            }
+          ],
+          "chips": [
+            {
+              "text": "考案者：シーザー・カルディーニ",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "text": "米墨国境の町で誕生！",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "米国禁酒法",
+              "icon": "bottle",
+              "title": "お酒を求め国境越え",
+              "sub": "米国の客がティフアナへ連日殺到！",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "大繁盛のピンチ",
+              "icon": "warning",
+              "title": "店の食材が尽きかける",
+              "sub": "残りはロメインレタス・卵・チーズ",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "badge": "客席で即興！",
+              "icon": "spark",
+              "title": "神メニューが偶然誕生",
+              "sub": "目の前で和えるライブ調理が大評判",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "禁酒法の賑わいと残り物食材が生んだ奇跡の一皿！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "元祖レシピ",
+              "icon": "hand",
+              "title": "刻まず手で食す",
+              "sub": "丸ごとの葉のまま",
+              "sub2": "指でつまむ流儀",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "year": "口コミ拡大",
+              "icon": "film",
+              "title": "ハリウッド評判",
+              "sub": "南カリフォルニア",
+              "sub2": "映画人が大絶賛！",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "year": "世界定番",
+              "icon": "globe",
+              "title": "サラダの王様へ",
+              "sub": "世界中で愛される",
+              "sub2": "定番メニューに",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "国境のレストランからハリウッド経由で世界へ！"
+        }
+      }
+    ]
+  },
+  "fod-baumkuchen-hiroshima": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "G",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [132.6, 34.45],
+        "scale": 4400,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [132.45, 34.39],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {
+            "name": "広島県",
+            "color": "#FB7185"
+          }
+        ],
+        "routes": [
+          {
+            "points": [
+              [132.435, 34.303],
+              [132.453, 34.395]
+            ],
+            "color": "#FFDA4D",
+            "style": "current",
+            "animated": true
+          }
+        ],
+        "pins": [
+          {
+            "lon": 132.4536,
+            "lat": 34.3955,
+            "label": "広島県物産陳列館",
+            "sub": "現・原爆ドーム（1919年）",
+            "color": "#FFDA4D",
+            "dx": 72,
+            "dy": -44
+          },
+          {
+            "lon": 132.435,
+            "lat": 34.303,
+            "label": "広島湾・似島",
+            "sub": "ユーハイム氏収容地",
+            "color": "#38BDF8",
+            "dx": -56,
+            "dy": 52
+          }
+        ],
+        "chips": [
+          {
+            "text": "1919年3月4日 日本初販売",
+            "color": "#FFDA4D"
+          },
+          {
+            "text": "広島から全国へ広まった",
+            "color": "#FB7185"
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "第一次大戦",
+              "icon": "ship",
+              "title": "似島に収容",
+              "sub": "独の菓子職人",
+              "sub2": "ユーハイム氏",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "1919.3.4",
+              "icon": "flame",
+              "title": "日本初の販売",
+              "sub": "広島県物産陳列館",
+              "sub2": "焼いて初出品！",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "year": "大好評！",
+              "icon": "heart",
+              "title": "笑顔を結ぶ味",
+              "sub": "行列ができる人気",
+              "sub2": "日本定住の契機",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "戦時下の広島で人と人を笑顔で結んだ洋菓子！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "歴史に残る日本初販売の舞台",
+          "bigScore": "3月4日",
+          "scoreSub": "記念日「バウムクーヘンの日」に制定！",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "1919年の会場",
+              "v": "広島県物産陳列館",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "現在の姿",
+              "v": "後の「原爆ドーム」",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "k": "受け継がれる歴史",
+              "v": "100年以上続く伝統の味",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "tree",
+              "word": "Baum",
+              "meaning": "木（年輪の姿）",
+              "lang": "ドイツ語",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "icon": "spark",
+              "word": "Kuchen",
+              "meaning": "ケーキ・菓子",
+              "lang": "ドイツ語",
+              "color": "#FFDA4D",
+              "beat": 0
+            }
+          ],
+          "resultTag": "長寿と繁栄の縁起菓子",
+          "result": "バウムクーヘン ＝ 木のケーキ",
+          "resultSub": "年輪のような層が100年以上愛され続ける！"
+        }
+      }
+    ]
+  },
+  "fod-tonic-water-quinine": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "A",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bottle",
+        "color": "#38BDF8",
+        "secondary": "#A78BFA",
+        "leftBadge": "紫外線で発光！？",
+        "rightBadge": "正体はキニーネ",
+        "stat": "元マラリア予防薬"
+      }
+    },
+    "insights": [
+      {
+        "visual": "food_tonic_uv_glow"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "tree",
+              "title": "激苦キニーネ薬",
+              "sub": "キナ樹皮のマラリア予防薬",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "icon": "bottle",
+              "title": "炭酸＋砂糖＋ジン",
+              "sub": "飲みやすくする英国人の知恵",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "icon": "spark",
+              "title": "名作「ジン・トニック」誕生",
+              "sub": "熱帯の予防薬が定番カクテルへ！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "国内外の差",
+          "left": {
+            "badge": "海外のトニック",
+            "icon": "bolt",
+            "title": "キニーネ配合",
+            "big": "青白く光る！",
+            "desc": "UVライトで強い蛍光性",
+            "color": "#38BDF8",
+            "meter": 0.95,
+            "beat": 1
+          },
+          "right": {
+            "badge": "日本の市販品",
+            "icon": "check",
+            "title": "別の苦味料使用",
+            "big": "光らない！",
+            "desc": "日本ではキニーネが医薬品",
+            "color": "#94A3B8",
+            "meter": 0.1,
+            "beat": 0
+          },
+          "footer": "国ごとの法律の違いで成分と発光が変わる！"
+        }
+      }
+    ]
+  },
+  "fod-financier-gold-bar": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "etymology",
+        "mode": "morph",
+        "rotateDeg": 0,
+        "fromTag": "フランス語の意味",
+        "fromText": "金融家",
+        "fromSub": "Financier（資産家）",
+        "toTag": "長方形＋黄金色",
+        "toText": "金塊型",
+        "toSub": "金の延べ棒（インゴット）",
+        "explainTitle": "焦がしバターの黄金色で「金の延べ棒」を表現！",
+        "explainSub": "19世紀末のパリ証券取引所前で大ヒット"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [2.35, 48.0],
+          "scale": 1350,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [2.35, 48.86],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {
+              "name": "France",
+              "color": "#FFDA4D"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 2.3,
+              "lat": 46.4,
+              "text": "フランス",
+              "color": "#FFDA4D",
+              "size": 20
+            },
+            {
+              "lon": -1.5,
+              "lat": 52.0,
+              "text": "英国",
+              "color": "#94A3B8",
+              "size": 15
+            }
+          ],
+          "pins": [
+            {
+              "lon": 2.341,
+              "lat": 48.869,
+              "label": "パリ証券取引所前",
+              "sub": "19世紀末・金融家向け菓子",
+              "color": "#FFDA4D",
+              "dx": 52,
+              "dy": -46,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "忙しい金融家の勝負おやつ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "text": "縁起のよい「金の延べ棒」型！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "coin",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#B45309",
+          "subjectLabel": "金融家の機能美",
+          "callouts": [
+            {
+              "title": "背広を汚さない",
+              "sub": "クリームも粉糖も不使用",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "片手でパクッ",
+              "sub": "取引の合間に素早く完食",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "title": "金運の願掛け",
+              "sub": "名も形も「資産家・金塊」",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "決定的な差",
+          "left": {
+            "badge": "マドレーヌ",
+            "icon": "flower",
+            "title": "貝殻型・全卵",
+            "big": "ふんわり軽い",
+            "desc": "卵黄＋卵白と溶かしバター",
+            "color": "#38BDF8",
+            "meter": 0.55,
+            "beat": 0
+          },
+          "right": {
+            "badge": "フィナンシェ",
+            "icon": "coin",
+            "title": "金塊型・卵白のみ",
+            "big": "香ばしく濃厚",
+            "desc": "焦がしバター×アーモンド粉",
+            "color": "#FFDA4D",
+            "meter": 0.9,
+            "beat": 1
+          },
+          "footer": "「卵白だけ×焦がしバター」が黄金の香りの秘密！"
+        }
+      }
+    ]
+  },
+  "fod-hanpen-shark": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "fish",
+        "color": "#38BDF8",
+        "secondary": "#FFFDF7",
+        "leftBadge": "真っ白ふわふわ",
+        "rightBadge": "伝統原料はサメ",
+        "stat": "おでん鍋の秘密"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "fish",
+              "title": "サメの白い身",
+              "sub": "低脂肪で筋繊維が超細かい",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "bowl",
+              "title": "山芋＋卵白",
+              "sub": "じっくり練り無数の空気を保持",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "icon": "spark",
+              "title": "極上のふわふわはんぺん！",
+              "sub": "ヨシキリザメ等が生む伝統の軽さ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "空気の量",
+          "left": {
+            "badge": "かまぼこ",
+            "icon": "gear",
+            "title": "空気を抜いて練る",
+            "big": "弾力プリプリ",
+            "desc": "密度が高くしっかり沈む",
+            "color": "#FB7185",
+            "meter": 0.15,
+            "beat": 0
+          },
+          "right": {
+            "badge": "はんぺん",
+            "icon": "wave",
+            "title": "空気たっぷり混合",
+            "big": "ぷかぷか浮く！",
+            "desc": "噛むとだしがジュワッと溢れる",
+            "color": "#38BDF8",
+            "meter": 0.95,
+            "beat": 1
+          },
+          "footer": "空気の量の違いが「浮く練り物」を生み出す！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [140.4, 37.3],
+          "scale": 2700,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [141.57, 38.9],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {
+              "name": "宮城県",
+              "color": "#38BDF8"
+            },
+            {
+              "name": "東京都",
+              "color": "#FFDA4D"
+            }
+          ],
+          "routes": [
+            {
+              "points": [
+                [141.57, 38.9],
+                [140.9, 37.3],
+                [139.75, 35.68]
+              ],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "身を練り物へ丸ごと活用",
+              "labelAt": [140.8, 37.4],
+              "dx": -84,
+              "dy": 0,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": 141.57,
+              "lat": 38.9,
+              "label": "宮城・気仙沼漁港",
+              "sub": "ヒレはフカヒレ・身は練り物",
+              "color": "#38BDF8",
+              "dx": -78,
+              "dy": -36,
+              "beat": 0
+            },
+            {
+              "lon": 139.75,
+              "lat": 35.68,
+              "label": "関東のおでん文化",
+              "sub": "原材料表示に「さめ」の文字",
+              "color": "#FFDA4D",
+              "dx": -56,
+              "dy": 32,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "サメを余すことなく活かす海の知恵",
+              "color": "#34D399",
+              "beat": 0
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "fod-kanikama-white-fish": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [136.9, 36.8],
+        "scale": 3500,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [136.97, 37.04],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {
+            "name": "石川県",
+            "color": "#FB7185"
+          }
+        ],
+        "labels": [
+          {
+            "lon": 136.65,
+            "lat": 36.56,
+            "text": "金沢",
+            "color": "#CBD5E1",
+            "size": 15
+          },
+          {
+            "lon": 137.2,
+            "lat": 36.7,
+            "text": "富山",
+            "color": "#94A3B8",
+            "size": 15
+          }
+        ],
+        "pins": [
+          {
+            "lon": 136.967,
+            "lat": 37.043,
+            "label": "石川県七尾市",
+            "sub": "1972年 スギヨが世界初開発",
+            "color": "#FFDA4D",
+            "dx": 52,
+            "dy": -46
+          }
+        ],
+        "chips": [
+          {
+            "text": "能登半島生まれの日本発明！",
+            "color": "#FFDA4D"
+          },
+          {
+            "text": "主原料はスケトウダラ等の白身魚",
+            "color": "#38BDF8"
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "本来の開発目標",
+            "icon": "wave",
+            "title": "人工クラゲ！？",
+            "sub": "スギヨが試作するも",
+            "note": "✕ 失敗作が誕生…",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "1972年 大逆転",
+            "icon": "spark",
+            "title": "世界初カニカマ",
+            "sub": "刻むとカニ身に酷似！",
+            "note": "✓ 世界初発売で大ヒット",
+            "color": "#FB7185"
+          },
+          "footer": "「人工クラゲの失敗」から生まれた大発明！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "カニ肉ゼロ！",
+              "icon": "fish",
+              "title": "白身魚のすり身を極薄シートに",
+              "sub": "主原料はスケトウダラなどの白身魚",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "繊維の再現",
+              "icon": "gear",
+              "title": "細かく切れ目を入れ束ねる",
+              "sub": "カニのほぐれる食感を精密再現",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "badge": "仕上げ",
+              "icon": "brush",
+              "title": "カニ風味エキス＋赤色着色",
+              "sub": "味も見た目も本物そっくりに完成！",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ],
+          "footer": "日本の練り物技術が生んだ驚異の食感再現！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "Surimi 世界へ",
+            "sub": "能登発グローバル食品",
+            "icon": "globe"
+          },
+          "nodes": [
+            {
+              "tag": "フランス",
+              "title": "スーパーの定番",
+              "sub": "消費量は世界トップ級",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "アメリカ",
+              "title": "カリフォルニア巻",
+              "sub": "寿司ブームの立役者",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "tag": "国際名称",
+              "title": "Surimi 定着",
+              "sub": "日本語そのまま世界語",
+              "color": "#FB7185",
+              "beat": 0
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "fod-dewar-flask-liquefied-gas": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "1892年の原点",
+          "icon": "flask",
+          "title": "液化ガスの保存",
+          "sub": "極低温研究の実験器具",
+          "note": "飲み物用じゃなかった",
+          "color": "#38BDF8"
+        },
+        "after": {
+          "badge": "1904年〜定番",
+          "icon": "bottle",
+          "title": "日常の魔法瓶",
+          "sub": "熱いお茶も冷たい水も",
+          "note": "サーモスで世界へ普及",
+          "color": "#FFDA4D"
+        },
+        "footer": "実験室の極低温科学が毎日の水筒に生まれ変わった！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "thermometer",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "1892年 デュワー瓶",
+          "callouts": [
+            {
+              "title": "液化ガスの悩み",
+              "sub": "極低温気体がすぐ蒸発",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "二重ガラス＋真空",
+              "sub": "外からの熱移動を遮断",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "title": "内壁の銀メッキ",
+              "sub": "熱放射も鏡のように反射",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [6.5, 51.8],
+          "scale": 1450,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [6.5, 51.8],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {
+              "name": "United Kingdom",
+              "color": "#38BDF8"
+            },
+            {
+              "name": "Germany",
+              "color": "#FFDA4D"
+            }
+          ],
+          "routes": [
+            {
+              "points": [
+                [-0.12, 51.51],
+                [6.5, 52.8],
+                [13.4, 52.52]
+              ],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "特許なし→商品化！",
+              "labelAt": [6.5, 53.0],
+              "dy": -16,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {
+              "lon": -0.12,
+              "lat": 51.51,
+              "label": "1892年 英国",
+              "sub": "デュワー考案・特許取らず",
+              "color": "#38BDF8",
+              "dx": -26,
+              "dy": 48,
+              "beat": 0
+            },
+            {
+              "lon": 13.4,
+              "lat": 52.52,
+              "label": "1904年 ドイツ",
+              "sub": "バーガーがサーモス発売",
+              "color": "#FFDA4D",
+              "dx": 20,
+              "dy": -46,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "発明家は特許料1円も得ず",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "text": "金属ケース化で世界大ヒット",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": "dewar_vacuum_flask"
+      }
+    ]
+  }
+}

@@ -1,0 +1,2183 @@
+{
+  "anm-totoro-grave-fireflies": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": "anm_double_feature_marquee"
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "光と影",
+          "left": {
+            "badge": "光の名作",
+            "icon": "tree",
+            "title": "となりのトトロ",
+            "big": "昭和の自然",
+            "desc": "単体集客を心配された企画",
+            "color": "#34D399",
+            "beat": 0
+          },
+          "right": {
+            "badge": "影の文芸作",
+            "icon": "flame",
+            "title": "火垂るの墓",
+            "big": "戦時下の兄妹",
+            "desc": "高畑勲監督の文芸大作と並走",
+            "color": "#FB923C",
+            "beat": 1
+          },
+          "footer": "正反対の2本とも「昭和の子ども」を描いた名作"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {
+              "icon": "leaf",
+              "title": "トトロの原風景",
+              "sub": "自然との優しい記憶",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "icon": "heart",
+              "title": "火垂るの墓の記憶",
+              "sub": "決して忘れない戦争",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "icon": "spark",
+              "title": "「忘れものを、届けにきました。」",
+              "sub": "1988年バブル景気の日本へ贈る共通コピー",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1988年公開",
+              "icon": "clapper",
+              "title": "興収は控えめ",
+              "sub": "劇場公開当時は",
+              "sub2": "やや苦戦の船出",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "TV＆グッズ",
+              "icon": "tv",
+              "title": "人気が大爆発",
+              "sub": "テレビ放送と",
+              "sub2": "ぬいぐるみで浸透",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "year": "現在まで",
+              "icon": "trophy",
+              "title": "世界の金字塔",
+              "sub": "両作とも世界中で",
+              "sub2": "愛される不朽作へ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "テレビ放送を契機に国民的アニメへ羽ばたいた"
+        }
+      }
+    ]
+  },
+  "anm-laputa-balus": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "crystal",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "滅びの言葉",
+        "rightBadge": "意味は「閉じよ」",
+        "stat": "ラピュタ語"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "巨木と空中庭園",
+              "sub": "崩れずに空の彼方へ昇る！",
+              "depth": "上層・保存",
+              "color": "#059669",
+              "ratio": 1.1,
+              "beat": 1
+            },
+            {
+              "label": "巨大飛行石（中枢）",
+              "sub": "王家に伝わる封印の呪文が発動",
+              "depth": "閉じよ！",
+              "color": "#0284C7",
+              "ratio": 1.0,
+              "beat": 0
+            },
+            {
+              "label": "強大な科学兵器・軍事施設",
+              "sub": "封印によって下部だけが崩壊",
+              "depth": "下層・崩壊",
+              "color": "#7C2D12",
+              "ratio": 1.1,
+              "beat": 1
+            }
+          ],
+          "movers": [
+            {
+              "icon": "tree",
+              "x": 405,
+              "fromY": 160,
+              "toY": 52,
+              "color": "#34D399",
+              "beat": 1
+            }
+          ],
+          "footer": "破壊でなく「強大な兵器を封印」する最後の切り札"
+        }
+      },
+      {
+        "visual": "balus_tweet_spike"
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "fromTag": "ラピュタ語（作中）",
+          "fromText": "バルス",
+          "fromSub": "意味：閉じよ",
+          "toTag": "トルコ語（偶然一致）",
+          "toText": "Barış",
+          "toSub": "バルシュ＝平和",
+          "explainTitle": "「閉じよ」と「平和」の奇跡的な響き",
+          "explainSub": "兵器を封じて平和を守る結末と見事に重なる！"
+        }
+      }
+    ]
+  },
+  "anm-anpanman-guinness": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "F",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "ギネス世界記録（2009年認定）",
+        "bigScore": "1,768体",
+        "scoreSub": "登場キャラクターが最も多いアニメシリーズ",
+        "color": "#FFDA4D",
+        "rows": [
+          {
+            "k": "認定作品",
+            "v": "それいけ!アンパンマン",
+            "color": "#FB7185",
+            "beat": 0
+          },
+          {
+            "k": "放送開始",
+            "v": "1988年〜長寿継続中",
+            "color": "#38BDF8",
+            "beat": 0
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "1,768体＋",
+            "sub": "世界一を更新中",
+            "icon": "trophy"
+          },
+          "nodes": [
+            {
+              "tag": "主役たち",
+              "title": "パンの仲間",
+              "sub": "1988年から登場",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "tag": "グルメ系",
+              "title": "料理・お菓子",
+              "sub": "多彩な食べ物キャラ",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "tag": "意外な題材",
+              "title": "文房具・日用品",
+              "sub": "身の回り何でも登場",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "tag": "2009年以降",
+              "title": "記録を更新中",
+              "sub": "今も新キャラ続々!",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "1973年 絵本当初",
+            "icon": "book",
+            "title": "大人から賛否両論",
+            "sub": "顔を食べさせる設定",
+            "note": "でも子どもたちは熱狂！",
+            "color": "#FB7185"
+          },
+          "after": {
+            "badge": "1988年〜 TVアニメ",
+            "icon": "tv",
+            "title": "国民的ヒーローへ",
+            "sub": "親子で愛される存在",
+            "note": "日本テレビ系長寿作に定着",
+            "color": "#FFDA4D"
+          },
+          "footer": "子どもたちの真っ直ぐな支持が歴史を作った"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "作者の原点",
+              "icon": "warning",
+              "title": "戦争中の「飢え」を経験",
+              "sub": "やなせたかし氏が体験した苦しみ",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "badge": "不変の哲学",
+              "icon": "bowl",
+              "title": "ひっくり返らない正義",
+              "sub": "困った人に食べ物を分けること",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "badge": "キャラの想い",
+              "icon": "heart",
+              "title": "生きる喜びを届ける",
+              "sub": "多彩な食べ物キャラに温かな願い",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ],
+          "footer": "食べ物を分け合う優しさが全キャラの核にある"
+        }
+      }
+    ]
+  },
+  "anm-ponyo-brunhilde": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "G",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "父が呼ぶ本名",
+          "icon": "fish",
+          "title": "ブリュンヒルデ",
+          "sub": "カッコいい戦乙女の名",
+          "note": "魔法使いフジモトの娘",
+          "color": "#38BDF8"
+        },
+        "after": {
+          "badge": "おなじみの愛称",
+          "icon": "heart",
+          "title": "ポニョ",
+          "sub": "5歳の宗介が名付けた！",
+          "note": "運命を変えた優しい呼び名",
+          "color": "#FB7185"
+        },
+        "footer": "可愛らしいポニョには壮大な本名があった！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "ポニョ",
+            "sub": "本名ブリュンヒルデ",
+            "icon": "fish"
+          },
+          "nodes": [
+            {
+              "tag": "母・海の女神",
+              "title": "グランマンマーレ",
+              "sub": "海を統べる存在",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "父・魔法使い",
+              "title": "フジモト",
+              "sub": "本名で呼ぶ父",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "tag": "名付け親",
+              "title": "5歳の宗介",
+              "sub": "空き瓶から救出!",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [13.0, 56.5],
+          "scale": 760,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [11.6, 50.0],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {"name": "Norway", "color": "#0284C7"},
+            {"name": "Sweden", "color": "#0369A1"},
+            {"name": "Germany", "color": "#F59E0B"}
+          ],
+          "routes": [
+            {
+              "points": [[14.5, 62.5], [13.0, 56.0], [11.58, 49.95]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "神話 → 楽劇",
+              "labelAt": [13.0, 56.0],
+              "dx": 66,
+              "dy": 0,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": 14.5,
+              "lat": 62.5,
+              "label": "北欧神話",
+              "sub": "戦乙女ブリュンヒルデ",
+              "color": "#38BDF8",
+              "dx": 74,
+              "dy": -26,
+              "beat": 0
+            },
+            {
+              "lon": 11.58,
+              "lat": 49.95,
+              "label": "独・バイロイト",
+              "sub": "ワーグナー『ワルキューレ』",
+              "color": "#FFDA4D",
+              "dx": 78,
+              "dy": 22,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {"text": "制作中に宮崎監督がワーグナーを愛聴", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "TVアニメ1話（30分）",
+              "val": "約4,000枚",
+              "num": 4000,
+              "color": "#64748B",
+              "beat": 0
+            },
+            {
+              "label": "一般的な劇場アニメ",
+              "val": "約6万枚",
+              "num": 60000,
+              "color": "#38BDF8",
+              "sub": "CG併用も一般的",
+              "beat": 0
+            },
+            {
+              "label": "崖の上のポニョ（2008）",
+              "val": "約17万枚!",
+              "num": 170000,
+              "highlight": true,
+              "sub": "CG一切なし・全編手描き!",
+              "beat": 1
+            }
+          ],
+          "footer": "手描き約17万枚が生き物のようにうねる海を生んだ"
+        }
+      }
+    ]
+  },
+  "anm-demon-slayer-mugen-40b": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "A",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "日本映画史上初の大台突破",
+        "bigScore": "400億円",
+        "scoreSub": "『鬼滅の刃 無限列車編』国内興行収入",
+        "color": "#FFDA4D",
+        "rows": [
+          {
+            "k": "公開開始",
+            "v": "2020年10月16日",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          {
+            "k": "400億到達",
+            "v": "2021年5月正式発表!",
+            "color": "#FB7185",
+            "beat": 0
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "公開約2か月余（歴代1位）",
+              "val": "324億円超",
+              "num": 324,
+              "color": "#38BDF8",
+              "sub": "千と千尋の記録を更新!",
+              "beat": 0
+            },
+            {
+              "label": "公開約7か月（2021年5月）",
+              "val": "400億円突破",
+              "num": 404,
+              "highlight": true,
+              "sub": "日本映画史で前人未到!",
+              "beat": 1
+            }
+          ],
+          "footer": "わずか約7か月で前人未到の400億円へ到達"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {
+              "icon": "tv",
+              "title": "TV最終話の直後",
+              "sub": "物語が切れ目なく接続",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "flame",
+              "title": "ufotableの映像美",
+              "sub": "圧巻の作画と演出",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "trophy",
+              "title": "第44回 日本アカデミー賞",
+              "sub": "最優秀アニメ賞など映画・音楽賞を席巻!",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "熱い生き様",
+              "icon": "flame",
+              "title": "炭治郎＆煉獄",
+              "sub": "子どもから大人まで",
+              "sub2": "日本中が涙した!",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "year": "配信の追い風",
+              "icon": "tv",
+              "title": "動画配信で拡大",
+              "sub": "幅広い世代へと",
+              "sub2": "人気が一気に浸透",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "year": "社会貢献",
+              "icon": "building",
+              "title": "映画館を支える",
+              "sub": "コロナ禍の劇場を",
+              "sub2": "力強く牽引した!",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "熱い感動と配信の広がりが映画館を支えた"
+        }
+      }
+    ]
+  },
+  "anm-koma-uchi-3": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "film",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "毎秒24コマ",
+        "rightBadge": "作画は毎秒8枚",
+        "stat": "3コマ打ち"
+      }
+    },
+    "insights": [
+      {
+        "visual": "koma_uchi_3_filmstrip"
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "1コマ打ち（フルアニメ）",
+              "val": "24枚 / 秒",
+              "num": 24,
+              "color": "#FB7185",
+              "sub": "1コマずつ絵を替える超滑らか作画",
+              "beat": 0
+            },
+            {
+              "label": "2コマ打ち",
+              "val": "12枚 / 秒",
+              "num": 12,
+              "color": "#38BDF8",
+              "sub": "非常に滑らかな動き",
+              "beat": 0
+            },
+            {
+              "label": "3コマ打ち（日本TV主流）",
+              "val": "8枚 / 秒",
+              "num": 8,
+              "highlight": true,
+              "sub": "毎週30分の基本",
+              "beat": 1
+            }
+          ],
+          "footer": "毎週30分を届ける日本TVアニメは3コマ打ちが基本"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "緩急",
+          "left": {
+            "badge": "普段のシーン",
+            "icon": "film",
+            "title": "3コマ打ちで溜める",
+            "big": "8枚 / 秒",
+            "desc": "リズムを整えメリハリを作る",
+            "color": "#38BDF8",
+            "meter": 0.35,
+            "beat": 0
+          },
+          "right": {
+            "badge": "ここぞの見せ場",
+            "icon": "bolt",
+            "title": "1〜2コマへ切替!",
+            "big": "12〜24枚/秒",
+            "desc": "一気に動きが爆発する大迫力",
+            "color": "#FFDA4D",
+            "meter": 0.96,
+            "beat": 1
+          },
+          "footer": "単なる節約でない「緩急のギャップ」が日本独自の表現"
+        }
+      }
+    ]
+  },
+  "anm-astro-boy-1963": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "clock_diff",
+        "mode": "calendar",
+        "left": {
+          "month": "1963年1月",
+          "day": "1日",
+          "sub": "元日スタート！",
+          "note": "フジテレビ系列",
+          "color": "#38BDF8"
+        },
+        "right": {
+          "month": "日本初TV連続",
+          "day": "30分",
+          "sub": "『鉄腕アトム』",
+          "note": "虫プロ・全193話",
+          "color": "#FFDA4D"
+        },
+        "jumpLabel": "歴史開幕",
+        "footer": "1963年元日、日本アニメ史の幕が上がった！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "日本初の30分連続テレビアニメ",
+          "bigScore": "全193話",
+          "scoreSub": "国産ロボットアニメ第1号の伝説",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "原作・制作",
+              "v": "手塚治虫 ／ 虫プロ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "放送形態",
+              "v": "フジテレビ系 毎週30分",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "k": "社会的反響",
+              "v": "前代未聞の挑戦で大ブーム",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {
+              "icon": "film",
+              "title": "リミテッド手法",
+              "sub": "3コマ打ち・止め絵を確立",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "coin",
+              "title": "版権ビジネス",
+              "sub": "商品化権で制作費を補う",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "icon": "star",
+              "title": "現代アニメの礎を確立！",
+              "sub": "制作手法とビジネスモデルが今に続く",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1963年1月",
+              "icon": "rocket",
+              "title": "鉄腕アトム",
+              "sub": "TVアニメ元年の",
+              "sub2": "大ヒット起点!",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "1963年秋",
+              "icon": "gear",
+              "title": "鉄人28号など",
+              "sub": "10月鉄人・11月",
+              "sub2": "エイトマン続々",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "year": "1965年",
+              "icon": "spark",
+              "title": "ジャングル大帝",
+              "sub": "日本初の本格",
+              "sub2": "カラー連続作へ!",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "アトムの大成功が名作ラッシュとカラー時代を呼んだ"
+        }
+      }
+    ]
+  },
+  "anm-one-cour-3months": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "calendar",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "1年 ÷ 4",
+        "rightBadge": "約12〜13話",
+        "stat": "1クール＝3か月"
+      }
+    },
+    "insights": [
+      {
+        "visual": "one_cour_calendar_grid"
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "fromTag": "フランス語（語源）",
+          "fromText": "cours",
+          "fromSub": "意味：流れ・期間・課程",
+          "toTag": "日本の放送用語",
+          "toText": "クール",
+          "toSub": "英語courseと同じ仲間",
+          "explainTitle": "英語の「cool（涼しい）」ではない！",
+          "explainSub": "放送の「ひと区切りの期間」を表すフランス語由来"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "違い",
+          "left": {
+            "badge": "海外の単位",
+            "icon": "globe",
+            "title": "シーズン（Season）",
+            "big": "作品のまとまり",
+            "desc": "物語単位で話数は作品次第",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "日本の単位",
+            "icon": "tv",
+            "title": "クール（Cour）",
+            "big": "3か月間の枠",
+            "desc": "今や海外ファンにも通じる!",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "日本独自の「クール」が世界共通のアニメ用語に！"
+        }
+      }
+    ]
+  },
+  "anm-ghibli-name-origin": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [13.5, 33.5],
+        "scale": 640,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [13.5, 33.5],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "Libya", "color": "#F59E0B"},
+          {"name": "Italy", "color": "#FB7185"}
+        ],
+        "routes": [
+          {
+            "points": [[15.0, 26.5], [14.5, 33.5], [12.5, 41.9]],
+            "color": "#FFDA4D",
+            "style": "current",
+            "animated": true,
+            "label": "熱風 Ghibli",
+            "labelAt": [14.5, 33.8],
+            "dx": 66,
+            "dy": 0,
+            "beat": 0
+          }
+        ],
+        "pins": [
+          {
+            "lon": 15.0,
+            "lat": 26.5,
+            "label": "サハラ砂漠",
+            "sub": "熱風の発生源",
+            "color": "#F59E0B",
+            "dx": -72,
+            "dy": 14,
+            "beat": 0
+          },
+          {
+            "lon": 12.5,
+            "lat": 41.9,
+            "label": "イタリア",
+            "sub": "熱風をGhibliと呼ぶ",
+            "color": "#FB7185",
+            "dx": 74,
+            "dy": -16,
+            "beat": 0
+          }
+        ],
+        "chips": [
+          {"text": "由来は「サハラ砂漠に吹く熱風」", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "元の意味",
+              "icon": "flame",
+              "title": "サハラ砂漠の熱風",
+              "sub": "イタリア語で「Ghibli」と呼ぶ",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "badge": "軍用機の愛称",
+              "icon": "compass",
+              "title": "カプローニ社製・偵察爆撃機",
+              "sub": "第二次大戦中のイタリア機の名",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "宮崎駿が命名",
+              "icon": "spark",
+              "title": "「アニメ界に旋風を起こそう」",
+              "sub": "大の飛行機好きならではの社名!",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "砂漠の熱風とイタリア軍用機への愛が社名を生んだ"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "イタリア語本来の音",
+            "icon": "letter",
+            "title": "「ギブリ」",
+            "sub": "Ghibli の正しい発音",
+            "note": "高級車マセラティの車名も",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "偶然の読み間違い",
+            "icon": "star",
+            "title": "「ジブリ」",
+            "sub": "宮崎監督がこう読んで命名",
+            "note": "今や世界共通ブランドに！",
+            "color": "#FFDA4D"
+          },
+          "footer": "読み間違いから生まれた響きが世界中へ定着した"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1984年",
+              "icon": "leaf",
+              "title": "ナウシカ成功",
+              "sub": "スタジオ設立の",
+              "sub2": "大きなきっかけに",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "year": "1985年設立",
+              "icon": "building",
+              "title": "ジブリ誕生",
+              "sub": "第1作『ラピュタ』",
+              "sub2": "から歴史が始動!",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "40年超の歩み",
+              "icon": "globe",
+              "title": "世界へ旋風",
+              "sub": "願いどおり世界の",
+              "sub2": "アニメ史を揺さぶる",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "社名に込めた願いどおり世界へ熱風を起こし続けた"
+        }
+      }
+    ]
+  },
+  "anm-akira-year-2019": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [139.68, 35.68],
+        "scale": 6200,
+        "zoomFrom": 0.86,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [139.7, 35.7],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {"name": "東京都", "color": "#FB7185"},
+          {"name": "神奈川県", "color": "#0369A1"},
+          {"name": "千葉県", "color": "#0369A1"}
+        ],
+        "zones": [
+          {
+            "lon": 139.75,
+            "lat": 35.65,
+            "radiusPx": 38,
+            "color": "#FFDA4D",
+            "beat": 0
+          }
+        ],
+        "pins": [
+          {
+            "lon": 139.69,
+            "lat": 35.69,
+            "label": "ネオ東京（2019）",
+            "sub": "映画『AKIRA』の舞台",
+            "color": "#FFDA4D",
+            "dx": -54,
+            "dy": 62,
+            "beat": 0
+          },
+          {
+            "lon": 139.77,
+            "lat": 35.64,
+            "label": "2020 東京五輪",
+            "sub": "30年以上前に的中!",
+            "color": "#FB7185",
+            "dx": 106,
+            "dy": -46,
+            "beat": 0
+          }
+        ],
+        "chips": [
+          {"text": "1988年公開作が描いた2019年の東京", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {
+            "month": "1988年公開",
+            "day": "2019",
+            "sub": "ネオ東京の舞台",
+            "note": "翌2020五輪を建設中",
+            "color": "#38BDF8"
+          },
+          "right": {
+            "month": "現実の世界",
+            "day": "2020",
+            "sub": "東京五輪が的中!",
+            "note": "「中止だ中止」落書きも",
+            "color": "#FB7185"
+          },
+          "jumpLabel": "32年後一致",
+          "footer": "30年以上前に東京五輪と延期騒動まで重なり仰天！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "film",
+          "iconColor": "#FB7185",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "AKIRAの映像革命",
+          "callouts": [
+            {
+              "title": "セル画 約15万枚",
+              "sub": "当時異例の超密度作画",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "300色超の色彩",
+              "sub": "夜のネオ東京を緻密表現",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "title": "プレスコ手法",
+              "sub": "声先録りで口を精密一致",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "AKIRA",
+            "sub": "サイバーパンク金字塔",
+            "icon": "bolt"
+          },
+          "nodes": [
+            {
+              "tag": "伝説のカット",
+              "title": "金田バイク横滑り",
+              "sub": "AKIRAスライド",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "tag": "世界へ波及",
+              "title": "オマージュ続出",
+              "sub": "海外映画やMVも!",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "評価を一変",
+              "title": "大人も唸る芸術",
+              "sub": "日本アニメの地位向上",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "anm-doraemon-2112": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "F",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "ドラえもん 公式誕生プロフィール",
+        "bigScore": "2112.9.3",
+        "scoreSub": "22世紀の工場で生まれたネコ型ロボット",
+        "color": "#38BDF8",
+        "rows": [
+          {
+            "k": "誕生年の特徴",
+            "v": "前から読んでも「2112」",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          {
+            "k": "謎の統一数字",
+            "v": "公式数値が「129.3」!",
+            "color": "#FB7185",
+            "beat": 0
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": "doraemon_1293_ruler"
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "同目線",
+          "left": {
+            "badge": "1969年 連載開始時",
+            "icon": "person",
+            "title": "小4女子の平均身長",
+            "big": "129.3 cm",
+            "desc": "当時の統計データが由来",
+            "color": "#38BDF8",
+            "meter": 0.72,
+            "beat": 0
+          },
+          "right": {
+            "badge": "作者の優しさ",
+            "icon": "heart",
+            "title": "のび太と同じ高さ",
+            "big": "129.3 cm",
+            "desc": "見下ろさず寄り添うこだわり",
+            "color": "#FFDA4D",
+            "meter": 0.72,
+            "beat": 1
+          },
+          "footer": "藤子・F・不二雄先生の温かい想いが数字に宿る"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "2112年 誕生直後",
+            "icon": "star",
+            "title": "黄色＆耳あり",
+            "sub": "工場出荷時の本来の姿",
+            "note": "ネズミに耳をかじられ…",
+            "color": "#FBBF24"
+          },
+          "after": {
+            "badge": "涙の末の変化",
+            "icon": "drop",
+            "title": "青＆耳なし",
+            "sub": "泣き続けて塗装がはげた!",
+            "note": "おなじみの青い姿へ",
+            "color": "#38BDF8"
+          },
+          "footer": "1995年映画『2112年 ドラえもん誕生』の波乱秘話"
+        }
+      }
+    ]
+  },
+  "anm-sazae-san-guinness": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "G",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "ギネス世界記録・最長テレビアニメ",
+        "bigScore": "1969年〜",
+        "scoreSub": "半世紀以上続く国民的アニメ『サザエさん』",
+        "color": "#FFDA4D",
+        "rows": [
+          {
+            "k": "初回放送日",
+            "v": "1969年10月5日",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          {
+            "k": "不動の放送枠",
+            "v": "毎週日曜 18時30分",
+            "color": "#34D399",
+            "beat": 0
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "clocks",
+          "clocks": [
+            {
+              "label": "1969年10月5日",
+              "hour": 6,
+              "min": 30,
+              "timeText": "日曜 18:30",
+              "sub": "4コマ原作で放送開始",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "label": "半世紀後の現在",
+              "hour": 6,
+              "min": 30,
+              "timeText": "日曜 18:30",
+              "sub": "2013年ギネス認定・更新中",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "diffBadge": "55年超",
+          "footer": "半世紀以上も放送枠を変えず世界最長を更新中！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "1969年 放送初期",
+            "icon": "bolt",
+            "title": "ドタバタ喜劇",
+            "sub": "絵柄も濃く勢い満点",
+            "note": "今とはかなり違う作風",
+            "color": "#FB7185"
+          },
+          "after": {
+            "badge": "現在の定番作風",
+            "icon": "heart",
+            "title": "温かい家族劇",
+            "sub": "視聴者の声とともに変化",
+            "note": "日曜夕方の象徴として定着",
+            "color": "#34D399"
+          },
+          "footer": "視聴者とともに歩み国民的ホームドラマへ進化"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1969年〜",
+              "icon": "brush",
+              "title": "手塗りセル画",
+              "sub": "職人が1枚ずつ",
+              "sub2": "丁寧に彩色制作",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "2000年代",
+              "icon": "gear",
+              "title": "デジタル移行",
+              "sub": "アニメ界全体が",
+              "sub2": "次々デジタル化",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "2013年秋まで",
+              "icon": "trophy",
+              "title": "国内最後の砦",
+              "sub": "最後までセル画を",
+              "sub2": "守り抜いた職人技",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "国内TVアニメで最後までセル画を貫いた伝統の記録"
+        }
+      }
+    ]
+  },
+  "anm-cagliostro-miyazaki": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "A",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "clapper",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "1979年公開",
+        "rightBadge": "38歳の初監督",
+        "stat": "カリオストロの城"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "gauge",
+          "value": "約5か月",
+          "ratio": 0.24,
+          "minLabel": "0か月",
+          "maxLabel": "通常2年",
+          "label": "脚本・絵コンテから完成までの超突貫制作！",
+          "sub": "大塚康生ら精鋭が結集し名カーチェイス誕生",
+          "color": "#FFDA4D"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1979年公開",
+              "icon": "warning",
+              "title": "興行面は苦戦",
+              "sub": "前作『複製人間』",
+              "sub2": "を下回るスタート",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "year": "名画座・TV",
+              "icon": "tv",
+              "title": "熱狂が拡大!",
+              "sub": "テレビ放送のたび",
+              "sub2": "口コミで再評価",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "year": "40年超の今",
+              "icon": "trophy",
+              "title": "不朽の名作へ",
+              "sub": "公開時の苦戦から",
+              "sub2": "見事な大逆転!",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "テレビ放送と口コミで不朽の名作へ大逆転した伝説"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "clock",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#38BDF8",
+          "subjectLabel": "ジブリDNAの原点",
+          "callouts": [
+            {
+              "title": "時計塔の大活劇",
+              "sub": "壮大な立体アクション",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "ミートボールパスタ",
+              "sub": "名物ジブリ飯の源流",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "title": "「あなたの心です」",
+              "sub": "銭形警部・不朽の名台詞",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "anm-pokemon-alola-champion": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "ポケモン・サトシ 悲願の初戴冠",
+        "bigScore": "22年越し",
+        "scoreSub": "アローラ地方でついに地方リーグ初優勝!",
+        "color": "#FFDA4D",
+        "rows": [
+          {
+            "k": "初優勝の舞台",
+            "v": "アローラ地方（7度目）",
+            "color": "#34D399",
+            "beat": 0
+          },
+          {
+            "k": "長い挑戦の歩み",
+            "v": "1997年 → 2019年9月",
+            "color": "#38BDF8",
+            "beat": 0
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "カントー〜イッシュ（5地方）",
+              "val": "ベスト16〜4",
+              "num": 50,
+              "color": "#64748B",
+              "sub": "悔し涙の連続",
+              "beat": 0
+            },
+            {
+              "label": "カロス地方（6度目）",
+              "val": "惜しくも準優勝",
+              "num": 84,
+              "color": "#38BDF8",
+              "sub": "頂点まであと一歩",
+              "beat": 0
+            },
+            {
+              "label": "アローラ地方（7度目）",
+              "val": "悲願の初優勝!",
+              "num": 100,
+              "highlight": true,
+              "sub": "決勝でグラジオを撃破!",
+              "beat": 1
+            }
+          ],
+          "footer": "6度の敗退を越え22年越し7度目の正直で栄冠！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "wave",
+          "mode": "pulse",
+          "coreLabel": "優勝!",
+          "coreColor": "#FFDA4D",
+          "pulseColor": "#38BDF8",
+          "callouts": [
+            {
+              "val": "初代王者",
+              "label": "マナーロ大会制覇",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "val": "ルガルガン",
+              "label": "決勝で勝利を決定",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "val": "世界が祝福",
+              "label": "ニュース速報級の話題",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "2019年9月",
+              "icon": "medal",
+              "title": "アローラ初代チャンピオン",
+              "sub": "地方リーグ制覇が次への扉に",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "世界大会へ",
+              "icon": "globe",
+              "title": "歴代王者らの頂上決戦",
+              "sub": "ポケモンワールドチャンピオンシップス",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "badge": "26年の旅",
+              "icon": "trophy",
+              "title": "無敗ダンデを破り世界王者!",
+              "sub": "諦めない姿が世代を超えて感動",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "アローラ初優勝からついに世界の頂点へ！"
+        }
+      }
+    ]
+  },
+  "anm-genga-douga": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "一般的な意味",
+          "icon": "tv",
+          "title": "ムービー映像",
+          "sub": "YouTubeや映画など",
+          "note": "完成した映像全般",
+          "color": "#64748B"
+        },
+        "after": {
+          "badge": "アニメ業界の意味",
+          "icon": "brush",
+          "title": "作画の専門工程",
+          "sub": "原画の清書＆中割り",
+          "note": "間のコマを描きつなぐ仕事!",
+          "color": "#FFDA4D"
+        },
+        "footer": "業界の「動画」はムービーでなく超重要な作画工程！"
+      }
+    },
+    "insights": [
+      {
+        "visual": "genga_vs_douga_anim"
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "brush",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "動画マンの職人技",
+          "callouts": [
+            {
+              "title": "1話 3千〜5千枚",
+              "sub": "30分アニメの膨大な枚数",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "寸分の隙間なし",
+              "sub": "次の彩色で色漏れを防止",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "精密な清書線",
+              "sub": "1本ずつ丁寧に描き起こす",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "新人の登竜門",
+              "icon": "brush",
+              "title": "「動画マン」から修業開始",
+              "sub": "確かな線と動きの基礎を習得",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "キャリアアップ",
+              "icon": "star",
+              "title": "腕を磨き「原画マン」へ",
+              "sub": "名アニメーターも歩んだ道",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "badge": "EDクレジット",
+              "icon": "film",
+              "title": "「動画」欄に要注目！",
+              "sub": "滑らかな動きを支える立役者たち",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "エンドロールの「動画」欄は動きの立役者たち！"
+        }
+      }
+    ]
+  },
+  "anm-hakujaden-1958": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "film",
+        "color": "#FFDA4D",
+        "secondary": "#34D399",
+        "leftBadge": "1958年公開",
+        "rightBadge": "東映動画制作",
+        "stat": "日本初カラー長編"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [129.0, 34.0],
+          "scale": 900,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [130.0, 35.0],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {"name": "China", "color": "#FB7185"},
+            {"name": "Japan", "color": "#FFDA4D"}
+          ],
+          "routes": [
+            {
+              "points": [[120.15, 30.27], [129.5, 33.5], [139.69, 35.69]],
+              "color": "#34D399",
+              "style": "current",
+              "animated": true,
+              "label": "民間説話→アニメ化",
+              "labelAt": [129.5, 33.5],
+              "dy": -16,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": 120.15,
+              "lat": 30.27,
+              "label": "中国・杭州",
+              "sub": "許仙と白娘の恋物語",
+              "color": "#FB7185",
+              "dx": 0,
+              "dy": 50,
+              "beat": 0
+            },
+            {
+              "lon": 139.69,
+              "lat": 35.69,
+              "label": "日本・東映動画",
+              "sub": "1958年公開・海外でも高評価",
+              "color": "#FFDA4D",
+              "dx": -18,
+              "dy": -50,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {"text": "東洋のディズニーを目指した歴史的挑戦", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "声優たった2人",
+            "sub": "全キャラを熱演!",
+            "icon": "mic"
+          },
+          "nodes": [
+            {
+              "tag": "全男性キャラ",
+              "title": "森繁久彌",
+              "sub": "主人公から悪役まで",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "全女性キャラ",
+              "title": "宮城まり子",
+              "sub": "白娘ほか自在に演じ分け",
+              "color": "#F472B6",
+              "beat": 0
+            },
+            {
+              "tag": "動物キャラも!",
+              "title": "パンダ・ネコ等",
+              "sub": "可愛らしい鳴き声も2人",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "tag": "圧巻の演技力",
+              "title": "映画に命を宿す",
+              "sub": "伝説のキャスティング",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1958年 映画館",
+              "icon": "heart",
+              "title": "高3の宮崎駿",
+              "sub": "ヒロイン白娘に",
+              "sub2": "衝撃の恋をする!",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "year": "進路が決定",
+              "icon": "brush",
+              "title": "アニメ界を志す",
+              "sub": "東映動画へ進み",
+              "sub2": "巨匠への第一歩",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "現代へ続く",
+              "icon": "star",
+              "title": "ジブリ名作群",
+              "sub": "本作がなければ",
+              "sub2": "生まれなかった!?",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "高校時代の宮崎駿の人生を変えた歴史的1作"
+        }
+      }
+    ]
+  },
+  "anm-ova-dallos": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "F",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "orbit",
+        "mode": "orbit",
+        "centerBody": {
+          "label": "地球",
+          "r": 38,
+          "color": "#38BDF8"
+        },
+        "rings": [
+          {
+            "rx": 146,
+            "ry": 84,
+            "r": 20,
+            "color": "#FFDA4D",
+            "label": "月面ダロス",
+            "speed": 1.0,
+            "startDeg": -25,
+            "beat": 0
+          }
+        ],
+        "badges": [
+          {
+            "k": "1983年12月 発売",
+            "v": "世界初のOVA!",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          {
+            "k": "TVも劇場も経ず",
+            "v": "ビデオで直接販売",
+            "color": "#38BDF8",
+            "beat": 0
+          }
+        ],
+        "footer": "月面開拓民の独立を描く世界初OVA『ダロス』！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "革命",
+          "left": {
+            "badge": "従来のアニメ",
+            "icon": "tv",
+            "title": "TV放送・劇場公開",
+            "big": "枠の制約あり",
+            "desc": "スポンサーや放送規制の縛り",
+            "color": "#94A3B8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "1983年 世界初OVA",
+            "icon": "rocket",
+            "title": "ビデオで直販!",
+            "big": "硬派SFを実現",
+            "desc": "月面独立を描く前代未聞の挑戦",
+            "color": "#38BDF8",
+            "beat": 1
+          },
+          "footer": "家庭用ビデオ普及期に生まれた「放送しないアニメ」"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "ダロス 全4巻",
+            "sub": "スタジオぴえろ制作",
+            "icon": "film"
+          },
+          "nodes": [
+            {
+              "tag": "監督タッグ①",
+              "title": "鳥海永行",
+              "sub": "実力派ベテラン監督",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "監督タッグ②",
+              "title": "押井守",
+              "sub": "のちの『攻殻機動隊』",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "tag": "ユニーク発売順",
+              "title": "第2巻を最初に!",
+              "sub": "物語構成上の異例展開",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "1983年 誕生",
+              "icon": "rocket",
+              "title": "『ダロス』が市場を開拓",
+              "sub": "バンダイ発売で成功を収める",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "80〜90年代",
+              "icon": "flame",
+              "title": "熱狂的なOVAブーム到来",
+              "sub": "各社が一斉参入し名作が花開く",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "badge": "現代へ継承",
+              "icon": "globe",
+              "title": "配信オリジナルアニメの源流",
+              "sub": "TV枠を超える発想が40年後の今も!",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "現代の配信オリジナルへ繋がる革命はこの1作から"
+        }
+      }
+    ]
+  },
+  "anm-kon-satoshi-paprika": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "G",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "eye",
+        "color": "#F472B6",
+        "secondary": "#FFDA4D",
+        "leftBadge": "長編わずか4本",
+        "rightBadge": "夢と現実の魔術師",
+        "stat": "今敏 監督"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "長編わずか4本",
+            "sub": "すべて世界的傑作",
+            "icon": "clapper"
+          },
+          "nodes": [
+            {
+              "tag": "サイコスリラー",
+              "title": "パーフェクトブルー",
+              "sub": "漫画家から監督転身",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "tag": "時空ロマン",
+              "title": "千年女優",
+              "sub": "時代を駆ける記憶",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "人情ドラマ",
+              "title": "東京ゴッドファーザーズ",
+              "sub": "聖夜の奇跡を描く",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "tag": "SF夢世界",
+              "title": "パプリカ",
+              "sub": "世界映画祭で絶賛!",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": "match_cut_kon_satoshi"
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "実写も震撼",
+              "icon": "clapper",
+              "title": "常識を覆す演出",
+              "sub": "海外の著名監督も",
+              "sub2": "深い敬意を表明",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "2010年",
+              "icon": "star",
+              "title": "46歳で早逝",
+              "sub": "早すぎる別れも",
+              "sub2": "偉業は色褪せず",
+              "color": "#F472B6",
+              "beat": 1
+            },
+            {
+              "year": "永遠の遺産",
+              "icon": "globe",
+              "title": "世界を魅了",
+              "sub": "残された4傑作が",
+              "sub2": "今も語り継がれる",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "長編わずか4本で世界の映画史に名を刻んだ天才"
+        }
+      }
+    ]
+  },
+  "anm-spirited-away-aburaya": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "temple",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "2001年公開",
+        "rightBadge": "八百万の神の湯屋",
+        "stat": "油屋（あぶらや）"
+      }
+    },
+    "insights": [
+      {
+        "visual": "anm_aburaya_cross_section"
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "日本映画史・不滅のロングラン記録",
+          "bigScore": "19年間1位",
+          "scoreSub": "日本初の興行収入300億円突破（2001年公開）",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "歴史的快挙",
+              "v": "日本初の300億円突破!",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "k": "歴代1位保持",
+              "v": "2001年〜2020年（約19年）",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "k": "次代へバトン",
+              "v": "『鬼滅の刃』まで不敗",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "world",
+          "center": [140.0, 0],
+          "scale": 112,
+          "zoomFrom": 0.90,
+          "zoomTo": 1.0,
+          "highlightCountries": [
+            {"name": "Japan", "color": "#FFDA4D"},
+            {"name": "Germany", "color": "#FB7185"},
+            {"name": "United States of America", "color": "#38BDF8"}
+          ],
+          "routes": [
+            {
+              "points": [[139.7, 35.7], [76.0, 56.0], [13.4, 52.5]],
+              "color": "#FB7185",
+              "style": "current",
+              "animated": true,
+              "label": "2002 金熊賞",
+              "labelAt": [76.0, 56.0],
+              "dy": -16,
+              "beat": 0
+            },
+            {
+              "points": [[139.7, 35.7], [180.0, 42.0], [-118.2, 34.0]],
+              "color": "#38BDF8",
+              "style": "current",
+              "animated": true,
+              "label": "2003 オスカー",
+              "labelAt": [180.0, 44.0],
+              "dy": -16,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {
+              "lon": 139.7,
+              "lat": 35.7,
+              "label": "日本",
+              "sub": "2001年公開",
+              "color": "#FFDA4D",
+              "dx": 0,
+              "dy": 56,
+              "beat": 0
+            },
+            {
+              "lon": 13.4,
+              "lat": 52.5,
+              "label": "ベルリン",
+              "sub": "アニメ初の金熊賞!",
+              "color": "#FB7185",
+              "dx": 30,
+              "dy": -38,
+              "beat": 0
+            },
+            {
+              "lon": -118.2,
+              "lat": 34.0,
+              "label": "ロサンゼルス",
+              "sub": "アカデミー賞受賞!",
+              "color": "#38BDF8",
+              "dx": -12,
+              "dy": 54,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {"text": "世界三大映画祭×オスカー W栄冠!", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1205 @@
+{
+  "sng-ue-wo-muite-sukiyaki": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "vinyl",
+        "color": "#FFDA4D",
+        "secondary": "#F472B6",
+        "leftBadge": "上を向いて歩こう",
+        "rightBadge": "SUKIYAKI",
+        "stat": "1963年 全米1位"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "fromTag": "原題（発音難）",
+          "fromText": "上を向いて…",
+          "fromSub": "英語圏には発音しにくい",
+          "toTag": "覚えやすい改題",
+          "toText": "SUKIYAKI",
+          "toSub": "有名な日本食の名を借用",
+          "explainTitle": "歌詞に「すき焼き」は一切ゼロ！",
+          "explainSub": "親しみと覚えやすさを最優先して命名された"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "world",
+          "center": [12, 28],
+          "scale": 118,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [139.7, 35.7],
+          "insetPos": "tr",
+          "highlightCountries": [
+            {"name": "Japan", "color": "#FB7185"},
+            {"name": "United Kingdom", "color": "#38BDF8"},
+            {"name": "United States of America", "color": "#FFDA4D"}
+          ],
+          "routes": [
+            {
+              "points": [[139.7, 35.7], [70.0, 56.0], [-0.1, 51.5]],
+              "color": "#38BDF8",
+              "style": "current",
+              "animated": true,
+              "label": "① 英国で海外発売",
+              "labelAt": [70.0, 56.0],
+              "dy": -16,
+              "beat": 0
+            },
+            {
+              "points": [[-0.1, 51.5], [-40.0, 48.0], [-74.0, 40.7]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "② 全米ラジオへ",
+              "labelAt": [-40.0, 48.0],
+              "dy": -16,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {"lon": 139.7, "lat": 35.7, "label": "日本（原曲）", "sub": "1961年発売", "color": "#FB7185", "dx": -18, "dy": 46, "beat": 0},
+            {"lon": -0.1, "lat": 51.5, "label": "ロンドン", "sub": "SUKIYAKI改題", "color": "#38BDF8", "dx": 0, "dy": -46, "beat": 0},
+            {"lon": -95.0, "lat": 39.0, "label": "アメリカ", "sub": "全米3週連続1位!", "color": "#FFDA4D", "dx": 8, "dy": 46, "beat": 1}
+          ],
+          "chips": [
+            {"text": "イギリス経由で海外発売", "color": "#38BDF8", "beat": 0},
+            {"text": "1963年6月 全米ビルボード1位", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": "sukiyaki_billboard_climb"
+      }
+    ]
+  },
+  "sng-tsubasa-wo-kudasai-bside": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "1971年 発売時",
+          "icon": "vinyl",
+          "title": "シングルのB面",
+          "sub": "A面は『竹田の子守唄』",
+          "note": "当初は裏面の収録曲",
+          "color": "#94A3B8"
+        },
+        "after": {
+          "badge": "大逆転の現在",
+          "icon": "music",
+          "title": "国民的合唱曲へ",
+          "sub": "教科書＆卒業式の定番",
+          "note": "A面をしのぐ知名度!",
+          "color": "#FFDA4D"
+        },
+        "footer": "実はレコードの「B面」から全国へ羽ばたいた名曲！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {"icon": "scroll", "title": "作詞・山上路夫", "sub": "普遍的な希望の詞", "color": "#38BDF8", "beat": 0},
+            {"icon": "piano", "title": "作曲・村井邦彦", "sub": "のびやかな名旋律", "color": "#F472B6", "beat": 0},
+            {"icon": "vinyl", "title": "赤い鳥がレコード化！", "sub": "音楽祭から1971年シングル発売", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": "tsubasa_vinyl_flip"
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "翼をください", "sub": "50年超の日本の宝", "icon": "music"},
+          "nodes": [
+            {"tag": "学校・教育", "title": "音楽の教科書", "sub": "1976年〜全国合唱", "color": "#38BDF8", "beat": 0},
+            {"tag": "スポーツ", "title": "サッカー応援歌", "sub": "代表戦の大合唱曲", "color": "#34D399", "beat": 0},
+            {"tag": "映画・アニメ", "title": "名シーン起用", "sub": "世代を超え愛される", "color": "#F472B6", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "sng-everything-salt-mv": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "MVの見た目",
+          "icon": "ice",
+          "title": "一面の銀世界",
+          "sub": "幻想的な冬の雪景色",
+          "note": "本物の雪に見える!",
+          "color": "#38BDF8"
+        },
+        "after": {
+          "badge": "撮影の舞台裏",
+          "icon": "crystal",
+          "title": "正体は大量の塩",
+          "sub": "何トンも敷き詰めた",
+          "note": "秋ロケの秘策だった",
+          "color": "#FFDA4D"
+        },
+        "footer": "横浜赤レンガ倉庫に何トンもの塩を撒いて撮影！"
+      }
+    },
+    "insights": [
+      {
+        "visual": "songs_everything_salt_set"
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "20世紀最後の大ヒット記録",
+          "bigScore": "187.8 万枚",
+          "scoreSub": "オリコン累計売上・20世紀最後のミリオン",
+          "color": "#FFDA4D",
+          "rows": [
+            {"k": "記録の栄誉", "v": "2000年代女性ソロ最大売上", "color": "#F472B6", "beat": 0},
+            {"k": "楽曲スケール", "v": "演奏時間7分の壮大バラード", "color": "#38BDF8", "beat": 1},
+            {"k": "配信時代も", "v": "ストリーミング1億回再生超!", "color": "#34D399", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [139.55, 35.42],
+          "scale": 13500,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [139.64, 35.45],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {"name": "神奈川県", "color": "#F59E0B"},
+            {"name": "東京都", "color": "#38BDF8"}
+          ],
+          "zones": [
+            {"lon": 139.6428, "lat": 35.4526, "radiusPx": 42, "color": "#FFDA4D", "beat": 0}
+          ],
+          "labels": [
+            {"lon": 139.26, "lat": 35.38, "text": "神奈川県", "color": "#FEF08A", "size": 18, "beat": 0},
+            {"lon": 139.75, "lat": 35.69, "text": "東京", "color": "#BAE6FD", "size": 17, "beat": 0}
+          ],
+          "pins": [
+            {"lon": 139.6428, "lat": 35.4526, "label": "横浜赤レンガ倉庫", "sub": "改装前の貴重なロケ地", "color": "#FFDA4D", "dx": -56, "dy": 58, "beat": 1}
+          ],
+          "chips": [
+            {"text": "ドラマ『やまとなでしこ』主題歌", "color": "#F472B6", "beat": 0},
+            {"text": "改装前の貴重な風景をMVに記録", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "sng-get-wild-two-hours": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "bgmKey": "F",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "scale_chart",
+        "mode": "gauge",
+        "value": "約 2時間",
+        "ratio": 0.16,
+        "minLabel": "0時間",
+        "maxLabel": "通常数日",
+        "label": "締切ギリギリの神速アレンジ！",
+        "sub": "小室哲哉がシンセ1台で一気に仕上げた",
+        "color": "#F472B6"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {"icon": "piano", "title": "シンセ1台のビート", "sub": "小室哲哉・約2時間の集中", "color": "#38BDF8", "beat": 0},
+            {"icon": "building", "title": "都会的な歌詞", "sub": "小室みつ子・夜の街の美学", "color": "#F472B6", "beat": 1},
+            {"icon": "music", "title": "時代を象徴する名曲誕生！", "sub": "1987年『シティーハンター』ED", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": "get_wild_two_hours"
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1987年", "icon": "vinyl", "title": "4月8日発売", "sub": "アニメEDとして", "sub2": "一世を風靡", "color": "#38BDF8", "beat": 0},
+            {"year": "2020年", "icon": "runner", "title": "Get Wild退勤", "sub": "退社時に再生する", "sub2": "SNSで大流行", "color": "#F472B6", "beat": 0},
+            {"year": "2023年", "icon": "calendar", "title": "公式記念日に", "sub": "4月8日が邦楽初の", "sub2": "Get Wildの日", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "発売から35年以上経っても進化し続ける最強の定番曲"
+        }
+      }
+    ]
+  },
+  "sng-itsumo-nandodemo-rin": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "bgmKey": "G",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "music",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "幻の企画の曲",
+        "rightBadge": "煙突描きのリン",
+        "stat": "お蔵入りから奇跡の復活"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "きっかけ", "icon": "scroll", "title": "一通の手紙", "sub": "木村弓が宮崎監督へ", "sub2": "想いと音源を送付", "color": "#38BDF8", "beat": 0},
+            {"year": "頓挫", "icon": "warning", "title": "企画お蔵入り", "sub": "『煙突描きのリン』", "sub2": "制作中止が決定", "color": "#FB7185", "beat": 1},
+            {"year": "大逆転", "icon": "star", "title": "主題歌に採用", "sub": "『千と千尋』の", "sub2": "エンディングへ", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "一通の手紙が映画史に残る主題歌の奇跡を呼んだ"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "soundwave",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#38BDF8",
+          "subjectLabel": "心に沁みる名曲の秘密",
+          "callouts": [
+            {"title": "詩人・覚和歌子", "sub": "幻の企画から詞を紡ぐ", "color": "#38BDF8", "beat": 0},
+            {"title": "竪琴ライアー", "sub": "小型ハープの優しい音", "color": "#FFDA4D", "beat": 1},
+            {"title": "深い余韻", "sub": "素朴な歌声が心に響く", "color": "#F472B6", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "転生",
+          "left": {"badge": "幻の企画", "icon": "brush", "title": "煙突描きのリン", "big": "銭湯の煙突", "desc": "震災後の街に絵を描く少女", "color": "#94A3B8", "beat": 0},
+          "right": {"badge": "歴史的傑作", "icon": "temple", "title": "千と千尋の神隠し", "big": "油屋（湯屋）", "desc": "銭湯のモチーフも響き合う", "color": "#FFDA4D", "beat": 1},
+          "footer": "消えた企画の歌が別の傑作と出会い世界へ羽ばたいた"
+        }
+      }
+    ]
+  },
+  "sng-smells-like-teen-spirit-deodorant": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "bgmKey": "A",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "世間のイメージ",
+          "icon": "bolt",
+          "title": "青春の反抗心",
+          "sub": "熱いロックスローガン",
+          "note": "「若者の精神の匂い」？",
+          "color": "#FB7185"
+        },
+        "after": {
+          "badge": "驚きの正体",
+          "icon": "bottle",
+          "title": "女性用の制汗剤",
+          "sub": "デオドラントの商品名",
+          "note": "日用品の名前だった!",
+          "color": "#38BDF8"
+        },
+        "footer": "90年代ロック最大のアンセムはまさかの日用品由来！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "1990年", "icon": "brush", "title": "友人が部屋の壁に落書き", "sub": "キャスリーン・ハンナのいたずら", "color": "#F472B6", "beat": 0},
+            {"badge": "元ネタ", "icon": "bottle", "title": "恋人が使う女性用制汗剤", "sub": "「その匂いがする」とからかう冗談", "color": "#38BDF8", "beat": 1},
+            {"badge": "勘違い", "icon": "lightbulb", "title": "カートは深い意味と誤解！", "sub": "最高にクールな曲名だと絶賛", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "すれ違い",
+          "left": {"badge": "友人の意図", "icon": "person", "title": "軽いジョーク", "big": "制汗剤の香り", "desc": "恋人の匂いをからかった", "color": "#38BDF8", "beat": 0},
+          "right": {"badge": "カートの解釈", "icon": "mic", "title": "青春の反抗心", "big": "1991年大爆発", "desc": "世界を揺らすグランジ名曲に", "color": "#FFDA4D", "beat": 1},
+          "footer": "商品名と知らぬまま誕生したロック史の金字塔！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1991年", "icon": "vinyl", "title": "曲が大ヒット", "sub": "世界中の若者が熱狂", "sub2": "曲名が超有名に", "color": "#F472B6", "beat": 0},
+            {"year": "便乗", "icon": "bottle", "title": "コルゲート社", "sub": "制汗剤の発売元も", "sub2": "大反響に気づく", "color": "#38BDF8", "beat": 0},
+            {"year": "相乗効果", "icon": "spark", "title": "宣伝コピー活用", "sub": "曲のフレーズを引用", "sub2": "まさかの逆輸入!", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "伝説のロック名曲が日用品の宣伝まで巻き込んだ！"
+        }
+      }
+    ]
+  },
+  "sng-katte-ni-sindbad-shimura": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "tv",
+        "color": "#FFDA4D",
+        "secondary": "#F472B6",
+        "leftBadge": "全員集合のギャグ",
+        "rightBadge": "サザン鮮烈デビュー",
+        "stat": "1978年 奇跡の曲名"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {"icon": "music", "word": "勝手にしやがれ", "meaning": "沢田研二", "lang": "1977年大ヒット", "color": "#38BDF8", "beat": 0},
+            {"icon": "star", "word": "渚のシンドバッド", "meaning": "ピンク・レディー", "lang": "1977年大ヒット", "color": "#F472B6", "beat": 0}
+          ],
+          "resultTag": "77年2大ヒット曲の最強合体",
+          "result": "勝手にシンドバッド",
+          "resultSub": "一度聞いたら忘れられない名タイトルが誕生！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "人気コント", "icon": "tv", "title": "全員集合で誕生", "sub": "少年少女合唱団での", "sub2": "志村けんのギャグ", "color": "#38BDF8", "beat": 0},
+            {"year": "1978年", "icon": "vinyl", "title": "デビュー曲に", "sub": "サザンがその響きを", "sub2": "正式タイトルに拝借", "color": "#F472B6", "beat": 0},
+            {"year": "深い感謝", "icon": "heart", "title": "桑田佳祐の言葉", "sub": "志村さんなしでは", "sub2": "表舞台に立てず", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "お茶の間の笑いが日本ロック史の扉を開いた！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "作詞・阿久悠", "sub": "昭和歌謡の巨匠", "icon": "scroll"},
+          "nodes": [
+            {"tag": "元ネタ①", "title": "勝手にしやがれ", "sub": "沢田研二・作詞担当", "color": "#38BDF8", "beat": 0},
+            {"tag": "元ネタ②", "title": "渚のシンドバッド", "sub": "ピンク・レディー作詞", "color": "#F472B6", "beat": 0},
+            {"tag": "粋な絶賛", "title": "ユーモアが大事", "sub": "サザンの船出を祝福!", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "sng-billie-jean-moonwalk": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "1983年 ポップ史を変えた伝説",
+        "bigScore": "7週連続 1位",
+        "scoreSub": "全米ビルボードを制した『ビリー・ジーン』",
+        "color": "#FFDA4D",
+        "rows": [
+          {"k": "初披露の舞台", "v": "モータウン25周年特番", "color": "#38BDF8", "beat": 0},
+          {"k": "伝説のステップ", "v": "ムーンウォーク（約2秒）", "color": "#F472B6", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": "songs_billie_jean_moonwalk"
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "攻防",
+          "left": {"badge": "クインシー案", "icon": "warning", "title": "ノットマイラヴァー", "big": "改題を提案", "desc": "有名選手との連想を懸念", "color": "#38BDF8", "beat": 0},
+          "right": {"badge": "マイケルの信念", "icon": "star", "title": "ビリー・ジーン", "big": "原題を貫く!", "desc": "象徴的な曲名に定着", "color": "#FFDA4D", "beat": 1},
+          "footer": "マイケルのこだわりが世紀の名曲タイトルを守った"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "runner",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#F472B6",
+          "subjectLabel": "マイケル伝説ダンス図鑑",
+          "callouts": [
+            {"title": "ゼロ・グラビティ", "sub": "体を45度傾ける伝説技", "color": "#38BDF8", "beat": 0},
+            {"title": "黒衣×白い手袋", "sub": "動きを際立たせる衣装", "color": "#F472B6", "beat": 0},
+            {"title": "ムーンウォーク", "sub": "世界一有名な原点ステップ", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "sng-ii-hi-tabidachi-sponsors": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "train",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "日旅（日本旅行）",
+        "rightBadge": "日立（日立製作所）",
+        "stat": "1978年 国鉄キャンペーン"
+      }
+    },
+    "insights": [
+      {
+        "visual": "songs_iihi_hidden_sponsors"
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "旧・国鉄", "sub": "1978年 旅行企画", "icon": "train"},
+          "nodes": [
+            {"tag": "旅行パートナー", "title": "日本旅行（日旅）", "sub": "CM制作費を全面援助", "color": "#38BDF8", "beat": 0},
+            {"tag": "技術パートナー", "title": "日立製作所", "sub": "車両＆マルスを開発", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {"icon": "music", "title": "谷村新司の名曲", "sub": "旅情あふれる不朽の旋律", "color": "#38BDF8", "beat": 0},
+            {"icon": "mic", "title": "山口百恵の歌声", "sub": "時代を超える表現力", "color": "#F472B6", "beat": 0},
+            {"icon": "train", "title": "永遠の旅ソングへ昇華", "sub": "広告の枠を超え今も鉄道を彩る", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "sng-mayonaka-no-door-title": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "etymology",
+        "mode": "morph",
+        "fromTag": "当初の予定タイトル",
+        "fromText": "Stay With Me",
+        "fromSub": "堺正章の同名曲と重複!",
+        "toTag": "急遽・邦題を追加",
+        "toText": "真夜中のドア",
+        "toSub": "〜Stay With Me",
+        "explainTitle": "1979年・同名曲との発売被りを回避！",
+        "explainSub": "偶然の改題が41年後の世界的バズへつながる"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {
+            "month": "1979年 6月",
+            "day": "先発",
+            "sub": "堺正章が発売",
+            "note": "『Stay with Me』",
+            "color": "#38BDF8"
+          },
+          "right": {
+            "month": "1979年 11月",
+            "day": "改題",
+            "sub": "松原みきデビュー",
+            "note": "『真夜中のドア』追加",
+            "color": "#FFDA4D"
+          },
+          "jumpLabel": "5か月後",
+          "footer": "大先輩の同名曲との混同を避ける緊急改題だった！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "world",
+          "center": [115, 16],
+          "scale": 125,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [139.7, 35.7],
+          "insetPos": "br",
+          "highlightCountries": [
+            {"name": "Japan", "color": "#F472B6"},
+            {"name": "Indonesia", "color": "#FFDA4D"},
+            {"name": "United States of America", "color": "#38BDF8"},
+            {"name": "United Kingdom", "color": "#34D399"}
+          ],
+          "routes": [
+            {
+              "points": [[139.7, 35.7], [122.0, 14.0], [106.8, -6.2]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "カバーで火がつく",
+              "labelAt": [122.0, 14.0],
+              "dx": 52,
+              "dy": 4,
+              "beat": 0
+            },
+            {
+              "points": [[106.8, -6.2], [58.0, 28.0], [0.0, 51.0]],
+              "color": "#34D399",
+              "style": "current",
+              "animated": true,
+              "beat": 1
+            },
+            {
+              "points": [[139.7, 35.7], [175.0, 42.0], [-118.2, 34.0]],
+              "color": "#38BDF8",
+              "style": "current",
+              "animated": true,
+              "label": "世界へ拡散!",
+              "labelAt": [175.0, 42.0],
+              "dy": -16,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {"lon": 139.7, "lat": 35.7, "label": "日本（1979年）", "sub": "シティ・ポップ誕生", "color": "#F472B6", "dx": 0, "dy": -46, "beat": 0},
+            {"lon": 106.8, "lat": -6.2, "label": "インドネシア", "sub": "2020年カバー大バズ", "color": "#FFDA4D", "dx": -18, "dy": 48, "beat": 0},
+            {"lon": -118.2, "lat": 34.0, "label": "欧米・全世界", "sub": "Spotifyバイラル席巻", "color": "#38BDF8", "dx": -26, "dy": 46, "beat": 1}
+          ],
+          "chips": [
+            {"text": "発売41年後の世界的リバイバル", "color": "#FFDA4D", "beat": 0},
+            {"text": "シティ・ポップ代表曲へ躍進", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {"icon": "letter", "title": "英語副題 Stay With Me", "sub": "海外検索で見つかりやすい", "color": "#38BDF8", "beat": 0},
+            {"icon": "vinyl", "title": "邦題 真夜中のドア", "sub": "洗練された都会の世界観", "color": "#F472B6", "beat": 0},
+            {"icon": "globe", "title": "40年越しの世界ヒット！", "sub": "偶然の改題×名曲が奇跡を起こす", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "sng-rydeen-sumo": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "bgmKey": "F",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "etymology",
+        "mode": "morph",
+        "fromTag": "当初の漢字表記",
+        "fromText": "雷電",
+        "fromSub": "江戸最強の大関力士",
+        "toTag": "改題後の名曲",
+        "toText": "ライディーン",
+        "toSub": "世界的テクノアンセム",
+        "explainTitle": "近未来テクノの原点は江戸の伝説力士！",
+        "explainSub": "高橋幸宏の粋な発想と細野晴臣の提案で誕生"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "融合",
+          "left": {"badge": "江戸の伝統", "icon": "trophy", "title": "大関・雷電", "big": "最強の力士", "desc": "漢字『雷電』が原点", "color": "#FB923C", "beat": 0},
+          "right": {"badge": "最先端テクノ", "icon": "bolt", "title": "YMO電子音", "big": "近未来サウンド", "desc": "和×電子の斬新な発想", "color": "#38BDF8", "beat": 1},
+          "footer": "高橋幸宏が仕掛けた「大相撲×電子音楽」の粋な対比"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "原案", "icon": "scroll", "title": "漢字『雷電』", "sub": "高橋幸宏が作曲し", "sub2": "伝説力士から命名", "color": "#FB923C", "beat": 0},
+            {"year": "提案", "icon": "tv", "title": "米国アニメ人気", "sub": "細野晴臣が『勇者", "sub2": "ライディーン』提案", "color": "#38BDF8", "beat": 0},
+            {"year": "決定", "icon": "globe", "title": "RYDEEN誕生", "sub": "カタカナ表記で", "sub2": "世界へ羽ばたく名曲", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "海外人気の視点を取り入れた見事なタイトル戦略！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "soundwave",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "曲に潜む「和」の演出",
+          "callouts": [
+            {"title": "馬の蹄のリズム", "sub": "時代劇のような疾走感", "color": "#FB923C", "beat": 0},
+            {"title": "浮世絵・黒澤映画", "sub": "日本の様式美を音で表現", "color": "#F472B6", "beat": 0},
+            {"title": "電子楽器×伝統", "sub": "世界を魅了したYMO美学", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "sng-akai-sweet-pea-kureda": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "bgmKey": "G",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flower",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "作曲・呉田軽穂",
+        "rightBadge": "正体は松任谷由実",
+        "stat": "1982年 伝説の覆面提供"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "fromTag": "伝説の大女優",
+          "fromText": "Greta Garbo",
+          "fromSub": "名女優グレタ・ガルボ",
+          "toTag": "巧みな当て字",
+          "toText": "『呉田軽穂』",
+          "toSub": "くれだ かるほ",
+          "explainTitle": "大女優の名前をもじって新人作曲家に変身！",
+          "explainSub": "当時のリスナーもすぐにはユーミンと気づかなかった"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "もし本名なら",
+            "icon": "star",
+            "title": "知名度で話題",
+            "sub": "「ユーミン作曲」の先入観",
+            "note": "名前が先行してしまう",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "覆面名義の誇り",
+            "icon": "music",
+            "title": "曲の力で勝負！",
+            "sub": "純粋に曲調だけで評価",
+            "note": "プロの熱いプライド",
+            "color": "#FFDA4D"
+          },
+          "footer": "松本隆からの依頼に「名前を伏せる条件」で応えた！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "赤いスイートピー", "sub": "1982年 大ヒット", "icon": "flower"},
+          "nodes": [
+            {"tag": "作詞", "title": "松本隆", "sub": "春の恋心を繊細に", "color": "#38BDF8", "beat": 0},
+            {"tag": "作曲（覆面）", "title": "呉田軽穂", "sub": "松任谷由実の名旋律", "color": "#F472B6", "beat": 0},
+            {"tag": "大きな転機", "title": "女性ファン急増", "sub": "80年代ポップスの象徴", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "sng-christmas-eve-canon": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "bgmKey": "A",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "music",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "バロック『カノン』",
+        "rightBadge": "40年連続TOP100",
+        "stat": "ギネス世界記録"
+      }
+    },
+    "insights": [
+      {
+        "visual": "christmas_eve_canon"
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "制作当初", "icon": "piano", "title": "竹内まりや用", "sub": "妻のアルバム向けに", "sub2": "書き始めた楽曲", "color": "#F472B6", "beat": 0},
+            {"year": "1983年", "icon": "vinyl", "title": "達郎自ら歌唱", "sub": "シングル発売され", "sub2": "名アレンジが完成", "color": "#38BDF8", "beat": 1},
+            {"year": "1988年〜", "icon": "train", "title": "JR東海CM起用", "sub": "冬の象徴として", "sub2": "国民的大ブレイク", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "運命の展開が日本の冬の永遠の定番を生み出した"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "前人未到のギネス世界記録",
+          "bigScore": "40年連続",
+          "scoreSub": "オリコン週間シングルTOP100ランクイン",
+          "color": "#FFDA4D",
+          "rows": [
+            {"k": "冬の恒例現象", "v": "毎年チャートへ必ず返り咲き", "color": "#38BDF8", "beat": 0},
+            {"k": "駆け抜けた時代", "v": "昭和 → 平成 → 令和", "color": "#F472B6", "beat": 1},
+            {"k": "音楽史の地位", "v": "日本音楽史が誇る奇跡の一曲", "color": "#34D399", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "sng-touch-commodity-tax": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "1985年 発売当初",
+          "icon": "music",
+          "title": "童謡扱い・非課税",
+          "sub": "アニメ曲として免除",
+          "note": "物品税 0%",
+          "color": "#38BDF8"
+        },
+        "after": {
+          "badge": "1986年 国税局判定",
+          "icon": "coin",
+          "title": "若者向け・課税へ",
+          "sub": "ポップスと同等認定",
+          "note": "物品税の課税対象!",
+          "color": "#FFDA4D"
+        },
+        "footer": "大ヒットしすぎて国税局が動いた昭和の珍事件！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "税制",
+          "left": {"badge": "非課税（0%）", "icon": "check", "title": "童謡レコード", "big": "物品税なし", "desc": "アニメ曲も当初この扱い", "color": "#34D399", "beat": 0},
+          "right": {"badge": "課税対象", "icon": "coin", "title": "一般ポップス", "big": "物品税あり", "desc": "消費税導入前の昭和税制", "color": "#FB7185", "beat": 1},
+          "footer": "発売元はアニメ主題歌として「童謡枠」で販売していた"
+        }
+      },
+      {
+        "visual": "touch_tax_ruling"
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1985年", "icon": "mic", "title": "岩崎良美の名唱", "sub": "圧倒的な歌唱力で", "sub2": "アニメ枠を超える", "color": "#F472B6", "beat": 0},
+            {"year": "甲子園", "icon": "ball", "title": "高校野球の定番", "sub": "アルプススタンドの", "sub2": "王道応援ソングへ", "color": "#34D399", "beat": 0},
+            {"year": "歴史的転換", "icon": "trophy", "title": "アニソン地位向上", "sub": "一般ポップスと肩を", "sub2": "並べる時代へ", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "課税騒動はアニソンが名曲と認められた象徴だった！"
+        }
+      }
+    ]
+  },
+  "sng-romance-no-kamisama-lyrics": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "みんなの印象",
+          "icon": "ice",
+          "title": "ゲレンデの冬歌",
+          "sub": "雪山・スキー場の定番",
+          "note": "アルペンCMのイメージ",
+          "color": "#38BDF8"
+        },
+        "after": {
+          "badge": "歌詞の真実",
+          "icon": "heart",
+          "title": "実は合コンの歌!",
+          "sub": "冬もスキーも描写ゼロ",
+          "note": "理想の相手探しの恋心",
+          "color": "#F472B6"
+        },
+        "footer": "歌詞に「雪」も「スキー」も一度も登場しない衝撃！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "heart",
+          "iconColor": "#F472B6",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "歌詞の本当の中身",
+          "callouts": [
+            {"title": "舞台は「合コン」", "sub": "理想の相手を探す本音", "color": "#F472B6", "beat": 0},
+            {"title": "冬の単語はゼロ", "sub": "雪もスキーも一切なし", "color": "#38BDF8", "beat": 1},
+            {"title": "CM映像の魔法", "sub": "銀世界と記憶が結合!", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "選考",
+          "left": {"badge": "候補A（不採用）", "icon": "ice", "title": "冬を意識した曲", "big": "王道の冬歌", "desc": "スキーCM向けの本命案", "color": "#94A3B8", "meter": 0.4, "beat": 0},
+          "right": {"badge": "候補B（採用!）", "icon": "spark", "title": "ロマンスの神様", "big": "174.9万枚", "desc": "冬描写ゼロから大逆転!", "color": "#FFDA4D", "meter": 0.96, "beat": 1},
+          "footer": "2曲候補からの意外な選曲がメガヒットを引き寄せた"
+        }
+      },
+      {
+        "visual": {
+          "kind": "wave",
+          "mode": "spectrum",
+          "bands": [
+            {"label": "突き抜けるハイトーン", "color": "#F472B6", "freq": 0.095, "amp": 15, "note": "爽快感MAXの歌声", "reach": 1.0, "beat": 0},
+            {"label": "銀世界のゲレンデ映像", "color": "#38BDF8", "freq": 0.055, "amp": 14, "note": "アルペンCMの記憶", "reach": 0.95, "beat": 0},
+            {"label": "化学反応 → 冬の女王", "color": "#FFDA4D", "freq": 0.075, "amp": 16, "note": "国民的アンセム確立", "reach": 1.0, "beat": 1}
+          ],
+          "footer": "歌詞とCM映像の化学反応が「冬の女王」を生んだ！"
+        }
+      }
+    ]
+  },
+  "sng-robinson-department-store": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "building",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "タイ・バンコク",
+        "rightBadge": "ロビンソン百貨店",
+        "stat": "仮題がそのまま名曲に"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "タイ旅行", "icon": "building", "title": "ロビンソン百貨店を目撃", "sub": "草野マサムネの記憶に強く残る", "color": "#38BDF8", "beat": 0},
+            {"badge": "制作時", "icon": "scroll", "title": "仮タイトル『ロビンソン』", "sub": "曲の内容とは無関係な仮題に", "color": "#F472B6", "beat": 0},
+            {"badge": "正式決定", "icon": "music", "title": "響きの良さでそのまま採用！", "sub": "不思議で印象的な名タイトル誕生", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "スピッツ最大のメガヒット",
+          "bigScore": "162 万枚超",
+          "scoreSub": "1995年発売・国民的バンドへの大躍進",
+          "color": "#FFDA4D",
+          "rows": [
+            {"k": "歌詞中の登場回数", "v": "「ロビンソン」＝ 0回！", "color": "#FB7185", "beat": 0},
+            {"k": "バンド史での地位", "v": "スピッツ最大の代表作", "color": "#38BDF8", "beat": 1},
+            {"k": "愛される秘密", "v": "不思議な余韻と透明な旋律", "color": "#34D399", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [116.5, 24.5],
+          "scale": 520,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [116.5, 24.5],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {"name": "Thailand", "color": "#F59E0B"},
+            {"name": "Japan", "color": "#F472B6"}
+          ],
+          "routes": [
+            {
+              "points": [[100.5, 13.75], [116.0, 23.0], [130.34, 33.58]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "異国×故郷が交差",
+              "labelAt": [116.0, 23.0],
+              "dx": -8,
+              "dy": -22,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {"lon": 100.5, "lat": 13.75, "label": "タイ・バンコク", "sub": "ロビンソン百貨店（曲名）", "color": "#F59E0B", "dx": 76, "dy": -34, "beat": 0},
+            {"lon": 130.34, "lat": 33.58, "label": "福岡・室見川", "sub": "冒頭情景の着想源", "color": "#F472B6", "dx": -42, "dy": -46, "beat": 0}
+          ],
+          "chips": [
+            {"text": "曲名＝タイの百貨店", "color": "#F59E0B", "beat": 0},
+            {"text": "風景＝故郷・福岡の室見川", "color": "#F472B6", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "sng-love-machine-999": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "clock_diff",
+        "mode": "calendar",
+        "left": {
+          "month": "日本のCD定番",
+          "day": "水曜",
+          "sub": "通常の発売日",
+          "note": "ランキング集計基準",
+          "color": "#38BDF8"
+        },
+        "right": {
+          "month": "1999年 9月",
+          "day": "9日",
+          "sub": "異例の木曜発売!",
+          "note": "9を並べる大型企画",
+          "color": "#FFDA4D"
+        },
+        "jumpLabel": "あえて変更",
+        "footer": "「99年9月9日に9人で発売」を狙った大型企画！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {"icon": "calendar", "title": "99年9月9日（木）", "sub": "定番の水曜発売をあえて変更", "color": "#38BDF8", "beat": 0},
+            {"icon": "person", "title": "7人 ＋ 新人2人", "sub": "「9人のモー娘。」を計画", "color": "#F472B6", "beat": 1},
+            {"icon": "spark", "title": "『9』づくしの大型企画！", "sub": "世紀末を彩る最強の数字合わせ", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": "love_machine_999"
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "計画外の布陣が生んだ金字塔",
+          "bigScore": "初ミリオン！",
+          "scoreSub": "9人計画から8人体制への英断が大正解",
+          "color": "#FFDA4D",
+          "rows": [
+            {"k": "最終体制", "v": "8人体制（後藤真希センター）", "color": "#F472B6", "beat": 0},
+            {"k": "歴史的意義", "v": "モー娘。黄金期が一気に開幕!", "color": "#38BDF8", "beat": 1},
+            {"k": "社会現象", "v": "世紀末の日本を明るく元気に", "color": "#34D399", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "sng-kabutomushi-winter": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "bgmKey": "F",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "before_after",
+        "before": {
+          "badge": "本来の生態",
+          "icon": "sun",
+          "title": "真夏の昆虫",
+          "sub": "7〜8月に活動する虫",
+          "note": "本来は夏休みの象徴",
+          "color": "#FB923C"
+        },
+        "after": {
+          "badge": "aikoの思い込み",
+          "icon": "ice",
+          "title": "冬のラブソング",
+          "sub": "冬の虫だと勘違い!",
+          "note": "胸を打つ冬の名曲へ",
+          "color": "#38BDF8"
+        },
+        "footer": "可愛すぎる季節の勘違いが名バラードを生んだ！"
+      }
+    },
+    "insights": [
+      {
+        "visual": "songs_kabutomushi_armor"
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "化学反応",
+          "left": {"badge": "もし夏なら", "icon": "sun", "title": "元気・アクティブ", "big": "夏の思い出", "desc": "陽気で元気な雰囲気", "color": "#FB923C", "beat": 0},
+          "right": {"badge": "冬と重なると", "icon": "heart", "title": "切なさMAX", "big": "冬の恋バラード", "desc": "胸を締めつける名曲へ", "color": "#F472B6", "beat": 1},
+          "footer": "季節のギャップが生み出した奇跡の切なさ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1999年", "icon": "vinyl", "title": "名曲リリース", "sub": "冬バラードとして", "sub2": "広く支持を獲得", "color": "#38BDF8", "beat": 0},
+            {"year": "秘話発覚", "icon": "bug", "title": "愛される勘違い", "sub": "冬の虫と思ってた", "sub2": "ファンも微笑む魅力", "color": "#F472B6", "beat": 0},
+            {"year": "令和の今も", "icon": "star", "title": "永遠の定番曲", "sub": "豊かな感性が生んだ", "sub2": "唯一無二の名曲", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "勘違いさえも名作に変える表現者の豊かな感性！"
+        }
+      }
+    ]
+  },
+  "sng-we-are-kariuta": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "bgmKey": "G",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "mic",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "当初はデモの仮歌",
+        "rightBadge": "そのまま本採用!",
+        "stat": "アニソン史のシンデレラ劇"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "本来の予定",
+            "icon": "soundwave",
+            "title": "裏方の仮歌役",
+            "sub": "正式歌手への見本ガイド",
+            "note": "表に出ない予定だった",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "一発で逆転!",
+            "icon": "mic",
+            "title": "制作陣を魅了",
+            "sub": "熱く真っ直ぐな歌声",
+            "note": "全ての予定を覆した!",
+            "color": "#FFDA4D"
+          },
+          "footer": "見本用ボーカルへの全力投球が運命を変えた！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "作曲・提出", "icon": "piano", "title": "田中公平が仮歌を提出", "sub": "デモ音源をそのまま関係者へ", "color": "#38BDF8", "beat": 0},
+            {"badge": "全員納得", "icon": "ship", "title": "冒険の幕開けに完璧!", "sub": "制作陣の心を熱く撃ち抜く", "color": "#F472B6", "beat": 1},
+            {"badge": "異例の決定", "icon": "trophy", "title": "仮歌からそのまま本採用", "sub": "『ONE PIECE』初代OPが誕生", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1999年", "icon": "vinyl", "title": "ソロデビュー", "sub": "『ウィーアー!』で", "sub2": "華々しく船出", "color": "#38BDF8", "beat": 0},
+            {"year": "代表曲", "icon": "star", "title": "生涯のアンセム", "sub": "作品と共に四半世紀", "sub2": "輝き続ける名曲", "color": "#F472B6", "beat": 0},
+            {"year": "世界中へ", "icon": "globe", "title": "国境を越える", "sub": "全力の仮歌が世界の", "sub2": "ファンと繋がる奇跡", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "「どんな仕事も全力」が生んだ奇跡の船出！"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1196 @@
+{
+  "mov-godzilla-minus-one-oscar": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [-170.0, 44.0],
+        "scale": 255,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [-118.34, 34.10],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "Japan", "color": "#FB7185"},
+          {"name": "United States of America", "color": "#F59E0B"}
+        ],
+        "labels": [
+          {"lon": -170.0, "lat": 30.5, "text": "太平洋", "color": "#94A3B8", "size": 16}
+        ],
+        "routes": [
+          {
+            "points": [[139.7, 35.7], [176.0, 47.0], [-148.0, 46.0], [-118.34, 34.10]],
+            "color": "#FFDA4D",
+            "style": "current",
+            "animated": true,
+            "label": "アジア初の視覚効果賞!",
+            "labelAt": [-170.0, 47.0],
+            "dy": -16,
+            "beat": 0
+          }
+        ],
+        "pins": [
+          {"lon": 139.7, "lat": 35.7, "label": "日本・東京", "sub": "少数精鋭VFX拠点", "color": "#FB7185", "dx": 28, "dy": 50, "beat": 0},
+          {"lon": -118.34, "lat": 34.10, "label": "LA ドルビー劇場", "sub": "第96回アカデミー賞", "color": "#FFDA4D", "dx": -48, "dy": -48, "beat": 0}
+        ],
+        "chips": [
+          {"text": "2024年 日本・アジア映画初!", "color": "#FFDA4D"},
+          {"text": "監督自らVFX指揮", "color": "#38BDF8"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "監督自身の視覚効果賞受賞",
+          "bigScore": "55年ぶり",
+          "scoreSub": "映画史上わずか2人目の歴史的快挙！",
+          "color": "#FFDA4D",
+          "rows": [
+            {"k": "1969年（1人目）", "v": "S・キューブリック", "color": "#38BDF8", "beat": 0},
+            {"k": "2024年（2人目）", "v": "山崎貴 監督", "color": "#FFDA4D", "beat": 0},
+            {"k": "ハリウッド絶賛", "v": "監督自らVFXを総指揮", "color": "#34D399", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "ハリウッド超大作", "num": 350, "val": "数百人規模", "sub": "巨額予算の巨大チーム", "color": "#38BDF8", "beat": 0},
+            {"label": "『ゴジラ-1.0』", "num": 35, "val": "約35人！", "highlight": true, "color": "#FFDA4D", "beat": 0},
+            {"label": "海と破壊の映像美", "num": 350, "val": "世界を圧倒!", "sub": "アイデアと技術力でオスカー獲得", "color": "#34D399", "beat": 1}
+          ],
+          "footer": "10分の1以下の少数精鋭が超大作を抑え頂点へ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1954年", "icon": "flame", "title": "初代ゴジラ", "sub": "日本の特撮文化", "sub2": "伝説が誕生", "color": "#FB923C", "beat": 0},
+            {"year": "70周年", "icon": "trophy", "title": "金のゴジラ像", "sub": "人形を手に抱え", "sub2": "オスカー壇上へ!", "color": "#FFDA4D", "beat": 0},
+            {"year": "2024年", "icon": "star", "title": "特撮魂が開花", "sub": "70年の歴史が", "sub2": "世界最高峰へ", "color": "#F472B6", "beat": 1}
+          ],
+          "footer": "生誕70周年の節目に日本の特撮魂が世界で花開いた！"
+        }
+      }
+    ]
+  },
+
+  "mov-seven-samurai-remake": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "versus",
+        "center": "翻案",
+        "left": {
+          "badge": "1954年 日本",
+          "icon": "scroll",
+          "title": "『七人の侍』",
+          "big": "黒澤明 監督",
+          "desc": "戦国の農村を守る侍",
+          "color": "#38BDF8",
+          "meter": 0.92,
+          "beat": 0
+        },
+        "right": {
+          "badge": "1960年 米国",
+          "icon": "star",
+          "title": "『荒野の七人』",
+          "big": "名作西部劇",
+          "desc": "盗賊と戦うガンマン",
+          "color": "#FFDA4D",
+          "meter": 0.92,
+          "beat": 0
+        },
+        "footer": "日本映画の傑作がハリウッドで不朽の西部劇に！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [-158.0, 39.0],
+          "scale": 225,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [-102.5, 23.6],
+          "insetPos": "bl",
+          "highlightCountries": [
+            {"name": "Japan", "color": "#FB7185"},
+            {"name": "United States of America", "color": "#38BDF8"},
+            {"name": "Mexico", "color": "#F59E0B"}
+          ],
+          "routes": [
+            {
+              "points": [[138.2, 36.2], [-175.0, 45.0], [-140.0, 42.0], [-118.24, 34.05], [-102.5, 23.6]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "西部劇へ堂々リメイク!",
+              "labelAt": [-165.0, 45.0],
+              "dy": -18,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {"lon": 138.2, "lat": 36.2, "label": "日本・戦国の村", "sub": "1954『七人の侍』", "color": "#FB7185", "dx": 36, "dy": -52, "beat": 0},
+            {"lon": -118.24, "lat": 34.05, "label": "ハリウッド", "sub": "名曲とともに大ヒット", "color": "#38BDF8", "dx": -22, "dy": -54, "beat": 1},
+            {"lon": -102.5, "lat": 23.6, "label": "メキシコの村", "sub": "ガンマンが盗賊と対決", "color": "#FFDA4D", "dx": -48, "dy": 52, "beat": 0}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "構成①", "icon": "warning", "title": "弱者が強敵の危機に直面", "sub": "農村や村人が助けを求める", "color": "#FB7185", "beat": 0},
+            {"badge": "構成②", "icon": "person", "title": "個性バラバラの仲間を結集!", "sub": "異なる特技を持つ精鋭をスカウト", "color": "#38BDF8", "beat": 0},
+            {"badge": "原点へ", "icon": "spark", "title": "「最強チーム結成」の黄金型", "sub": "現代ヒーロー映画・漫画の原型に", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "「個性派チームを集める展開」を発明した歴史的作品！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "七人の侍", "sub": "世界の教科書", "icon": "film"},
+          "nodes": [
+            {"tag": "1960 西部劇", "title": "荒野の七人", "sub": "伝説のリメイク", "color": "#FB923C", "beat": 0},
+            {"tag": "1998 ピクサー", "title": "バグズ・ライフ", "sub": "名作アニメに応用", "color": "#34D399", "beat": 0},
+            {"tag": "2016 再映画化", "title": "マグニフィセント", "sub": "70年超続く連鎖", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+
+  "mov-one-cut-of-the-dead": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "clapper",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "冒頭37分ノンストップ",
+        "rightBadge": "製作費の約1000倍!",
+        "stat": "ワンカット長回し"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "前半 37分間",
+            "icon": "film",
+            "title": "謎の違和感が連発",
+            "sub": "ゾンビ映画の長回し",
+            "note": "不自然な間やカメラ揺れ",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "後半 種明かし",
+            "icon": "lightbulb",
+            "title": "撮影の裏側を公開!",
+            "sub": "すべての違和感が回収",
+            "note": "爆笑と感動の二段構成!",
+            "color": "#FFDA4D"
+          },
+          "footer": "前半の違和感すべてが後半の爆笑につながる神仕掛け！"
+        }
+      },
+      {
+        "visual": "one_cut_budget_ratio"
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [74.0, 53.0],
+          "scale": 280,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [7.02, 43.55],
+          "insetPos": "bl",
+          "highlightCountries": [
+            {"name": "Japan", "color": "#FB7185"},
+            {"name": "France", "color": "#38BDF8"}
+          ],
+          "routes": [
+            {
+              "points": [[139.7, 35.7], [95.0, 55.0], [45.0, 54.0], [7.02, 43.55]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "カメ止め旋風が海を越えた!",
+              "labelAt": [74.0, 56.0],
+              "dy": -16,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {"lon": 139.7, "lat": 35.7, "label": "日本・都内2館", "sub": "One Cut of the Dead", "color": "#FB7185", "dx": -48, "dy": 52, "beat": 0},
+            {"lon": 7.02, "lat": 43.55, "label": "仏・カンヌ映画祭", "sub": "2022仏版が開幕作に!", "color": "#FFDA4D", "dx": 54, "dy": -54, "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+
+  "mov-rocky-stallone-script": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "F",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "trophy",
+        "color": "#FFDA4D",
+        "secondary": "#FB923C",
+        "leftBadge": "わずか約3日で執筆",
+        "rightBadge": "作品賞など3冠!",
+        "stat": "自ら書いた「脚本」"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "落選続き", "icon": "person", "title": "極貧の無名時代", "sub": "仕事も貯金もなく", "sub2": "崖っぷちの日々", "color": "#94A3B8", "beat": 0},
+            {"year": "運命の試合", "icon": "bolt", "title": "アリ戦に衝撃", "sub": "無名挑戦者が王者に", "sub2": "粘る姿に震える", "color": "#FB7185", "beat": 0},
+            {"year": "わずか約3日", "icon": "scroll", "title": "脚本を一気執筆", "sub": "魂の『ロッキー』", "sub2": "一気に書き上げ!", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "モハメド・アリ戦への感動が3日間の奇跡を生んだ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "勝負",
+          "left": {
+            "badge": "映画会社の打診",
+            "icon": "coin",
+            "title": "高額買取オファー",
+            "big": "大金GET",
+            "desc": "別スターが主演に",
+            "color": "#38BDF8",
+            "meter": 0.85,
+            "beat": 0
+          },
+          "right": {
+            "badge": "スタローンの信念",
+            "icon": "heart",
+            "title": "極貧でも即拒否!",
+            "big": "俺が主演",
+            "desc": "夢の条件を貫き通す",
+            "color": "#FFDA4D",
+            "meter": 1.0,
+            "beat": 1
+          },
+          "footer": "大金を断り「自分が主演」を貫いた大逆転の賭け！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "1976年『ロッキー』歴史的快挙",
+          "bigScore": "作品賞 3冠",
+          "scoreSub": "予算約100万ドル → 世界興収2億ドル超！",
+          "color": "#FFDA4D",
+          "rows": [
+            {"k": "驚異のヒット", "v": "製作費の約200倍!", "color": "#34D399", "beat": 0},
+            {"k": "アカデミー賞", "v": "作品賞ほか3冠獲得", "color": "#FFDA4D", "beat": 0},
+            {"k": "スタローン本人", "v": "主演＆脚本Wノミネート", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+
+  "mov-bttf-delorean": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "G",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "anatomy",
+        "icon": "bolt",
+        "iconColor": "#38BDF8",
+        "iconAccent": "#FFDA4D",
+        "subjectLabel": "デロリアン DMC-12",
+        "callouts": [
+          {"title": "無塗装ステンレス", "sub": "銀色の未来的ボディ", "color": "#38BDF8", "beat": 0},
+          {"title": "ガルウィング扉", "sub": "羽のように上へ開く", "color": "#FFDA4D", "beat": 0},
+          {"title": "時空を超える車", "sub": "ドクが改造した名車", "color": "#F472B6", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "初期脚本の案",
+            "icon": "warning",
+            "title": "なんと「冷蔵庫」!",
+            "sub": "箱に入って時間移動",
+            "note": "子どもの閉じ込め懸念",
+            "color": "#FB7185"
+          },
+          "after": {
+            "badge": "安全面の変更",
+            "icon": "bolt",
+            "title": "名車デロリアン!",
+            "sub": "スポーツカーへ変更",
+            "note": "未来的デザインが大好評",
+            "color": "#38BDF8"
+          },
+          "footer": "子どもたちの安全への配慮が映画史の名車を生んだ！"
+        }
+      },
+      {
+        "visual": "mov_bttf_delorean_88"
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "gauge",
+          "value": "約9,000台",
+          "ratio": 0.14,
+          "minLabel": "0台",
+          "maxLabel": "一般量産車",
+          "label": "映画公開の3年前に会社はすでに破綻",
+          "sub": "それでも映画の大ヒットで不滅のアイコンへ！",
+          "color": "#FFDA4D"
+        }
+      }
+    ]
+  },
+
+  "mov-wilhelm-scream": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "A",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "wave",
+        "mode": "pulse",
+        "coreLabel": "叫び声",
+        "pulseColor": "#FB7185",
+        "coreColor": "#FFDA4D",
+        "callouts": [
+          {"val": "1951年", "label": "最初の録音から現役", "color": "#38BDF8", "beat": 0},
+          {"val": "数百本超", "label": "名作に潜む秘密の音", "color": "#FFDA4D", "beat": 0},
+          {"val": "遊び心", "label": "音響マンの内輪ネタ", "color": "#F472B6", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "1951年", "icon": "mic", "title": "映画『遠い太鼓』で初録音", "sub": "沼地でワニに襲われる兵士の声", "color": "#FB923C", "beat": 0},
+            {"badge": "声の主", "icon": "person", "title": "シェブ・ウーリーが最有力", "sub": "歌手兼俳優が別テイクを収録", "color": "#38BDF8", "beat": 1},
+            {"badge": "長期保管", "icon": "film", "title": "そのまま音響倉庫で眠る", "sub": "70年超生き続ける伝説の音源に", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "ワニに襲われる場面の声が70年以上使い回されている！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "×",
+          "parts": [
+            {"icon": "mic", "word": "ウィルヘルム", "meaning": "矢に射られた二等兵", "lang": "53年『フェザー河』", "color": "#FB923C", "beat": 0},
+            {"icon": "spark", "word": "ベン・バート", "meaning": "音響監督が発掘!", "lang": "『SW』へ仕込む", "color": "#38BDF8", "beat": 1}
+          ],
+          "resultTag": "スター・ウォーズを機に命名・定着！",
+          "result": "ウィルヘルムの叫び",
+          "resultSub": "音響界に受け継がれる史上最高のイースターエッグ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "伝説の叫び声", "sub": "数百本で定番", "icon": "soundwave"},
+          "nodes": [
+            {"tag": "SF金字塔", "title": "スター・ウォーズ", "sub": "復活の原点作品", "color": "#FFDA4D", "beat": 0},
+            {"tag": "冒険活劇", "title": "インディ・ジョーンズ", "sub": "名場面に潜む音", "color": "#FB923C", "beat": 0},
+            {"tag": "大作映画", "title": "ハリウッド数百本", "sub": "世界の音響が継承", "color": "#38BDF8", "beat": 1},
+            {"tag": "アニメも!", "title": "気づけばニヤリ", "sub": "観る楽しみが10倍", "color": "#F472B6", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+
+  "mov-vertigo-dolly-zoom": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "eye",
+        "color": "#FFDA4D",
+        "secondary": "#A78BFA",
+        "leftBadge": "1958年『めまい』",
+        "rightBadge": "空間が歪む錯覚!",
+        "stat": "ドリーズーム"
+      }
+    },
+    "insights": [
+      {
+        "visual": "vertigo_dolly_zoom"
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {"label": "鐘楼の頂上（主人公の視点）", "sub": "高所恐怖症の激しいめまいを視覚化", "depth": "主人公", "ratio": 1, "color": "#4C1D95", "beat": 0},
+            {"label": "吹き抜けの階段（ドリーズーム）", "sub": "見下ろした瞬間に底がぐにゃりと遠のく！", "depth": "空間歪曲", "ratio": 1.2, "color": "#7C3AED", "beat": 0},
+            {"label": "撮影技師 アーミン・ロバーツ", "sub": "特殊撮影で奇跡の表現を実現！", "depth": "1958年", "ratio": 1, "color": "#1E293B", "beat": 1}
+          ],
+          "rays": [
+            {"x": 420, "y1": 28, "y2": 225, "color": "#FFDA4D", "label": "めまいの視線", "beat": 0}
+          ],
+          "footer": "別名「めまいショット」「ヴァーティゴ効果」として定着！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1958年", "icon": "eye", "title": "『めまい』", "sub": "ヒッチコックが", "sub2": "恐怖を映像化", "color": "#A78BFA", "beat": 0},
+            {"year": "1975年", "icon": "wave", "title": "『ジョーズ』", "sub": "海辺の衝撃場面", "sub2": "スピルバーグ応用", "color": "#38BDF8", "beat": 0},
+            {"year": "現代へ", "icon": "star", "title": "『E.T.』ほか", "sub": "セリフいらずで", "sub2": "心の揺れを表現!", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "言葉なしで心の衝撃を伝える映画演出の教科書！"
+        }
+      }
+    ]
+  },
+
+  "mov-hollywood-sign-origin": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [-118.32, 34.13],
+        "scale": 820,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [-118.32, 34.13],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "United States of America", "color": "#D97706"}
+        ],
+        "labels": [
+          {"lon": -121.0, "lat": 37.8, "text": "カリフォルニア州", "color": "#FEF08A", "size": 16},
+          {"lon": -112.5, "lat": 33.4, "text": "アメリカ合衆国", "color": "#E2E8F0", "size": 15},
+          {"lon": -123.5, "lat": 31.8, "text": "太平洋", "color": "#7DD3FC", "size": 15}
+        ],
+        "pins": [
+          {"lon": -118.3215, "lat": 34.1341, "label": "ハリウッド看板", "sub": "LA・ハリウッドの丘", "color": "#FFDA4D", "dx": 52, "dy": -52, "beat": 0}
+        ],
+        "chips": [
+          {"text": "1923年建設", "color": "#38BDF8"},
+          {"text": "実は住宅地開発の広告!", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": "hollywood_13_letters"
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "1923年 当初の屋外広告スペック",
+          "bigScore": "電球 4,000個",
+          "scoreSub": "夜空に輝く巨大な不動産プロモーション看板",
+          "color": "#FFDA4D",
+          "rows": [
+            {"k": "本来の予定", "v": "1年半限定の仮設広告", "color": "#FB7185", "beat": 0},
+            {"k": "夜間ライト", "v": "約4,000個の電球点灯", "color": "#FFDA4D", "beat": 0},
+            {"k": "撤去されず", "v": "映画の都の象徴へ変化", "color": "#34D399", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1923年", "icon": "building", "title": "不動産広告", "sub": "1年半限定の仮設", "sub2": "13文字で建設", "color": "#38BDF8", "beat": 0},
+            {"year": "1949年", "icon": "gear", "title": "修復＆LAND撤去", "sub": "ボロボロから救済", "sub2": "現在の9文字へ!", "color": "#FB923C", "beat": 0},
+            {"year": "100年超", "icon": "star", "title": "世界屈指の名所", "sub": "映画の聖地として", "sub2": "今も愛され続ける", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "1年半のはずの不動産広告が100年超の世界的名所に！"
+        }
+      }
+    ]
+  },
+
+  "mov-alan-smithee": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "全米監督協会（DGA）公認の偽名",
+        "bigScore": "アラン・スミシー",
+        "scoreSub": "実在しないのに多数の映画を監督した架空の名！",
+        "color": "#FFDA4D",
+        "rows": [
+          {"k": "公式使用期間", "v": "1968年 〜 1999年", "color": "#38BDF8", "beat": 0},
+          {"k": "使われる場面", "v": "監督が本名を消したい時", "color": "#FB7185", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "大原則", "icon": "warning", "title": "無断で名前を外すのは禁止", "sub": "DGAは監督の責任と作家性を重視", "color": "#FB7185", "beat": 0},
+            {"badge": "厳正審査", "icon": "scroll", "title": "編集権の対立などを審査", "sub": "やむを得ない事情を協会が検証", "color": "#38BDF8", "beat": 1},
+            {"badge": "特例許可", "icon": "check", "title": "「アラン・スミシー」名義へ", "sub": "作家性を守る最後の手段として容認", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "「俺の映画じゃない！」を守るための公式ルール！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {
+            "month": "公式導入",
+            "day": "1968",
+            "sub": "架空監督が誕生",
+            "note": "映画やTVで多数使用",
+            "color": "#38BDF8"
+          },
+          "right": {
+            "month": "公式廃止",
+            "day": "2000",
+            "sub": "使用停止へ!",
+            "note": "「失敗作の目印」が露見",
+            "color": "#FB7185"
+          },
+          "jumpLabel": "約30年",
+          "footer": "偽名と世間にバレてしまったため2000年に廃止！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "スタジオの意向",
+            "icon": "building",
+            "title": "興行重視で再編集",
+            "sub": "監督の意図と衝突",
+            "note": "激しい権力闘争が勃発",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "エンドロール",
+            "icon": "film",
+            "title": "偽名クレジット!",
+            "sub": "監督：A・スミシー",
+            "note": "舞台裏のドラマを暗示",
+            "color": "#FFDA4D"
+          },
+          "footer": "昔の洋画でこの名を見たら「裏で何かあった」サイン！"
+        }
+      }
+    ]
+  },
+
+  "mov-oscar-first-year": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [-118.34, 34.10],
+        "scale": 820,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [-118.34, 34.10],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "United States of America", "color": "#D97706"}
+        ],
+        "labels": [
+          {"lon": -121.0, "lat": 37.8, "text": "カリフォルニア州", "color": "#FEF08A", "size": 16},
+          {"lon": -112.6, "lat": 33.2, "text": "ロサンゼルス圏", "color": "#E2E8F0", "size": 15},
+          {"lon": -123.5, "lat": 31.8, "text": "太平洋", "color": "#7DD3FC", "size": 15}
+        ],
+        "pins": [
+          {"lon": -118.3418, "lat": 34.1011, "label": "ルーズベルトホテル", "sub": "1929年 第1回会場", "color": "#FFDA4D", "dx": 52, "dy": -52, "beat": 0}
+        ],
+        "chips": [
+          {"text": "1929年5月16日 開催", "color": "#FFDA4D"},
+          {"text": "ホテルの夕食会で15分!", "color": "#38BDF8"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "clocks",
+          "clocks": [
+            {"label": "1929年 第1回", "hour": 9, "min": 15, "timeText": "わずか 15分", "sub": "3か月前に新聞発表済!", "color": "#38BDF8", "beat": 0},
+            {"label": "現代の授賞式", "hour": 12, "min": 30, "timeText": "約 3時間半", "sub": "生中継＆秘密の封筒", "color": "#FFDA4D", "beat": 1}
+          ],
+          "diffBadge": "約14倍!",
+          "footer": "結果が発表済みだったため15分で終わる超時短式典！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "1929年 当時",
+            "icon": "bowl",
+            "title": "業界仲間の夕食会",
+            "sub": "中継も絨毯もなし",
+            "note": "静かな身内パーティー",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "封筒発表を導入",
+            "icon": "trophy",
+            "title": "世界最大の祭典へ",
+            "sub": "事前公表を廃止!",
+            "note": "開封の瞬間がドラマに",
+            "color": "#FFDA4D"
+          },
+          "footer": "「その場で封筒を開く」演出が世界的イベントへ進化！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1929年", "icon": "film", "title": "激動期の開幕", "sub": "無声から音声へ", "sub2": "映画の誇りを掲ぐ", "color": "#38BDF8", "beat": 0},
+            {"year": "1940s〜", "icon": "tv", "title": "封筒＆TV中継", "sub": "世界中の視聴者が", "sub2": "熱狂する式典へ", "color": "#FB923C", "beat": 0},
+            {"year": "まもなく100年", "icon": "trophy", "title": "黄金オスカー", "sub": "15分の夕食会が", "sub2": "世界最高峰の栄誉", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "まもなく100周年！映画史とともに歩む黄金の像"
+        }
+      }
+    ]
+  },
+
+  "mov-cinema-24fps": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "F",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "film",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "無声は16コマ前後",
+        "rightBadge": "音質×節約の妥協点",
+        "stat": "1秒 24コマ"
+      }
+    },
+    "insights": [
+      {
+        "visual": "cinema_24fps_strip"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {"icon": "soundwave", "title": "音質を確保したい", "sub": "速く送るほど高音質", "color": "#38BDF8", "beat": 0},
+            {"icon": "coin", "title": "フィルム代を節約", "sub": "遅いほどコスト削減", "color": "#FB7185", "beat": 0},
+            {"icon": "film", "title": "妥協の黄金比「24fps」", "sub": "音質と消費量のギリギリ均衡点！", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "質感",
+          "left": {
+            "badge": "TV・ゲーム等",
+            "icon": "tv",
+            "title": "60コマ（高fps）",
+            "big": "超なめらか",
+            "desc": "現実的でライブ感重視",
+            "color": "#38BDF8",
+            "meter": 0.95,
+            "beat": 0
+          },
+          "right": {
+            "badge": "商業映画の標準",
+            "icon": "film",
+            "title": "24コマを維持!",
+            "big": "独特の残像",
+            "desc": "物語へ誘う映画らしさ",
+            "color": "#FFDA4D",
+            "meter": 0.42,
+            "beat": 1
+          },
+          "footer": "デジタル化しても変えない「映画特有の質感」の秘密！"
+        }
+      }
+    ]
+  },
+
+  "mov-kuleshov-effect": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "G",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "brain",
+        "color": "#F472B6",
+        "secondary": "#FFDA4D",
+        "leftBadge": "顔は1コマも同じ!",
+        "rightBadge": "編集で感情が変化",
+        "stat": "クレショフ効果"
+      }
+    },
+    "insights": [
+      {
+        "visual": "kuleshov_3_emotions"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {"icon": "person", "title": "カットA：無表情", "sub": "単体では感情なし", "color": "#38BDF8", "beat": 0},
+            {"icon": "film", "title": "カットB：別映像", "sub": "スープや棺を連結", "color": "#F472B6", "beat": 0},
+            {"icon": "brain", "title": "モンタージュ（1＋1＝3）", "sub": "観客の脳内に新しい意味が誕生！", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "① 視線", "icon": "eye", "title": "人物が見詰める", "sub": "ヒッチコック流", "sub2": "観客が身構える", "color": "#38BDF8", "beat": 0},
+            {"year": "② 対象", "icon": "warning", "title": "危険物を映す", "sub": "視線の先にある", "sub2": "脅威を見せる", "color": "#FB7185", "beat": 0},
+            {"year": "③ 表情", "icon": "spark", "title": "極限の緊張感!", "sub": "「どうつなぐか」で", "sub2": "名作が生まれる", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "映画・ドラマ・SNS動画まで全映像表現の土台となる法則！"
+        }
+      }
+    ]
+  },
+
+  "mov-imax-canada": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "A",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [-152.0, 54.0],
+        "scale": 205,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [-79.38, 43.65],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "Canada", "color": "#FB7185"},
+          {"name": "Japan", "color": "#F59E0B"}
+        ],
+        "routes": [
+          {
+            "points": [[-73.57, 45.50], [-130.0, 62.0], [175.0, 54.0], [135.50, 34.70]],
+            "color": "#38BDF8",
+            "style": "current",
+            "animated": true,
+            "label": "開発→大阪万博へ",
+            "labelAt": [-155.0, 60.0],
+            "dy": -14,
+            "beat": 0
+          },
+          {
+            "points": [[135.50, 34.70], [178.0, 43.0], [-135.0, 42.0], [-79.38, 43.65]],
+            "color": "#FFDA4D",
+            "style": "dashed",
+            "animated": true,
+            "label": "翌年トロント初常設!",
+            "labelAt": [-155.0, 42.0],
+            "dy": 16,
+            "beat": 0
+          }
+        ],
+        "pins": [
+          {"lon": -73.57, "lat": 45.50, "label": "① カナダ開発", "sub": "67年モントリオール発", "color": "#38BDF8", "dx": -54, "dy": -48, "beat": 0},
+          {"lon": 135.50, "lat": 34.70, "label": "② 大阪万博1970", "sub": "世界初の公開!", "color": "#FFDA4D", "dx": 54, "dy": 52, "beat": 0},
+          {"lon": -79.38, "lat": 43.65, "label": "③ トロント1971", "sub": "世界初の常設館", "color": "#FB7185", "dx": -54, "dy": 54, "beat": 0}
+        ],
+        "chips": [
+          {"text": "発祥国：カナダ", "color": "#FB7185"},
+          {"text": "世界初上映：70年大阪万博", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "従来の万博映像",
+            "icon": "tv",
+            "title": "複数の映写機を連結",
+            "sub": "同期ズレや手間が大",
+            "note": "運用がとても複雑だった",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "革命技術 IMAX",
+            "icon": "film",
+            "title": "1台の巨大フィルム!",
+            "sub": "67年モントリオール発",
+            "note": "圧倒的画質を1台で実現",
+            "color": "#38BDF8"
+          },
+          "footer": "カナダの技術者ファーガソンらが万博を機に発明！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1967年", "icon": "lightbulb", "title": "カナダで着想", "sub": "モントリオール", "sub2": "万博で開発始動", "color": "#38BDF8", "beat": 0},
+            {"year": "1970年", "icon": "star", "title": "大阪万博で初公開", "sub": "世界初『虎の仔』", "sub2": "日本が産声の地に!", "color": "#FFDA4D", "beat": 0},
+            {"year": "1971年", "icon": "building", "title": "世界初の常設館", "sub": "トロントに誕生", "sub2": "オンタリオプレイス", "color": "#FB7185", "beat": 1}
+          ],
+          "footer": "1970年大阪万博での大反響が初常設館を生んだ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "ratio",
+          "items": [
+            {"label": "通常映画館", "num": 1, "val": "標準", "sub": "一般スクリーン", "color": "#38BDF8", "beat": 0},
+            {"label": "IMAX体験", "num": 9, "val": "圧倒的!", "sub": "超大作の最高規格", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "万博発の技術が半世紀を経てハリウッド超大作の定番へ！"
+        }
+      }
+    ]
+  },
+
+  "mov-katsudou-benshi": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "mic",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "無声映画の語り手",
+        "rightBadge": "声優文化のルーツ!",
+        "stat": "活動弁士"
+      }
+    },
+    "insights": [
+      {
+        "visual": "mov_katsudou_benshi_stage"
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "文化差",
+          "left": {
+            "badge": "欧米の無声映画",
+            "icon": "piano",
+            "title": "字幕 ＋ 生演奏",
+            "big": "静かに鑑賞",
+            "desc": "俳優がスターの中心",
+            "color": "#38BDF8",
+            "meter": 0.55,
+            "beat": 0
+          },
+          "right": {
+            "badge": "日本の独自文化",
+            "icon": "mic",
+            "title": "語り芸と融合!",
+            "big": "弁士が主役",
+            "desc": "語り目当てで満員御礼",
+            "color": "#FFDA4D",
+            "meter": 0.98,
+            "beat": 1
+          },
+          "footer": "日本ならではの語り芸が人気スター職業を生んだ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "無声映画期", "icon": "film", "title": "活動弁士の圧巻の生語り", "sub": "映像に合わせ声で魅せる技を確立", "color": "#FB923C", "beat": 0},
+            {"badge": "トーキー後", "icon": "tv", "title": "ナレーター・吹き替え文化へ", "sub": "洋画に命を吹き込む表現が発展", "color": "#38BDF8", "beat": 0},
+            {"badge": "現代日本", "icon": "star", "title": "世界が誇る「声優文化」の源流!", "sub": "100年前の映画館から育まれた伝統", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "豊かな日本の声優・吹き替え文化は活動弁士がルーツ！"
+        }
+      }
+    ]
+  },
+
+  "mov-rashomon-yabu-no-naka": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "anatomy",
+        "icon": "temple",
+        "iconColor": "#FFDA4D",
+        "iconAccent": "#FB923C",
+        "subjectLabel": "映画『羅生門』(1950)",
+        "callouts": [
+          {"title": "題名と門の枠", "sub": "芥川『羅生門』より", "color": "#38BDF8", "beat": 0},
+          {"title": "事件の本編原作", "sub": "芥川『藪の中』!", "color": "#FFDA4D", "beat": 0},
+          {"title": "1951年の快挙", "sub": "日本初の金獅子賞", "color": "#F472B6", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {"icon": "temple", "word": "『羅生門』", "meaning": "題名＆雨宿りの門", "lang": "物語の枠組み", "color": "#38BDF8", "beat": 0},
+            {"icon": "book", "word": "『藪の中』", "meaning": "証言食い違う事件", "lang": "核心プロット!", "color": "#FB923C", "beat": 1}
+          ],
+          "resultTag": "芥川龍之介の2大短編を巧みに融合！",
+          "result": "黒澤明『羅生門』",
+          "resultSub": "2作品を合体させて世界映画史の傑作へ昇華！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [74.0, 52.0],
+          "scale": 285,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [12.32, 45.44],
+          "insetPos": "bl",
+          "highlightCountries": [
+            {"name": "Japan", "color": "#FB7185"},
+            {"name": "Italy", "color": "#F59E0B"}
+          ],
+          "routes": [
+            {
+              "points": [[135.76, 35.01], [95.0, 55.0], [48.0, 54.0], [12.32, 45.44]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "日本映画が世界を驚嘆!",
+              "labelAt": [74.0, 55.0],
+              "dy": -16,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {"lon": 135.76, "lat": 35.01, "label": "日本・京都", "sub": "1950『羅生門』誕生", "color": "#FB7185", "dx": -44, "dy": 50, "beat": 0},
+            {"lon": 12.32, "lat": 45.44, "label": "伊・ヴェネツィア", "sub": "51年 日本初金獅子賞!", "color": "#FFDA4D", "dx": 52, "dy": -52, "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "羅生門効果", "sub": "世界共通語へ", "icon": "eye"},
+          "nodes": [
+            {"tag": "証言のズレ", "title": "見る人で変化", "sub": "同じ事件で別解釈", "color": "#38BDF8", "beat": 0},
+            {"tag": "心理学・法学", "title": "専門用語に採用", "sub": "海外論文でも頻出", "color": "#FFDA4D", "beat": 0},
+            {"tag": "世界のクロサワ", "title": "1本の映画題名", "sub": "学問と文化の共通語", "color": "#F472B6", "beat": 1},
+            {"tag": "エンタメ波及", "title": "多視点ドラマ", "sub": "現代ミステリー基礎", "color": "#34D399", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+
+  "mov-shin-godzilla-yashiori": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flame",
+        "color": "#A78BFA",
+        "secondary": "#FFDA4D",
+        "leftBadge": "血液凝固剤で凍結",
+        "rightBadge": "日本神話が由来!",
+        "stat": "ヤシオリ作戦"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 0,
+          "fromTag": "日本神話（古事記）",
+          "fromText": "八塩折之酒",
+          "fromSub": "オロチ退治の強い酒",
+          "toTag": "シン・ゴジラ（2016）",
+          "toText": "ヤシオリ",
+          "toSub": "凝固剤で凍結作戦!",
+          "explainTitle": "怪物の口から液体を流し込み動きを封じる！",
+          "explainSub": "スサノオノミコトのヤマタノオロチ退治に完全リンク"
+        }
+      },
+      {
+        "visual": "mov_shin_godzilla_yashiori"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "徹底リアル", "icon": "building", "title": "膨大な官僚会議と危機管理", "sub": "現実さながらの政府対応を描写", "color": "#38BDF8", "beat": 0},
+            {"badge": "知恵の結晶", "icon": "gear", "title": "「巨災対」が決死の作戦立案", "sub": "日常の電車と建設機械を総動員", "color": "#A78BFA", "beat": 0},
+            {"badge": "神話と融合", "icon": "spark", "title": "荘厳な「ヤシオリ作戦」へ!", "sub": "現代劇×日本神話の圧巻クライマックス", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "由来を知るとクライマックスの荘厳さが何倍にも増す！"
+        }
+      }
+    ]
+  },
+
+  "mov-interstellar-kip-thorne": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "orbit",
+        "mode": "orbit",
+        "centerBody": {"label": "黒穴", "r": 34, "color": "#FB923C"},
+        "rings": [
+          {"rx": 106, "ry": 56, "r": 14, "speed": 1.4, "color": "#38BDF8", "label": "ミラー星", "startDeg": 30, "beat": 0},
+          {"rx": 182, "ry": 92, "r": 16, "speed": 0.7, "color": "#34D399", "label": "地球", "startDeg": 200, "beat": 0}
+        ],
+        "badges": [
+          {"k": "数式レベルの科学監修", "v": "キップ・ソーン", "color": "#FFDA4D", "beat": 0},
+          {"k": "映画公開3年後の快挙", "v": "ノーベル物理学賞!", "color": "#818CF8", "beat": 0}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": "interstellar_gargantua"
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "2014年", "icon": "film", "title": "映画公開", "sub": "相対性理論の数式で", "sub2": "宇宙をリアル再現", "color": "#818CF8", "beat": 0},
+            {"year": "2015年", "icon": "wave", "title": "LIGO重力波", "sub": "検出装置の構築で", "sub2": "人類初の重力波観測", "color": "#38BDF8", "beat": 0},
+            {"year": "2017年", "icon": "medal", "title": "ノーベル賞!", "sub": "映画の鍵「重力」で", "sub2": "現実でも頂点へ!", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "映画公開からわずか3年後にノーベル物理学賞を受賞！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "clocks",
+          "clocks": [
+            {"label": "強重力の星", "hour": 1, "min": 0, "timeText": "たった 1時間", "sub": "巨大重力で時間が減速", "color": "#38BDF8", "beat": 0},
+            {"label": "遠く離れた地球", "hour": 7, "min": 0, "timeText": "なんと 7年!", "sub": "残した娘は大人に…", "color": "#FB7185", "beat": 1}
+          ],
+          "diffBadge": "時間の遅れ",
+          "footer": "本物の相対性理論が切ない親子の愛を際立たせる傑作！"
+        }
+      }
+    ]
+  }
+}

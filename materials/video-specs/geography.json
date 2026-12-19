@@ -1,0 +1,1975 @@
+{
+  "equator": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "globe",
+        "center": [112.0, 4.0],
+        "scale": 146,
+        "zoomFrom": 0.90,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [112.0, 0.0],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "Indonesia", "color": "#F59E0B"},
+          {"name": "Japan", "color": "#34D399"}
+        ],
+        "labels": [
+          {"lon": 138.0, "lat": 37.0, "text": "日本", "color": "#A7F3D0", "size": 16},
+          {"lon": 134.0, "lat": -25.0, "text": "南半球", "color": "#BAE6FD", "size": 15}
+        ],
+        "routes": [
+          {
+            "points": [[30.0, 0.0], [70.0, 0.0], [112.0, 0.0], [150.0, 0.0], [179.0, 0.0]],
+            "color": "#FB7185",
+            "width": 5,
+            "style": "dashed",
+            "animated": true,
+            "label": "赤道（緯度 0°）",
+            "labelAt": [84.0, 0.0],
+            "dx": 0,
+            "dy": -18
+          }
+        ],
+        "pins": [
+          {"lon": 115.0, "lat": 0.0, "label": "赤道ベルト", "sub": "北半球と南半球の境目", "color": "#FFDA4D", "dx": 16, "dy": 42}
+        ],
+        "chips": [
+          {"text": "地球を一周する緯度0°の基準線", "color": "#FB7185"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "よくある誤解",
+            "icon": "thermometer",
+            "title": "暑いから「赤」？",
+            "sub": "太陽で真っ赤なイメージ",
+            "note": "✕ 気温とは無関係！",
+            "color": "#FB7185"
+          },
+          "after": {
+            "badge": "本当の語源",
+            "icon": "scroll",
+            "title": "古代中国の星図",
+            "sub": "天の真ん中を赤線で描く",
+            "note": "✓ 黄道（黄）と色分け！",
+            "color": "#FFDA4D"
+          },
+          "footer": "太陽の道「黄道」と区別する赤い線が由来！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "超高速自転", "icon": "globe", "title": "赤道は時速約1,670kmで回転", "sub": "音速を超える猛スピードで自転", "color": "#38BDF8", "beat": 0},
+            {"badge": "遠心力", "icon": "wave", "title": "外側へ引っ張る力が大きく働く", "sub": "地球はわずかに横長に膨らむ", "color": "#2DD4BF", "beat": 1},
+            {"badge": "半径の差", "icon": "mountain", "title": "赤道半径は北極より約21km長い", "sub": "赤道6,378km 対 極半径6,357km", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "自転の遠心力で地球は完全な球ではなく横長！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "赤道効果",
+          "left": {
+            "badge": "重力が弱い",
+            "icon": "spark",
+            "title": "体重がわずかに軽い",
+            "big": "約 0.5% 減",
+            "desc": "遠心力＋中心から遠い",
+            "color": "#38BDF8",
+            "meter": 0.55,
+            "beat": 0
+          },
+          "right": {
+            "badge": "宇宙へ有利",
+            "icon": "rocket",
+            "title": "ロケット発射に最適",
+            "big": "時速1,670km",
+            "desc": "自転の勢いを借りて発射！",
+            "color": "#FFDA4D",
+            "meter": 0.96,
+            "beat": 1
+          },
+          "footer": "赤道に近い発射場ほど燃料を大きく節約できる！"
+        }
+      }
+    ]
+  },
+  "mariana-trench": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [142.5, 20.5],
+        "scale": 520,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [142.2, 11.37],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "Japan", "color": "#34D399"},
+          {"name": "Guam", "color": "#FFDA4D"},
+          {"name": "N. Mariana Is.", "color": "#FB7185"}
+        ],
+        "labels": [
+          {"lon": 138.0, "lat": 34.0, "text": "日本", "color": "#A7F3D0", "size": 18},
+          {"lon": 131.5, "lat": 19.5, "text": "フィリピン海", "color": "#94A3B8", "size": 14}
+        ],
+        "routes": [
+          {
+            "points": [[146.8, 22.0], [147.6, 17.5], [146.2, 13.5], [142.2, 11.37]],
+            "color": "#38BDF8",
+            "width": 5,
+            "style": "current",
+            "animated": true,
+            "label": "マリアナ海溝",
+            "labelAt": [147.2, 17.5],
+            "dx": 64,
+            "dy": 0
+          }
+        ],
+        "pins": [
+          {"lon": 142.2, "lat": 11.37, "label": "チャレンジャー海淵", "sub": "世界最深 約10,900m", "color": "#FFDA4D", "dx": -88, "dy": -46}
+        ],
+        "chips": [
+          {"text": "太平洋西部の世界最深スポット", "color": "#38BDF8"},
+          {"text": "水深 約1万900m", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": "geo_mariana_depth_everest"
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "gauge",
+          "value": "1,000気圧+",
+          "ratio": 0.96,
+          "minLabel": "海面 1気圧",
+          "maxLabel": "最深部 1,090気圧",
+          "label": "10m潜るごとに ＋1気圧の極限世界",
+          "sub": "爪ほどの広さに軽自動車1台（約1トン）の重さ！",
+          "color": "#FB7185"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "fish",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "超深海の生命",
+          "callouts": [
+            {"title": "カイコウオオソコエビ", "sub": "真っ暗＆極寒の海底に生息", "color": "#38BDF8", "beat": 0},
+            {"title": "水圧を守る仕組み", "sub": "細胞を守る特殊物質を持つ", "color": "#FFDA4D", "beat": 1},
+            {"title": "驚異の生命力", "sub": "1,000気圧でも生態系を維持", "color": "#34D399", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "geo-panama-canal-southeast": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [-80.0, 9.0],
+        "scale": 3000,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [-79.75, 9.1],
+        "insetPos": "tr",
+        "highlightCountries": [
+          {"name": "Panama", "color": "#F59E0B"}
+        ],
+        "labels": [
+          {"lon": -81.8, "lat": 10.1, "text": "カリブ海（大西洋）", "color": "#7DD3FC", "size": 15},
+          {"lon": -81.8, "lat": 7.6, "text": "太平洋", "color": "#FDA4AF", "size": 16}
+        ],
+        "routes": [
+          {
+            "points": [[-79.92, 9.36], [-79.82, 9.15], [-79.68, 9.05], [-79.55, 8.95]],
+            "color": "#FFDA4D",
+            "width": 5.5,
+            "style": "current",
+            "animated": true,
+            "label": "南東へ進む！",
+            "labelAt": [-79.73, 9.15],
+            "dx": 86,
+            "dy": -12
+          }
+        ],
+        "pins": [
+          {"lon": -79.92, "lat": 9.36, "label": "大西洋入口", "sub": "実は北西側！", "color": "#38BDF8", "dx": -88, "dy": -36},
+          {"lon": -79.55, "lat": 8.95, "label": "太平洋出口", "sub": "なんと南東側！", "color": "#FB7185", "dx": 52, "dy": 46}
+        ],
+        "chips": [
+          {"text": "大西洋 → 太平洋は「南東」方向！", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "地図の錯覚",
+            "icon": "compass",
+            "title": "西へ進むイメージ",
+            "sub": "大西洋は東・太平洋は西",
+            "note": "✕ まっすぐ西ではない！",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "S字地峡の秘密",
+            "icon": "ship",
+            "title": "正解は「南東」！",
+            "sub": "パナマが大きくS字に湾曲",
+            "note": "✓ 大西洋入口が西寄り",
+            "color": "#FFDA4D"
+          },
+          "footer": "地峡が大きく湾曲しているため方角が逆転する！"
+        }
+      },
+      {
+        "visual": "geo_panama_locks_elevation"
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1881年〜", "icon": "warning", "title": "仏が挑戦・中断", "sub": "険しい地形と", "sub2": "熱帯の病気に阻まれる", "color": "#FB7185", "beat": 0},
+            {"year": "1904年〜", "icon": "gear", "title": "米国が再着工", "sub": "閘門式を採用し", "sub2": "10年の大工事へ", "color": "#38BDF8", "beat": 1},
+            {"year": "1914年開通", "icon": "ship", "title": "世界航路を短縮", "sub": "南米大回りが不要", "sub2": "海上輸送を大変革！", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "世紀の難工事を乗り越え、世界の物流を劇的に変えた！"
+        }
+      }
+    ]
+  },
+  "geo-bolivia-uyuni": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "bgmKey": "F",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [-66.5, -18.5],
+        "scale": 700,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [-67.49, -20.13],
+        "insetPos": "tr",
+        "highlightCountries": [
+          {"name": "Bolivia", "color": "#F59E0B"}
+        ],
+        "labels": [
+          {"lon": -75.0, "lat": -11.0, "text": "ペルー", "color": "#CBD5E1", "size": 15},
+          {"lon": -54.0, "lat": -14.5, "text": "ブラジル", "color": "#CBD5E1", "size": 16},
+          {"lon": -70.5, "lat": -27.0, "text": "チリ", "color": "#CBD5E1", "size": 15}
+        ],
+        "zones": [
+          {"lon": -67.49, "lat": -20.13, "radiusPx": 26, "color": "#38BDF8"}
+        ],
+        "pins": [
+          {"lon": -67.49, "lat": -20.13, "label": "ウユニ塩原", "sub": "ボリビア・標高約3,700m", "color": "#FFDA4D", "dx": 82, "dy": 44}
+        ],
+        "chips": [
+          {"text": "南米ボリビア・アンデス高地の奇跡", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "日本と比較",
+          "left": {
+            "badge": "標高を比較",
+            "icon": "mountain",
+            "title": "富士山とほぼ同じ",
+            "big": "約 3,700m",
+            "desc": "富士山頂（3,776m）級の平原",
+            "color": "#38BDF8",
+            "meter": 0.98,
+            "beat": 0
+          },
+          "right": {
+            "badge": "面積を比較",
+            "icon": "globe",
+            "title": "岐阜県まるごと！",
+            "big": "10,582km²",
+            "desc": "日本の1県がすっぽり収まる",
+            "color": "#FFDA4D",
+            "meter": 0.95,
+            "beat": 1
+          },
+          "footer": "雲に近い標高に岐阜県サイズの真っ白な塩原が広がる！"
+        }
+      },
+      {
+        "visual": "geo_uyuni_flat_mirror"
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {"label": "乾季の地表（六角形の塩模様）", "sub": "太古の湖が干上がってできた塩の結晶", "depth": "地表", "color": "#38BDF8", "ratio": 1.1, "beat": 0},
+            {"label": "分厚い岩塩のプレート", "sub": "乾季には車も走れるほど硬い塩の殻", "depth": "数m", "color": "#0284C7", "ratio": 1.0, "beat": 0},
+            {"label": "地下の塩水層（リチウム資源）", "sub": "スマホやEV電池に使う世界有数の宝庫！", "depth": "地下資源", "color": "#B45309", "ratio": 1.3, "beat": 1}
+          ],
+          "movers": [
+            {"icon": "bolt", "x": 450, "fromY": 310, "toY": 244, "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "太古の湖の跡には次世代電池の宝も眠っている！"
+        }
+      }
+    ]
+  },
+  "geo-k2-karakoram-survey": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "bgmKey": "G",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [80.0, 32.0],
+        "scale": 920,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [76.51, 35.88],
+        "insetPos": "tr",
+        "highlightCountries": [
+          {"name": "Pakistan", "color": "#059669"},
+          {"name": "China", "color": "#991B1B"},
+          {"name": "India", "color": "#0284C7"}
+        ],
+        "routes": [
+          {
+            "points": [[73.8, 36.8], [76.51, 35.88], [79.0, 34.8]],
+            "color": "#FFDA4D",
+            "style": "dashed",
+            "width": 4,
+            "animated": true,
+            "label": "カラコルム山脈",
+            "labelAt": [75.0, 36.4],
+            "dx": -56,
+            "dy": -26
+          }
+        ],
+        "pins": [
+          {"lon": 76.51, "lat": 35.88, "label": "K2（8,611m）", "sub": "パキスタン・中国国境", "color": "#FFDA4D", "dx": -64, "dy": 42},
+          {"lon": 86.92, "lat": 27.98, "label": "エベレスト", "sub": "ヒマラヤ（8,849m）", "color": "#38BDF8", "dx": 18, "dy": -42}
+        ],
+        "chips": [
+          {"text": "K ＝ Karakoram（カラコルム山脈）", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {"icon": "mountain", "word": "K", "meaning": "Karakoram山脈", "lang": "1856年 英国測量隊", "color": "#38BDF8", "beat": 0},
+            {"icon": "compass", "word": "2", "meaning": "2番目の測量番号", "lang": "仮の識別コード", "color": "#2DD4BF", "beat": 1}
+          ],
+          "resultTag": "仮番号がそのまま正式な山名に！",
+          "result": "K2（ケーツー）",
+          "resultSub": "大三角測量のメモが世界第2位の名になった"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "運命の差",
+          "left": {
+            "badge": "K1の運命",
+            "icon": "check",
+            "title": "現地名を採用",
+            "big": "マッシャーブルム",
+            "desc": "村から見え地元の呼び名あり",
+            "color": "#34D399",
+            "meter": 0.85,
+            "beat": 0
+          },
+          "right": {
+            "badge": "K2の運命",
+            "icon": "warning",
+            "title": "秘境で名がない",
+            "big": "K2のまま定着",
+            "desc": "人里から見えず仮番号が残る",
+            "color": "#FFDA4D",
+            "meter": 0.96,
+            "beat": 1
+          },
+          "footer": "人里から隔絶されていたため測量番号が永遠の名前に！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "① エベレスト（世界1位）", "val": "8,849 m", "num": 8849, "sub": "ヒマラヤ山脈", "color": "#38BDF8", "beat": 0},
+            {"label": "② K2（世界2位・超難峰）", "val": "8,611 m", "num": 8611, "sub": "差はわずか238m！", "color": "#FFDA4D", "highlight": true, "beat": 0},
+            {"label": "参考：富士山", "val": "3,776 m", "num": 3776, "sub": "K2の半分以下", "color": "#34D399", "beat": 1}
+          ],
+          "footer": "鋭い斜面と厳しい気象から世界で最も登りにくい難峰！"
+        }
+      }
+    ]
+  },
+  "geo-diomede-islands": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [-169.0, 65.78],
+        "scale": 1050,
+        "zoomFrom": 0.86,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [-169.0, 65.78],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "Russia", "color": "#9F1239"},
+          {"name": "United States of America", "color": "#0369A1"}
+        ],
+        "labels": [
+          {"lon": -177.5, "lat": 65.5, "text": "ロシア", "color": "#FDA4AF", "size": 19},
+          {"lon": -159.5, "lat": 65.2, "text": "アラスカ（米）", "color": "#7DD3FC", "size": 18},
+          {"lon": -169.2, "lat": 62.4, "text": "ベーリング海", "color": "#94A3B8", "size": 15}
+        ],
+        "routes": [
+          {
+            "points": [[-169.0, 69.8], [-169.0, 65.78], [-169.0, 61.5]],
+            "style": "dateline",
+            "color": "#FFDA4D",
+            "animated": true,
+            "label": "日付変更線",
+            "labelAt": [-169.0, 63.6],
+            "dx": 74,
+            "dy": 0
+          }
+        ],
+        "pins": [
+          {"lon": -169.0, "lat": 65.78, "label": "ダイオミード諸島", "sub": "距離約3.8km・時差21時間", "color": "#FFDA4D", "dx": 0, "dy": -58}
+        ],
+        "chips": [
+          {"text": "ロシア領 ⇄ アメリカ領", "color": "#38BDF8"},
+          {"text": "日付変更線が真ん中を通過", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": "diomede_strait_zoom"
+      },
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "clocks",
+          "clocks": [
+            {"label": "米領リトル島（東）", "hour": 9, "min": 0, "timeText": "日曜 09:00", "sub": "昨日の島（アラスカ標準時）", "color": "#38BDF8", "beat": 0},
+            {"label": "露領ビッグ島（西）", "hour": 6, "min": 0, "timeText": "月曜 06:00", "sub": "明日の島（＋21時間）", "color": "#FB7185", "beat": 1}
+          ],
+          "diffBadge": "21時間差",
+          "footer": "真冬は海が凍り歩いて渡れる距離（ただし越境は厳禁！）"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1728年", "icon": "ship", "title": "ベーリング発見", "sub": "聖ディオメデスの日", "sub2": "島名の由来に", "color": "#38BDF8", "beat": 0},
+            {"year": "1867年", "icon": "border", "title": "アラスカ購入", "sub": "2つの島の間に", "sub2": "国境線を決定", "color": "#2DD4BF", "beat": 1},
+            {"year": "冷戦時代", "icon": "ice", "title": "氷のカーテン", "sub": "米ソ最接近点", "sub2": "現在も往来禁止", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "歴史と地理が交差する、世界で最も不思議な海峡"
+        }
+      }
+    ]
+  },
+  "geo-point-nemo": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "bgmKey": "A",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "globe",
+        "center": [-123.39, -48.88],
+        "scale": 146,
+        "zoomFrom": 0.90,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [-123.39, -48.88],
+        "insetPos": "tr",
+        "highlightCountries": [
+          {"name": "New Zealand", "color": "#34D399"},
+          {"name": "Chile", "color": "#F59E0B"},
+          {"name": "Antarctica", "color": "#BAE6FD"}
+        ],
+        "zones": [
+          {"lon": -123.39, "lat": -48.88, "radiusPx": 56, "color": "#38BDF8", "label": "半径2,688km無人海", "labelDy": 48, "fontSize": 13}
+        ],
+        "routes": [
+          {"points": [[-123.39, -48.88], [-124.78, -24.67]], "color": "#FFDA4D", "style": "dashed", "animated": true},
+          {"points": [[-123.39, -48.88], [-109.45, -27.19]], "color": "#FFDA4D", "style": "dashed", "animated": true},
+          {"points": [[-123.39, -48.88], [-136.07, -73.25]], "color": "#FFDA4D", "style": "dashed", "animated": true}
+        ],
+        "pins": [
+          {"lon": -123.39, "lat": -48.88, "label": "ポイント・ネモ", "sub": "南太平洋・到達不能極", "color": "#FB7185", "dx": -10, "dy": -40}
+        ],
+        "chips": [
+          {"text": "最寄りの陸地まで約2,688km！", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "×",
+          "parts": [
+            {"icon": "wave", "word": "2,688km", "meaning": "最寄りの3島まで", "lang": "東京〜沖縄より遥かに遠い", "color": "#38BDF8", "beat": 0},
+            {"icon": "book", "word": "Nemo", "meaning": "「誰でもない」", "lang": "ラテン語・ネモ船長由来", "color": "#FFDA4D", "beat": 1}
+          ],
+          "resultTag": "地球で最も陸地から遠い孤独な海",
+          "result": "ポイント・ネモ",
+          "resultSub": "小説『海底二万里』の船長の名から命名！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "① 真上のISS（一番近い人間！）", "val": "約 400 km", "num": 400, "color": "#FFDA4D", "highlight": true, "beat": 1},
+            {"label": "参考：東京 〜 沖縄の距離", "val": "約 1,550 km", "num": 1550, "sub": "日本列島の南端まで", "color": "#34D399", "beat": 0},
+            {"label": "② 最寄りの陸地（無人島）", "val": "約 2,688 km", "num": 2688, "sub": "宇宙より約6.7倍も遠い！", "color": "#FB7185", "beat": 0}
+          ],
+          "footer": "ISS通過時は地上の誰より「宇宙飛行士」が近い！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "無人海域", "icon": "wave", "title": "船も人もほぼ通らない安全地帯", "sub": "落下物による被害リスクが極めて低い", "color": "#38BDF8", "beat": 0},
+            {"badge": "制御落下", "icon": "satellite", "title": "旧ミールなど宇宙機を安全誘導", "sub": "役目を終えた人工衛星の着水点に指定", "color": "#FFDA4D", "beat": 1},
+            {"badge": "宇宙機の墓場", "icon": "spark", "title": "250機以上が眠る深海の聖域", "sub": "世界中の宇宙機関が活用する重要海域", "color": "#34D399", "beat": 1}
+          ],
+          "footer": "地球一孤独な海が宇宙開発の安全を支えている！"
+        }
+      }
+    ]
+  },
+  "geo-hiyoriyama-lowest-mountain": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [140.92, 38.28],
+        "scale": 4800,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [141.015, 38.257],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {"name": "宮城県", "color": "#F59E0B"}
+        ],
+        "labels": [
+          {"lon": 140.55, "lat": 38.62, "text": "宮城県", "color": "#FEF08A", "size": 20}
+        ],
+        "pins": [
+          {"lon": 141.015, "lat": 38.257, "label": "仙台市・日和山", "sub": "標高わずか 3.0 m !", "color": "#FFDA4D", "dx": 52, "dy": -46}
+        ],
+        "chips": [
+          {"text": "宮城県仙台市・蒲生干潟そば", "color": "#38BDF8"},
+          {"text": "地形図で日本一低い山", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1991年", "icon": "mountain", "title": "標高 6.05 m", "sub": "蒲生干潟そばの丘", "sub2": "当時は大阪が1位", "color": "#38BDF8", "beat": 0},
+            {"year": "2011年", "icon": "wave", "title": "津波と地盤沈下", "sub": "東日本大震災で", "sub2": "山が大きく削れる", "color": "#FB7185", "beat": 1},
+            {"year": "2014年", "icon": "trophy", "title": "再測量で 3.0 m", "sub": "国土地理院が認定", "sub2": "日本一低い山へ！", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "震災後の再測量で再び「日本一低い山」に確定！"
+        }
+      },
+      {
+        "visual": "geo_hiyoriyama_height_compare"
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "素朴な疑問",
+            "icon": "warning",
+            "title": "高さ基準がある？",
+            "sub": "何m以上が山なのか",
+            "note": "✕ 実は定義なし！",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "認定の決め手",
+            "icon": "compass",
+            "title": "地元の歴史と呼称",
+            "sub": "漁師が天気を見た山",
+            "note": "✓ 呼ばれ続けた実績",
+            "color": "#34D399"
+          },
+          "footer": "高さではなく「地域で山と呼ばれ続けた歴史」が決め手！"
+        }
+      }
+    ]
+  },
+  "geo-pheasant-island-condominium": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [-1.2, 43.3],
+        "scale": 1300,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [-1.765, 43.343],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "France", "color": "#2563EB"},
+          {"name": "Spain", "color": "#DC2626"}
+        ],
+        "labels": [
+          {"lon": 1.6, "lat": 45.6, "text": "フランス", "color": "#93C5FD", "size": 21},
+          {"lon": -3.2, "lat": 41.2, "text": "スペイン", "color": "#FCA5A5", "size": 21}
+        ],
+        "routes": [
+          {
+            "points": [[-1.79, 43.38], [0.8, 42.7], [3.17, 42.44]],
+            "color": "#FFDA4D",
+            "style": "dashed",
+            "width": 4,
+            "animated": true,
+            "label": "ピレネー国境",
+            "labelAt": [1.0, 42.65],
+            "dx": 24,
+            "dy": -18
+          }
+        ],
+        "pins": [
+          {"lon": -1.765, "lat": 43.343, "label": "フェザント島", "sub": "仏西国境・ビダソア川", "color": "#FFDA4D", "dx": -58, "dy": -44}
+        ],
+        "chips": [
+          {"text": "半年ごとに国籍が入れ替わる島！", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {
+            "month": "2月 〜 7月",
+            "day": "西",
+            "sub": "スペインが統治",
+            "note": "ビダソア川の中洲",
+            "color": "#FB7185"
+          },
+          "right": {
+            "month": "8月 〜 翌1月",
+            "day": "仏",
+            "sub": "フランスが統治",
+            "note": "半年でバトンタッチ",
+            "color": "#38BDF8"
+          },
+          "jumpLabel": "年2回交代！",
+          "footer": "長さ約200mの小島を両国が半年ずつ共同統治！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1659年", "icon": "scroll", "title": "ピレネー条約", "sub": "仏西戦争を終結", "sub2": "この中洲で調印！", "color": "#38BDF8", "beat": 0},
+            {"year": "平和の象徴", "icon": "border", "title": "共同統治へ", "sub": "どちらの単独領にも", "sub2": "しない公平ルール", "color": "#34D399", "beat": 1},
+            {"year": "現在も継続", "icon": "calendar", "title": "年2回の引継式", "sub": "2月と8月に交代", "sub2": "360年以上の伝統", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "平和条約の舞台が、今も世界最小級の共同統治領に！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "island",
+          "iconColor": "#34D399",
+          "iconAccent": "#FBBF24",
+          "subjectLabel": "フェザント島の素顔",
+          "callouts": [
+            {"title": "キジは生息せず！", "sub": "「キジの島」なのに不在", "color": "#FB7185", "beat": 0},
+            {"title": "歴史的記念碑", "sub": "1659年条約の石碑が建つ", "color": "#FFDA4D", "beat": 1},
+            {"title": "一般は上陸禁止", "sub": "保護のため通常立ち入り不可", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "geo-three-prefecture-border": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [139.62, 36.28],
+        "scale": 7200,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [139.673, 36.208],
+        "insetPos": "tr",
+        "highlightPrefectures": [
+          {"name": "栃木県", "color": "#F59E0B"},
+          {"name": "群馬県", "color": "#0284C7"},
+          {"name": "埼玉県", "color": "#059669"}
+        ],
+        "labels": [
+          {"lon": 139.85, "lat": 36.68, "text": "栃木県", "color": "#FEF08A", "size": 19},
+          {"lon": 139.02, "lat": 36.48, "text": "群馬県", "color": "#BAE6FD", "size": 19},
+          {"lon": 139.32, "lat": 35.98, "text": "埼玉県", "color": "#A7F3D0", "size": 19}
+        ],
+        "zones": [
+          {"lon": 139.673, "lat": 36.208, "radiusPx": 26, "color": "#FFDA4D"}
+        ],
+        "pins": [
+          {"lon": 139.673, "lat": 36.208, "label": "平地の三県境", "sub": "栃木・群馬・埼玉が集合!", "color": "#FFDA4D", "dx": 82, "dy": -36}
+        ],
+        "chips": [
+          {"text": "歩いて3歩で3県を制覇！", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "全国比較",
+          "left": {
+            "badge": "全国40か所以上",
+            "icon": "mountain",
+            "title": "ほとんどは険しい",
+            "big": "山頂・川の中",
+            "desc": "気軽に歩けない秘境ばかり",
+            "color": "#94A3B8",
+            "meter": 0.95,
+            "beat": 0
+          },
+          "right": {
+            "badge": "全国で唯一！",
+            "icon": "runner",
+            "title": "栃木・板倉・加須",
+            "big": "平地で3歩！",
+            "desc": "歩いて行ける唯一の三県境",
+            "color": "#FFDA4D",
+            "meter": 0.16,
+            "beat": 1
+          },
+          "footer": "40か所以上のうち、平地を歩けるのはここだけ！"
+        }
+      },
+      {
+        "visual": "geo_three_pref_old_river"
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "三県境プレート", "sub": "2016年 共同測量で確定", "icon": "pin"},
+          "nodes": [
+            {"tag": "東側・1歩目", "title": "栃木県 栃木市", "sub": "藤岡町下宮エリア", "color": "#F59E0B", "beat": 0},
+            {"tag": "西側・2歩目", "title": "群馬県 板倉町", "sub": "海老瀬エリア", "color": "#38BDF8", "beat": 0},
+            {"tag": "南側・3歩目", "title": "埼玉県 加須市", "sub": "最寄駅から徒歩圏内!", "color": "#34D399", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "geo-izu-oshima-urasabaku": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [139.48, 35.15],
+        "scale": 7200,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [139.39, 34.73],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {"name": "東京都", "color": "#F59E0B"}
+        ],
+        "routes": [
+          {
+            "points": [[139.76, 35.65], [139.74, 35.25], [139.39, 34.73]],
+            "color": "#38BDF8",
+            "style": "current",
+            "width": 4,
+            "animated": true,
+            "label": "ジェット船 1h45m",
+            "labelAt": [139.68, 35.22],
+            "dx": 82,
+            "dy": 0
+          }
+        ],
+        "pins": [
+          {"lon": 139.76, "lat": 35.65, "label": "東京・竹芝", "sub": "同じ東京都！", "color": "#34D399", "dx": -88, "dy": -16},
+          {"lon": 139.39, "lat": 34.73, "label": "伊豆大島・裏砂漠", "sub": "地図に「砂漠」表記！", "color": "#FFDA4D", "dx": -92, "dy": 22}
+        ],
+        "chips": [
+          {"text": "日本で唯一、地図に「砂漠」と載る島", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "有名なのは…",
+            "icon": "wave",
+            "title": "鳥取砂丘",
+            "sub": "海岸に砂が積もった砂丘",
+            "note": "地形図では「砂丘」表記",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "唯一の地図表記",
+            "icon": "mountain",
+            "title": "伊豆大島・裏砂漠",
+            "sub": "裏砂漠＆奥山砂漠",
+            "note": "✓ 地形図に「砂漠」と明記",
+            "color": "#FFDA4D"
+          },
+          "footer": "国土地理院の地図で「砂漠」と載るのは伊豆大島だけ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {"icon": "flame", "title": "度重なる火山噴火", "sub": "黒い火山礫スコリアが堆積", "color": "#FB7185", "beat": 0},
+            {"icon": "wave", "title": "吹き荒れる強い海風", "sub": "植物が根付かず育たない", "color": "#38BDF8", "beat": 1},
+            {"icon": "spark", "title": "真っ黒な荒原「裏砂漠」が誕生！", "sub": "一面が黒い火山岩に覆われた異世界", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "東京都・伊豆大島 アクセスデータ",
+          "bigScore": "1時間45分",
+          "scoreSub": "竹芝桟橋から高速ジェット船で最短！",
+          "color": "#FFDA4D",
+          "rows": [
+            {"k": "所在地", "v": "同じ「東京都」の火山島", "color": "#38BDF8", "beat": 0},
+            {"k": "中央の火山", "v": "活火山・三原山（758m）", "color": "#FB7185", "beat": 1},
+            {"k": "絶景エリア", "v": "三原山の東側・映画ロケ地級", "color": "#34D399", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "geo-france-longest-border-brazil": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "bgmKey": "F",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [-52.8, 3.2],
+        "scale": 1350,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [-53.1, 4.0],
+        "insetPos": "tr",
+        "highlightCountries": [
+          {"name": "France", "color": "#2563EB"},
+          {"name": "Brazil", "color": "#16A34A"}
+        ],
+        "labels": [
+          {"lon": -56.0, "lat": 4.2, "text": "スリナム", "color": "#94A3B8", "size": 14},
+          {"lon": -54.5, "lat": -1.5, "text": "ブラジル", "color": "#86EFAC", "size": 22}
+        ],
+        "routes": [
+          {
+            "points": [[-51.8, 4.4], [-52.3, 3.2], [-53.2, 2.2], [-54.5, 2.2]],
+            "color": "#FFDA4D",
+            "width": 5,
+            "style": "dashed",
+            "animated": true,
+            "label": "国境 約730km！",
+            "labelAt": [-52.6, 2.8],
+            "dx": 74,
+            "dy": 14
+          }
+        ],
+        "pins": [
+          {"lon": -53.1, "lat": 4.2, "label": "フランス領ギアナ", "sub": "南米にある正式なフランス！", "color": "#38BDF8", "dx": -18, "dy": -48}
+        ],
+        "chips": [
+          {"text": "フランス ⇄ ブラジル 約730km", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "① ブラジル（南米・ギアナ）", "val": "約 730 km", "num": 730, "sub": "ぶっちぎり最長！", "color": "#FFDA4D", "highlight": true, "beat": 1},
+            {"label": "② スペイン（欧州本土）", "val": "約 623 km", "num": 623, "sub": "本土1位だが約100km短い", "color": "#38BDF8", "beat": 1},
+            {"label": "③ ベルギー（欧州本土）", "val": "約 620 km", "num": 620, "sub": "本土2位", "color": "#34D399", "beat": 0}
+          ],
+          "footer": "海外県ギアナのおかげで南米ブラジルが最長国境！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "rocket",
+          "iconColor": "#FB7185",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "南米のEU・ギアナ",
+          "callouts": [
+            {"title": "通貨はユーロ（EU）", "sub": "パリと同じ正式な海外県", "color": "#38BDF8", "beat": 0},
+            {"title": "欧州の宇宙港！", "sub": "ロケット発射場を設置", "color": "#FFDA4D", "beat": 0},
+            {"title": "2017年に国境橋", "sub": "仏⇄ブラジルを車で横断", "color": "#34D399", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "世界の「標準時帯の数」ランキング",
+          "bigScore": "12 時間帯",
+          "scoreSub": "フランスがロシアを抜いて堂々の世界一！",
+          "color": "#FFDA4D",
+          "rows": [
+            {"k": "1位 フランス", "v": "12（海外領土が世界中に点在）", "color": "#FFDA4D", "beat": 0},
+            {"k": "2位 ロシア", "v": "11（広大なユーラシア横断）", "color": "#38BDF8", "beat": 1},
+            {"k": "2位 アメリカ", "v": "11（海外領土を含む）", "color": "#34D399", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "geo-chimborazo-farthest-from-center": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "bgmKey": "G",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [-78.5, -1.5],
+        "scale": 1350,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [-78.82, -1.47],
+        "insetPos": "tr",
+        "highlightCountries": [
+          {"name": "Ecuador", "color": "#F59E0B"}
+        ],
+        "labels": [
+          {"lon": -74.5, "lat": 2.5, "text": "コロンビア", "color": "#CBD5E1", "size": 15},
+          {"lon": -76.5, "lat": -6.0, "text": "ペルー", "color": "#CBD5E1", "size": 15}
+        ],
+        "routes": [
+          {
+            "points": [[-86.0, 0.0], [-78.5, 0.0], [-71.0, 0.0]],
+            "color": "#FB7185",
+            "style": "dashed",
+            "width": 4,
+            "animated": true,
+            "label": "赤道（緯度 0°）",
+            "labelAt": [-82.5, 0.0],
+            "dx": 0,
+            "dy": -16
+          }
+        ],
+        "pins": [
+          {"lon": -78.82, "lat": -1.47, "label": "チンボラソ山", "sub": "標高6,268m・赤道直下！", "color": "#FFDA4D", "dx": 66, "dy": 42}
+        ],
+        "chips": [
+          {"text": "エクアドル・アンデス山脈", "color": "#FFDA4D"},
+          {"text": "地球中心から最遠の山頂！", "color": "#38BDF8"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "大逆転",
+          "left": {
+            "badge": "海抜標高",
+            "icon": "mountain",
+            "title": "エベレスト圧勝",
+            "big": "＋2,581m差",
+            "desc": "8,849m 対 6,268m",
+            "color": "#38BDF8",
+            "meter": 0.95,
+            "beat": 0
+          },
+          "right": {
+            "badge": "地球中心から",
+            "icon": "star",
+            "title": "チンボラソ逆転！",
+            "big": "＋2,100m超",
+            "desc": "6,384.4km 対 6,382.3km",
+            "color": "#FFDA4D",
+            "meter": 1.0,
+            "beat": 1
+          },
+          "footer": "標高差2,500mを覆し「宇宙に一番近い山頂」に！"
+        }
+      },
+      {
+        "visual": "geo_chimborazo_equatorial_bulge"
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "3つの世界一の山", "sub": "測り方で王者が変わる！", "icon": "trophy"},
+          "nodes": [
+            {"tag": "海抜標高 1位", "title": "エベレスト", "sub": "海面から 8,849m", "color": "#38BDF8", "beat": 1},
+            {"tag": "中心から最遠", "title": "チンボラソ", "sub": "宇宙に一番近い山頂", "color": "#FFDA4D", "beat": 1},
+            {"tag": "麓からの高さ", "title": "マウナ・ケア", "sub": "海底から 約10,200m", "color": "#34D399", "beat": 0}
+          ]
+        }
+      }
+    ]
+  },
+  "geo-nepal-utc-545": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "bgmKey": "A",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [84.2, 28.0],
+        "scale": 1200,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [85.3, 27.7],
+        "insetPos": "tr",
+        "highlightCountries": [
+          {"name": "Nepal", "color": "#F59E0B"},
+          {"name": "India", "color": "#0284C7"},
+          {"name": "China", "color": "#7F1D1D"}
+        ],
+        "labels": [
+          {"lon": 78.5, "lat": 24.8, "text": "インド (+5:30)", "color": "#BAE6FD", "size": 16},
+          {"lon": 88.5, "lat": 31.4, "text": "中国 (+8:00)", "color": "#FCA5A5", "size": 15}
+        ],
+        "routes": [
+          {
+            "points": [[86.25, 32.5], [86.25, 27.95], [86.25, 22.5]],
+            "color": "#FFDA4D",
+            "style": "dateline",
+            "width": 4,
+            "animated": true,
+            "label": "東経86°15′基準",
+            "labelAt": [86.25, 24.8],
+            "dx": 72,
+            "dy": 0
+          }
+        ],
+        "pins": [
+          {"lon": 86.25, "lat": 27.95, "label": "ネパール", "sub": "世界唯一の UTC+5:45", "color": "#FFDA4D", "dx": -72, "dy": -38}
+        ],
+        "chips": [
+          {"text": "独立国で唯一「45分」端数の標準時！", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "clocks",
+          "clocks": [
+            {"label": "ネパール (+5:45)", "hour": 8, "min": 45, "timeText": "08:45", "sub": "インドより＋15分進み", "color": "#FFDA4D", "beat": 0},
+            {"label": "日本 (+9:00)", "hour": 12, "min": 0, "timeText": "12:00", "sub": "時差は3時間15分！", "color": "#38BDF8", "beat": 1}
+          ],
+          "diffBadge": "3h15m差",
+          "footer": "隣国インド（+5:30）から15分進めた超レア設定！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "聖なる山", "icon": "mountain", "title": "霊峰ガウリシャンカールが基準", "sub": "カトマンズ東にそびえるヒマラヤの聖峰", "color": "#34D399", "beat": 0},
+            {"badge": "経度計算", "icon": "compass", "title": "東経 86度15分 ÷ 15度", "sub": "地球は経度15度ごとにちょうど1時間差", "color": "#38BDF8", "beat": 1},
+            {"badge": "算出結果", "icon": "clock", "title": "ぴったり「＋5時間45分」！", "sub": "86.25 ÷ 15 ＝ 5.75時間（5時間45分）", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "正確な経度計算から45分の端数が生まれた！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1986年以前", "icon": "clock", "title": "UTC+5:40", "sub": "カトマンズ基準", "sub2": "なんと40分端数！", "color": "#38BDF8", "beat": 0},
+            {"year": "1986年改定", "icon": "mountain", "title": "UTC+5:45へ", "sub": "15分単位に整理", "sub2": "霊峰の子午線を採用", "color": "#34D399", "beat": 0},
+            {"year": "独立の誇り", "icon": "star", "title": "独自の時間を守る", "sub": "大国インドに", "sub2": "合わせない誇り！", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "15分のこだわりがヒマラヤ独立国の誇りを物語る！"
+        }
+      }
+    ]
+  },
+  "geo-south-africa-three-capitals": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [24.2, -29.2],
+        "scale": 1180,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [24.2, -29.2],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "South Africa", "color": "#059669"}
+        ],
+        "routes": [
+          {
+            "points": [[28.23, -25.75], [26.16, -29.09], [18.42, -33.92]],
+            "color": "#FFDA4D",
+            "style": "dashed",
+            "width": 4,
+            "animated": true,
+            "label": "約 1,300 km",
+            "labelAt": [22.2, -31.8],
+            "dx": 52,
+            "dy": 18
+          }
+        ],
+        "pins": [
+          {"lon": 28.23, "lat": -25.75, "label": "プレトリア", "sub": "行政首都", "color": "#38BDF8", "dx": 16, "dy": -36},
+          {"lon": 26.16, "lat": -29.09, "label": "ブルームフォンテーン", "sub": "司法首都", "color": "#FFDA4D", "dx": 92, "dy": 0},
+          {"lon": 18.42, "lat": -33.92, "label": "ケープタウン", "sub": "立法首都", "color": "#FB7185", "dx": -24, "dy": -42}
+        ],
+        "chips": [
+          {"text": "三権分立を3つの首都に分散配置！", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "行政首都", "icon": "building", "title": "プレトリア（大統領府・省庁）", "sub": "国の行政機関と政府中枢が置かれる", "color": "#38BDF8", "beat": 0},
+            {"badge": "立法首都", "icon": "scroll", "title": "ケープタウン（国会・議会）", "sub": "法律を作る議会が南西の港町に置かれる", "color": "#FB7185", "beat": 0},
+            {"badge": "司法首都", "icon": "temple", "title": "ブルームフォンテーン（司法府）", "sub": "中央部に最高控訴裁判所を配置！", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "三権分立をそのまま地図上の3都市で実現！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "1910年", "icon": "border", "title": "4地域が統合", "sub": "南アフリカ連邦誕生", "sub2": "地域の対立が残る", "color": "#38BDF8", "beat": 0},
+            {"year": "激しい議論", "icon": "warning", "title": "首都争奪戦", "sub": "「うちを首都に！」", "sub2": "各地が一歩も譲らず", "color": "#FB7185", "beat": 1},
+            {"year": "歴史的妥協", "icon": "check", "title": "3都市へ分散", "sub": "行政・立法・司法を", "sub2": "平等に分け合った！", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "統合時の均衡を守るために生まれた歴史的妥協案！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "3首都体制の意外なリアル",
+          "bigScore": "約 1,300 km",
+          "scoreSub": "行政と立法の距離（飛行機で約2時間！）",
+          "color": "#FFDA4D",
+          "rows": [
+            {"k": "最大都市の罠", "v": "ヨハネスブルグは首都外！", "color": "#FB7185", "beat": 0},
+            {"k": "日本の距離感", "v": "東京〜鹿児島ほどの遠さ", "color": "#38BDF8", "beat": 1},
+            {"k": "現在の悩み", "v": "政府職員の移動費が莫大", "color": "#34D399", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "geo-double-landlocked": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [10.0, 47.0],
+        "scale": 2500,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [9.55, 47.16],
+        "insetPos": "tr",
+        "highlightCountries": [
+          {"name": "Liechtenstein", "color": "#FFDA4D"},
+          {"name": "Switzerland", "color": "#0284C7"},
+          {"name": "Austria", "color": "#059669"}
+        ],
+        "labels": [
+          {"lon": 7.6, "lat": 46.85, "text": "スイス（内陸）", "color": "#BAE6FD", "size": 16},
+          {"lon": 13.8, "lat": 47.45, "text": "オーストリア（内陸）", "color": "#A7F3D0", "size": 15},
+          {"lon": 11.4, "lat": 44.7, "text": "イタリア（海あり）", "color": "#CBD5E1", "size": 14}
+        ],
+        "routes": [
+          {
+            "points": [[9.55, 47.16], [9.5, 46.2], [8.93, 44.4]],
+            "color": "#FB7185",
+            "style": "current",
+            "width": 4.5,
+            "animated": true,
+            "label": "海へ国境2回！",
+            "labelAt": [9.25, 45.5],
+            "dx": -76,
+            "dy": 0
+          }
+        ],
+        "pins": [
+          {"lon": 9.55, "lat": 47.16, "label": "リヒテンシュタイン", "sub": "二重内陸国（欧州）", "color": "#FFDA4D", "dx": -12, "dy": -46}
+        ],
+        "chips": [
+          {"text": "スイス＆オーストリア（内陸国）に完全包囲！", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {"label": "① 出発：二重内陸国（世界たった2国）", "sub": "リヒテンシュタイン ＆ ウズベキスタン", "depth": "出発点", "color": "#B45309", "ratio": 1.2, "beat": 0},
+            {"label": "② 隣接国（すべて海なし内陸国！）", "sub": "1回越境してもまだ海にたどり着けない", "depth": "越境 1回目", "color": "#059669", "ratio": 1.1, "beat": 0},
+            {"label": "③ ようやく到達！外洋（世界の海）", "sub": "40超の内陸国の中でわずか2か国だけの条件", "depth": "越境 2回目", "color": "#0284C7", "ratio": 1.1, "beat": 1}
+          ],
+          "rays": [
+            {"x": 400, "y1": 54, "y2": 298, "color": "#FFDA4D", "label": "越境2回!", "beat": 1}
+          ],
+          "footer": "お隣さんも全員「海なし国」という超レアな地理条件！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "2大比較",
+          "left": {
+            "badge": "欧州・ミニ公国",
+            "icon": "mountain",
+            "title": "リヒテンシュタイン",
+            "big": "約 160km²",
+            "desc": "小豆島サイズ・隣国2つ",
+            "color": "#38BDF8",
+            "meter": 0.14,
+            "beat": 0
+          },
+          "right": {
+            "badge": "中央アジアの大国",
+            "icon": "globe",
+            "title": "ウズベキスタン",
+            "big": "44.9万km²",
+            "desc": "隣国5つが全部内陸国！",
+            "color": "#FFDA4D",
+            "meter": 0.96,
+            "beat": 1
+          },
+          "footer": "規模も地域も正反対な、地球上でたった2つの仲間！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [61.5, 42.5],
+          "scale": 780,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [64.5, 41.3],
+          "insetPos": "tr",
+          "highlightCountries": [
+            {"name": "Uzbekistan", "color": "#FFDA4D"},
+            {"name": "Kazakhstan", "color": "#0284C7"},
+            {"name": "Turkmenistan", "color": "#059669"},
+            {"name": "Kyrgyzstan", "color": "#059669"},
+            {"name": "Tajikistan", "color": "#059669"},
+            {"name": "Afghanistan", "color": "#059669"}
+          ],
+          "zones": [
+            {"lon": 51.0, "lat": 42.0, "radiusPx": 34, "color": "#FB7185", "label": "カスピ海", "labelDy": 5, "fontSize": 14, "beat": 0}
+          ],
+          "pins": [
+            {"lon": 51.0, "lat": 42.0, "label": "実は「内陸の塩湖」", "sub": "外洋へ出られない！", "color": "#FB7185", "dx": 10, "dy": -52, "beat": 0},
+            {"lon": 64.5, "lat": 41.3, "label": "ウズベキスタン", "sub": "周囲5か国すべて内陸", "color": "#FFDA4D", "dx": 28, "dy": 48, "beat": 1}
+          ],
+          "chips": [
+            {"text": "カスピ海は「湖」なので外洋へは2回越境！", "color": "#FFDA4D", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "geo-kiribati-four-hemispheres": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [-173.0, 0.0],
+        "scale": 580,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [-173.0, 0.0],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {"name": "Kiribati", "color": "#FFDA4D"}
+        ],
+        "routes": [
+          {
+            "points": [[155.0, 0.0], [180.0, 0.0], [-145.0, 0.0]],
+            "color": "#38BDF8",
+            "style": "dashed",
+            "width": 3,
+            "label": "赤道（南北）",
+            "labelAt": [169.0, 0.0],
+            "dx": 14,
+            "dy": 22
+          },
+          {
+            "points": [[180.0, 14.0], [180.0, 0.0], [180.0, -14.0]],
+            "color": "#94A3B8",
+            "style": "dashed",
+            "width": 3,
+            "label": "経度180°",
+            "labelAt": [180.0, -9.0],
+            "dx": -56,
+            "dy": 0
+          },
+          {
+            "points": [[180.0, 14.0], [180.0, 5.5], [-150.0, 5.5], [-150.0, -12.0], [180.0, -12.0], [180.0, -16.0]],
+            "color": "#FB7185",
+            "style": "dateline",
+            "width": 4.5,
+            "animated": true,
+            "label": "曲げた日付変更線",
+            "labelAt": [-150.0, -3.5],
+            "dx": -56,
+            "dy": 0
+          }
+        ],
+        "pins": [
+          {"lon": 173.0, "lat": 1.33, "label": "ギルバート諸島", "sub": "東半球側", "color": "#34D399", "dx": -36, "dy": -46},
+          {"lon": -157.4, "lat": 1.87, "label": "ライン諸島", "sub": "西半球側（UTC+14）", "color": "#FFDA4D", "dx": 4, "dy": 46}
+        ],
+        "chips": [
+          {"text": "世界で唯一「4半球」すべてに国土！", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {"title": "キリバス", "sub": "33島・東西4,000km", "icon": "island"},
+          "nodes": [
+            {"tag": "北 × 東", "title": "北東半球", "sub": "首都タラワなど北部", "color": "#38BDF8", "beat": 0},
+            {"tag": "北 × 西", "title": "北西半球", "sub": "キリスィマスィ島", "color": "#FFDA4D", "beat": 1},
+            {"tag": "南 × 東", "title": "南東半球", "sub": "ギルバート諸島南部", "color": "#34D399", "beat": 0},
+            {"tag": "南 × 西", "title": "南西半球", "sub": "フェニックス＆ライン", "color": "#FB7185", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "1994年まで",
+            "icon": "cross",
+            "title": "国内で曜日がズレる",
+            "sub": "西が金曜・東が木曜",
+            "note": "平日が週4日しか一致せず！",
+            "color": "#FB7185"
+          },
+          "after": {
+            "badge": "1995年 大改革",
+            "icon": "check",
+            "title": "日付変更線を東へ",
+            "sub": "国の東側へ大きく迂回",
+            "note": "✓ ついに国内の日付を統一",
+            "color": "#34D399"
+          },
+          "footer": "行政の不便を解消するため日付変更線そのものを大移動！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "clocks",
+          "clocks": [
+            {"label": "キリバス (UTC+14)", "hour": 0, "min": 0, "timeText": "元日 00:00", "sub": "世界一早い新年！", "color": "#FFDA4D", "beat": 0},
+            {"label": "日本 (UTC+9)", "hour": 19, "min": 0, "timeText": "大晦日 19:00", "sub": "日本より5時間早い", "color": "#38BDF8", "beat": 1}
+          ],
+          "diffBadge": "世界最速！",
+          "footer": "世界地図で日付変更線が東へ張り出す本当の理由！"
+        }
+      }
+    ]
+  },
+  "geo-sargasso-sea": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [-50.0, 29.0],
+        "scale": 440,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [-56.0, 28.5],
+        "insetPos": "tr",
+        "highlightCountries": [
+          {"name": "United States of America", "color": "#1E3A5F"},
+          {"name": "Spain", "color": "#264653"},
+          {"name": "Portugal", "color": "#264653"}
+        ],
+        "zones": [
+          {"lon": -56.0, "lat": 28.5, "radiusPx": 50, "color": "#FFDA4D", "label": "サルガッソ海", "labelDy": 6, "fontSize": 15}
+        ],
+        "routes": [
+          {"points": [[-78.0, 26.0], [-74.0, 35.0], [-56.0, 41.0]], "color": "#FB7185", "style": "current", "animated": true, "label": "メキシコ湾流", "labelAt": [-71.0, 36.5], "dx": -12, "dy": -18},
+          {"points": [[-56.0, 41.0], [-34.0, 39.0], [-20.0, 32.0]], "color": "#F59E0B", "style": "current", "animated": true, "label": "北大西洋海流", "labelAt": [-39.0, 40.5], "dx": 0, "dy": -16},
+          {"points": [[-20.0, 32.0], [-22.0, 20.0], [-36.0, 15.0]], "color": "#38BDF8", "style": "current", "animated": true, "label": "カナリア海流", "labelAt": [-21.0, 23.0], "dx": -48, "dy": 0},
+          {"points": [[-36.0, 15.0], [-58.0, 17.0], [-76.0, 23.0]], "color": "#34D399", "style": "current", "animated": true, "label": "北赤道海流", "labelAt": [-56.0, 15.5], "dx": 0, "dy": -18}
+        ],
+        "pins": [
+          {"lon": -56.0, "lat": 28.5, "label": "海岸線ゼロの海", "sub": "4つの海流が境界線！", "color": "#FFDA4D", "dx": 0, "dy": -44}
+        ],
+        "chips": [
+          {"text": "世界で唯一、陸地に接しない海！", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "cycle",
+          "centerLabel": "静かな海",
+          "steps": [
+            {"icon": "wave", "title": "北大西洋海流", "sub": "北の壁（東へ）", "color": "#F59E0B", "beat": 0},
+            {"icon": "wave", "title": "カナリア海流", "sub": "東の壁（南へ）", "color": "#38BDF8", "beat": 0},
+            {"icon": "wave", "title": "北赤道海流", "sub": "南の壁（西へ）", "color": "#34D399", "beat": 1},
+            {"icon": "wave", "title": "メキシコ湾流", "sub": "西の壁（北へ）", "color": "#FB7185", "beat": 1}
+          ],
+          "footer": "4つの海流が巨大な渦を作り、透明度の高い海を囲む！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "leaf",
+          "iconColor": "#F59E0B",
+          "iconAccent": "#34D399",
+          "subjectLabel": "海藻サルガッサム",
+          "callouts": [
+            {"title": "名前の由来", "sub": "黄金色のホンダワラの仲間", "color": "#FFDA4D", "beat": 0},
+            {"title": "根を張らない海藻", "sub": "海面をぷかぷか漂い続ける", "color": "#38BDF8", "beat": 1},
+            {"title": "浮遊する海の森", "sub": "子ガメや小魚を守る隠れ家", "color": "#34D399", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "数千kmの旅", "icon": "fish", "title": "欧米から大回遊", "sub": "欧州＆北米の川から", "sub2": "大西洋を泳ぎ切る", "color": "#38BDF8", "beat": 0},
+            {"year": "奇跡の産卵場", "icon": "spark", "title": "サルガッソ海へ", "sub": "穏やかな青い海で", "sub2": "一斉に卵を産む！", "color": "#FFDA4D", "beat": 0},
+            {"year": "海流で帰還", "icon": "wave", "title": "稚魚が川へ戻る", "sub": "海流のベルトに乗り", "sub2": "欧米の川へ帰郷！", "color": "#34D399", "beat": 1}
+          ],
+          "footer": "陸岸のない海が、大西洋ウナギたちの命のゆりかご！"
+        }
+      }
+    ]
+  },
+  "geo-maracaibo-catatumbo-lightning": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "bgmKey": "F",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [-70.5, 9.5],
+        "scale": 1300,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [-71.7, 9.35],
+        "insetPos": "tr",
+        "highlightCountries": [
+          {"name": "Venezuela", "color": "#F59E0B"}
+        ],
+        "labels": [
+          {"lon": -66.5, "lat": 7.5, "text": "ベネズエラ", "color": "#FEF08A", "size": 19},
+          {"lon": -72.0, "lat": 12.6, "text": "カリブ海", "color": "#7DD3FC", "size": 17}
+        ],
+        "zones": [
+          {"lon": -71.7, "lat": 9.35, "radiusPx": 34, "color": "#FFDA4D"}
+        ],
+        "pins": [
+          {"lon": -71.7, "lat": 9.35, "label": "マラカイボ湖", "sub": "カタトゥンボの雷！", "color": "#FFDA4D", "dx": -62, "dy": -40}
+        ],
+        "chips": [
+          {"text": "年間160〜300夜も雷が光り続ける湖！", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "カタトゥンボの雷・衛星観測データ",
+          "bigScore": "年160〜300夜",
+          "scoreSub": "1年の大半の夜にわたって稲妻が走り続ける！",
+          "color": "#FFDA4D",
+          "rows": [
+            {"k": "発生スポット", "v": "カタトゥンボ川の河口付近", "color": "#38BDF8", "beat": 0},
+            {"k": "衛星観測記録", "v": "地球トップ級の落雷密度！", "color": "#FB7185", "beat": 1},
+            {"k": "歴史的通称", "v": "「マラカイボの灯台」", "color": "#34D399", "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": "geo_catatumbo_lightning_machine"
+      },
+      {
+        "visual": {
+          "kind": "wave",
+          "mode": "pulse",
+          "cx": 188,
+          "coreColor": "#FFDA4D",
+          "pulseColor": "#38BDF8",
+          "coreLabel": "天然灯台",
+          "callouts": [
+            {"val": "遠くの海へ", "label": "高い雲の閃光が広範囲に届く", "color": "#FFDA4D", "beat": 0},
+            {"val": "大航海時代", "label": "夜間の船乗りを導く目印に", "color": "#38BDF8", "beat": 1},
+            {"val": "地元の州旗", "label": "今も誇らしく稲妻をデザイン", "color": "#34D399", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "geo-wallace-line": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "bgmKey": "G",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [117.5, -6.5],
+        "scale": 820,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [115.8, -8.5],
+        "insetPos": "tr",
+        "highlightCountries": [
+          {"name": "Indonesia", "color": "#059669"},
+          {"name": "Australia", "color": "#D97706"},
+          {"name": "Malaysia", "color": "#0284C7"}
+        ],
+        "labels": [
+          {"lon": 109.5, "lat": -4.5, "text": "アジア系", "color": "#7DD3FC", "size": 17},
+          {"lon": 127.0, "lat": -12.0, "text": "豪州系", "color": "#FDE68A", "size": 17}
+        ],
+        "routes": [
+          {
+            "points": [[120.5, 4.0], [119.0, -1.0], [118.2, -4.5], [115.85, -8.55], [115.5, -11.5]],
+            "color": "#FB7185",
+            "style": "dateline",
+            "width": 4.5,
+            "animated": true,
+            "label": "ウォーレス線",
+            "labelAt": [118.6, -2.5],
+            "dx": 66,
+            "dy": 0
+          }
+        ],
+        "pins": [
+          {"lon": 115.2, "lat": -8.4, "label": "バリ島（西）", "sub": "サル・トラなど", "color": "#38BDF8", "dx": -82, "dy": 42},
+          {"lon": 116.3, "lat": -8.6, "label": "ロンボク島（東）", "sub": "有袋類・オウム", "color": "#FFDA4D", "dx": 86, "dy": 42}
+        ],
+        "chips": [
+          {"text": "海峡わずか約35kmで生態系が一変！", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "35km差",
+          "left": {
+            "badge": "西側・バリ島",
+            "icon": "paw",
+            "title": "アジア系の動物",
+            "big": "サル・トラ",
+            "desc": "アジア大陸と共通の仲間",
+            "color": "#38BDF8",
+            "meter": 0.85,
+            "beat": 0
+          },
+          "right": {
+            "badge": "東側・ロンボク島",
+            "icon": "bird",
+            "title": "オーストラリア系",
+            "big": "有袋類・オウム",
+            "desc": "わずか35km東なのに別世界！",
+            "color": "#FFDA4D",
+            "meter": 0.85,
+            "beat": 1
+          },
+          "footer": "隣の島なのに、棲む生き物の世界がくっきり二分！"
+        }
+      },
+      {
+        "visual": "geo_wallace_trench_crosssection"
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {"year": "19世紀", "icon": "compass", "title": "ウォーレス探検", "sub": "熱帯の島々を調査", "sub2": "見えない壁を発見！", "color": "#38BDF8", "beat": 0},
+            {"year": "進化論", "icon": "lightbulb", "title": "ダーウィンと並ぶ", "sub": "独自に自然選択説へ", "sub2": "生物地理学の父に", "color": "#FFDA4D", "beat": 0},
+            {"year": "日本にも！", "icon": "border", "title": "ブラキストン線", "sub": "北海道と本州の間", "sub2": "津軽海峡の生物境界", "color": "#34D399", "beat": 1}
+          ],
+          "footer": "深い海峡は、地球の歴史が刻んだ「進化の境界線」！"
+        }
+      }
+    ]
+  },
+  "geo-kitayama-enclave": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [135.85, 34.05],
+        "scale": 8200,
+        "zoomFrom": 0.86,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [135.95, 33.94],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {"name": "和歌山県", "color": "#F59E0B"},
+          {"name": "三重県", "color": "#0284C7"},
+          {"name": "奈良県", "color": "#059669"}
+        ],
+        "labels": [
+          {"lon": 135.38, "lat": 33.92, "text": "和歌山県", "color": "#FEF08A", "size": 19},
+          {"lon": 135.82, "lat": 34.42, "text": "奈良県", "color": "#A7F3D0", "size": 18},
+          {"lon": 136.35, "lat": 34.42, "text": "三重県", "color": "#BAE6FD", "size": 18}
+        ],
+        "pins": [
+          {"lon": 135.953, "lat": 33.945, "label": "和歌山県・北山村", "sub": "三重と奈良に完全包囲!", "color": "#FFDA4D", "dx": 72, "dy": 66}
+        ],
+        "chips": [
+          {"text": "全国唯一の飛び地の自治体", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [135.95, 33.86],
+          "scale": 14000,
+          "zoomFrom": 0.90,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [135.95, 33.94],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {"name": "和歌山県", "color": "#F59E0B"},
+            {"name": "三重県", "color": "#0284C7"},
+            {"name": "奈良県", "color": "#059669"}
+          ],
+          "zones": [
+            {"lon": 135.953, "lat": 33.945, "radiusPx": 42, "color": "#FFDA4D", "beat": 0}
+          ],
+          "routes": [
+            {
+              "points": [[135.953, 33.945], [135.91, 33.86], [135.96, 33.78], [135.995, 33.72]],
+              "color": "#38BDF8",
+              "style": "current",
+              "animated": true,
+              "label": "北山川（筏流し）",
+              "labelAt": [135.91, 33.84],
+              "dx": -88,
+              "dy": 0,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {"lon": 135.953, "lat": 33.945, "label": "北山村（飛び地）", "color": "#FFDA4D", "dx": 82, "dy": -36, "beat": 0},
+            {"lon": 135.995, "lat": 33.72, "label": "和歌山・新宮市", "sub": "木材の取引先", "color": "#38BDF8", "dx": 88, "dy": 22, "beat": 1}
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {"badge": "江戸〜明治", "icon": "tree", "title": "豊かな山林から木材を伐採", "sub": "北山川で筏（いかだ）を組んで運搬", "color": "#34D399", "beat": 0},
+            {"badge": "経済の絆", "icon": "ship", "title": "下流の和歌山・新宮へ流送", "sub": "商取引も生活圏も和歌山と直結", "color": "#38BDF8", "beat": 0},
+            {"badge": "廃藩置県", "icon": "heart", "title": "「和歌山県になりたい！」", "sub": "飛び地のまま和歌山帰属を貫いた", "color": "#FFDA4D", "beat": 1}
+          ],
+          "footer": "地形より「川と人の結びつき」が県境を決めた"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "leaf",
+          "iconColor": "#FBBF24",
+          "iconAccent": "#34D399",
+          "subjectLabel": "幻の柑橘「じゃばら」",
+          "callouts": [
+            {"title": "北山村の原産", "sub": "ユズやカボスの仲間", "color": "#FFDA4D", "beat": 0},
+            {"title": "邪気を払う果実", "sub": "縁起物から命名", "color": "#34D399", "beat": 0},
+            {"title": "ナリルチン豊富", "sub": "花粉症対策で全国人気!", "color": "#38BDF8", "beat": 1}
+          ]
+        }
+      }
+    ]
+  },
+  "geo-sarugamori-dunes": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "bgmKey": "A",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [141.15, 41.08],
+        "scale": 5200,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [141.39, 41.25],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {"name": "青森県", "color": "#F59E0B"}
+        ],
+        "labels": [
+          {"lon": 140.55, "lat": 40.75, "text": "青森県", "color": "#FEF08A", "size": 21},
+          {"lon": 141.18, "lat": 41.48, "text": "下北半島", "color": "#BAE6FD", "size": 16}
+        ],
+        "routes": [
+          {
+            "points": [[141.40, 41.35], [141.39, 41.27], [141.38, 41.18]],
+            "color": "#FFDA4D",
+            "width": 5,
+            "animated": true,
+            "label": "南北 約17km",
+            "labelAt": [141.39, 41.26],
+            "dx": 82,
+            "dy": 0
+          }
+        ],
+        "pins": [
+          {"lon": 141.39, "lat": 41.25, "label": "猿ヶ森砂丘", "sub": "青森・日本最大の砂丘！", "color": "#FFDA4D", "dx": -18, "dy": -52}
+        ],
+        "chips": [
+          {"text": "鳥取砂丘より広い！青森・下北半島", "color": "#FFDA4D"}
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {"label": "① 猿ヶ森砂丘（青森県）", "val": "南北 約17 km", "num": 17, "sub": "日本最大の砂丘（立入制限）", "color": "#FFDA4D", "highlight": true, "beat": 0},
+            {"label": "② 鳥取砂丘（鳥取県）", "val": "東西 約16 km", "num": 16, "sub": "観光できる砂丘で最大級", "color": "#38BDF8", "beat": 1}
+          ],
+          "footer": "「観光できる砂丘で最大級」という表現の裏にあった秘密！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "知られざる理由",
+            "icon": "warning",
+            "title": "防衛省の試験場",
+            "sub": "下北試験場の敷地内",
+            "note": "弾道試験などを実施",
+            "color": "#FB7185"
+          },
+          "after": {
+            "badge": "その結果…",
+            "icon": "island",
+            "title": "一般は立入制限",
+            "sub": "観光地にならず秘境化",
+            "note": "✓ 幻の日本最大砂丘に！",
+            "color": "#FFDA4D"
+          },
+          "footer": "大部分が試験場敷地内のため一般人が見られない幻の砂丘！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {"label": "海風で動く巨大な砂丘", "sub": "太平洋からの強い東風が砂を運び続ける", "depth": "地表", "color": "#D97706", "ratio": 1.1, "beat": 0},
+            {"label": "砂の中の「ヒバの埋没林」", "sub": "移動する砂に飲み込まれた古代の森が出現！", "depth": "砂の中", "color": "#059669", "ratio": 1.25, "beat": 0},
+            {"label": "雪国・下北ジオパークの大地", "sub": "豪雪地帯と日本最大砂丘が共存する不思議", "depth": "基盤", "color": "#1E3A5F", "ratio": 1.0, "beat": 1}
+          ],
+          "footer": "雪国・青森に眠る「砂丘と埋没林」の驚きの遺産！"
+        }
+      }
+    ]
+  }
+}

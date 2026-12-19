@@ -1,0 +1,2662 @@
+{
+  "potato": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": "potato_hero"
+    },
+    "insights": [
+      {
+        "visual": "potato_compare"
+      },
+      {
+        "visual": "potato_solanine"
+      },
+      {
+        "visual": "potato_origin"
+      }
+    ]
+  },
+  "onion-part": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "leaf",
+        "color": "#FFDA4D",
+        "secondary": "#34D399",
+        "leftBadge": "根じゃない！？",
+        "rightBadge": "何重もの白い層",
+        "stat": "正体は「葉（鱗茎）」"
+      }
+    },
+    "insights": [
+      {
+        "visual": "onion_bulb_layers"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "leaf",
+              "title": "細胞内の成分",
+              "sub": "切られて細胞が破壊",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "icon": "flask",
+              "title": "酵素と化学反応",
+              "sub": "空気に触れ催涙ガス化",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "warning",
+              "title": "虫を防ぐ「化学バリア」！",
+              "sub": "食べられないための防御反応",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "2つのコツ",
+          "left": {
+            "badge": "コツ ①",
+            "icon": "ice",
+            "title": "冷蔵庫で冷やす",
+            "big": "気化を抑える",
+            "desc": "成分が飛びにくくなる",
+            "color": "#38BDF8",
+            "meter": 0.86,
+            "beat": 0
+          },
+          "right": {
+            "badge": "コツ ②",
+            "icon": "spark",
+            "title": "よく切れる包丁",
+            "big": "細胞を守る",
+            "desc": "つぶさずスパッと切る",
+            "color": "#FFDA4D",
+            "meter": 0.92,
+            "beat": 1
+          },
+          "footer": "科学の工夫で涙をぐっと減らせる！"
+        }
+      }
+    ]
+  },
+  "plt-tomato-vegetable-ruling": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "1893年 米最高裁 判決",
+        "bigScore": "トマト＝野菜",
+        "scoreSub": "ニックス対ヘッデン事件（全員一致）",
+        "color": "#FB7185",
+        "rows": [
+          {
+            "k": "植物学上の分類",
+            "v": "種を持つ「果実」",
+            "color": "#34D399",
+            "beat": 0
+          },
+          {
+            "k": "関税法上の判決",
+            "v": "課税対象の「野菜」",
+            "color": "#FFDA4D",
+            "beat": 0
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "輸入「野菜」",
+            "icon": "coin",
+            "title": "関税 10%課税",
+            "big": "課税あり",
+            "desc": "当時のアメリカ関税法",
+            "color": "#FB7185",
+            "meter": 0.9,
+            "beat": 0
+          },
+          "right": {
+            "badge": "輸入「果物」",
+            "icon": "check",
+            "title": "関税 0%免税",
+            "big": "免税！",
+            "desc": "業者が返還を求め提訴",
+            "color": "#34D399",
+            "meter": 0.12,
+            "beat": 1
+          },
+          "footer": "10%の関税をめぐり裁判へ発展！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [-75.5, 39.8],
+          "scale": 2800,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [-75.5, 39.8],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {
+              "name": "United States of America",
+              "color": "#0284C7"
+            }
+          ],
+          "routes": [
+            {
+              "points": [[-74.0, 40.7], [-77.04, 38.9]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "最高裁へ上告",
+              "labelAt": [-75.5, 39.8],
+              "dx": 66,
+              "dy": 8,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {
+              "lon": -74.0,
+              "lat": 40.7,
+              "label": "ニューヨーク港",
+              "sub": "輸入業者が関税提訴",
+              "color": "#38BDF8",
+              "dx": 64,
+              "dy": -36,
+              "beat": 0
+            },
+            {
+              "lon": -77.04,
+              "lat": 38.9,
+              "label": "米連邦最高裁",
+              "sub": "1893年 全員一致判決",
+              "color": "#FFDA4D",
+              "dx": -66,
+              "dy": 42,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "法廷で辞書まで朗読！",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "text": "関税法上は「野菜」に決定",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "植物学の定義",
+            "icon": "leaf",
+            "title": "種を含む「果実」",
+            "sub": "学術上は果物と同じ",
+            "note": "最高裁も事実は認定",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "食卓の常識",
+            "icon": "bowl",
+            "title": "料理の「野菜」",
+            "sub": "デザートでなく主菜",
+            "note": "日常の食べ方を優先！",
+            "color": "#FFDA4D"
+          },
+          "footer": "法律は「日常の言葉の常識」を基準に判断！"
+        }
+      }
+    ]
+  },
+  "plt-saffron-stigma": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "F",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flower",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "世界最高級スパイス",
+        "rightBadge": "1輪から3本だけ",
+        "stat": "正体は花の「めしべ」"
+      }
+    },
+    "insights": [
+      {
+        "visual": "plt_saffron_stigma_zoom"
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "秋の短期間",
+              "icon": "clock",
+              "title": "早朝に手摘み",
+              "sub": "開花期がごく短く",
+              "sub2": "1輪ずつ人が収穫",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "year": "超繊細作業",
+              "icon": "hand",
+              "title": "めしべを分離",
+              "sub": "機械化が不可能で",
+              "sub2": "すべて手作業！",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "year": "世界最高級",
+              "icon": "coin",
+              "title": "驚きの高値へ",
+              "sub": "膨大な手間と",
+              "sub2": "希少性が生む価値",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "機械化できない手作業が高価な最大の理由！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "flower",
+              "title": "真っ赤なめしべ",
+              "sub": "水溶性色素クロシン",
+              "color": "#EF4444",
+              "beat": 0
+            },
+            {
+              "icon": "drop",
+              "title": "水・ぬるま湯",
+              "sub": "浸すと素早く溶出",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "bowl",
+              "title": "鮮やかな黄金色に！",
+              "sub": "数本で鍋いっぱいを染め上げる",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "plt-serotiny-wildfire-cones": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "G",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [-113.5, 48.0],
+        "scale": 520,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [-110.5, 44.6],
+        "insetPos": "bl",
+        "highlightCountries": [
+          {
+            "name": "United States of America",
+            "color": "#0284C7"
+          },
+          {
+            "name": "Canada",
+            "color": "#059669"
+          }
+        ],
+        "zones": [
+          {
+            "lon": -111.5,
+            "lat": 46.5,
+            "radiusPx": 48,
+            "color": "#FB923C",
+            "beat": 0
+          }
+        ],
+        "pins": [
+          {
+            "lon": -110.5,
+            "lat": 44.6,
+            "label": "北米ロッキー山地",
+            "sub": "ロッジポールパイン自生",
+            "color": "#FFDA4D",
+            "dx": 56,
+            "dy": -40,
+            "beat": 0
+          }
+        ],
+        "chips": [
+          {
+            "text": "山火事の多い北米の針葉樹林",
+            "color": "#FB923C",
+            "beat": 0
+          },
+          {
+            "text": "炎の熱が種まきの合図",
+            "color": "#FFDA4D",
+            "beat": 0
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "tree",
+          "iconColor": "#34D399",
+          "iconAccent": "#D97706",
+          "subjectLabel": "セロチニー（晩生球果）",
+          "callouts": [
+            {
+              "title": "樹脂で完全密封",
+              "sub": "松ヤニが鱗片を固く接着",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "何年も枝で待機",
+              "sub": "普通の乾燥では開かない",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "タイムカプセル",
+              "sub": "山火事まで種を保護！",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "STEP 1",
+              "icon": "flame",
+              "title": "山火事の高温が発生",
+              "sub": "炎の熱が枝の松ぼっくりへ到達",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "badge": "STEP 2",
+              "icon": "drop",
+              "title": "密封していた樹脂が溶解",
+              "sub": "固く閉じた鱗片がパカッと開く",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "badge": "STEP 3",
+              "icon": "spark",
+              "title": "一斉に種子を放出！",
+              "sub": "火が収まった大地へ降り注ぐ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "大ピンチの炎を「繁殖の合図」に変える！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "山火事の前",
+            "icon": "tree",
+            "title": "暗い森の地面",
+            "sub": "大木が日光を遮る",
+            "note": "若い芽が育ちにくい",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "山火事の跡",
+            "icon": "sun",
+            "title": "日光＋灰の養分",
+            "sub": "競争相手が消滅！",
+            "note": "新しい森を一斉に再生",
+            "color": "#FFDA4D"
+          },
+          "footer": "焼け跡こそ次世代を育てる最高の苗床！"
+        }
+      }
+    ]
+  },
+  "plt-brassica-oleracea-cultivars": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "A",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "network",
+        "hub": {
+          "title": "ヤセイカンラン",
+          "sub": "すべて同じ1つの種！",
+          "icon": "leaf"
+        },
+        "nodes": [
+          {
+            "tag": "頂芽の葉",
+            "title": "キャベツ",
+            "sub": "葉が丸く結球",
+            "color": "#34D399",
+            "beat": 0
+          },
+          {
+            "tag": "花のつぼみ",
+            "title": "ブロッコリー",
+            "sub": "つぼみが肥大",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          {
+            "tag": "わき芽",
+            "title": "芽キャベツ",
+            "sub": "茎脇の小さな芽",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          {
+            "tag": "花序",
+            "title": "カリフラワー",
+            "sub": "白い花芽が発達",
+            "color": "#FB7185",
+            "beat": 0
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [5.0, 46.5],
+          "scale": 760,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [5.0, 46.5],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {
+              "name": "France",
+              "color": "#059669"
+            },
+            {
+              "name": "United Kingdom",
+              "color": "#0284C7"
+            },
+            {
+              "name": "Spain",
+              "color": "#10B981"
+            },
+            {
+              "name": "Italy",
+              "color": "#14B8A6"
+            }
+          ],
+          "zones": [
+            {
+              "lon": -1.5,
+              "lat": 49.5,
+              "radiusPx": 46,
+              "color": "#34D399",
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": -1.5,
+              "lat": 49.5,
+              "label": "ヨーロッパ沿岸",
+              "sub": "原種ヤセイカンラン自生",
+              "color": "#FFDA4D",
+              "dx": 52,
+              "dy": -40,
+              "beat": 0
+            },
+            {
+              "lon": 12.5,
+              "lat": 42.5,
+              "label": "地中海沿岸",
+              "sub": "古代から栽培と選抜",
+              "color": "#34D399",
+              "dx": 28,
+              "dy": 42,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "ヨーロッパ海岸の野草が祖先",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "text": "チワワと大型犬と同じ関係",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "leaf",
+          "iconColor": "#34D399",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "部位別の品種改良",
+          "callouts": [
+            {
+              "title": "花のつぼみ ➔",
+              "sub": "ブロッコリーへ大変身",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "頂芽の葉 ➔",
+              "sub": "キャベツへ大変身",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "title": "茎のわき芽 ➔",
+              "sub": "芽キャベツへ大変身",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "原種",
+              "icon": "leaf",
+              "title": "1種類の野草",
+              "sub": "海岸に咲く素朴な",
+              "sub2": "ヤセイカンラン",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "year": "人の選択",
+              "icon": "hand",
+              "title": "長い品種改良",
+              "sub": "食べる部位ごとに",
+              "sub2": "遺伝的に固定！",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "現代",
+              "icon": "bowl",
+              "title": "多彩な定番野菜",
+              "sub": "同じ畑で育てても",
+              "sub2": "全く別の姿に！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "1つの野草から定番野菜を生んだ農業の力！"
+        }
+      }
+    ]
+  },
+  "plt-cashew-nut-fruit": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "leaf",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "リンゴ状の偽果",
+        "rightBadge": "お尻に1粒だけ！",
+        "stat": "外へ突き出して実る"
+      }
+    },
+    "insights": [
+      {
+        "visual": "cashew_apple_nut"
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "違い",
+          "left": {
+            "badge": "ピスタチオ等",
+            "icon": "check",
+            "title": "殻付き販売OK",
+            "big": "そのままむける",
+            "desc": "安全に手で割れる",
+            "color": "#34D399",
+            "meter": 0.84,
+            "beat": 0
+          },
+          "right": {
+            "badge": "カシューナッツ",
+            "icon": "warning",
+            "title": "殻付きは厳禁！",
+            "big": "ウルシ科の油",
+            "desc": "かぶれるため加熱除去",
+            "color": "#FB7185",
+            "meter": 0.95,
+            "beat": 1
+          },
+          "footer": "殻の危険な油を加熱処理して外してから流通！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "産地の定番",
+              "icon": "bottle",
+              "title": "甘酸っぱいジュースに！",
+              "sub": "産地ではカシューアップルが大人気",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "badge": "最大の弱点",
+              "icon": "warning",
+              "title": "傷みやすく生輸送が困難",
+              "sub": "収穫後すぐ傷んでしまう繊細な果肉",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "badge": "日本へ流通",
+              "icon": "ship",
+              "title": "日持ちするナッツのみ普及",
+              "sub": "果肉は産地限定の幻のフルーツ！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "生で運べないからこそ日本ではナッツだけが有名！"
+        }
+      }
+    ]
+  },
+  "plt-crown-shyness": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "tree",
+        "color": "#34D399",
+        "secondary": "#38BDF8",
+        "leftBadge": "枝先が触れない！",
+        "rightBadge": "森の天井アート",
+        "stat": "クラウンシャイネス"
+      }
+    },
+    "insights": [
+      {
+        "visual": "crown_shyness_canopy"
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "2大有力説",
+          "left": {
+            "badge": "物理摩耗説",
+            "icon": "wave",
+            "title": "風で枝先が擦れる",
+            "big": "新芽が傷つく",
+            "desc": "ぶつかる部分だけ停止",
+            "color": "#38BDF8",
+            "meter": 0.8,
+            "beat": 0
+          },
+          "right": {
+            "badge": "光感知説",
+            "icon": "prism",
+            "title": "遠赤色光を感知",
+            "big": "自ら成長制御",
+            "desc": "隣の葉を察知し避ける",
+            "color": "#FB7185",
+            "meter": 0.9,
+            "beat": 1
+          },
+          "footer": "風の摩耗と光のセンサーが隙間を生む！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "樹冠の隙間（空の回廊）",
+              "sub": "隣り合う枝同士が触れず距離を保つ",
+              "depth": "最上層",
+              "color": "#0284C7",
+              "beat": 0,
+              "ratio": 1.0
+            },
+            {
+              "label": "害虫・病気の拡散を遮断",
+              "sub": "枝を伝う虫が隣の木へ移るのを防止！",
+              "depth": "防御効果",
+              "color": "#059669",
+              "beat": 1,
+              "ratio": 1.15
+            },
+            {
+              "label": "林床（森の地面）へ採光",
+              "sub": "隙間から日光が届き下層の植物が育つ",
+              "depth": "採光効果",
+              "color": "#15803D",
+              "beat": 0,
+              "ratio": 1.1
+            }
+          ],
+          "rays": [
+            {
+              "x": 285,
+              "y1": 24,
+              "y2": 322,
+              "color": "#FFDA4D",
+              "label": "日光が届く",
+              "beat": 0
+            }
+          ],
+          "footer": "距離を取ることで森全体を守る賢いメリット！"
+        }
+      }
+    ]
+  },
+  "plt-lotus-effect-wax": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "D",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "drop",
+        "color": "#38BDF8",
+        "secondary": "#34D399",
+        "leftBadge": "泥沼でもピカピカ",
+        "rightBadge": "驚異のロータス効果",
+        "stat": "微細凹凸＆ワックス"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "平らな面",
+            "icon": "drop",
+            "title": "ツルツルだと密着",
+            "sub": "水との接触面積が大",
+            "note": "水滴が広がって残る",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "ハスの葉",
+            "icon": "spark",
+            "title": "凹凸＋空気層！",
+            "sub": "水滴を点で支え浮かす",
+            "note": "まん丸な水玉になる",
+            "color": "#38BDF8"
+          },
+          "footer": "ツルツルより微細なデコボコが水を弾く！"
+        }
+      },
+      {
+        "visual": "lotus_nano_bumps"
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "gauge",
+          "value": "150°以上",
+          "ratio": 0.86,
+          "minLabel": "0°(親水)",
+          "maxLabel": "180°(完全球)",
+          "label": "少し傾くだけで転がる超撥水！",
+          "sub": "ヨーグルトの蓋・撥水傘・防汚塗料に応用",
+          "color": "#38BDF8"
+        }
+      }
+    ]
+  },
+  "plt-armillaria-largest-organism": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "E",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [-118.6, 44.3],
+        "scale": 1200,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [-118.6, 44.3],
+        "insetPos": "bl",
+        "highlightCountries": [
+          {
+            "name": "United States of America",
+            "color": "#059669"
+          }
+        ],
+        "zones": [
+          {
+            "lon": -118.6,
+            "lat": 44.3,
+            "radiusPx": 42,
+            "color": "#FFDA4D",
+            "beat": 0
+          }
+        ],
+        "labels": [
+          {
+            "lon": -120.8,
+            "lat": 43.2,
+            "text": "オレゴン州",
+            "color": "#A7F3D0",
+            "size": 17
+          },
+          {
+            "lon": -126.2,
+            "lat": 44.5,
+            "text": "太平洋",
+            "color": "#7DD3FC",
+            "size": 15
+          }
+        ],
+        "pins": [
+          {
+            "lon": -118.6,
+            "lat": 44.3,
+            "label": "マルール国有林",
+            "sub": "約9.6km²の巨大キノコ",
+            "color": "#FFDA4D",
+            "dx": 54,
+            "dy": -44,
+            "beat": 0
+          }
+        ],
+        "chips": [
+          {
+            "text": "米オレゴン州のオニナラタケ",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          {
+            "text": "本体は地中に広がる菌糸体",
+            "color": "#34D399",
+            "beat": 0
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "ratio",
+          "items": [
+            {
+              "label": "東京ドーム",
+              "val": "0.047km²",
+              "num": 5,
+              "sub": "比較の基準",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "label": "オニナラタケ",
+              "val": "約9.6km²",
+              "num": 960,
+              "sub": "ドーム200個分超！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "推定年齢は数千年以上！規格外の単一個体"
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "地上：キノコのカサ（子実体）",
+              "sub": "胞子を飛ばすための「氷山の一角」",
+              "depth": "ほんの一部",
+              "color": "#FB7185",
+              "beat": 0,
+              "ratio": 0.9
+            },
+            {
+              "label": "地表：針葉樹の森と根",
+              "sub": "養分を供給する広大な森林地帯",
+              "depth": "森の境界",
+              "color": "#15803D",
+              "beat": 0,
+              "ratio": 0.85
+            },
+            {
+              "label": "地中：巨大な菌糸体ネット",
+              "sub": "土や木の根を網目状に伸びる本体！",
+              "depth": "約9.6km²",
+              "color": "#92400E",
+              "beat": 1,
+              "ratio": 1.45
+            }
+          ],
+          "movers": [
+            {
+              "icon": "mushroom",
+              "x": 450,
+              "fromY": 165,
+              "toY": 56,
+              "color": "#FFDA4D",
+              "beat": 0
+            }
+          ],
+          "footer": "普段見るカサは生殖器官、本体は地中の菌糸！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "同一DNA個体",
+            "sub": "数千年かけ拡大",
+            "icon": "dna"
+          },
+          "nodes": [
+            {
+              "tag": "離れた地点A",
+              "title": "カサA群",
+              "sub": "DNAが完全一致",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "tag": "離れた地点B",
+              "title": "カサB群",
+              "sub": "DNAが完全一致",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "tag": "拡大ルート",
+              "title": "木の根を伝う",
+              "sub": "養分を吸い拡張",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "tag": "正体",
+              "title": "巨大地下網",
+              "sub": "森全体が1個体！",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "plt-bamboo-mass-flowering": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "F",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "竹の一斉開花ミステリー",
+        "bigScore": "約120年周期",
+        "scoreSub": "マダケ・ハチクの一生に一度の大開花",
+        "color": "#34D399",
+        "rows": [
+          {
+            "k": "開花の仕方",
+            "v": "広い竹林が一斉に開花",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          {
+            "k": "直後の結末",
+            "v": "竹林が丸ごと一斉枯死！",
+            "color": "#FB7185",
+            "beat": 0
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "モウソウチク",
+              "val": "約67年周期",
+              "num": 67,
+              "sub": "数十年に一度の一斉開花",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "label": "人の平均寿命",
+              "val": "約84年",
+              "num": 84,
+              "sub": "一生に一度見られるか…",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "label": "マダケ・ハチク",
+              "val": "約120年周期",
+              "num": 120,
+              "sub": "開花直後に丸ごと枯死！",
+              "color": "#FFDA4D",
+              "highlight": true,
+              "beat": 1
+            }
+          ],
+          "footer": "「竹の花は不吉」と言われた驚きの開花リズム！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "cycle",
+          "centerLabel": "120年時計",
+          "steps": [
+            {
+              "icon": "dna",
+              "title": "地下茎クローン",
+              "sub": "同じ体内時計を共有",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "icon": "flower",
+              "title": "一斉に開花",
+              "sub": "一生に1度だけ結実",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "icon": "warning",
+              "title": "親竹が一斉枯死",
+              "sub": "力尽きて丸ごと枯れる",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "icon": "leaf",
+              "title": "次世代が発芽",
+              "sub": "新しい竹林が誕生",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "毎年少しずつ実る",
+            "icon": "paw",
+            "title": "ネズミが完食",
+            "sub": "天敵に種を食べ尽くされ",
+            "note": "子孫が残りにくい",
+            "color": "#FB7185"
+          },
+          "after": {
+            "badge": "120年分を一気に",
+            "icon": "spark",
+            "title": "食べ残しが発芽！",
+            "sub": "膨大な種＋明るい地面",
+            "note": "命がけの頭脳戦！",
+            "color": "#34D399"
+          },
+          "footer": "天敵に食べきれなくさせる究極の生存戦略！"
+        }
+      }
+    ]
+  },
+  "plt-sankayou-transparent-petals": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "G",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "crystal",
+        "color": "#7DD3FC",
+        "secondary": "#FFDA4D",
+        "leftBadge": "普段は真っ白な花",
+        "rightBadge": "雨に濡れると…",
+        "stat": "ガラスのように透ける！"
+      }
+    },
+    "insights": [
+      {
+        "visual": "sankayou_rain_glass"
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "cycle",
+          "centerLabel": "可逆変化",
+          "steps": [
+            {
+              "icon": "flower",
+              "title": "真っ白な花",
+              "sub": "隙間に空気が満ちる",
+              "color": "#E2E8F0",
+              "beat": 0
+            },
+            {
+              "icon": "drop",
+              "title": "雨・朝露が浸透",
+              "sub": "光の乱反射が減少",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "crystal",
+              "title": "透明にスケルトン",
+              "sub": "ガラス細工のような姿",
+              "color": "#7DD3FC",
+              "beat": 1
+            },
+            {
+              "icon": "sun",
+              "title": "晴れて水分蒸発",
+              "sub": "元の真っ白へ戻る！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [140.2, 39.8],
+          "scale": 1650,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [141.0, 40.5],
+          "insetPos": "br",
+          "highlightPrefectures": [
+            {
+              "name": "北海道",
+              "color": "#38BDF8"
+            },
+            {
+              "name": "青森県",
+              "color": "#34D399"
+            },
+            {
+              "name": "岩手県",
+              "color": "#34D399"
+            },
+            {
+              "name": "秋田県",
+              "color": "#34D399"
+            },
+            {
+              "name": "山形県",
+              "color": "#34D399"
+            },
+            {
+              "name": "福島県",
+              "color": "#34D399"
+            },
+            {
+              "name": "新潟県",
+              "color": "#10B981"
+            },
+            {
+              "name": "長野県",
+              "color": "#10B981"
+            },
+            {
+              "name": "富山県",
+              "color": "#10B981"
+            }
+          ],
+          "pins": [
+            {
+              "lon": 142.8,
+              "lat": 43.6,
+              "label": "北海道の山地",
+              "sub": "初夏の朝露が狙い目",
+              "color": "#38BDF8",
+              "dx": -72,
+              "dy": -30,
+              "beat": 0
+            },
+            {
+              "lon": 140.7,
+              "lat": 39.8,
+              "label": "東北の深山",
+              "sub": "しとしと雨で透明化",
+              "color": "#FFDA4D",
+              "dx": 82,
+              "dy": 4,
+              "beat": 0
+            },
+            {
+              "lon": 137.8,
+              "lat": 36.6,
+              "label": "本州中部の高山",
+              "sub": "強い雨だとすぐ散る",
+              "color": "#34D399",
+              "dx": -78,
+              "dy": 32,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "本州中部以北〜北海道に自生",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "text": "優しい雨と朝露だけの奇跡",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "plt-darwins-orchid-moth": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "A",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [46.8, -19.0],
+        "scale": 950,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [46.8, -19.0],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {
+            "name": "Madagascar",
+            "color": "#10B981"
+          }
+        ],
+        "labels": [
+          {
+            "lon": 54.5,
+            "lat": -18.5,
+            "text": "インド洋",
+            "color": "#7DD3FC",
+            "size": 16
+          },
+          {
+            "lon": 36.5,
+            "lat": -20.5,
+            "text": "アフリカ大陸",
+            "color": "#94A3B8",
+            "size": 15
+          }
+        ],
+        "pins": [
+          {
+            "lon": 47.5,
+            "lat": -18.9,
+            "label": "マダガスカル島",
+            "sub": "30cmの距のラン自生",
+            "color": "#FFDA4D",
+            "dx": 52,
+            "dy": -42,
+            "beat": 0
+          }
+        ],
+        "chips": [
+          {
+            "text": "マダガスカル固有の不思議なラン",
+            "color": "#34D399",
+            "beat": 0
+          },
+          {
+            "text": "花だけ見て巨大スズメガを予言",
+            "color": "#FFDA4D",
+            "beat": 0
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": "darwin_orchid_moth"
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1862年",
+              "icon": "book",
+              "title": "ダーウィン予言",
+              "sub": "30cmの口吻のガを",
+              "sub2": "標本から大胆推理",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "当時の反応",
+              "icon": "cross",
+              "title": "学会から失笑",
+              "sub": "存命中には未発見",
+              "sub2": "1882年に死去",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "year": "1903年",
+              "icon": "star",
+              "title": "41年後に発見！",
+              "sub": "学名 praedicta",
+              "sub2": "「予言された者」",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "死後21年、進化論の正しさを証明した大予言！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "cycle",
+          "centerLabel": "共進化",
+          "steps": [
+            {
+              "icon": "flower",
+              "title": "ランが管を延長",
+              "sub": "花粉を確実に付着",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "icon": "bug",
+              "title": "ガが口吻を延長",
+              "sub": "底の蜜を独り占め",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "spark",
+              "title": "長さを競い合う",
+              "sub": "約30cmの極限へ！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "花と虫が互いに影響し合う「共進化」の象徴！"
+        }
+      }
+    ]
+  },
+  "plt-nepenthes-lowii-shrew": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [115.5, 3.5],
+        "scale": 980,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [116.56, 6.08],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {
+            "name": "Malaysia",
+            "color": "#10B981"
+          },
+          {
+            "name": "Indonesia",
+            "color": "#0F766E"
+          },
+          {
+            "name": "Brunei",
+            "color": "#34D399"
+          }
+        ],
+        "labels": [
+          {
+            "lon": 114.8,
+            "lat": 0.2,
+            "text": "ボルネオ島",
+            "color": "#A7F3D0",
+            "size": 18
+          },
+          {
+            "lon": 111.5,
+            "lat": 7.5,
+            "text": "南シナ海",
+            "color": "#7DD3FC",
+            "size": 14
+          }
+        ],
+        "pins": [
+          {
+            "lon": 116.56,
+            "lat": 6.08,
+            "label": "キナバル山周辺",
+            "sub": "マレーシア・高山帯",
+            "color": "#FFDA4D",
+            "dx": 58,
+            "dy": -36,
+            "beat": 0
+          }
+        ],
+        "chips": [
+          {
+            "text": "ボルネオ島の標高高い山地",
+            "color": "#34D399",
+            "beat": 0
+          },
+          {
+            "text": "便器型の袋でヤマツパイと共生",
+            "color": "#FFDA4D",
+            "beat": 0
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "普通の捕虫袋",
+            "icon": "bug",
+            "title": "虫を落とす罠",
+            "sub": "高山は獲物の虫が極少",
+            "note": "栄養不足になりやすい",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "ローウィの進化",
+            "icon": "star",
+            "title": "頑丈な便器型！",
+            "sub": "小動物が乗れる強度",
+            "note": "フンで高効率に栄養獲得",
+            "color": "#FFDA4D"
+          },
+          "footer": "虫が少ない高山が生んだまさかの大転換！"
+        }
+      },
+      {
+        "visual": "plt_nepenthes_toilet"
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "Win-Win",
+          "left": {
+            "badge": "植物のメリット",
+            "icon": "leaf",
+            "title": "貴重な「窒素」獲得",
+            "big": "痩せた土を補う",
+            "desc": "フンから効率よく吸収",
+            "color": "#34D399",
+            "meter": 0.95,
+            "beat": 0
+          },
+          "right": {
+            "badge": "ツパイのメリット",
+            "icon": "paw",
+            "title": "甘い蜜をゲット",
+            "big": "栄養満点おやつ",
+            "desc": "蓋の裏で安全に食事",
+            "color": "#FFDA4D",
+            "meter": 0.9,
+            "beat": 1
+          },
+          "footer": "甘い汁とフンを交換する奇跡の共生契約！"
+        }
+      }
+    ]
+  },
+  "plt-strawberry-receptacle": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "C",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "versus",
+        "center": "正体は",
+        "left": {
+          "badge": "赤い甘い部分",
+          "icon": "flower",
+          "title": "果実ではない！",
+          "big": "花托（土台）",
+          "desc": "花茎の先端が肥大",
+          "color": "#FB7185",
+          "meter": 0.85,
+          "beat": 0
+        },
+        "right": {
+          "badge": "表面のツブツブ",
+          "icon": "star",
+          "title": "種ではない！",
+          "big": "本物の果実",
+          "desc": "痩果の中に小さな種",
+          "color": "#FFDA4D",
+          "meter": 0.95,
+          "beat": 0
+        },
+        "footer": "タネに見えたツブツブこそ本当の実だった！"
+      }
+    },
+    "insights": [
+      {
+        "visual": "strawberry_achene_zoom"
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "偽果（ぎか）",
+            "sub": "花托などが肥大",
+            "icon": "flower"
+          },
+          "nodes": [
+            {
+              "tag": "バラ科",
+              "title": "イチゴ",
+              "sub": "赤い可食部が花托",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "tag": "バラ科",
+              "title": "リンゴ",
+              "sub": "芯の外側が花托",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "tag": "バラ科",
+              "title": "ナシ",
+              "sub": "甘い果肉が花托",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "ヘタ側（付け根）",
+              "sub": "甘みは控えめ ➔ ここから食べ始めよう！",
+              "depth": "糖度 やや低",
+              "color": "#F87171",
+              "beat": 1,
+              "ratio": 1.0
+            },
+            {
+              "label": "中央部（草に実る野菜）",
+              "sub": "農水省の分類では「果実的野菜」の扱い",
+              "depth": "野菜分類",
+              "color": "#EF4444",
+              "beat": 0,
+              "ratio": 1.1
+            },
+            {
+              "label": "先端部（とがり側）",
+              "sub": "一番甘みが強い！最後に食べると絶品",
+              "depth": "糖度 MAX!",
+              "color": "#DC2626",
+              "beat": 1,
+              "ratio": 1.2
+            }
+          ],
+          "rays": [
+            {
+              "x": 348,
+              "y1": 36,
+              "y2": 310,
+              "color": "#FFDA4D",
+              "label": "おすすめ順",
+              "beat": 1
+            }
+          ],
+          "footer": "草に実る「果実的野菜」！ヘタ側から食べよう"
+        }
+      }
+    ]
+  },
+  "plt-fig-syconium": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "D",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flower",
+        "color": "#C084FC",
+        "secondary": "#FFDA4D",
+        "leftBadge": "漢字は「無花果」",
+        "rightBadge": "実は花だらけ！",
+        "stat": "袋の内側に無数の花"
+      }
+    },
+    "insights": [
+      {
+        "visual": "fig_inside_flowers"
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "eye",
+              "word": "無花",
+              "meaning": "外から見えない",
+              "lang": "いきなり実に見える",
+              "color": "#C084FC",
+              "beat": 0
+            },
+            {
+              "icon": "flower",
+              "word": "果（花嚢）",
+              "meaning": "袋の中に花を隠す",
+              "lang": "植物学の仕組み",
+              "color": "#FB7185",
+              "beat": 0
+            }
+          ],
+          "resultTag": "本当の植物構造",
+          "result": "隠頭花序（いんとうかじょ）",
+          "resultSub": "花が無いのではなく袋へ大事にしまい込んだ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "受粉の違い",
+          "left": {
+            "badge": "野生のイチジク",
+            "icon": "bug",
+            "title": "イチジクコバチ",
+            "big": "穴から侵入",
+            "desc": "小さな穴を潜り受粉",
+            "color": "#38BDF8",
+            "meter": 0.85,
+            "beat": 0
+          },
+          "right": {
+            "badge": "日本の栽培品種",
+            "icon": "check",
+            "title": "受粉なしで成熟",
+            "big": "ハチ不要！",
+            "desc": "単為結果で甘く育つ",
+            "color": "#34D399",
+            "meter": 0.95,
+            "beat": 1
+          },
+          "footer": "日本で流通する多くは受粉なしで熟す品種！"
+        }
+      }
+    ]
+  },
+  "banana-herb": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "E",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "leaf",
+        "color": "#FFDA4D",
+        "secondary": "#34D399",
+        "leftBadge": "高さ数mの太い幹",
+        "rightBadge": "実は「草」！？",
+        "stat": "葉が重なる「偽茎」"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "ふつうの木",
+            "icon": "tree",
+            "title": "硬い木質＋年輪",
+            "sub": "ノコギリでないと切れぬ",
+            "note": "毎年太くなり長寿",
+            "color": "#D97706"
+          },
+          "after": {
+            "badge": "バナナの偽茎",
+            "icon": "leaf",
+            "title": "葉がネギ状に巻く",
+            "sub": "年輪ナシ・バショウ科",
+            "note": "ナタでスパッと切れる！",
+            "color": "#34D399"
+          },
+          "footer": "太い幹の正体は葉の付け根が重なった偽茎！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "cycle",
+          "centerLabel": "世代交代",
+          "steps": [
+            {
+              "icon": "leaf",
+              "title": "偽茎が急成長",
+              "sub": "背の高い多年草へ",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "icon": "star",
+              "title": "一生に1度結実",
+              "sub": "1本の茎で1回収穫",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "icon": "cross",
+              "title": "収穫後に枯れる",
+              "sub": "親の偽茎は役割終了",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "icon": "spark",
+              "title": "地下から吸芽",
+              "sub": "新芽が次々育つ！",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "leaf",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#34D399",
+          "subjectLabel": "食用バナナ（3倍体）",
+          "callouts": [
+            {
+              "title": "野生種は種だらけ",
+              "sub": "硬い種がびっしり詰まる",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "title": "食用は「3倍体」",
+              "sub": "遺伝的に種ができない",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "黒い点＝種の名残",
+              "sub": "地下茎の株分けで栽培",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "plt-blue-rose-pansy": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "F",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flower",
+        "color": "#38BDF8",
+        "secondary": "#A78BFA",
+        "leftBadge": "不可能の代名詞",
+        "rightBadge": "14年越しの挑戦",
+        "stat": "鍵はパンジーの遺伝子"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "バラ本来のDNA",
+            "icon": "dna",
+            "title": "青色遺伝子が欠如",
+            "sub": "デルフィニジンを作れぬ",
+            "note": "交配だけでは絶対不可",
+            "color": "#FB7185"
+          },
+          "after": {
+            "badge": "世界の常識",
+            "icon": "book",
+            "title": "Blue Rose＝不可能",
+            "sub": "あり得ない夢の代名詞",
+            "note": "何百年も越えられぬ壁",
+            "color": "#38BDF8"
+          },
+          "footer": "そもそもバラに「青の色素」の設計図がなかった！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "flower",
+              "title": "バラの細胞",
+              "sub": "ペチュニア等は失敗",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "icon": "dna",
+              "title": "パンジーの遺伝子",
+              "sub": "バラの中で見事に作動！",
+              "color": "#818CF8",
+              "beat": 0
+            },
+            {
+              "icon": "spark",
+              "title": "14年越し・2004年成功！",
+              "sub": "1990年開始のバイオ技術革命",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "かつて",
+              "icon": "cross",
+              "title": "花言葉「不可能」",
+              "sub": "実現しない夢の",
+              "sub2": "象徴とされた",
+              "color": "#94A3B8",
+              "beat": 0
+            },
+            {
+              "year": "2009年",
+              "icon": "trophy",
+              "title": "アプローズ発売",
+              "sub": "意味は「喝采」",
+              "sub2": "挑戦を讃え命名",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "現在",
+              "icon": "star",
+              "title": "「夢かなう」へ！",
+              "sub": "科学の偉業が",
+              "sub2": "花言葉を書き換え",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "不屈の研究が「不可能」を「夢かなう」に変えた！"
+        }
+      }
+    ]
+  },
+  "plt-tulip-mania": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "G",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [17.0, 46.5],
+        "scale": 650,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [4.9, 52.37],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {
+            "name": "Turkey",
+            "color": "#FB923C"
+          },
+          {
+            "name": "Netherlands",
+            "color": "#FFDA4D"
+          }
+        ],
+        "routes": [
+          {
+            "points": [[29.0, 41.0], [16.4, 48.2], [4.9, 52.37]],
+            "color": "#FFDA4D",
+            "style": "current",
+            "animated": true,
+            "label": "16世紀 伝来ルート",
+            "labelAt": [16.4, 48.2],
+            "dx": 36,
+            "dy": -22,
+            "beat": 0
+          }
+        ],
+        "pins": [
+          {
+            "lon": 29.0,
+            "lat": 41.0,
+            "label": "オスマン帝国",
+            "sub": "チューリップの故郷",
+            "color": "#FB923C",
+            "dx": -18,
+            "dy": 42,
+            "beat": 0
+          },
+          {
+            "lon": 4.9,
+            "lat": 52.37,
+            "label": "オランダ",
+            "sub": "1630年代 バブル発生",
+            "color": "#FFDA4D",
+            "dx": -16,
+            "dy": -40,
+            "beat": 0
+          }
+        ],
+        "chips": [
+          {
+            "text": "オスマン帝国からオランダへ",
+            "color": "#FB923C",
+            "beat": 0
+          },
+          {
+            "text": "球根1個が家1軒の価格に！",
+            "color": "#FFDA4D",
+            "beat": 0
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＝",
+          "left": {
+            "badge": "希少な球根1個",
+            "icon": "flower",
+            "title": "黄金期の富の象徴",
+            "big": "球根 1 個",
+            "desc": "貿易で潤う富裕層が熱狂",
+            "color": "#FB7185",
+            "meter": 0.95,
+            "beat": 0
+          },
+          "right": {
+            "badge": "当時の不動産",
+            "icon": "building",
+            "title": "運河沿いの高級住宅",
+            "big": "家 1 軒分！",
+            "desc": "1630年代の驚愕の取引",
+            "color": "#FFDA4D",
+            "meter": 0.95,
+            "beat": 1
+          },
+          "footer": "たった1個の球根が家1軒と並ぶ異常高騰！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "当時の評価",
+            "icon": "spark",
+            "title": "炎の縞模様に熱狂",
+            "sub": "奇跡の希少品種と絶賛",
+            "note": "巨額の値が跳ね上がる",
+            "color": "#FFDA4D"
+          },
+          "after": {
+            "badge": "のちに判明",
+            "icon": "microscope",
+            "title": "正体はウイルス！",
+            "sub": "モザイクウイルス感染",
+            "note": "病気が生んだ美だった",
+            "color": "#FB7185"
+          },
+          "footer": "人々を狂わせた炎の模様はウイルス感染の症状！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "冬の間も売買",
+              "icon": "scroll",
+              "title": "風取引（先物）",
+              "sub": "球根が土の中でも",
+              "sub2": "紙切れで投機過熱",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "1637年2月",
+              "icon": "warning",
+              "title": "突然の大暴落",
+              "sub": "買い手が一斉消滅",
+              "sub2": "価格が紙くず同然",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "year": "世界史に刻む",
+              "icon": "coin",
+              "title": "世界初のバブル",
+              "sub": "熱狂と崩壊の",
+              "sub2": "歴史的教訓に！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "先物のような「風取引」が生んだ世界初のバブル！"
+        }
+      }
+    ]
+  },
+  "plt-ooga-lotus": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "A",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [140.0, 35.65],
+        "scale": 4200,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [140.07, 35.65],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {
+            "name": "千葉県",
+            "color": "#FFDA4D"
+          }
+        ],
+        "zones": [
+          {
+            "lon": 140.07,
+            "lat": 35.65,
+            "radiusPx": 34,
+            "color": "#F472B6",
+            "beat": 0
+          }
+        ],
+        "pins": [
+          {
+            "lon": 140.07,
+            "lat": 35.65,
+            "label": "千葉県・検見川遺跡",
+            "sub": "約2000年前の種を発掘",
+            "color": "#F472B6",
+            "dx": 62,
+            "dy": 42,
+            "beat": 0
+          }
+        ],
+        "chips": [
+          {
+            "text": "1951年 千葉の泥炭層で発見",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          {
+            "text": "弥生時代のハスが奇跡の開花",
+            "color": "#F472B6",
+            "beat": 0
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1951年春",
+              "icon": "pin",
+              "title": "3粒の種を発掘",
+              "sub": "大賀一郎博士らが",
+              "sub2": "地下の泥炭層で発見",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "奇跡の発芽",
+              "icon": "leaf",
+              "title": "生き残った1粒",
+              "sub": "3粒中たった1粒が",
+              "sub2": "見事に成長！",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "year": "1952年7月",
+              "icon": "flower",
+              "title": "ピンクの花開花",
+              "sub": "約2000年の眠りから",
+              "sub2": "大賀ハスが蘇る！",
+              "color": "#F472B6",
+              "beat": 1
+            }
+          ],
+          "footer": "たった1粒の種から蘇った弥生時代の命！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "地表（現代・1951年）",
+              "sub": "弥生時代から約2000年分の地層が堆積",
+              "depth": "現代",
+              "color": "#15803D",
+              "beat": 0,
+              "ratio": 0.9
+            },
+            {
+              "label": "地下の泥炭層（低酸素・低温）",
+              "sub": "酸素が少なく低温で腐敗を完全阻止",
+              "depth": "地下数m",
+              "color": "#78350F",
+              "beat": 0,
+              "ratio": 1.15
+            },
+            {
+              "label": "極厚の種皮（天然カプセル）",
+              "sub": "驚くほど硬い皮が2000年間命を封印！",
+              "depth": "約2000年前",
+              "color": "#9D174D",
+              "beat": 1,
+              "ratio": 1.15
+            }
+          ],
+          "movers": [
+            {
+              "icon": "flower",
+              "x": 456,
+              "fromY": 308,
+              "toY": 54,
+              "color": "#F472B6",
+              "beat": 1
+            }
+          ],
+          "footer": "硬い種皮×低酸素低温＝天然タイムカプセル！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "大賀ハス 奇跡の記録",
+          "bigScore": "約2000年前",
+          "scoreSub": "同層の丸木舟の年代測定で弥生時代と推定",
+          "color": "#F472B6",
+          "rows": [
+            {
+              "k": "地域の誇り",
+              "v": "千葉市の「市の花」に制定",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "k": "世界へ継承",
+              "v": "株分けで国内外へ平和の象徴",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "plt-shirotsumekusa-name": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "Bb",
+    "voice": "ja-JP-NanamiNeural",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "world",
+        "center": [68.0, 0.0],
+        "scale": 165,
+        "zoomFrom": 0.9,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [129.87, 32.74],
+        "insetPos": "tr",
+        "highlightCountries": [
+          {
+            "name": "Netherlands",
+            "color": "#38BDF8"
+          },
+          {
+            "name": "Japan",
+            "color": "#FFDA4D"
+          }
+        ],
+        "routes": [
+          {
+            "points": [[4.9, 52.37], [-12.0, 32.0], [18.4, -34.0], [78.0, 4.0], [106.8, -6.2], [129.87, 32.74]],
+            "color": "#FFDA4D",
+            "style": "current",
+            "animated": true,
+            "label": "オランダ船 航路",
+            "labelAt": [74.0, 4.0],
+            "dx": 0,
+            "dy": -20,
+            "beat": 0
+          }
+        ],
+        "pins": [
+          {
+            "lon": 4.9,
+            "lat": 52.37,
+            "label": "オランダ",
+            "sub": "ガラス器の詰め物",
+            "color": "#38BDF8",
+            "dx": 42,
+            "dy": -36,
+            "beat": 0
+          },
+          {
+            "lon": 129.87,
+            "lat": 32.74,
+            "label": "長崎・出島",
+            "sub": "種が日本で発芽！",
+            "color": "#FFDA4D",
+            "dx": -34,
+            "dy": 42,
+            "beat": 0
+          }
+        ],
+        "chips": [
+          {
+            "text": "江戸時代の天然プチプチ緩衝材",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          {
+            "text": "オランダから長崎へ海を渡った草",
+            "color": "#FFDA4D",
+            "beat": 0
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "ship",
+              "word": "詰め物",
+              "meaning": "ガラス器の緩衝材",
+              "lang": "✕爪ではなく「詰」",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "flower",
+              "word": "白い花",
+              "meaning": "混ざった種が発芽",
+              "lang": "長崎から全国へ",
+              "color": "#E2E8F0",
+              "beat": 0
+            }
+          ],
+          "resultTag": "和名の本当の由来",
+          "result": "白詰草（シロツメクサ）",
+          "resultSub": "江戸時代のオランダ船の緩衝材から命名！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "マメ科の力",
+              "icon": "spark",
+              "title": "根粒菌が窒素を固定",
+              "sub": "空気中の窒素を植物の栄養へ変換",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "土壌改良",
+              "icon": "leaf",
+              "title": "痩せた土地を肥やす！",
+              "sub": "ただの雑草ではないスーパー植物",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "badge": "明治以降",
+              "icon": "star",
+              "title": "優秀な牧草として輸入",
+              "sub": "牛の餌になり日本中の野原に定着",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "土を豊かにし牧草としても大活躍のエリート！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "発生の秘密",
+          "left": {
+            "badge": "標準スタイル",
+            "icon": "leaf",
+            "title": "三つ葉が基本",
+            "big": "Trifolium",
+            "desc": "学名は「3枚の葉」の意味",
+            "color": "#34D399",
+            "meter": 0.94,
+            "beat": 0
+          },
+          "right": {
+            "badge": "幸運のレア",
+            "icon": "star",
+            "title": "四つ葉の秘密",
+            "big": "通路の脇！",
+            "desc": "新芽が踏まれ傷つき増加",
+            "color": "#FFDA4D",
+            "meter": 0.16,
+            "beat": 1
+          },
+          "footer": "四つ葉を探すなら人がよく踏む通路の脇が狙い目！"
+        }
+      }
+    ]
+  },
+  "plt-tarayou-leaf-writing": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "bgmKey": "C",
+    "voice": "ja-JP-KeitaNeural",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "leaf",
+        "color": "#34D399",
+        "secondary": "#FFDA4D",
+        "leftBadge": "インク不要の便箋",
+        "rightBadge": "ハガキの木",
+        "stat": "なぞると黒く文字が浮く"
+      }
+    },
+    "insights": [
+      {
+        "visual": "plt_tarayou_leaf_scratch"
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "語源の一説",
+              "icon": "scroll",
+              "title": "「葉書」の由来",
+              "sub": "葉に文字を書く",
+              "sub2": "不思議な性質から",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "year": "郵便局の木",
+              "icon": "building",
+              "title": "全国に植樹",
+              "sub": "郵便のシンボルに",
+              "sub2": "局前やお寺に多い",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "year": "現在もOK！",
+              "icon": "check",
+              "title": "切手で本当に届く",
+              "sub": "宛名と切手を貼れば",
+              "sub2": "定形外郵便で配達！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "本当にポストから送れる天然のハガキ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [108.0, 28.0],
+          "scale": 430,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [108.0, 28.0],
+          "insetPos": "bl",
+          "highlightCountries": [
+            {
+              "name": "India",
+              "color": "#FB923C"
+            },
+            {
+              "name": "Japan",
+              "color": "#34D399"
+            }
+          ],
+          "routes": [
+            {
+              "points": [[79.0, 22.0], [104.0, 29.0], [135.7, 35.0]],
+              "color": "#FFDA4D",
+              "style": "current",
+              "animated": true,
+              "label": "仏教と名前の由来",
+              "labelAt": [104.0, 29.0],
+              "dx": 0,
+              "dy": -22,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": 79.0,
+              "lat": 22.0,
+              "label": "古代インド",
+              "sub": "多羅樹の葉に経典",
+              "color": "#FB923C",
+              "dx": 10,
+              "dy": 42,
+              "beat": 0
+            },
+            {
+              "lon": 135.7,
+              "lat": 35.0,
+              "label": "日本の寺・郵便局",
+              "sub": "縁起よい常緑高木",
+              "color": "#34D399",
+              "dx": -28,
+              "dy": -44,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "古代インドの「多羅樹」が語源",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "text": "お寺の境内や郵便局の近くに多い",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
