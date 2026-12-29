@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<!-- tools/build-language-pages.cjs が dist/index.html から作る。 手で直さない -->
+<html lang="zh-Hant" class="i18n-pending" data-page-lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <base href="../">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>冷知識實驗室 — 2100 道免費冷知識選擇題（附解析）</title>
+  <meta name="description" content="免費冷知識問答：涵蓋生物、天文、地理、植物、音樂、歷史、科學、飲食與生活、語言與文化、人體、體育與奧運等 11 個類別，共 2100 道四選一題目。無需註冊，每輪 5 題，均附解析。支援 6 種語言。">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#FFDA4D">
+  <link rel="canonical" href="https://trivia.hisator-notebook.com/zh-Hant/">
+  <link rel="alternate" hreflang="ja" href="https://trivia.hisator-notebook.com/ja/">
+  <link rel="alternate" hreflang="en" href="https://trivia.hisator-notebook.com/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://trivia.hisator-notebook.com/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://trivia.hisator-notebook.com/zh-Hant/">
+  <link rel="alternate" hreflang="ko" href="https://trivia.hisator-notebook.com/ko/">
+  <link rel="alternate" hreflang="es" href="https://trivia.hisator-notebook.com/es/">
+  <link rel="alternate" hreflang="x-default" href="https://trivia.hisator-notebook.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="冷知識實驗室">
+  <meta property="og:title" content="冷知識實驗室 — 2100 道免費冷知識選擇題（附解析）">
+  <meta property="og:description" content="免費冷知識問答：涵蓋生物、天文、地理、植物、音樂、歷史、科學、飲食與生活、語言與文化、人體、體育與奧運等 11 個類別，共 2100 道四選一題目。無需註冊，每輪 5 題，均附解析。支援 6 種語言。">
+  <meta property="og:url" content="https://trivia.hisator-notebook.com/zh-Hant/">
+  <meta property="og:image" content="https://trivia.hisator-notebook.com/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="冷知識實驗室 — 2100 道免費冷知識選擇題（附解析）">
+  <meta property="og:locale" content="zh_TW">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="冷知識實驗室 — 2100 道免費冷知識選擇題（附解析）">
+  <meta name="twitter:description" content="免費冷知識問答：涵蓋生物、天文、地理、植物、音樂、歷史、科學、飲食與生活、語言與文化、人體、體育與奧運等 11 個類別，共 2100 道四選一題目。無需註冊，每輪 5 題，均附解析。支援 6 種語言。">
+  <meta name="twitter:image" content="https://trivia.hisator-notebook.com/og-image.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"冷知識實驗室","alternateName":"Trivia Lab","url":"https://trivia.hisator-notebook.com/zh-Hant/","description":"免費冷知識問答：涵蓋生物、天文、地理、植物、音樂、歷史、科學、飲食與生活、語言與文化、人體、體育與奧運等 11 個類別，共 2100 道四選一題目。無需註冊，每輪 5 題，均附解析。支援 6 種語言。","applicationCategory":"GameApplication","genre":"Trivia quiz","operatingSystem":"Web","inLanguage":"zh-Hant","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"image":"https://trivia.hisator-notebook.com/og-image.png"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"冷知識實驗室","url":"https://trivia.hisator-notebook.com/zh-Hant/","description":"免費冷知識問答：涵蓋生物、天文、地理、植物、音樂、歷史、科學、飲食與生活、語言與文化、人體、體育與奧運等 11 個類別，共 2100 道四選一題目。無需註冊，每輪 5 題，均附解析。支援 6 種語言。","inLanguage":"zh-Hant"}</script>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="header-top-row">
+          <a class="brand" href="./zh-Hant/#quiz" id="brand-link" data-i18n-attr="aria-label:brand.homeAria" aria-label="冷知識實驗室首頁">
+            <span class="brand-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 3h6"/>
+                <path d="M10 3v6.2L4.9 17.9A2 2 0 0 0 6.6 21h10.8a2 2 0 0 0 1.7-3.1L14 9.2V3"/>
+                <path d="M7.3 15h9.4"/>
+              </svg>
+            </span>
+            <span class="brand-name" data-i18n="app.name">冷知識實驗室</span>
+          </a>
+
+          <div class="header-tools-mobile">
+            <label class="lang-switch lang-switch-mobile">
+              <svg class="lang-icon" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="10" cy="10" r="7.2"/>
+                <path d="M2.8 10h14.4"/>
+                <path d="M10 2.8c2 2 3 4.4 3 7.2s-1 5.2-3 7.2c-2-2-3-4.4-3-7.2s1-5.2 3-7.2Z"/>
+              </svg>
+              <select class="lang-select" data-lang-select data-i18n-attr="aria-label:lang.label" aria-label="語言"></select>
+            </label>
+
+            <button type="button" class="account-btn account-btn-mobile" id="nav-account-mobile" data-dialog-open="account" data-i18n-attr="aria-label:nav.settingsAria" aria-label="設定（出題設定、成績、去除廣告、資料轉移）">
+              <svg class="nav-icon" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="10" cy="10" r="2.6"/>
+                <path d="M10 2.6v2M10 15.4v2M2.6 10h2M15.4 10h2M4.8 4.8l1.4 1.4M13.8 13.8l1.4 1.4M4.8 15.2l1.4-1.4M13.8 6.2l1.4-1.4"/>
+              </svg>
+              <span class="account-btn-text" data-account-label>設定</span>
+            </button>
+          </div>
+        </div>
+
+        <nav class="site-nav" data-i18n-attr="aria-label:nav.aria" aria-label="主導航">
+          <button type="button" class="nav-btn is-active" id="nav-quiz" aria-current="page">
+            <svg class="nav-icon" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <rect x="3" y="3" width="5.5" height="5.5" rx="1.2"/>
+              <rect x="11.5" y="3" width="5.5" height="5.5" rx="1.2"/>
+              <rect x="3" y="11.5" width="5.5" height="5.5" rx="1.2"/>
+              <rect x="11.5" y="11.5" width="5.5" height="5.5" rx="1.2"/>
+            </svg>
+            <span data-i18n="nav.quiz">答題</span>
+          </button>
+          <button type="button" class="nav-btn" id="nav-catalog">
+            <svg class="nav-icon" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7.5 5.5h9"/>
+              <path d="M7.5 10h9"/>
+              <path d="M7.5 14.5h9"/>
+              <circle cx="4" cy="5.5" r="0.9" fill="currentColor" stroke="none"/>
+              <circle cx="4" cy="10" r="0.9" fill="currentColor" stroke="none"/>
+              <circle cx="4" cy="14.5" r="0.9" fill="currentColor" stroke="none"/>
+            </svg>
+            <span data-i18n="nav.catalog">題庫</span>
+          </button>
+          <button type="button" class="nav-btn" id="nav-review">
+            <svg class="nav-icon" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 10a6 6 0 1 1-1.7-4.2"/>
+              <path d="M16.5 3.5v3.3h-3.3"/>
+            </svg>
+            <span data-i18n="nav.review">複習</span>
+            <span class="nav-count-badge" id="nav-review-badge" hidden>0</span>
+          </button>
+          <button type="button" class="nav-btn" id="nav-contact">
+            <svg class="nav-icon" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4.5" width="14" height="11" rx="2"/>
+              <path d="m4 6 6 4.5L16 6"/>
+            </svg>
+            <span data-i18n="nav.contact">聯絡</span>
+          </button>
+          <label class="lang-switch lang-switch-desktop">
+            <svg class="lang-icon" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="10" cy="10" r="7.2"/>
+              <path d="M2.8 10h14.4"/>
+              <path d="M10 2.8c2 2 3 4.4 3 7.2s-1 5.2-3 7.2c-2-2-3-4.4-3-7.2s1-5.2 3-7.2Z"/>
+            </svg>
+            <select class="lang-select" data-lang-select data-i18n-attr="aria-label:lang.label" aria-label="語言"></select>
+          </label>
+          <button type="button" class="account-btn account-btn-desktop" id="nav-account" data-dialog-open="account" data-i18n-attr="aria-label:nav.settingsAria" aria-label="設定（出題設定、成績、去除廣告、資料轉移）">
+            <svg class="nav-icon" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="10" cy="10" r="2.6"/>
+              <path d="M10 2.6v2M10 15.4v2M2.6 10h2M15.4 10h2M4.8 4.8l1.4 1.4M13.8 13.8l1.4 1.4M4.8 15.2l1.4-1.4M13.8 6.2l1.4-1.4"/>
+            </svg>
+            <span class="account-btn-text" data-account-label>設定</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <div class="lang-notice" id="lang-notice" role="status" hidden>
+      <span id="lang-notice-text"></span>
+      <button type="button" class="lang-notice-close" id="lang-notice-close" data-i18n-attr="aria-label:common.close" aria-label="關閉">×</button>
+    </div>
+
+    <main class="container main-content" id="main-content">
+      <section class="hero-row" data-i18n-attr="aria-label:hero.aria" aria-label="答題概覽">
+        <div class="hero-text">
+          <p class="eyebrow">
+            <span class="eyebrow-slashes" aria-hidden="true">///</span>
+            <span id="hero-eyebrow-text">TRIVIA QUIZ</span>
+          </p>
+          <h1 class="hero-title" id="hero-title">雑学チャレンジ</h1>
+          <p class="hero-subtitle" id="hero-subtitle" hidden></p>
+        </div>
+
+        <div class="hero-right">
+          <button type="button" class="btn btn-secondary practice-back-btn" id="practice-back-btn" hidden>
+            <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12.5 5 7.5 10l5 5"/>
+            </svg>
+            <span>クイズに戻る</span>
+          </button>
+
+          <div class="score-card" id="score-card" aria-live="polite">
+            <span class="score-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 21h8"/>
+                <path d="M12 17v4"/>
+                <path d="M7 4h10v5a5 5 0 0 1-10 0V4Z"/>
+                <path d="M7 6H4v2a3 3 0 0 0 3 3"/>
+                <path d="M17 6h3v2a3 3 0 0 1-3 3"/>
+              </svg>
+            </span>
+            <div class="score-meta">
+              <span class="score-label" id="score-label">スコア</span>
+              <div class="score-values">
+                <strong class="score-value" id="score-value">0</strong>
+                <span class="score-total" id="score-total">/ 5</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Initial Start / Quiz Setup View (最初に開いた時に表示) -->
+      <section id="view-start" class="view-start" data-i18n-attr="aria-label:setup.aria" aria-label="出題設定" hidden>
+        <div class="start-setup-card">
+          <div class="start-setup-head">
+            <div class="start-setup-head-row">
+              <div class="start-setup-head-main">
+                <p class="result-eyebrow">QUIZ SETUP</p>
+                <h2 class="start-setup-heading" id="start-heading" tabindex="-1" data-i18n="setup.startHeading">選擇出題設定並開始</h2>
+              </div>
+              <span class="result-setup-summary start-setup-summary" id="start-setup-summary"></span>
+            </div>
+            <p class="start-setup-lead" data-i18n="setup.startLead">答題途中也可隨時從右上角「設定」修改。</p>
+          </div>
+
+          <div class="setup-panel-mount" id="start-setup-panel"></div>
+
+          <p class="setup-empty-notice" id="start-empty-notice" role="status" hidden></p>
+
+          <div class="start-actions">
+            <button type="button" class="btn btn-primary start-quiz-btn" id="start-quiz-btn">
+              <span data-i18n="setup.startBtn">按此設定開始答題</span>
+              <svg class="start-quiz-arrow" viewBox="0 0 20 20" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4.5 10h11"/>
+                <path d="m10.5 5 5 5-5 5"/>
+              </svg>
+            </button>
+            <button type="button" class="btn btn-primary start-quiz-btn" id="start-include-all-btn" data-i18n="result.includeAll" hidden>包含已答題目繼續玩</button>
+          </div>
+
+          <p class="setup-shortcuts-hint" data-i18n="setup.shortcuts">快捷鍵：1〜4 / A〜D 選擇 · Enter / → 下一題 · ← 上一題 · H 提示 · R 朗讀</p>
+        </div>
+      </section>
+
+      <!-- Quiz / Practice View -->
+      <section id="view-quiz" class="view-quiz" data-i18n-attr="aria-label:quiz.aria" aria-label="答題題目">
+        <div class="quiz-grid">
+          <article class="question-card" id="question-card">
+            <div class="question-card-top">
+              <span class="question-number" id="question-number">Q.01</span>
+              <span class="category-badge" id="question-category">
+                <span class="category-dot" aria-hidden="true"></span>
+                <span id="question-category-text">生き物</span>
+              </span>
+            </div>
+
+            <div class="question-body">
+              <h2 class="question-prompt" id="question-prompt" tabindex="-1"></h2>
+            </div>
+
+            <div class="question-decor" aria-hidden="true">
+              <svg class="sparkle-group" viewBox="0 0 56 48" width="56" height="48" fill="currentColor">
+                <path d="M36 4c1 6 3 8 9 9-6 1-8 3-9 9-1-6-3-8-9-9 6-1 8-3 9-9Z"/>
+                <path d="M14 26c.6 3.6 1.8 4.8 5.4 5.4-3.6.6-4.8 1.8-5.4 5.4-.6-3.6-1.8-4.8-5.4-5.4 3.6-.6 4.8-1.8 5.4-5.4Z"/>
+              </svg>
+              <svg class="hatch-marks" viewBox="0 0 46 14" width="46" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                <path d="M4 12 8 2"/>
+                <path d="M12 12 16 2"/>
+                <path d="M20 12 24 2"/>
+                <path d="M28 12 32 2"/>
+                <path d="M36 12 40 2"/>
+              </svg>
+            </div>
+
+            <div class="question-bottom-row">
+              <div class="question-speech-bar" id="question-speech-bar" hidden>
+                <button type="button" class="speech-btn" id="question-read-btn" aria-pressed="false" aria-label="問題文を読み上げる">
+                  <svg class="speech-icon speech-icon-play" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3.5 8v4h3.2L11 15.2V4.8L6.7 8H3.5Z"/>
+                    <path d="M13.8 7.6a3.5 3.5 0 0 1 0 4.8"/>
+                    <path d="M16 5.5a6.3 6.3 0 0 1 0 9"/>
+                  </svg>
+                  <svg class="speech-icon speech-icon-stop" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <rect x="5" y="5" width="10" height="10" rx="2" fill="currentColor" stroke="none"/>
+                  </svg>
+                  <span class="speech-btn-label" id="question-read-label" data-i18n="speech.read">朗讀</span>
+                </button>
+                <button type="button" class="speech-auto-btn" id="question-auto-read-btn" aria-pressed="false" aria-label="自動読み上げ：オフ（クリックしてオンにする）">
+                  <span class="speech-auto-dot" aria-hidden="true"></span>
+                  <span class="speech-auto-label" data-i18n="speech.autoShort">自動</span>
+                </button>
+              </div>
+              <div class="question-art-wrap">
+                <img class="question-art" id="question-art" src="./art/octopus.png" alt="" decoding="async">
+              </div>
+            </div>
+          </article>
+
+          <section class="answer-card" data-i18n-attr="aria-label:quiz.answerAria" aria-label="答案區域">
+            <div class="answer-card-header">
+              <span class="answer-icon" aria-hidden="true">
+                <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m5 4 10 5.5-4.3 1.4-1.4 4.3L5 4Z"/>
+                </svg>
+              </span>
+              <span class="answer-heading" id="answer-heading">答えを選んでください</span>
+            </div>
+
+            <div class="choices-list" id="choices-list" role="group" aria-labelledby="answer-heading"></div>
+
+            <!-- Batch grading navigation (まとめて採点モード時のみ表示) -->
+            <div class="batch-nav" id="batch-nav" hidden>
+              <div class="batch-nav-top">
+                <span class="batch-status" id="batch-status">回答済み 0 / 5 問</span>
+              </div>
+              <div class="batch-nav-actions">
+                <button type="button" class="btn btn-secondary batch-prev-btn" id="batch-prev-btn" data-i18n="quiz.batchPrev">上一題</button>
+                <div class="batch-nav-right">
+                  <button type="button" class="btn btn-secondary" id="batch-jump-unanswered-btn" hidden>未回答へ移動</button>
+                  <button type="button" class="btn btn-primary" id="batch-next-btn" data-i18n="quiz.batchNext">下一題</button>
+                  <button type="button" class="btn btn-primary batch-submit-btn" id="batch-submit-btn" data-i18n="quiz.batchSubmit" hidden>交卷並檢視結果</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="feedback-box" id="feedback-box" tabindex="-1" hidden>
+              <div class="feedback-header">
+                <span class="feedback-badge" id="feedback-badge"></span>
+                <span class="feedback-answer-line" id="feedback-answer-line"></span>
+                <button type="button" class="speech-btn speech-btn-sm feedback-read-btn" id="feedback-read-btn" aria-pressed="false" aria-label="正解と解説を読み上げる" hidden>
+                  <svg class="speech-icon speech-icon-play" viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M3.5 8v4h3.2L11 15.2V4.8L6.7 8H3.5Z"/>
+                    <path d="M13.8 7.6a3.5 3.5 0 0 1 0 4.8"/>
+                    <path d="M16 5.5a6.3 6.3 0 0 1 0 9"/>
+                  </svg>
+                  <svg class="speech-icon speech-icon-stop" viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                    <rect x="5" y="5" width="10" height="10" rx="2" fill="currentColor" stroke="none"/>
+                  </svg>
+                  <span class="speech-btn-label" id="feedback-read-label" data-i18n="speech.readExplanation">朗讀解析</span>
+                </button>
+              </div>
+              <p class="feedback-explanation" id="feedback-explanation"></p>
+              <div class="choice-notes" id="feedback-choice-notes" hidden></div>
+              <div class="explainer-video-slot" id="feedback-explainer-video" hidden></div>
+              <div class="reference-row" id="feedback-reference-row" hidden></div>
+              <div class="feedback-search" id="feedback-search"></div>
+              <div class="feedback-actions">
+                <button type="button" class="feedback-report-btn" id="feedback-report-btn" data-i18n="quiz.report">反饋這道題的問題</button>
+                <button type="button" class="btn btn-primary" id="next-btn">次の問題へ</button>
+              </div>
+            </div>
+
+            <div class="hint-area">
+              <button type="button" class="hint-toggle" id="hint-toggle" aria-expanded="false" aria-controls="hint-body">
+                <svg class="hint-bulb" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M7.5 14.5h5"/>
+                  <path d="M8.5 17h3"/>
+                  <path d="M10 3a4.5 4.5 0 0 0-3 7.85c.46.42.75 1.02.75 1.65V13h4.5v-.5c0-.63.29-1.23.75-1.65A4.5 4.5 0 0 0 10 3Z"/>
+                </svg>
+                <span id="hint-toggle-label">ヒントを見る</span>
+                <svg class="hint-chevron" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m4 6 4 4 4-4"/>
+                </svg>
+              </button>
+              <div class="hint-body" id="hint-body" hidden>
+                <p class="hint-text" id="hint-text"></p>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <section class="progress-card" id="progress-card" data-i18n-attr="aria-label:progress.aria" aria-label="進度">
+          <div class="progress-label">
+            <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+              <path d="M4.5 15.5V10.5"/>
+              <path d="M10 15.5V5.5"/>
+              <path d="M15.5 15.5V8"/>
+            </svg>
+            <span data-i18n="progress.label">進度</span>
+          </div>
+          <div class="progress-segments" id="progress-segments" role="list" data-i18n-attr="aria-label:progress.segmentsAria" aria-label="各題進度"></div>
+          <select id="progress-jump-select" class="progress-jump-select" data-i18n-attr="aria-label:quiz.batchJumpAria" aria-label="跳轉到指定題目" hidden></select>
+          <span class="progress-text" id="progress-text">1 / 5 問</span>
+        </section>
+      </section>
+
+      <!-- Result View -->
+      <section id="view-result" class="view-result" data-i18n-attr="aria-label:result.aria" aria-label="結果" hidden>
+        <div class="result-summary-card">
+          <div class="result-summary-top">
+            <div>
+              <p class="result-eyebrow" id="result-eyebrow">ROUND RESULT</p>
+              <h2 class="result-heading" id="result-heading" tabindex="-1">ラウンド結果</h2>
+              <p class="result-message" id="result-message"></p>
+            </div>
+            <div class="result-score-pill" id="result-score-pill">
+              <span class="result-score-num" id="result-score-num">0</span>
+              <span class="result-score-den" id="result-score-den">/ 5 問正解</span>
+            </div>
+          </div>
+
+          <div class="result-complete-banner" id="result-complete-banner" hidden>
+            <p class="result-complete-title" id="result-complete-title">全ての問題に回答済みです！</p>
+            <p class="result-complete-text" data-i18n="result.completeText">你可以繼續玩，已答過的題目也會包含在內。你的記錄會保留。</p>
+            <button type="button" class="btn btn-primary" id="result-include-all-btn" data-i18n="result.includeAll">包含已答題目繼續玩</button>
+          </div>
+
+          <div class="result-setup-section" id="result-setup-section" hidden>
+            <div class="result-setup-head">
+              <div class="result-setup-head-text">
+                <h3 class="result-setup-title" data-i18n="setup.nextSetTitle">下一輪的出題設定</h3>
+                <p class="result-setup-hint" data-i18n="setup.nextSetHint">更改將在點選「繼續」後生效</p>
+              </div>
+              <span class="result-setup-summary" id="result-setup-summary"></span>
+            </div>
+            <div class="setup-panel-mount" id="result-setup-panel"></div>
+          </div>
+
+          <div class="result-actions">
+            <button type="button" class="btn btn-primary" id="retry-btn" data-i18n="result.retry">進入下一輪</button>
+            <button type="button" class="btn btn-primary" id="result-back-quiz-btn" hidden>通常クイズに戻る</button>
+            <button type="button" class="btn btn-secondary" id="result-review-this-round-btn" hidden>このセットの間違いを復習</button>
+            <button type="button" class="btn btn-secondary" id="result-review-btn" hidden>間違えた問題を復習する</button>
+          </div>
+        </div>
+
+        <section class="result-review-card" id="result-review-section" data-i18n-attr="aria-label:result.reviewTitle" aria-label="題目回顧">
+          <div class="result-review-head">
+            <h3 class="result-review-title" id="result-review-title">全問の振り返り</h3>
+            <div class="result-review-filters" id="result-review-filters" role="group" hidden></div>
+          </div>
+          <ol class="review-list" id="result-review-list"></ol>
+        </section>
+      </section>
+
+      <!-- All Completed View (when round === null) -->
+      <section id="view-complete" class="view-complete" data-i18n-attr="aria-label:complete.aria" aria-label="已答完全部題目" hidden>
+        <div class="complete-card">
+          <span class="complete-trophy" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M8 21h8"/>
+              <path d="M12 17v4"/>
+              <path d="M7 4h10v5a5 5 0 0 1-10 0V4Z"/>
+              <path d="M7 6H4v2a3 3 0 0 0 3 3"/>
+              <path d="M17 6h3v2a3 3 0 0 1-3 3"/>
+            </svg>
+          </span>
+          <h2 class="result-heading" id="complete-heading" tabindex="-1">全問回答完了！</h2>
+          <p class="complete-desc" id="complete-desc"></p>
+
+          <div class="result-setup-section complete-setup-section" id="complete-setup-section">
+            <div class="result-setup-head">
+              <h3 class="result-setup-title" data-i18n="setup.completeTitle">更改設定以繼續答題</h3>
+              <span class="result-setup-summary" id="complete-setup-summary"></span>
+            </div>
+            <div class="setup-panel-mount" id="complete-setup-panel"></div>
+          </div>
+
+          <div class="result-actions">
+            <button type="button" class="btn btn-primary" id="complete-start-btn" data-i18n="setup.startBtn" hidden>按此設定開始答題</button>
+            <button type="button" class="btn btn-primary" id="complete-include-all-btn" data-i18n="result.includeAll">包含已答題目繼續玩</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Catalog View -->
+      <section id="view-catalog" class="view-catalog" data-i18n-attr="aria-label:catalog.aria" aria-label="全部題目" hidden>
+        <div class="catalog-toolbar">
+          <div class="catalog-search-row">
+            <div class="catalog-search-wrap">
+              <svg class="catalog-search-icon" viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="9" cy="9" r="5.5"/>
+                <path d="m13.5 13.5 3.5 3.5"/>
+              </svg>
+              <input type="search" id="catalog-search-input" class="catalog-search-input" data-i18n-attr="placeholder:catalog.searchPlaceholder;aria-label:catalog.searchAria" placeholder="搜尋題目、選項、解析或編號（例如 42）…" aria-label="搜尋題目">
+              <button type="button" id="catalog-search-clear" class="catalog-search-clear" data-i18n-attr="aria-label:catalog.searchClear" aria-label="清除搜尋" hidden>×</button>
+            </div>
+            <div class="catalog-selects">
+              <select id="catalog-status-select" class="catalog-select" data-i18n-attr="aria-label:catalog.statusAria" aria-label="按作答狀態篩選">
+                <option value="all" data-i18n="catalog.statusAll">狀態：全部</option>
+                <option value="unanswered" data-i18n="catalog.statusUnanswered">未作答</option>
+                <option value="correct" data-i18n="catalog.statusCorrect">答對</option>
+                <option value="wrong" data-i18n="catalog.statusWrong">答錯</option>
+              </select>
+              <select id="catalog-sort-select" class="catalog-select" data-i18n-attr="aria-label:catalog.sortAria" aria-label="排序">
+                <option value="default" data-i18n="catalog.sortDefault">預設順序（第 1 題起）</option>
+                <option value="category" data-i18n="catalog.sortCategory">按類別</option>
+                <option value="unanswered-first" data-i18n="catalog.sortUnanswered">未作答優先</option>
+                <option value="wrong-first" data-i18n="catalog.sortWrong">答錯優先</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="catalog-category-chips" id="catalog-category-chips" role="group" data-i18n-attr="aria-label:catalog.chipsAria" aria-label="按類別篩選"></div>
+
+          <div class="catalog-meta-bar">
+            <p class="catalog-count" id="catalog-count" aria-live="polite"></p>
+            <label class="catalog-spoiler-toggle" for="catalog-reveal-all">
+              <input type="checkbox" id="catalog-reveal-all">
+              <span data-i18n="catalog.revealAll">顯示全部答案和解析</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="catalog-list" id="catalog-list"></div>
+
+        <nav class="catalog-pagination" id="catalog-pagination" data-i18n-attr="aria-label:catalog.paginationAria" aria-label="題目列表分頁" hidden></nav>
+      </section>
+
+      <!-- Review View (復習：間違えた問題) -->
+      <section id="view-review" class="view-review" data-i18n-attr="aria-label:review.title" aria-label="複習錯題" hidden>
+        <div class="review-summary-card">
+          <div class="review-summary-head">
+            <p class="review-wrong-count" id="review-wrong-count"></p>
+          </div>
+          <div class="review-batch-actions" id="review-batch-actions" hidden>
+            <button type="button" class="btn btn-primary btn-sm" id="review-start-5-btn"></button>
+            <button type="button" class="btn btn-secondary btn-sm" id="review-start-all-btn"></button>
+          </div>
+          <div class="review-filter-row" id="review-filter-row" hidden>
+            <label class="genre-filter-label" for="review-category-select" data-i18n="review.filterLabel">按類別篩選</label>
+            <select class="genre-filter-select" id="review-category-select"></select>
+          </div>
+        </div>
+
+        <div class="wrong-list" id="review-wrong-list"></div>
+      </section>
+
+      <!-- Contact View (お問い合わせ) -->
+      <section id="view-contact" class="view-contact" data-i18n-attr="aria-label:contact.title" aria-label="聯絡我們" hidden>
+        <div class="contact-card">
+          <div id="contact-form-panel">
+            <div class="contact-question-banner" id="contact-question-banner" hidden>
+              <div class="contact-question-banner-text">
+                <span class="contact-question-badge" data-i18n="contact.targetBadge">題目</span>
+                <span id="contact-question-summary"></span>
+              </div>
+              <button type="button" class="btn btn-secondary btn-sm" id="contact-question-clear-btn" data-i18n="contact.clearTarget">清除</button>
+            </div>
+
+            <form class="auth-form" id="contact-form" novalidate>
+              <input type="text" id="contact-gotcha" name="_gotcha" class="sr-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+              <div class="form-field">
+                <label class="form-label" for="contact-name"><span data-i18n="contact.name">姓名（暱稱也可以）</span> <span class="required-mark">*</span></label>
+                <input type="text" id="contact-name" name="name" class="form-input" maxlength="100" autocomplete="name" data-i18n-attr="placeholder:contact.namePlaceholder" placeholder="例如：王小明" required>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="contact-email"><span data-i18n="contact.email">回覆郵箱</span> <span class="required-mark">*</span></label>
+                <input type="email" id="contact-email" name="email" class="form-input" maxlength="200" autocomplete="email" data-i18n-attr="placeholder:contact.emailPlaceholder" placeholder="例如：alex@example.com" required>
+                <span class="field-hint" data-i18n="contact.emailHint">僅在需要時用於回覆你。</span>
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="contact-category"><span data-i18n="contact.category">諮詢型別</span> <span class="required-mark">*</span></label>
+                <select id="contact-category" name="category" class="genre-filter-select" required>
+                  <option value="question-error" data-i18n="contact.catQuestionError">題目中的錯誤或錯別字</option>
+                  <option value="bug" data-i18n="contact.catBug">應用故障反饋</option>
+                  <option value="request" selected data-i18n="contact.catRequest">問題或功能建議</option>
+                  <option value="other" data-i18n="contact.catOther">其他</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <div class="form-label-row">
+                  <label class="form-label" for="contact-message"><span data-i18n="contact.message">留言內容</span> <span class="required-mark">*</span></label>
+                  <span class="char-counter" id="contact-char-count">0 / 4500</span>
+                </div>
+                <textarea id="contact-message" name="message" class="form-textarea contact-textarea" rows="5" maxlength="4500" data-i18n-attr="placeholder:contact.messagePlaceholder" placeholder="請詳細描述（至少 5 個字元）" required></textarea>
+              </div>
+
+              <p class="auth-message" id="contact-feedback" role="alert" hidden></p>
+
+              <div class="contact-form-actions">
+                <button type="button" class="btn btn-secondary" id="contact-cancel-btn" data-i18n="common.cancel">取消</button>
+                <button type="submit" class="btn btn-primary" id="contact-submit-btn" data-i18n="contact.submit">傳送</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="contact-success-panel" id="contact-success-panel" hidden>
+            <span class="contact-success-icon" aria-hidden="true">✓</span>
+            <h3 class="contact-success-title" data-i18n="contact.successTitle">訊息已傳送</h3>
+            <p class="contact-success-desc" data-i18n-html="contact.successDescHtml">感謝你的聯絡。<br>我們確認內容後，如有需要會回覆到你填寫的郵箱地址。</p>
+            <p class="contact-success-meta" id="contact-success-meta"></p>
+            <div class="contact-success-actions">
+              <button type="button" class="btn btn-secondary" id="contact-another-btn" data-i18n="contact.another">再傳送一條訊息</button>
+              <button type="button" class="btn btn-primary" id="contact-done-btn">クイズに戻る</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside class="ad-slot" id="ad-slot" aria-label="広告">
+      <span class="ad-slot-label" data-i18n="ad.label">廣告</span>
+      <img class="ad-slot-logo" src="./ad/hisator-logo.webp" width="32" height="32" alt="" decoding="async">
+      <div class="ad-slot-text">
+        <p class="ad-slot-name">HisatorNotebook</p>
+        <p class="ad-slot-desc" data-i18n="ad.desc">心智圖、筆記、PDF 與 AI，集於一個應用程式</p>
+      </div>
+      <a class="btn btn-secondary btn-sm ad-slot-link" href="https://hisator-notebook.com/" target="_blank" rel="sponsored noopener noreferrer" data-i18n="ad.visit">官方網站 ↗</a>
+    </aside>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-brand">
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 3h6"/>
+            <path d="M10 3v6.2L4.9 17.9A2 2 0 0 0 6.6 21h10.8a2 2 0 0 0 1.7-3.1L14 9.2V3"/>
+            <path d="M7.3 15h9.4"/>
+          </svg>
+          <span>TRIVIA LAB</span>
+          <span class="footer-visitors" id="footer-visitors" hidden>
+            <span data-i18n="footer.visitors">訪客數</span>
+            <span class="footer-visitors-count" id="footer-visitors-count"></span>
+          </span>
+        </div>
+        <div class="footer-links">
+          <button type="button" class="footer-link-btn" id="footer-license-btn" data-open-license>広告非表示</button>
+          <button type="button" class="footer-link-btn" id="footer-catalog-btn" data-i18n="footer.catalog">全部題目</button>
+          <button type="button" class="footer-link-btn" id="footer-refs-btn" data-dialog-open="references" data-i18n="footer.refs">出處</button>
+          <button type="button" class="footer-link-btn" id="footer-contact-btn" data-i18n="footer.contact">聯絡我們</button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Dialog: 設定（広告非表示・引き継ぎ・バックアップ） -->
+  <div class="modal-overlay" id="dialog-account" role="dialog" aria-modal="true" aria-labelledby="dialog-account-title" hidden>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <h2 class="modal-title" id="dialog-account-title" tabindex="-1" data-i18n="settings.title">設定</h2>
+        <button type="button" class="modal-close" data-dialog-close data-i18n-attr="aria-label:common.close" aria-label="關閉">
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M5 5l10 10M15 5 5 15"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="account-dialog-body"></div>
+    </div>
+  </div>
+
+  <!-- Dialog: 参考文献（全出典） -->
+  <div class="modal-overlay" id="dialog-references" role="dialog" aria-modal="true" aria-labelledby="dialog-references-title" hidden>
+    <div class="modal-panel refs-modal-panel">
+      <div class="modal-header">
+        <h2 class="modal-title" id="dialog-references-title" tabindex="-1" data-i18n="refs.title">參考文獻與出處一覽</h2>
+        <button type="button" class="modal-close" data-dialog-close data-i18n-attr="aria-label:common.close" aria-label="關閉">
+          <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M5 5l10 10M15 5 5 15"/>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-lead" id="refs-lead"></p>
+        <div class="refs-toolbar">
+          <input type="search" id="refs-search" class="form-input refs-search" data-i18n-attr="placeholder:refs.searchPlaceholder;aria-label:refs.searchAria" placeholder="按出處名稱、網站或題號（如 42）搜尋" aria-label="搜尋出處">
+          <select id="refs-category" class="genre-filter-select refs-category" data-i18n-attr="aria-label:refs.genreAria" aria-label="按類別篩選"></select>
+        </div>
+        <p class="refs-count" id="refs-count" aria-live="polite"></p>
+        <div class="refs-list" id="refs-list"></div>
+        <details class="refs-sites">
+          <summary id="refs-sites-summary"></summary>
+          <ul class="refs-sites-list" id="refs-sites-list"></ul>
+        </details>
+        <p class="refs-art-credit" data-i18n-html="refs.artCreditHtml">題目插圖（各類別的銅版畫除外）使用 Google 的 <a href="https://github.com/googlefonts/noto-emoji" target="_blank" rel="noopener noreferrer">Noto Emoji</a>（Apache License 2.0）。</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="./i18n-strings.js"></script>
+  <script src="./i18n.js"></script>
+  <script src="./questions.js"></script>
+  <script src="./players.js"></script>
+  <script src="./license.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

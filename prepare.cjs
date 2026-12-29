@@ -120,3 +120,6 @@ for (const file of fs.readdirSync(qDir).filter((f) => f.endsWith('.json')).sort(
   console.log(`questions.${lang}.js: ${ids.length} questions`);
 }
 console.log(`i18n-strings.js: ${Object.keys(uiStrings).join(', ')}`);
+
+// 4) Language pages (dist/<lang>/index.html) and dist/sitemap.xml, made from dist/index.html
+require('./tools/build-language-pages.cjs');

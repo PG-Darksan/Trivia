@@ -2,17 +2,38 @@
 <html lang="ja" class="i18n-pending">
 <head>
   <meta charset="UTF-8">
+  <script data-lang-redirect>
+    // 古い /?lang=xx は、 その言語のページ (/xx/) へ移す。 ほかの指定 (previewAd など) と # は引き継ぐ。
+    (function () {
+      try {
+        if (!/^https?:$/.test(location.protocol)) return;
+        var p = new URLSearchParams(location.search);
+        var raw = (p.get('lang') || '').trim().toLowerCase().replace(/_/g, '-');
+        if (!raw) return;
+        var base = raw.split('-')[0];
+        var lang = base === 'zh' ? (/(hant|-tw|-hk|-mo)/.test(raw) ? 'zh-Hant' : 'zh-Hans')
+          : ['ja', 'en', 'ko', 'es'].indexOf(base) >= 0 ? base : '';
+        if (!lang) return;
+        p.delete('lang');
+        var rest = p.toString();
+        location.replace('./' + lang + '/' + (rest ? '?' + rest : '') + location.hash);
+      } catch (_) {
+        // 移せなくても、 i18n.js が ?lang= を読んでその言語で表示する
+      }
+    })();
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>トリビアラボ — 全3000問の無料雑学クイズ（4択・解説付き）</title>
   <meta name="description" content="生き物・天文・地理・歴史・科学・音楽など18ジャンル、全3000問の4択雑学クイズ。全問に解説と出典付き。アニメ・ドラマ・有名曲・お笑いは日本語版限定。登録不要・無料で、日本語・英語・中国語・韓国語・スペイン語に対応。">
   <meta name="robots" content="index, follow, max-image-preview:large">
   <meta name="theme-color" content="#FFDA4D">
-  <link rel="alternate" hreflang="ja" href="https://trivia.hisator-notebook.com/?lang=ja">
-  <link rel="alternate" hreflang="en" href="https://trivia.hisator-notebook.com/?lang=en">
-  <link rel="alternate" hreflang="zh-Hans" href="https://trivia.hisator-notebook.com/?lang=zh-Hans">
-  <link rel="alternate" hreflang="zh-Hant" href="https://trivia.hisator-notebook.com/?lang=zh-Hant">
-  <link rel="alternate" hreflang="ko" href="https://trivia.hisator-notebook.com/?lang=ko">
-  <link rel="alternate" hreflang="es" href="https://trivia.hisator-notebook.com/?lang=es">
+  <link rel="canonical" href="https://trivia.hisator-notebook.com/">
+  <link rel="alternate" hreflang="ja" href="https://trivia.hisator-notebook.com/ja/">
+  <link rel="alternate" hreflang="en" href="https://trivia.hisator-notebook.com/en/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://trivia.hisator-notebook.com/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://trivia.hisator-notebook.com/zh-Hant/">
+  <link rel="alternate" hreflang="ko" href="https://trivia.hisator-notebook.com/ko/">
+  <link rel="alternate" hreflang="es" href="https://trivia.hisator-notebook.com/es/">
   <link rel="alternate" hreflang="x-default" href="https://trivia.hisator-notebook.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="トリビアラボ">

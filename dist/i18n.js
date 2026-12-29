@@ -74,7 +74,15 @@
     return LANGUAGE_CODES.find((c) => c === base) || null;
   }
 
+  // Language of a dedicated page (dist/<lang>/index.html, made by tools/build-language-pages.cjs).
+  // null on the plain URL, which follows the browser language.
+  function pageLanguage() {
+    return normalizeLang(document.documentElement.getAttribute('data-page-lang'));
+  }
+
   function detectLanguage() {
+    const fromPage = pageLanguage();
+    if (fromPage) return fromPage;
     try {
       const params = new URLSearchParams(window.location.search);
       const fromUrl = normalizeLang(params.get('lang'));
@@ -174,26 +182,31 @@
     applySeoTags(params);
   }
 
-  // Search engines: title/description in the shown language, and a canonical URL that matches
-  // the language page (/?lang=xx, listed as hreflang alternates in index.html). The plain URL
-  // picks the language from the browser, so it stays the x-default page.
+  // Search engines: title/description in the shown language. The canonical URL is already in the
+  // HTML of every page (/ and /<lang>/); keep it in step when the language is switched in place.
   const SITE_URL = 'https://trivia.hisator-notebook.com/';
   function applySeoTags(params) {
     const desc = document.querySelector('meta[name="description"]');
     if (desc) desc.setAttribute('content', t('app.description', params));
-    let urlLang = null;
+    const link = document.querySelector('link[rel="canonical"]');
+    const page = pageLanguage();
+    if (link) link.href = page ? SITE_URL + page + '/' : SITE_URL;
+  }
+
+  // On a dedicated page, switching the language moves the address to that language's page
+  // (without reloading), so that a reload or a shared link keeps the chosen language.
+  function movePageLanguage(lang) {
+    if (!pageLanguage() || pageLanguage() === lang) return;
+    document.documentElement.setAttribute('data-page-lang', lang);
+    if (!/^https?:$/.test(window.location.protocol)) return;
     try {
-      urlLang = normalizeLang(new URLSearchParams(window.location.search).get('lang'));
+      const url = new URL('./' + lang + '/', document.baseURI);
+      url.search = window.location.search;
+      url.hash = window.location.hash;
+      window.history.replaceState(window.history.state, '', url.href);
     } catch (_) {
-      urlLang = null;
+      // ignore (the page still works at the old address)
     }
-    let link = document.querySelector('link[rel="canonical"]');
-    if (!link) {
-      link = document.createElement('link');
-      link.rel = 'canonical';
-      document.head.appendChild(link);
-    }
-    link.href = urlLang ? SITE_URL + '?lang=' + urlLang : SITE_URL;
   }
 
   let staticParams = {};
@@ -293,6 +306,7 @@
     const persist = !options || options.persist !== false;
     if (persist) safeSet(LANG_STORAGE_KEY, lang);
     currentLang = lang;
+    movePageLanguage(lang);
     applyStatic();
     notify();
     return loadQuestionPack(lang).then(function (ok) {
