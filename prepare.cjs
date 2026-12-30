@@ -28,8 +28,16 @@ if (fs.existsSync(imagesPath)) {
 }
 // Per-question original explainer videos (materials/explainer-videos.json).
 // The MP4/JPG/VTT assets in dist/videos/ are built by tools/generate-videos.py.
+// Videos already published on the Trivia Lab YouTube channel (materials/explainer-youtube.json,
+// { questionId: { youtube: videoId, mp4: commit that still has dist/videos/<id>.mp4 } }, written by the
+// movie-post app's `npm run sync:trivia`) are played as a YouTube embed instead; their MP4 is not kept in dist/.
 const explainerPath = path.join('materials', 'explainer-videos.json');
+const explainerYoutubePath = path.join('materials', 'explainer-youtube.json');
+const explainerYoutube = fs.existsSync(explainerYoutubePath)
+  ? JSON.parse(fs.readFileSync(explainerYoutubePath, 'utf8'))
+  : {};
 const explainerVideos = {};
+let youtubeVideoCount = 0;
 if (fs.existsSync(explainerPath)) {
   const rawVideos = JSON.parse(fs.readFileSync(explainerPath, 'utf8'));
   for (const item of rawVideos) {
@@ -38,18 +46,27 @@ if (fs.existsSync(explainerPath)) {
       console.warn(`[explainer-videos] unknown question id: ${id}`);
       continue;
     }
+    const youtubeEntry = explainerYoutube[id];
+    let youtubeId =
+      typeof youtubeEntry === 'string' ? youtubeEntry : (youtubeEntry && youtubeEntry.youtube) || null;
+    if (youtubeId && !/^[A-Za-z0-9_-]{11}$/.test(youtubeId)) {
+      console.warn(`[explainer-youtube] invalid YouTube id for ${id}: ${youtubeId} (falling back to the MP4)`);
+      youtubeId = null;
+    }
     const mp4Rel = `./videos/${id}.mp4`;
     const mp4Abs = path.join('dist', 'videos', `${id}.mp4`);
-    if (!fs.existsSync(mp4Abs)) {
+    if (!youtubeId && !fs.existsSync(mp4Abs)) {
       console.warn(`[explainer-videos] missing dist/videos/${id}.mp4 (run python3 tools/generate-videos.py --id ${id})`);
       continue;
     }
+    if (youtubeId) youtubeVideoCount++;
     const posterAbs = path.join('dist', 'videos', `${id}.jpg`);
     const vttAbs = path.join('dist', 'videos', `${id}.vtt`);
     explainerVideos[id] = {
-      src: mp4Rel,
+      src: youtubeId ? null : mp4Rel,
+      youtube: youtubeId,
       poster: fs.existsSync(posterAbs) ? `./videos/${id}.jpg` : null,
-      vtt: fs.existsSync(vttAbs) ? `./videos/${id}.vtt` : null,
+      vtt: !youtubeId && fs.existsSync(vttAbs) ? `./videos/${id}.vtt` : null,
       title: item.title || '',
       summary: item.summary || '',
       topics: Array.isArray(item.topics) ? item.topics : [],
@@ -72,7 +89,7 @@ fs.writeFileSync(
 const withTerms = questions.filter((q) => Array.isArray(q.searchTerms) && q.searchTerms.length > 0).length;
 const totalTerms = questions.reduce((sum, q) => sum + (Array.isArray(q.searchTerms) ? q.searchTerms.length : 0), 0);
 console.log(
-  `questions.js: ${questions.length} questions (${jaOnlyCount} ja-only), ${Object.keys(images).length} with their own illustration, ${Object.keys(explainerVideos).length} with explainer video, ${withTerms} with related search terms (${totalTerms} terms)`
+  `questions.js: ${questions.length} questions (${jaOnlyCount} ja-only), ${Object.keys(images).length} with their own illustration, ${Object.keys(explainerVideos).length} with explainer video (${youtubeVideoCount} on YouTube), ${withTerms} with related search terms (${totalTerms} terms)`
 );
 
 // 2) UI dictionaries (materials/i18n/ui/<lang>.json) → dist/i18n-strings.js

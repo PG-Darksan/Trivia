@@ -41,6 +41,8 @@ QUESTIONS_PATH = ROOT / "materials" / "questions.json"
 QUESTION_IMAGES_PATH = ROOT / "materials" / "question-images.json"
 SCRIPTS_PATH = ROOT / "materials" / "explainer-videos.json"
 SPECS_DIR = ROOT / "materials" / "video-specs"
+# Videos already published on the YouTube channel are embedded on the site, and their MP4 is not kept
+YOUTUBE_MAP_PATH = ROOT / "materials" / "explainer-youtube.json"
 TEMPLATE_PATH = ROOT / "tools" / "video-template.html"
 EMOJI_DIR = ROOT / "dist" / "art" / "q"
 AD_LOGO_PATH = ROOT / "materials" / "ad" / "hisator-logo.webp"
@@ -1019,6 +1021,14 @@ def main() -> None:
 
     if args.only_v2:
         targets = [e for e in targets if e.get("v2")]
+
+    # Do not rebuild the MP4s that were removed because the site embeds the YouTube upload (unless asked by --id)
+    youtube_map = json.loads(YOUTUBE_MAP_PATH.read_text(encoding="utf-8")) if YOUTUBE_MAP_PATH.exists() else {}
+    if youtube_map and not args.id:
+        before = len(targets)
+        targets = [e for e in targets if e["id"] not in youtube_map]
+        if before != len(targets):
+            print(f"Skipping {before - len(targets)} video(s) embedded from YouTube (materials/explainer-youtube.json).")
 
     if not targets:
         sys.exit(f"Error: no video script matched (id={args.id!r}, only_v2={args.only_v2})")

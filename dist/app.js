@@ -6,7 +6,8 @@
   // Per-question illustration names (materials/question-images.json → dist/art/q/<name>.svg)
   const QUESTION_IMAGES =
     window.QUIZ_QUESTION_IMAGES && typeof window.QUIZ_QUESTION_IMAGES === 'object' ? window.QUIZ_QUESTION_IMAGES : {};
-  // Per-question original explainer videos (materials/explainer-videos.json → dist/videos/<id>.mp4)
+  // Per-question original explainer videos (materials/explainer-videos.json → dist/videos/<id>.mp4,
+  // or a YouTube embed for the ones already published on the channel: materials/explainer-youtube.json)
   const QUESTION_EXPLAINER_VIDEOS =
     window.QUIZ_EXPLAINER_VIDEOS && typeof window.QUIZ_EXPLAINER_VIDEOS === 'object'
       ? window.QUIZ_EXPLAINER_VIDEOS
@@ -1627,9 +1628,57 @@
   function getExplainerVideo(question) {
     if (!question || !question.id) return null;
     const item = QUESTION_EXPLAINER_VIDEOS[question.id];
-    if (!item || typeof item.src !== 'string' || !item.src) return null;
+    if (!item) return null;
+    const hasMp4 = typeof item.src === 'string' && item.src;
+    const hasYoutube = typeof item.youtube === 'string' && /^[A-Za-z0-9_-]{11}$/.test(item.youtube);
+    if (!hasMp4 && !hasYoutube) return null;
     return item;
   }
+
+  const YOUTUBE_EMBED_ORIGIN = 'https://www.youtube-nocookie.com';
+
+  function youtubeEmbedUrl(youtubeId) {
+    const params = new URLSearchParams({ autoplay: '1', playsinline: '1', rel: '0', enablejsapi: '1' });
+    if (window.location && /^https?:$/.test(window.location.protocol)) {
+      params.set('origin', window.location.origin);
+    }
+    return `${YOUTUBE_EMBED_ORIGIN}/embed/${encodeURIComponent(youtubeId)}?${params.toString()}`;
+  }
+
+  function postToYoutubeFrame(frameEl, message) {
+    try {
+      if (frameEl && frameEl.contentWindow) {
+        frameEl.contentWindow.postMessage(JSON.stringify(message), YOUTUBE_EMBED_ORIGIN);
+      }
+    } catch (_) {
+      // ignore
+    }
+  }
+
+  // The embedded player reports its state once we say we are listening; when one starts playing,
+  // pause the other explainer videos (MP4 or YouTube) and the read-aloud, like a native <video> does.
+  window.addEventListener('message', function (event) {
+    if (event.origin !== YOUTUBE_EMBED_ORIGIN || typeof event.data !== 'string') return;
+    let data = null;
+    try {
+      data = JSON.parse(event.data);
+    } catch (_) {
+      return;
+    }
+    const playing =
+      data &&
+      ((data.event === 'onStateChange' && data.info === 1) ||
+        (data.event === 'infoDelivery' && data.info && data.info.playerState === 1));
+    if (!playing) return;
+    const frames = document.querySelectorAll('iframe.explainer-video-yt');
+    for (const f of frames) {
+      if (f.contentWindow === event.source) {
+        stopSpeech();
+        pauseAllExplainerVideos(f);
+        return;
+      }
+    }
+  });
 
   function formatVideoDuration(seconds) {
     if (typeof seconds !== 'number' || !Number.isFinite(seconds) || seconds <= 0) return '';
@@ -1651,6 +1700,11 @@
           // ignore
         }
       }
+    }
+    const frames = root.querySelectorAll('iframe.explainer-video-yt');
+    for (const f of frames) {
+      if (exceptEl && f === exceptEl) continue;
+      postToYoutubeFrame(f, { event: 'command', func: 'pauseVideo', args: [] });
     }
   }
 
@@ -1873,6 +1927,7 @@
     stage.appendChild(stageBar);
 
     let videoEl = null;
+    let youtubeEl = null;
 
     function notifyStateChange() {
       try {
@@ -1882,8 +1937,40 @@
       }
     }
 
+    function openYoutube() {
+      if (!youtubeEl) {
+        youtubeEl = document.createElement('iframe');
+        youtubeEl.className = 'explainer-video-yt';
+        youtubeEl.title = titleText || t('video.badge');
+        youtubeEl.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        youtubeEl.allowFullscreen = true;
+        youtubeEl.referrerPolicy = 'strict-origin-when-cross-origin';
+        youtubeEl.addEventListener('load', function () {
+          // The player may still be starting up when the frame fires load: say it a few times.
+          for (const delay of [0, 600, 1800]) {
+            setTimeout(function () {
+              postToYoutubeFrame(youtubeEl, { event: 'listening', id: question.id, channel: 'widget' });
+            }, delay);
+          }
+        });
+        youtubeEl.src = youtubeEmbedUrl(video.youtube);
+        frame.appendChild(youtubeEl);
+      } else {
+        postToYoutubeFrame(youtubeEl, { event: 'command', func: 'playVideo', args: [] });
+      }
+      pauseAllExplainerVideos(youtubeEl);
+      preview.hidden = true;
+      stage.hidden = false;
+      card.classList.add('is-open');
+      notifyStateChange();
+    }
+
     function openAndPlay() {
       stopSpeech();
+      if (video.youtube) {
+        openYoutube();
+        return;
+      }
       if (!videoEl) {
         videoEl = document.createElement('video');
         videoEl.className = 'explainer-video-el';
@@ -1933,6 +2020,9 @@
     }
 
     function closePlayer() {
+      if (youtubeEl) {
+        postToYoutubeFrame(youtubeEl, { event: 'command', func: 'pauseVideo', args: [] });
+      }
       if (videoEl && !videoEl.paused) {
         try {
           videoEl.pause();
