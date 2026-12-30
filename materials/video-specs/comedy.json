@@ -1529,5 +1529,1526 @@
         }
       }
     ]
+  },
+  "cmd-akutagawa-2015-hibana": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "book",
+        "color": "#FFDA4D",
+        "secondary": "#FB923C",
+        "leftBadge": "第153回芥川賞",
+        "rightBadge": "芸人初の受賞",
+        "stat": "又吉直樹『火花』"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "『火花』",
+            "sub": "又吉直樹 著",
+            "icon": "book"
+          },
+          "nodes": [
+            {
+              "tag": "主人公",
+              "title": "徳永",
+              "sub": "売れない若手漫才師",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "先輩芸人",
+              "title": "神谷",
+              "sub": "型破りな先輩",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "tag": "書き手",
+              "title": "又吉直樹",
+              "sub": "当事者ならではの視点",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "純文学の頂点へ『火花』の快挙",
+          "bigScore": "芥川賞 受賞",
+          "scoreSub": "2015年・第153回",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "受賞者",
+              "v": "現役の芸人として初",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "累計発行部数",
+              "v": "350万部超え",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＆",
+          "left": {
+            "badge": "2017年・2019年",
+            "icon": "book",
+            "title": "『劇場』『人間』",
+            "big": "作家",
+            "desc": "『人間』は長編小説",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "いまも現役",
+            "icon": "mic",
+            "title": "舞台に立ち続ける",
+            "big": "芸人",
+            "desc": "二つの顔で作品を生む",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "芸人と作家、二つの顔で活躍中！"
+        }
+      }
+    ]
+  },
+  "cmd-kanji-2019-rei": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "2019年『今年の漢字』",
+        "bigScore": "「令」",
+        "scoreSub": "元号が改まった年を表す一字",
+        "color": "#FFDA4D",
+        "rows": [
+          {
+            "k": "新元号",
+            "v": "令和（1文字目）",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          {
+            "k": "発表",
+            "v": "毎年12月・清水寺",
+            "color": "#34D399",
+            "beat": 0
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            135.72,
+            35.05
+          ],
+          "scale": 9500,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [
+            135.78,
+            35.0
+          ],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {
+              "name": "京都府",
+              "color": "#0369A1"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 135.45,
+              "lat": 35.25,
+              "text": "京都府",
+              "color": "#BAE6FD",
+              "size": 17
+            }
+          ],
+          "pins": [
+            {
+              "lon": 135.785,
+              "lat": 34.995,
+              "label": "清水寺",
+              "sub": "毎年12月に一字を書く",
+              "color": "#FFDA4D",
+              "dx": 30,
+              "dy": 62,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "日本漢字能力検定協会が毎年発表",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "text": "12月 京都・清水寺で大きく書く",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "令",
+            "sub": "今年の漢字",
+            "icon": "brush"
+          },
+          "nodes": [
+            {
+              "tag": "理由①",
+              "title": "令和へ改元",
+              "sub": "万葉集が出典",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "tag": "理由②",
+              "title": "法令改正",
+              "sub": "「令」が目立つ",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "tag": "理由③",
+              "title": "警報の発令",
+              "sub": "「令」が目立つ",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "翌年",
+          "left": {
+            "badge": "2019年",
+            "icon": "scroll",
+            "title": "改元の年",
+            "big": "令",
+            "desc": "新元号「令和」",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          "right": {
+            "badge": "2020年",
+            "icon": "warning",
+            "title": "コロナ禍の年",
+            "big": "密",
+            "desc": "感染対策の「3密」から",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "footer": "一字を見るだけで、その年の空気がよみがえる！"
+        }
+      }
+    ]
+  },
+  "cmd-koc-2009-tokyo03": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "trophy",
+        "color": "#FFDA4D",
+        "secondary": "#FB923C",
+        "leftBadge": "2009年 第2回KOC",
+        "rightBadge": "トリオ初の王者",
+        "stat": "東京03"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "person",
+              "title": "3人組のトリオ",
+              "sub": "飯塚悟志・豊本明長・角田晃広",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "heart",
+              "title": "日常のすれ違い",
+              "sub": "リアルな人間関係",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "icon": "spark",
+              "title": "リアルな会話で笑いに",
+              "sub": "これが東京03の持ち味",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "1stステージ",
+            "icon": "medal",
+            "title": "2位で折り返し",
+            "sub": "勝負は2ndステージへ",
+            "note": "首位を追う展開",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "2ndステージ",
+            "icon": "trophy",
+            "title": "逆転で頂点へ",
+            "sub": "トリオ初の王者に",
+            "note": "✓ 2009年 第2回王者",
+            "color": "#FFDA4D"
+          },
+          "footer": "2位から逆転！トリオとして初めての栄冠"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "第1回王者",
+              "icon": "mic",
+              "title": "バッファロー吾郎",
+              "sub": "コンビの",
+              "sub2": "初代王者",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "第2回王者",
+              "icon": "trophy",
+              "title": "東京03",
+              "sub": "トリオとして",
+              "sub2": "初の栄冠",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "year": "のちに",
+              "icon": "star",
+              "title": "飯塚悟志",
+              "sub": "この大会の",
+              "sub2": "審査員も務める",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ],
+          "footer": "トリオ初の王者から、のちに審査員の席へ"
+        }
+      }
+    ]
+  },
+  "cmd-m1-2006-tutorial": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "2006年 M-1グランプリ 最終決戦",
+        "bigScore": "7人中7票",
+        "scoreSub": "審査員全員の票を集めた完全優勝",
+        "color": "#FFDA4D",
+        "rows": [
+          {
+            "k": "優勝",
+            "v": "チュートリアル",
+            "color": "#FB923C",
+            "beat": 0
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1stラウンド",
+              "icon": "medal",
+              "title": "1位通過",
+              "sub": "ファーストラウンドを",
+              "sub2": "トップで通過",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "最終決戦",
+              "icon": "check",
+              "title": "7人全員の票",
+              "sub": "審査員全員が",
+              "sub2": "チュートリアルへ",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "year": "結果",
+              "icon": "trophy",
+              "title": "史上初の満票",
+              "sub": "文句なしの",
+              "sub2": "完全優勝！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "1位通過から満票優勝へ、M-1史上初の快挙！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "代表作",
+              "icon": "soundwave",
+              "title": "自転車のベル「チリンチリン」",
+              "sub": "ベルをめぐる会話の漫才",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "徳井義実",
+              "icon": "brain",
+              "title": "妄想がどんどん暴走",
+              "sub": "止まらない徳井さんの妄想",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "badge": "福田充徳",
+              "icon": "hand",
+              "title": "その暴走を受け止める",
+              "sub": "2人の掛け合いで笑いに",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "2003年王者",
+            "icon": "medal",
+            "title": "フットボールアワー",
+            "big": "元王者",
+            "desc": "最終決戦に残っていた",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "2006年王者",
+            "icon": "trophy",
+            "title": "チュートリアル",
+            "big": "満票優勝",
+            "desc": "元王者を抑えて頂点へ",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "元王者を抑えての満票、文句なしの完全優勝！"
+        }
+      }
+    ]
+  },
+  "cmd-m1-creator-shinsuke": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "mic",
+        "color": "#FFDA4D",
+        "secondary": "#FB923C",
+        "leftBadge": "2001年に創設",
+        "rightBadge": "M-1の生みの親",
+        "stat": "島田紳助"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "mic",
+              "title": "島田紳助",
+              "sub": "大会を企画",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "building",
+              "title": "谷良一",
+              "sub": "吉本興業のプロデューサー",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "trophy",
+              "title": "2001年 M-1グランプリ誕生",
+              "sub": "紳助は第1期の大会委員長に",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＆",
+          "left": {
+            "badge": "理念①",
+            "icon": "trophy",
+            "title": "目標",
+            "big": "頂点を目指す",
+            "desc": "漫才に真剣な若手へ",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          "right": {
+            "badge": "理念②",
+            "icon": "clock",
+            "title": "引き際",
+            "big": "区切りの場",
+            "desc": "区切りをつける場にも",
+            "color": "#38BDF8",
+            "beat": 1
+          },
+          "footer": "若手に「目標」と「引き際」を与える大会！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "第1期の出場資格",
+              "val": "結成10年以内",
+              "num": 10,
+              "sub": "第1期",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "label": "2015年の復活後",
+              "val": "結成15年以内",
+              "num": 15,
+              "sub": "15年以内に広がる",
+              "color": "#FFDA4D",
+              "highlight": true,
+              "beat": 0
+            }
+          ],
+          "footer": "年数の区切りが、毎年の挑戦にドラマを生む！"
+        }
+      }
+    ]
+  },
+  "cmd-m1-wagyu-3runnersup": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "medal",
+        "color": "#FFDA4D",
+        "secondary": "#94A3B8",
+        "leftBadge": "M-1史上唯一",
+        "rightBadge": "2016〜2018年",
+        "stat": "3年連続準優勝"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "和牛 M-1での3年間",
+          "bigScore": "最終決戦 ×3",
+          "scoreSub": "2016〜2018年、3年続けて最終決戦へ",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "2016年",
+              "v": "準優勝",
+              "color": "#94A3B8",
+              "beat": 1
+            },
+            {
+              "k": "2017年",
+              "v": "準優勝",
+              "color": "#94A3B8",
+              "beat": 1
+            },
+            {
+              "k": "2018年",
+              "v": "準優勝",
+              "color": "#94A3B8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {
+              "icon": "trophy",
+              "title": "最終決戦は上位3組",
+              "sub": "残れるのはわずか3組",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "clock",
+              "title": "それを3年連続",
+              "sub": "至難の業",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "icon": "star",
+              "title": "確かな実力の証明",
+              "sub": "毎年その舞台に立ち続けた和牛",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "2016年",
+              "icon": "trophy",
+              "title": "銀シャリ",
+              "sub": "この年の王者",
+              "sub2": "和牛は準優勝",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "2017年",
+              "icon": "trophy",
+              "title": "とろサーモン",
+              "sub": "この年の王者",
+              "sub2": "和牛は準優勝",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "2018年",
+              "icon": "trophy",
+              "title": "霜降り明星",
+              "sub": "この年の王者",
+              "sub2": "和牛は準優勝",
+              "color": "#F472B6",
+              "beat": 0
+            }
+          ],
+          "footer": "3年間トップを争い続けた、記憶に残るコンビ"
+        }
+      }
+    ]
+  },
+  "cmd-r1-2006-hanamaru": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "mic",
+        "color": "#FFDA4D",
+        "secondary": "#FB923C",
+        "leftBadge": "2006年R-1",
+        "rightBadge": "ものまね漫談",
+        "stat": "博多華丸"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "tv",
+              "title": "『アタック25』",
+              "sub": "誰もが知るクイズ番組",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "person",
+              "title": "司会者・児玉清",
+              "sub": "そのものまねがネタの軸",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "spark",
+              "title": "会場を大きな笑いに",
+              "sub": "番組の空気を再現",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "→",
+          "left": {
+            "badge": "コンビ",
+            "icon": "person",
+            "title": "博多華丸・大吉",
+            "big": "ボケ担当",
+            "desc": "福岡出身の漫才コンビ",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "ピンで挑戦",
+            "icon": "trophy",
+            "title": "R-1ぐらんぷり",
+            "big": "1,761人の頂点",
+            "desc": "1人で挑んで優勝",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "コンビ芸人がピンでつかんだ頂点！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "ピンでもコンビでも頂点に",
+          "bigScore": "ピン＆コンビ",
+          "scoreSub": "2つの賞レースを制覇",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "2006年 R-1ぐらんぷり",
+              "v": "ピンで優勝",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "2014年 THE MANZAI",
+              "v": "コンビで優勝",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "cmd-r1-2017-akira100": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "trophy",
+        "color": "#FFDA4D",
+        "secondary": "#E2E8F0",
+        "leftBadge": "2017年R-1",
+        "rightBadge": "お盆1枚の芸",
+        "stat": "アキラ100%"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "道具",
+              "icon": "hand",
+              "title": "銀色の丸いお盆1枚",
+              "sub": "裸でお盆だけを持つ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "芸",
+              "icon": "runner",
+              "title": "下半身を隠し続ける",
+              "sub": "動きながらも隠し通す",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "badge": "技術",
+              "icon": "eye",
+              "title": "絶対に見せない",
+              "sub": "会場はハラハラしながら笑う",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {
+            "month": "前年の王者",
+            "day": "2016",
+            "sub": "SMA所属",
+            "note": "ハリウッドザコシショウ",
+            "color": "#38BDF8"
+          },
+          "right": {
+            "month": "2017年の王者",
+            "day": "2017",
+            "sub": "SMA所属",
+            "note": "アキラ100%",
+            "color": "#FFDA4D"
+          },
+          "jumpLabel": "2年連続",
+          "footer": "同じ事務所のSMA勢が2年連続でR-1王者に！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "道具は",
+            "icon": "hand",
+            "title": "お盆1枚だけ",
+            "sub": "シンプルな道具",
+            "note": "それでも会場は大爆笑",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "結果",
+            "icon": "trophy",
+            "title": "ピン芸人の頂点",
+            "sub": "体を張った芸と確かな技術",
+            "note": "✓ 2017年R-1優勝",
+            "color": "#FFDA4D"
+          },
+          "footer": "シンプルな道具で、大きな笑いをつかんだ！"
+        }
+      }
+    ]
+  },
+  "cmd-r1-2018-hamada": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "mic",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "2018年R-1",
+        "rightBadge": "漫談で優勝",
+        "stat": "濱田祐太郎"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "2018年 第16回R-1ぐらんぷり",
+          "bigScore": "3,795人",
+          "scoreSub": "がエントリーした大会",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "優勝",
+              "v": "濱田祐太郎",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "k": "勝負したネタ",
+              "v": "漫談",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "生まれつき",
+              "icon": "eye",
+              "title": "緑内障で視覚に障害",
+              "sub": "視覚障害の当事者",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "舞台",
+              "icon": "mic",
+              "title": "白杖を手に漫談",
+              "sub": "日々の体験を語る",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "badge": "笑い",
+              "icon": "spark",
+              "title": "体験をユーモラスに",
+              "sub": "会場を沸かせた",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "eye",
+              "title": "自分にしか語れない視点",
+              "sub": "当事者ならでは",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "mic",
+              "title": "笑いに変える話の力",
+              "sub": "日常をユーモアに",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "trophy",
+              "title": "個性が光る優勝",
+              "sub": "1人の芸を競うR-1らしい頂点",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "cmd-recodai-1959-mizuhara": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "vinyl",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "1959年",
+        "rightBadge": "歌・水原弘",
+        "stat": "『黒い花びら』"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "第1回 日本レコード大賞",
+          "bigScore": "1959年12月27日",
+          "scoreSub": "東京の文京公会堂で開催",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "初代大賞",
+              "v": "『黒い花びら』",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "k": "歌",
+              "v": "水原弘",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "scroll",
+              "title": "永六輔",
+              "sub": "作詞",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "piano",
+              "title": "中村八大",
+              "sub": "作曲",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "vinyl",
+              "title": "『黒い花びら』",
+              "sub": "水原弘の歌声とともにヒット",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＆",
+          "left": {
+            "badge": "第1回レコ大",
+            "icon": "vinyl",
+            "title": "黒い花びら",
+            "big": "水原弘",
+            "desc": "初代大賞に輝く",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "同じコンビの名曲",
+            "icon": "music",
+            "title": "上を向いて歩こう",
+            "big": "坂本九",
+            "desc": "のちに世界でヒット",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          "footer": "レコ大の歴史は名曲コンビの作品から始まった"
+        }
+      }
+    ]
+  },
+  "cmd-recodai-2001-2003-hamasaki": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "trophy",
+        "color": "#FFDA4D",
+        "secondary": "#F472B6",
+        "leftBadge": "レコ大 史上初",
+        "rightBadge": "3連覇",
+        "stat": "浜崎あゆみ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "2001年",
+              "icon": "vinyl",
+              "title": "Dearest",
+              "sub": "1年目の",
+              "sub2": "大賞",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "2002年",
+              "icon": "vinyl",
+              "title": "Voyage",
+              "sub": "2年連続の",
+              "sub2": "大賞",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "2003年",
+              "icon": "trophy",
+              "title": "No way to say",
+              "sub": "史上初の",
+              "sub2": "3連覇！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "3年続けて大賞に輝いた3曲"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "person",
+          "iconColor": "#F472B6",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "平成の歌姫",
+          "callouts": [
+            {
+              "title": "絶大な人気",
+              "sub": "若い世代を中心に",
+              "color": "#F472B6",
+              "beat": 0
+            },
+            {
+              "title": "ファッション",
+              "sub": "歌だけでなく注目",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "時代のアイコン",
+              "sub": "時代を象徴する存在に",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "日本レコード大賞 3連覇の系譜",
+          "bigScore": "3連覇",
+          "scoreSub": "その先駆けは浜崎あゆみ",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "2001〜2003年",
+              "v": "浜崎あゆみ（史上初）",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "k": "2008〜2010年",
+              "v": "EXILE",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "2023〜2025年",
+              "v": "Mrs. GREEN APPLE",
+              "color": "#34D399",
+              "beat": 0
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "cmd-recodai-2019-foorin": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "music",
+        "color": "#FFDA4D",
+        "secondary": "#34D399",
+        "leftBadge": "令和最初",
+        "rightBadge": "Foorin",
+        "stat": "『パプリカ』"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "tv",
+              "title": "NHK2020応援ソング",
+              "sub": "として作られた曲",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "music",
+              "title": "米津玄師",
+              "sub": "作詞・作曲",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "icon": "mic",
+              "title": "Foorinが歌う",
+              "sub": "小中学生ユニット",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "2019年 第61回 日本レコード大賞",
+          "bigScore": "平均11.2歳",
+          "scoreSub": "レコード大賞の史上最年少受賞",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "令和最初の大賞",
+              "v": "Foorin『パプリカ』",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "k": "歌ったのは",
+              "v": "子どもたち",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "米津玄師",
+            "sub": "ヒット曲",
+            "icon": "music"
+          },
+          "nodes": [
+            {
+              "tag": "自身の曲",
+              "title": "Lemon",
+              "sub": "米津さん自身が歌う",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "提供曲",
+              "title": "まちがいさがし",
+              "sub": "提供曲もヒット",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "tag": "提供曲",
+              "title": "パプリカ",
+              "sub": "世代を超えた名曲",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "cmd-ryukogo-2018-sodane": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "soundwave",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "2018年大賞",
+        "rightBadge": "北海道弁",
+        "stat": "そだねー"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            142.9,
+            43.5
+          ],
+          "scale": 2600,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [
+            143.9,
+            43.8
+          ],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {
+              "name": "北海道",
+              "color": "#0E7490"
+            }
+          ],
+          "pins": [
+            {
+              "lon": 143.896,
+              "lat": 43.804,
+              "label": "北見市",
+              "sub": "ロコ・ソラーレの拠点",
+              "color": "#FFDA4D",
+              "dx": -90,
+              "dy": 80,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "平昌五輪で日本カーリング界初のメダル",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "text": "地元の言葉が試合中も飛び交う",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "北海道弁",
+              "icon": "soundwave",
+              "title": "優しく同意する相づち",
+              "sub": "それが北海道弁の「そだねー」",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "中継",
+              "icon": "tv",
+              "title": "作戦を相談する声が中継に",
+              "sub": "試合中の選手たちのやりとり",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "badge": "話題",
+              "icon": "heart",
+              "title": "温かい響きが日本中で話題",
+              "sub": "2018年の流行語大賞に",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "2018年 新語・流行語大賞",
+          "bigScore": "もぐもぐタイム",
+          "scoreSub": "休憩中の軽食もトップテン入り",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "年間大賞",
+              "v": "そだねー",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "k": "トップテン",
+              "v": "もぐもぐタイム",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "k": "どちらも",
+              "v": "1つのチームから",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "cmd-ryukogo-2023-are": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "ball",
+        "color": "#FFDA4D",
+        "secondary": "#FACC15",
+        "leftBadge": "2023年大賞",
+        "rightBadge": "阪神・岡田監督",
+        "stat": "アレ（A.R.E）"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "目標",
+              "icon": "trophy",
+              "title": "「優勝」を口にしない",
+              "sub": "選手が意識しすぎないように",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "言い換え",
+              "icon": "mic",
+              "title": "「アレ」と言い換え",
+              "sub": "岡田彰布監督の工夫",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "badge": "合言葉",
+              "icon": "heart",
+              "title": "ファンの合言葉に",
+              "sub": "ぼかした言い方が逆に注目",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "・",
+          "parts": [
+            {
+              "icon": "compass",
+              "word": "A",
+              "meaning": "目標",
+              "lang": "英単語の頭文字",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "ball",
+              "word": "R",
+              "meaning": "野球への敬意",
+              "lang": "英単語の頭文字",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "bolt",
+              "word": "E",
+              "meaning": "パワーアップ",
+              "lang": "英単語の頭文字",
+              "color": "#FB7185",
+              "beat": 0
+            }
+          ],
+          "resultTag": "3つの頭文字を掛けたスローガン",
+          "result": "A.R.E（アレ）",
+          "resultSub": "チームの姿勢を表す言葉"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "リーグ優勝",
+              "val": "18年ぶり",
+              "num": 18,
+              "sub": "2023年",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "label": "日本一",
+              "val": "38年ぶり",
+              "num": 38,
+              "sub": "流行語大賞にも",
+              "color": "#FFDA4D",
+              "highlight": true,
+              "beat": 1
+            }
+          ],
+          "footer": "2023年、阪神が「アレ」をつかんだ！"
+        }
+      }
+    ]
   }
 }

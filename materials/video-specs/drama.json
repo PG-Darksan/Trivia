@@ -1042,5 +1042,1546 @@
         }
       }
     ]
+  },
+  "drm-24-ctu": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "clock",
+        "color": "#FB7185",
+        "secondary": "#38BDF8",
+        "leftBadge": "主人公ジャック",
+        "rightBadge": "架空の機関",
+        "stat": "所属はCTU"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "warning",
+              "word": "Counter",
+              "meaning": "対策",
+              "lang": "C",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "bolt",
+              "word": "Terrorist",
+              "meaning": "テロ",
+              "lang": "T",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "icon": "person",
+              "word": "Unit",
+              "meaning": "ユニット",
+              "lang": "U",
+              "color": "#34D399",
+              "beat": 0
+            }
+          ],
+          "resultTag": "テロ対策ユニット",
+          "result": "CTU",
+          "resultSub": "CIAやNSAとは違う、ドラマのための架空の組織"
+        }
+      },
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "clocks",
+          "clocks": [
+            {
+              "label": "1話",
+              "hour": 1,
+              "min": 0,
+              "timeText": "＝1時間",
+              "sub": "劇中も同じ速さで進む",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "label": "全24話",
+              "hour": 12,
+              "min": 0,
+              "timeText": "＝丸1日",
+              "sub": "ジャックの長い1日",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "diffBadge": "×24",
+          "footer": "1話1時間、全24話で丸1日を描く！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {
+              "icon": "tv",
+              "title": "画面を分割",
+              "sub": "別々の場所を同時に見せる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "clock",
+              "title": "時間に追われる",
+              "sub": "緊迫感を生む演出",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "icon": "globe",
+              "title": "世界中で大流行！",
+              "sub": "『24』の名物となった演出",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "drm-abarenbo-alias": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "person",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "8代将軍・吉宗",
+        "rightBadge": "愛称「新さん」",
+        "stat": "徳田新之助"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "person",
+          "iconColor": "#FB923C",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "お忍びの姿・新之助",
+          "callouts": [
+            {
+              "title": "居候先",
+              "sub": "町火消「め組」",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "title": "表向きの身分",
+              "sub": "貧乏旗本の三男坊",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "町での愛称",
+              "sub": "「新さん」と親しまれる",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "痛快時代劇『暴れん坊将軍』",
+          "bigScore": "1978〜2002",
+          "scoreSub": "テレビ朝日系でレギュラー放送",
+          "color": "#FB923C",
+          "rows": [
+            {
+              "k": "放送",
+              "v": "テレビ朝日系",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "主演",
+              "v": "松平健",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "k": "見どころ",
+              "v": "庶民を苦しめる悪を斬る",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "実在の吉宗",
+            "sub": "史実の8代将軍",
+            "icon": "temple"
+          },
+          "nodes": [
+            {
+              "tag": "改革",
+              "title": "享保の改革",
+              "sub": "庶民に目を向けた",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "庶民の声",
+              "title": "目安箱",
+              "sub": "意見を聞く仕組み",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "tag": "吉宗の時代に",
+              "title": "町火消",
+              "sub": "ドラマのめ組も",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "drm-amachan-kuji": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [
+          141.2,
+          39.6
+        ],
+        "scale": 5000,
+        "zoomFrom": 0.86,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [
+          141.78,
+          40.19
+        ],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {
+            "name": "岩手県",
+            "color": "#0EA5E9"
+          }
+        ],
+        "labels": [
+          {
+            "lon": 141.2,
+            "lat": 39.45,
+            "text": "岩手県",
+            "color": "#BAE6FD",
+            "size": 20
+          }
+        ],
+        "zones": [
+          {
+            "lon": 141.78,
+            "lat": 40.19,
+            "radiusPx": 30,
+            "color": "#FFDA4D",
+            "beat": 0
+          }
+        ],
+        "pins": [
+          {
+            "lon": 141.78,
+            "lat": 40.19,
+            "label": "久慈市",
+            "sub": "北三陸市のモデル",
+            "color": "#FFDA4D",
+            "dx": 92,
+            "dy": -6,
+            "beat": 0
+          }
+        ],
+        "chips": [
+          {
+            "text": "『あまちゃん』の架空の町「北三陸市」",
+            "color": "#FFDA4D"
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "2013年",
+              "icon": "tv",
+              "title": "朝ドラ放送",
+              "sub": "脚本は",
+              "sub2": "宮藤官九郎",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "北三陸で",
+              "icon": "wave",
+              "title": "海女を目指す",
+              "sub": "主人公",
+              "sub2": "天野アキ",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "year": "やがて",
+              "icon": "star",
+              "title": "ご当地アイドル",
+              "sub": "アイドルへ",
+              "sub2": "成長していく",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "海女からご当地アイドルへ、天野アキの物語"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "久慈市",
+            "sub": "北三陸のモデル",
+            "icon": "pin"
+          },
+          "nodes": [
+            {
+              "tag": "海の名物",
+              "title": "北限の海女",
+              "sub": "劇中のモデルに",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "大地の名物",
+              "title": "琥珀",
+              "sub": "ドラマにも登場",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "2013年 新語・流行語 年間大賞",
+          "bigScore": "じぇじぇじぇ",
+          "scoreSub": "驚いた時の地元言葉",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "生まれた作品",
+              "v": "朝ドラ『あまちゃん』",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "同じ年の大賞",
+              "v": "「倍返し」など",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "k": "2013年は",
+              "v": "ドラマの当たり年",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "drm-asagakita-model": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "person",
+        "color": "#F472B6",
+        "secondary": "#FFDA4D",
+        "leftBadge": "あさのモデル",
+        "rightBadge": "大阪の実業家",
+        "stat": "広岡浅子"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "嫁入り",
+              "icon": "building",
+              "title": "豪商・加島屋",
+              "sub": "大阪の豪商に嫁ぎ",
+              "sub2": "商いの世界へ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "実業①",
+              "icon": "mountain",
+              "title": "炭鉱経営",
+              "sub": "男性中心の世界で",
+              "sub2": "経営に挑む",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "year": "実業②",
+              "icon": "coin",
+              "title": "銀行の設立",
+              "sub": "男性中心の世界で",
+              "sub2": "活躍した",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ],
+          "footer": "大阪の豪商に嫁ぎ、実業の世界で活躍！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "広岡浅子",
+            "sub": "実業家・教育者",
+            "icon": "person"
+          },
+          "nodes": [
+            {
+              "tag": "生命保険",
+              "title": "大同生命",
+              "sub": "のちの社の創業に関与",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "女子教育",
+              "title": "日本女子大学校",
+              "sub": "創立に尽力",
+              "color": "#F472B6",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "連続テレビ小説『あさが来た』",
+          "bigScore": "第93作",
+          "scoreSub": "2015年度後期に放送",
+          "color": "#F472B6",
+          "rows": [
+            {
+              "k": "主演",
+              "v": "波瑠",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "あさの口癖",
+              "v": "びっくりぽん",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "k": "反響",
+              "v": "大きな話題に",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "drm-breaking-bad-job": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flask",
+        "color": "#34D399",
+        "secondary": "#FFDA4D",
+        "leftBadge": "物語開始時",
+        "rightBadge": "50歳の教師",
+        "stat": "高校の化学教師"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "物語の始まり",
+            "icon": "flask",
+            "title": "高校の化学教師",
+            "sub": "かつて優秀な化学者",
+            "note": "余命宣告で人生が一変",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "余命宣告の後",
+            "icon": "warning",
+            "title": "裏社会へ",
+            "sub": "化学の知識で踏み込む",
+            "note": "家族に財産を残すため",
+            "color": "#FB7185"
+          },
+          "footer": "平凡な教師が裏社会の住人へ"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 0.001,
+          "fromTag": "アメリカ南部の言い回し",
+          "fromText": "Breaking Bad",
+          "fromSub": "ドラマの題名",
+          "toTag": "その意味は",
+          "toText": "道を踏み外す",
+          "toSub": "善良な男の変貌",
+          "explainTitle": "善良な男が少しずつ変貌していく姿",
+          "explainSub": "題名がまさに物語を言い表している"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＋",
+          "left": {
+            "badge": "Breaking",
+            "icon": "atom",
+            "title": "元素記号",
+            "big": "Br＝臭素",
+            "desc": "周期表のマスがロゴに",
+            "color": "#34D399",
+            "beat": 0
+          },
+          "right": {
+            "badge": "Bad",
+            "icon": "atom",
+            "title": "元素記号",
+            "big": "Ba＝バリウム",
+            "desc": "化学教師の物語らしい",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "題名ロゴにも化学の仕掛けが！"
+        }
+      }
+    ]
+  },
+  "drm-columbo-car": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "eye",
+        "color": "#FB923C",
+        "secondary": "#38BDF8",
+        "leftBadge": "コロンボ警部",
+        "rightBadge": "フランス車",
+        "stat": "プジョー・403"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "コロンボ警部の愛車",
+          "bigScore": "1959年式",
+          "scoreSub": "プジョー・403 カブリオレ",
+          "color": "#FB923C",
+          "rows": [
+            {
+              "k": "タイプ",
+              "v": "屋根が開く小型オープンカー",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "走る街",
+              "v": "ロサンゼルス",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "k": "おんぼろ車",
+              "v": "コロンボらしさの象徴",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "コロンボ",
+            "sub": "飾らない人柄",
+            "icon": "eye"
+          },
+          "nodes": [
+            {
+              "tag": "服装",
+              "title": "レインコート",
+              "sub": "ヨレヨレの一着",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "tag": "愛犬",
+              "title": "ドッグ",
+              "sub": "バセットハウンド",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "tag": "愛車",
+              "title": "プジョー・403",
+              "sub": "おなじみの名小道具",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "冒頭",
+              "icon": "warning",
+              "title": "犯行場面から始まる",
+              "sub": "視聴者は最初から犯人を知っている",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "badge": "見どころ",
+              "icon": "eye",
+              "title": "とぼけた警部の捜査",
+              "sub": "おんぼろ車でも推理は鋭い",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "badge": "見せ場",
+              "icon": "medal",
+              "title": "犯人を追い詰める",
+              "sub": "その過程こそが見どころ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "drm-friends-cafe": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "letter",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "6人のたまり場",
+        "rightBadge": "ParkではなくPerk",
+        "stat": "Central Perk"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "tree",
+              "word": "Central Park",
+              "meaning": "ニューヨークの名所",
+              "lang": "セントラル・パーク",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "icon": "drop",
+              "word": "Percolator",
+              "meaning": "コーヒーの抽出器具",
+              "lang": "パーコレーター",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ],
+          "resultTag": "6人がいつも集まるカフェ",
+          "result": "Central Perk",
+          "resultSub": "名所とコーヒー器具を掛けたダジャレ"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "building",
+          "iconColor": "#FB923C",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "セントラル・パーク",
+          "callouts": [
+            {
+              "title": "オレンジのソファ",
+              "sub": "店の真ん中にある",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "title": "6人の定位置",
+              "sub": "おなじみの指定席",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "レイチェル",
+              "sub": "一時ウェイトレスに",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {
+            "month": "1994年",
+            "day": "開始",
+            "sub": "ニューヨークの6人",
+            "note": "友情と恋のコメディ",
+            "color": "#38BDF8"
+          },
+          "right": {
+            "month": "2004年",
+            "day": "完結",
+            "sub": "全10シーズン",
+            "note": "10年続いた人気作",
+            "color": "#FFDA4D"
+          },
+          "jumpLabel": "10年",
+          "footer": "1994年から2004年まで10シーズン続いた！"
+        }
+      }
+    ]
+  },
+  "drm-hanadan-f4": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flower",
+        "color": "#F472B6",
+        "secondary": "#FFDA4D",
+        "leftBadge": "御曹司4人組",
+        "rightBadge": "花より男子",
+        "stat": "F＝Flower"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "flower",
+              "word": "Flower",
+              "meaning": "花",
+              "lang": "F",
+              "color": "#F472B6",
+              "beat": 0
+            },
+            {
+              "icon": "person",
+              "word": "4",
+              "meaning": "四人組",
+              "lang": "4",
+              "color": "#38BDF8",
+              "beat": 0
+            }
+          ],
+          "resultTag": "花の四人組",
+          "result": "F4",
+          "resultSub": "名門・英徳学園を牛耳る御曹司4人"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "ことわざ",
+            "icon": "bowl",
+            "title": "花より団子",
+            "sub": "だんご＝団子",
+            "note": "もとのことわざ",
+            "color": "#FB923C"
+          },
+          "after": {
+            "badge": "作品の題名",
+            "icon": "flower",
+            "title": "花より男子",
+            "sub": "男子と書いて「だんご」",
+            "note": "花のF4と男子",
+            "color": "#F472B6"
+          },
+          "footer": "ことわざをもじった遊び心のある題名"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            129.0,
+            30.5
+          ],
+          "scale": 1050,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "highlightCountries": [
+            {
+              "name": "Japan",
+              "color": "#F472B6"
+            },
+            {
+              "name": "Taiwan",
+              "color": "#38BDF8"
+            },
+            {
+              "name": "South Korea",
+              "color": "#34D399"
+            }
+          ],
+          "pins": [
+            {
+              "lon": 139.69,
+              "lat": 35.69,
+              "label": "日本",
+              "sub": "2005年・2007年",
+              "color": "#F472B6",
+              "dx": 40,
+              "dy": 56,
+              "beat": 0
+            },
+            {
+              "lon": 121.56,
+              "lat": 25.03,
+              "label": "台湾",
+              "sub": "ドラマ化",
+              "color": "#38BDF8",
+              "dx": 72,
+              "dy": -24,
+              "beat": 1
+            },
+            {
+              "lon": 126.98,
+              "lat": 37.57,
+              "label": "韓国",
+              "sub": "ドラマ化",
+              "color": "#34D399",
+              "dx": -70,
+              "dy": -46,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "井上真央らの出演でドラマ化",
+              "color": "#F472B6",
+              "beat": 0
+            },
+            {
+              "text": "アジア各国でもドラマ化",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "drm-jin-penicillin": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flask",
+        "color": "#34D399",
+        "secondary": "#FFDA4D",
+        "leftBadge": "南方仁",
+        "rightBadge": "江戸で製造",
+        "stat": "ペニシリン"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "現代",
+            "icon": "brain",
+            "title": "脳外科医",
+            "sub": "南方仁",
+            "note": "タイムスリップ",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "幕末",
+            "icon": "temple",
+            "title": "江戸の町へ",
+            "sub": "薬も道具も足りない",
+            "note": "感染症と闘う",
+            "color": "#FB923C"
+          },
+          "footer": "感染症に苦しむ人々を救おうと奮闘！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "材料",
+              "icon": "mushroom",
+              "title": "青カビ",
+              "sub": "ここから薬を取り出す",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "badge": "抽出",
+              "icon": "flask",
+              "title": "細菌を抑える薬",
+              "sub": "仲間と力を合わせて",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "badge": "完成",
+              "icon": "drop",
+              "title": "ペニシリン",
+              "sub": "江戸で作り上げる",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "差",
+          "left": {
+            "badge": "史実",
+            "icon": "microscope",
+            "title": "フレミング",
+            "big": "1928年",
+            "desc": "ペニシリンを発見",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "ドラマ",
+            "icon": "temple",
+            "title": "幕末の江戸",
+            "big": "半世紀以上早く",
+            "desc": "仁が江戸で誕生させた",
+            "color": "#FB923C",
+            "beat": 1
+          },
+          "footer": "史実より半世紀以上も早くペニシリンが誕生！"
+        }
+      }
+    ]
+  },
+  "drm-kodoku-job": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "globe",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "井之頭五郎",
+        "rightBadge": "五郎の本業",
+        "stat": "輸入雑貨商"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "本業",
+              "icon": "globe",
+              "title": "雑貨を仕入れ",
+              "sub": "海外の雑貨を",
+              "sub2": "客に提案する",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "商談の後",
+              "icon": "hand",
+              "title": "腹が減る",
+              "sub": "商談を終えると",
+              "sub2": "空腹に",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "year": "お決まり",
+              "icon": "bowl",
+              "title": "ふらりと店へ",
+              "sub": "気になった",
+              "sub2": "店に入る",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ],
+          "footer": "仕事の後に腹が減るのがお決まり"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "原作漫画",
+            "icon": "book",
+            "title": "久住昌之 原作",
+            "sub": "谷口ジロー 作画",
+            "note": "漫画の名コンビ",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "2012年",
+            "icon": "tv",
+            "title": "ドラマ化",
+            "sub": "主演は松重豊",
+            "note": "2012年に放送開始",
+            "color": "#FB923C"
+          },
+          "footer": "名コンビの漫画がドラマに！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "bowl",
+          "iconColor": "#FB923C",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "一人の食事",
+          "callouts": [
+            {
+              "title": "お酒は飲まず",
+              "sub": "食事に集中",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "心のつぶやき",
+              "sub": "で料理と向き合う",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "title": "多くの共感",
+              "sub": "気をつかわない楽しさ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "drm-sanadamaru-fort": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "temple",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "大坂の陣",
+        "rightBadge": "題名の由来",
+        "stat": "出城の名前"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "真田丸",
+            "sub": "2016年の大河",
+            "icon": "tv"
+          },
+          "nodes": [
+            {
+              "tag": "脚本",
+              "title": "三谷幸喜",
+              "sub": "大河ドラマ第55作",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "主人公",
+              "title": "真田信繁",
+              "sub": "幸村の名でも有名",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "tag": "演じたのは",
+              "title": "堺雅人",
+              "sub": "信繁役で主演",
+              "color": "#F472B6",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "temple",
+          "iconColor": "#FB923C",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "大坂城",
+          "callouts": [
+            {
+              "title": "守りが手薄",
+              "sub": "大坂城の南側",
+              "color": "#94A3B8",
+              "beat": 0
+            },
+            {
+              "title": "出城・真田丸",
+              "sub": "信繁が南側に築いた",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "title": "大坂冬の陣",
+              "sub": "徳川の大軍を苦しめた",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "temple",
+              "word": "出城の名",
+              "meaning": "大坂の陣の砦",
+              "lang": "史実",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "ship",
+              "word": "船の「丸」",
+              "meaning": "一族を一艘の船に",
+              "lang": "たとえ",
+              "color": "#38BDF8",
+              "beat": 0
+            }
+          ],
+          "resultTag": "二つの意味の掛詞",
+          "result": "真田丸",
+          "resultSub": "乱世の荒波を乗り越える一族の物語"
+        }
+      }
+    ]
+  },
+  "drm-shinya-shokudo-menu": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bowl",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "めしやの品書き",
+        "rightBadge": "とお酒だけ",
+        "stat": "豚汁定食"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "clocks",
+          "clocks": [
+            {
+              "label": "開店",
+              "hour": 12,
+              "min": 0,
+              "timeText": "深夜0時",
+              "sub": "夜更けに客が集まる",
+              "color": "#818CF8",
+              "beat": 0
+            },
+            {
+              "label": "閉店",
+              "hour": 7,
+              "min": 0,
+              "timeText": "朝7時頃",
+              "sub": "小さなめしや",
+              "color": "#FB923C",
+              "beat": 0
+            }
+          ],
+          "diffBadge": "深夜営業",
+          "footer": "品書きは豚汁定食と酒類だけ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "でも",
+          "left": {
+            "badge": "品書き",
+            "icon": "scroll",
+            "title": "豚汁定食と酒",
+            "big": "これだけ",
+            "desc": "シンプルなお店",
+            "color": "#94A3B8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "マスターの流儀",
+            "icon": "heart",
+            "title": "できるものなら",
+            "big": "何でも作る",
+            "desc": "思い出の一品も",
+            "color": "#FB923C",
+            "beat": 0
+          },
+          "footer": "客が頼む一品から、それぞれの人生が見える"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "原作",
+              "icon": "book",
+              "title": "安倍夜郎の漫画",
+              "sub": "漫画",
+              "sub2": "『深夜食堂』",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "2009年",
+              "icon": "tv",
+              "title": "ドラマ化",
+              "sub": "主演は",
+              "sub2": "小林薫",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "海外へ",
+              "icon": "globe",
+              "title": "中国・韓国で",
+              "sub": "リメイクも",
+              "sub2": "ネット配信で拡大",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ],
+          "footer": "漫画からドラマ、そして世界へ"
+        }
+      }
+    ]
+  },
+  "drm-squid-game-first": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "scoreboard",
+        "header": "『イカゲーム』第1ゲーム",
+        "bigScore": "だるまさんがころんだ",
+        "scoreSub": "日本でもおなじみの遊び",
+        "color": "#FB7185",
+        "rows": [
+          {
+            "k": "鬼役",
+            "v": "巨大ロボット人形",
+            "color": "#FFDA4D",
+            "beat": 0
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＝",
+          "left": {
+            "badge": "日本語版",
+            "icon": "person",
+            "title": "日本の掛け声",
+            "big": "だるまさん",
+            "desc": "だるまさんがころんだ",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "韓国語の原題",
+            "icon": "flower",
+            "title": "韓国の掛け声",
+            "big": "ムクゲの花",
+            "desc": "ムクゲの花が咲きました",
+            "color": "#F472B6",
+            "beat": 0
+          },
+          "footer": "ムクゲは韓国の国花。国ごとに言葉が違う"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "person",
+          "iconColor": "#FB7185",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "巨大ロボット人形",
+          "callouts": [
+            {
+              "title": "鬼役",
+              "sub": "第1ゲームの人形",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "title": "振り向いた瞬間",
+              "sub": "動くと即脱落",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "title": "命懸け",
+              "sub": "子どもの遊びが一変",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "第2ゲーム",
+              "icon": "star",
+              "title": "型抜き",
+              "sub": "子どもの遊び",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "第3ゲーム",
+              "icon": "hand",
+              "title": "綱引き",
+              "sub": "子どもの遊び",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "第4ゲーム",
+              "icon": "ball",
+              "title": "ビー玉遊び",
+              "sub": "子どもの遊び",
+              "color": "#34D399",
+              "beat": 0
+            }
+          ],
+          "footer": "題名もイカの形で遊ぶ韓国の遊びから"
+        }
+      }
+    ]
+  },
+  "drm-toyama-kinsan-tattoo": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flower",
+        "color": "#F472B6",
+        "secondary": "#FFDA4D",
+        "leftBadge": "遠山の金さん",
+        "rightBadge": "片肌を脱いで",
+        "stat": "桜吹雪"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "町での顔",
+            "icon": "person",
+            "title": "遊び人の金さん",
+            "sub": "悪事を見届ける",
+            "note": "町に紛れて",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "お白洲",
+            "icon": "flower",
+            "title": "桜吹雪の刺青",
+            "sub": "正体を明かす",
+            "note": "しらを切る悪人に",
+            "color": "#F472B6"
+          },
+          "footer": "遊び人の正体はお奉行様！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "1970年『遠山の金さん捕物帳』以来",
+          "bigScore": "歴代の名優",
+          "scoreSub": "テレビ時代劇で親しまれた当たり役",
+          "color": "#F472B6",
+          "rows": [
+            {
+              "k": "金さん役",
+              "v": "中村梅之助",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "k": "金さん役",
+              "v": "杉良太郎",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "k": "金さん役",
+              "v": "高橋英樹",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "モデル",
+              "icon": "person",
+              "title": "遠山景元",
+              "sub": "江戸時代後期の町奉行",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "伝説",
+              "icon": "scroll",
+              "title": "刺青の話",
+              "sub": "伝説として語り継がれる",
+              "color": "#F472B6",
+              "beat": 1
+            },
+            {
+              "badge": "時代劇",
+              "icon": "tv",
+              "title": "人気の時代劇へ",
+              "sub": "遠山の金さん",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
   }
 }

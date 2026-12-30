@@ -1201,5 +1201,2014 @@
         }
       }
     ]
+  },
+  "sng-always-love-you-dolly-parton": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "mic",
+        "color": "#FFDA4D",
+        "secondary": "#F472B6",
+        "leftBadge": "ホイットニー版",
+        "rightBadge": "カントリー歌手",
+        "stat": "ドリー・パートン"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "作者",
+              "icon": "mic",
+              "title": "カントリー歌手ドリー・パートン",
+              "sub": "アメリカのカントリー界を代表",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "きっかけ",
+              "icon": "heart",
+              "title": "かつてのパートナーとの別離",
+              "sub": "別れにあたって生まれた歌",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "badge": "誕生",
+              "icon": "music",
+              "title": "自ら作詞作曲した楽曲",
+              "sub": "『オールウェイズ・ラヴ・ユー』",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {
+            "month": "原曲を発売",
+            "day": "1974",
+            "sub": "ドリー・パートン",
+            "note": "カントリー1位",
+            "color": "#38BDF8"
+          },
+          "right": {
+            "month": "カバー",
+            "day": "1992",
+            "sub": "ホイットニー",
+            "note": "映画の主題歌に",
+            "color": "#FFDA4D"
+          },
+          "jumpLabel": "約18年後",
+          "footer": "ホイットニー版は約18年越しのカバーだった！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "映画『ボディガード』主題歌",
+          "bigScore": "全米14週1位",
+          "scoreSub": "1992年・ホイットニーが歌い上げたカバー",
+          "color": "#F472B6",
+          "rows": [
+            {
+              "k": "歌い手",
+              "v": "ホイットニー・ヒューストン",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "世界での反響",
+              "v": "世界的ベストセラー",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sng-aogeba-toutoshi-america": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "music",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "卒業唱歌",
+        "rightBadge": "1871年の楽譜集",
+        "stat": "原曲はアメリカ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1884年",
+              "icon": "music",
+              "title": "仰げば尊し",
+              "sub": "唱歌として発表",
+              "sub2": "卒業式の歌に",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "長年",
+              "icon": "warning",
+              "title": "作者不詳",
+              "sub": "原曲がわからない",
+              "sub2": "謎のまま",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "year": "かつての説",
+              "icon": "scroll",
+              "title": "スコットランド",
+              "sub": "民謡説なども",
+              "sub2": "有力視された",
+              "color": "#94A3B8",
+              "beat": 1
+            }
+          ],
+          "footer": "卒業式の定番曲の原曲は長年の謎だった"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            -165.0,
+            46.0
+          ],
+          "scale": 205,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "highlightCountries": [
+            {
+              "name": "United States of America",
+              "color": "#0EA5E9"
+            },
+            {
+              "name": "Japan",
+              "color": "#FB7185"
+            }
+          ],
+          "labels": [
+            {
+              "lon": -100.0,
+              "lat": 44.5,
+              "text": "アメリカ",
+              "color": "#E0F2FE",
+              "size": 18,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": 139.7,
+              "lat": 35.7,
+              "label": "仰げば尊し",
+              "sub": "1884年発表",
+              "color": "#FB7185",
+              "dx": 30,
+              "dy": 56,
+              "beat": 0
+            },
+            {
+              "lon": -98.0,
+              "lat": 38.5,
+              "label": "The Song Echo",
+              "sub": "1871年に米国で出版",
+              "color": "#FFDA4D",
+              "dx": -20,
+              "dy": 60,
+              "beat": 1
+            }
+          ],
+          "routes": [
+            {
+              "points": [
+                [
+                  -98.0,
+                  38.5
+                ],
+                [
+                  139.7,
+                  35.7
+                ]
+              ],
+              "color": "#FFDA4D",
+              "style": "dashed",
+              "label": "同じ旋律！",
+              "beat": 1,
+              "animated": true,
+              "labelAt": [
+                -161.0,
+                57.5
+              ]
+            }
+          ],
+          "chips": [
+            {
+              "text": "2011年1月 桜井雅人が原曲を突き止める",
+              "color": "#38BDF8",
+              "beat": 0
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "→",
+          "left": {
+            "badge": "原曲 1871年",
+            "icon": "scroll",
+            "title": "学校の終わりのための歌",
+            "big": "アメリカ",
+            "desc": "原題を日本語に訳すと",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "日本 1884年",
+            "icon": "music",
+            "title": "仰げば尊し",
+            "big": "卒業式の定番",
+            "desc": "海を越えて歌い継がれる",
+            "color": "#FFDA4D",
+            "beat": 1
+          }
+        }
+      }
+    ]
+  },
+  "sng-bohemian-rhapsody-mongolian": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "letter",
+        "color": "#FFDA4D",
+        "secondary": "#A78BFA",
+        "leftBadge": "クイーンの名曲",
+        "rightBadge": "直筆メモ",
+        "stat": "最初はモンゴリアン"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "letter",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#FB7185",
+          "subjectLabel": "フレディ直筆のメモ",
+          "callouts": [
+            {
+              "title": "航空会社のメモ用紙",
+              "sub": "1974年の走り書き",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "モンゴリアン",
+              "sub": "最初に書かれた仮題",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "title": "取り消し線",
+              "sub": "線を引いて書き直し",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            60.0,
+            47.0
+          ],
+          "scale": 330,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "highlightCountries": [
+            {
+              "name": "Mongolia",
+              "color": "#64748B"
+            },
+            {
+              "name": "Czechia",
+              "color": "#C084FC"
+            }
+          ],
+          "pins": [
+            {
+              "lon": 103.0,
+              "lat": 46.8,
+              "label": "モンゴリアン",
+              "sub": "当初の仮題（没）",
+              "color": "#94A3B8",
+              "dx": -10,
+              "dy": 58,
+              "beat": 0
+            },
+            {
+              "lon": 14.8,
+              "lat": 49.9,
+              "label": "ボヘミアン",
+              "sub": "チェコの地方名",
+              "color": "#FFDA4D",
+              "dx": 30,
+              "dy": 58,
+              "beat": 0
+            }
+          ],
+          "routes": [
+            {
+              "points": [
+                [
+                  103.0,
+                  46.8
+                ],
+                [
+                  14.8,
+                  49.9
+                ]
+              ],
+              "color": "#FFDA4D",
+              "style": "dashed",
+              "animated": true,
+              "label": "書き直し",
+              "beat": 0,
+              "labelAt": [
+                60.6,
+                57.4
+              ]
+            }
+          ],
+          "chips": [
+            {
+              "text": "ボヘミアン ＝ 自由奔放な人",
+              "color": "#A78BFA",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "1975年発売のオペラ風大作",
+          "bigScore": "約6分",
+          "scoreSub": "オペラ風の展開を持つ異例の大作",
+          "color": "#A78BFA",
+          "rows": [
+            {
+              "k": "コーラス録音",
+              "v": "3週間",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "k": "重ねたトラック",
+              "v": "160以上",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sng-dancing-queen-sweden-king": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "heart",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "ABBAの代表曲",
+        "rightBadge": "国王の結婚",
+        "stat": "結婚祝いで初披露"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "公式初披露の舞台",
+          "bigScore": "1976.6.18",
+          "scoreSub": "国王カール16世グスタフとシルヴィア王妃の結婚祝い",
+          "color": "#38BDF8",
+          "rows": [
+            {
+              "k": "放送",
+              "v": "スウェーデン国営放送で中継",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "結婚祝い",
+            "sub": "国中が祝福",
+            "icon": "heart"
+          },
+          "nodes": [
+            {
+              "tag": "母国の王室",
+              "title": "国王と王妃",
+              "sub": "結婚を祝う場",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "母国のスター",
+              "title": "ABBA",
+              "sub": "スウェーデン出身",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "tag": "国中",
+              "title": "祝福ムード",
+              "sub": "名曲が華々しく登場",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {
+            "month": "1976年 発表",
+            "day": "13",
+            "sub": "か国で1位",
+            "note": "世界的な大ヒット",
+            "color": "#38BDF8"
+          },
+          "right": {
+            "month": "翌1977年",
+            "day": "1位",
+            "sub": "全米チャート",
+            "note": "Billboardで1位",
+            "color": "#FFDA4D"
+          },
+          "jumpLabel": "翌年",
+          "footer": "王室の祝いで生まれた名曲が世界のヒットに"
+        }
+      }
+    ]
+  },
+  "sng-doraemon-no-uta-lines": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "mic",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "主題歌",
+        "rightBadge": "曲中のセリフ",
+        "stat": "大山のぶ代"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＆",
+          "left": {
+            "badge": "歌詞",
+            "icon": "letter",
+            "title": "公募で採用",
+            "big": "中学生の案",
+            "desc": "当時中学2年生",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "曲中のセリフ",
+            "icon": "mic",
+            "title": "ドラえもんのセリフ",
+            "big": "別の人が考案",
+            "desc": "曲の途中に入る",
+            "color": "#FFDA4D",
+            "beat": 1
+          }
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "mic",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "大山のぶ代",
+          "callouts": [
+            {
+              "title": "セリフをすべて考案",
+              "sub": "ひみつ道具を紹介",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "初代の声優",
+              "sub": "ドラえもん役",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "26年間演じた",
+              "sub": "1979年から担当",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "主題歌",
+            "sub": "1979年発表",
+            "icon": "music"
+          },
+          "nodes": [
+            {
+              "tag": "作曲",
+              "title": "菊池俊輔",
+              "sub": "『仮面ライダー』も",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "歌",
+              "title": "大杉久美子",
+              "sub": "アニソン歌手",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "tag": "歌詞",
+              "title": "中学生の案",
+              "sub": "公募で採用",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "tag": "セリフ",
+              "title": "大山のぶ代",
+              "sub": "ひみつ道具の紹介",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sng-hotaru-no-hikari-scotland": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "music",
+        "color": "#FFDA4D",
+        "secondary": "#34D399",
+        "leftBadge": "卒業式の定番",
+        "rightBadge": "蛍の光の原曲",
+        "stat": "スコットランド民謡"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            -3.0,
+            55.0
+          ],
+          "scale": 2100,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "highlightCountries": [
+            {
+              "name": "United Kingdom",
+              "color": "#0E7490"
+            }
+          ],
+          "labels": [
+            {
+              "lon": -1.6,
+              "lat": 52.6,
+              "text": "イギリス",
+              "color": "#CFFAFE",
+              "size": 17,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": -4.2,
+              "lat": 56.8,
+              "label": "スコットランド",
+              "sub": "イギリス北部",
+              "color": "#FFDA4D",
+              "dx": 70,
+              "dy": -40,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "原曲『オールド・ラング・サイン』",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "text": "詩人ロバート・バーンズが歌詞をまとめた",
+              "color": "#FFDA4D",
+              "beat": 0
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "原曲",
+              "icon": "music",
+              "title": "民謡の旋律",
+              "sub": "スコットランド",
+              "sub2": "に伝わる伝統",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "year": "日本語詞",
+              "icon": "letter",
+              "title": "稲垣千頴",
+              "sub": "中国の故事",
+              "sub2": "「蛍雪の功」",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "1881年",
+              "icon": "book",
+              "title": "『蛍』の題",
+              "sub": "小学唱歌集初編",
+              "sub2": "に収められる",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "スコットランドの旋律に日本語の歌詞"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "欧米",
+            "icon": "star",
+            "title": "年越しの歌",
+            "big": "大晦日",
+            "desc": "別れと再会の歌",
+            "color": "#34D399",
+            "beat": 0
+          },
+          "right": {
+            "badge": "日本",
+            "icon": "music",
+            "title": "蛍の光",
+            "big": "別れの歌",
+            "desc": "卒業式などで歌う",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "同じ旋律が国ごとに違う場面で愛される"
+        }
+      }
+    ]
+  },
+  "sng-ihoujin-shiroi-asa": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "music",
+        "color": "#FFDA4D",
+        "secondary": "#FB923C",
+        "leftBadge": "久保田早紀",
+        "rightBadge": "デビュー曲",
+        "stat": "元の題は『白い朝』"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            139.47,
+            35.69
+          ],
+          "scale": 16000,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [
+            139.44,
+            35.68
+          ],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {
+              "name": "東京都",
+              "color": "#0369A1"
+            }
+          ],
+          "pins": [
+            {
+              "lon": 139.441,
+              "lat": 35.684,
+              "label": "国立市",
+              "sub": "久保田早紀の故郷",
+              "color": "#FFDA4D",
+              "dx": 40,
+              "dy": -56,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "並木道や中央線の車窓の光景",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "text": "車窓から見た子供たちの姿",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 1,
+          "fromTag": "元の題名",
+          "fromText": "白い朝",
+          "fromSub": "故郷の日常の景色",
+          "toTag": "改題後",
+          "toText": "異邦人",
+          "toSub": "シルクロードがテーマ",
+          "explainTitle": "CMソング採用で酒井政利が改題",
+          "explainSub": "異国情緒を打ち出し、詞も書き直し"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "1979年のデビュー曲",
+          "bigScore": "大ヒット",
+          "scoreSub": "『異邦人 -シルクロードのテーマ-』",
+          "color": "#FB923C",
+          "rows": [
+            {
+              "k": "原点",
+              "v": "身近な朝の景色",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "k": "変身後",
+              "v": "遠いシルクロードの歌",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sng-kawa-no-nagare-east-river": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "wave",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "美空ひばり",
+        "rightBadge": "ニューヨーク",
+        "stat": "イースト川"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            -75.5,
+            40.8
+          ],
+          "scale": 2600,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [
+            -74.0,
+            40.7
+          ],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {
+              "name": "United States of America",
+              "color": "#0E7490"
+            }
+          ],
+          "pins": [
+            {
+              "lon": -73.97,
+              "lat": 40.75,
+              "label": "ニューヨーク",
+              "sub": "作詞当時に滞在",
+              "color": "#FFDA4D",
+              "dx": -40,
+              "dy": -56,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "作詞・秋元康",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "text": "カフェから眺めたイースト川",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "wave",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "イースト川",
+          "callouts": [
+            {
+              "title": "マンハッタンの東",
+              "sub": "島の東側を流れる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "ブルックリン橋",
+              "sub": "この川に架かる橋",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "厳密には「海峡」",
+              "sub": "名前は「川」でも",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "作詞",
+              "icon": "heart",
+              "title": "望郷の念",
+              "sub": "遠い異国の地で",
+              "sub2": "詞を書き上げる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "当初",
+              "icon": "warning",
+              "title": "スタッフ案",
+              "sub": "シングルには",
+              "sub2": "別の曲を検討",
+              "color": "#94A3B8",
+              "beat": 1
+            },
+            {
+              "year": "決定",
+              "icon": "star",
+              "title": "本人の希望",
+              "sub": "ひばりの強い希望",
+              "sub2": "最後のシングルに",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "日本を代表する名曲の川はニューヨークに"
+        }
+      }
+    ]
+  },
+  "sng-last-christmas-meaning": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "star",
+        "color": "#FB7185",
+        "secondary": "#34D399",
+        "leftBadge": "ワム!の名曲",
+        "rightBadge": "Last Christmas",
+        "stat": "去年のクリスマス"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "よく知られる意味",
+            "icon": "cross",
+            "title": "last＝最後の",
+            "sub": "だけではない",
+            "note": "もう一つの意味がある",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "題名の意味",
+            "icon": "check",
+            "title": "last＝すぐ前の",
+            "sub": "last year＝去年",
+            "note": "✓ 去年のクリスマス",
+            "color": "#34D399"
+          },
+          "footer": "『ラスト・クリスマス』＝「去年のクリスマス」"
+        }
+      },
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {
+            "month": "去年のクリスマス",
+            "day": "失恋",
+            "sub": "心を捧げた相手に",
+            "note": "振られてしまう",
+            "color": "#94A3B8"
+          },
+          "right": {
+            "month": "今年のクリスマス",
+            "day": "願い",
+            "sub": "特別な人に心を",
+            "note": "今年こそは渡したい",
+            "color": "#FB7185"
+          },
+          "jumpLabel": "1年後",
+          "footer": "去年の失恋と今年への思いを歌う"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "『ラスト・クリスマス』の歩み",
+          "bigScore": "1984年発売",
+          "scoreSub": "当初の印税はエチオピア飢餓救済へ全額寄付",
+          "color": "#FB7185",
+          "rows": [
+            {
+              "k": "発売36年目",
+              "v": "2021年",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "k": "快挙",
+              "v": "初の全英1位！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sng-matsuken-samba-2-intro": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "clock",
+        "color": "#FFDA4D",
+        "secondary": "#F472B6",
+        "leftBadge": "マツケンサンバ",
+        "rightBadge": "着替えの時間",
+        "stat": "イントロ1分6秒"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1994年",
+              "icon": "film",
+              "title": "暴れん坊将軍",
+              "sub": "舞台の上演",
+              "sub2": "その終演後に",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "歌謡ショー",
+              "icon": "mic",
+              "title": "ショーで歌う",
+              "sub": "このために",
+              "sub2": "作られた曲",
+              "color": "#F472B6",
+              "beat": 0
+            },
+            {
+              "year": "想定",
+              "icon": "star",
+              "title": "舞台の段取り",
+              "sub": "レコード用では",
+              "sub2": "なかった！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "舞台の後の歌謡ショーのために誕生"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "person",
+              "title": "衣装の着替え",
+              "sub": "松平健が準備",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "star",
+              "title": "ダンサー入場",
+              "sub": "腰元ダンサーズが陣形",
+              "color": "#F472B6",
+              "beat": 1
+            },
+            {
+              "icon": "clock",
+              "title": "イントロ1分6秒",
+              "sub": "すべてが整うまでの時間",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "制作陣",
+            "sub": "舞台を知る2人",
+            "icon": "music"
+          },
+          "nodes": [
+            {
+              "tag": "作曲",
+              "title": "宮川彬良",
+              "sub": "長いイントロ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "振付",
+              "title": "真島茂樹",
+              "sub": "ダンスを担当",
+              "color": "#F472B6",
+              "beat": 0
+            },
+            {
+              "tag": "豆知識",
+              "title": "ボンゴ",
+              "sub": "歌詞のみ・演奏なし",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sng-mezase-pokemon-151": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "vinyl",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "1997年発売",
+        "rightBadge": "ヒット記念盤",
+        "stat": "151万枚突破記念"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "1997年 発売当初",
+            "icon": "building",
+            "title": "限定販売",
+            "sub": "ポケモン関連商品の取扱店",
+            "note": "売る店を限っていた",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "人気が爆発",
+            "icon": "vinyl",
+            "title": "112.8万枚",
+            "sub": "オリコン集計",
+            "note": "✓ 大ヒットに",
+            "color": "#FFDA4D"
+          },
+          "footer": "限定販売から一気に大ヒット曲へ"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "発売元",
+              "icon": "building",
+              "title": "メディアファクトリー",
+              "sub": "当時の発売元",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "非加盟",
+              "icon": "cross",
+              "title": "日本レコード協会に加盟せず",
+              "sub": "協会の外にいた",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "badge": "結果",
+              "icon": "warning",
+              "title": "公式の認定は受けられず",
+              "sub": "大ヒットしても",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "記念のゴールドディスク",
+          "bigScore": "151万枚突破",
+          "scoreSub": "初代ポケモンの総数にちなむ記念盤",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "初代ポケモンの総数",
+              "v": "151",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "k": "数に含まれる",
+              "v": "『赤・緑』のミュウ",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sng-my-way-french": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "vinyl",
+        "color": "#FFDA4D",
+        "secondary": "#60A5FA",
+        "leftBadge": "シナトラの名曲",
+        "rightBadge": "シャンソン",
+        "stat": "フランス語"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "1967年 クロード・フランソワ",
+          "bigScore": "フランス語",
+          "scoreSub": "原曲『コム・ダビチュード』",
+          "color": "#60A5FA",
+          "rows": [
+            {
+              "k": "ジャンル",
+              "v": "シャンソン",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "k": "題名の意味",
+              "v": "「いつものように」",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            2.8,
+            45.0
+          ],
+          "scale": 1800,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "highlightCountries": [
+            {
+              "name": "France",
+              "color": "#3B82F6"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 2.4,
+              "lat": 47.0,
+              "text": "フランス",
+              "color": "#DBEAFE",
+              "size": 20,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": 5.0,
+              "lat": 43.7,
+              "label": "南フランス",
+              "sub": "休暇中に原曲を聴く",
+              "color": "#FFDA4D",
+              "dx": -30,
+              "dy": 48,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "ポール・アンカが権利を取得",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "text": "シナトラを想定して英語詞",
+              "color": "#60A5FA",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "名曲",
+            "sub": "マイ・ウェイ",
+            "icon": "vinyl"
+          },
+          "nodes": [
+            {
+              "tag": "1969年",
+              "title": "シナトラ",
+              "sub": "世界的な名曲に",
+              "color": "#60A5FA",
+              "beat": 0
+            },
+            {
+              "tag": "原曲",
+              "title": "シャンソン",
+              "sub": "フランス生まれ",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "tag": "英語詞",
+              "title": "ポール・アンカ",
+              "sub": "世界中で歌われる",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sng-shonen-jidai-kazeazami": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flower",
+        "color": "#A78BFA",
+        "secondary": "#FFDA4D",
+        "leftBadge": "井上陽水",
+        "rightBadge": "少年時代",
+        "stat": "陽水の造語"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＆",
+          "left": {
+            "badge": "1番の歌詞",
+            "icon": "flower",
+            "title": "風あざみ",
+            "big": "造語",
+            "desc": "辞書にも図鑑にもない",
+            "color": "#A78BFA",
+            "beat": 0
+          },
+          "right": {
+            "badge": "2番の歌詞",
+            "icon": "moon",
+            "title": "宵かがり",
+            "big": "造語",
+            "desc": "これも実在しない言葉",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "どちらも井上陽水が作った言葉"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "実在",
+              "icon": "flower",
+              "title": "オニアザミがあるなら",
+              "sub": "実在する植物",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "発想",
+              "icon": "lightbulb",
+              "title": "風あざみもあるだろう",
+              "sub": "陽水が後に語った言葉",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "badge": "自由",
+              "icon": "book",
+              "title": "使ってはいけない法律もない",
+              "sub": "辞書にない言葉でも",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "依頼",
+              "icon": "clapper",
+              "title": "映画の主題歌",
+              "sub": "藤子不二雄Ⓐが",
+              "sub2": "陽水に直接依頼",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "詩",
+              "icon": "letter",
+              "title": "自作の詩",
+              "sub": "藤子不二雄Ⓐが",
+              "sub2": "陽水に渡す",
+              "color": "#94A3B8",
+              "beat": 1
+            },
+            {
+              "year": "完成",
+              "icon": "music",
+              "title": "書き下ろし",
+              "sub": "歌詞は陽水が",
+              "sub2": "新たに書いた",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "映画『少年時代』の主題歌として1990年に発売"
+        }
+      }
+    ]
+  },
+  "sng-smoke-on-the-water-fire": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flame",
+        "color": "#FB923C",
+        "secondary": "#A78BFA",
+        "leftBadge": "ロックの名曲",
+        "rightBadge": "実話が題材",
+        "stat": "カジノの火災"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1971年12月",
+              "icon": "mic",
+              "title": "ザッパのライブ",
+              "sub": "モントルーの",
+              "sub2": "カジノで開催",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "その最中",
+              "icon": "bolt",
+              "title": "信号拳銃",
+              "sub": "観客が天井へ",
+              "sub2": "発射",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "year": "結果",
+              "icon": "flame",
+              "title": "会場が全焼",
+              "sub": "カジノは",
+              "sub2": "焼け落ちた",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ],
+          "footer": "スイス・モントルーで起きた実際の火災"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            7.3,
+            46.6
+          ],
+          "scale": 8000,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "highlightCountries": [
+            {
+              "name": "Switzerland",
+              "color": "#DC2626"
+            }
+          ],
+          "zones": [
+            {
+              "lon": 6.5,
+              "lat": 46.42,
+              "radiusPx": 40,
+              "color": "#38BDF8",
+              "label": "レマン湖",
+              "labelDy": -50,
+              "fontSize": 17,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": 6.91,
+              "lat": 46.43,
+              "label": "モントルー",
+              "sub": "カジノが全焼",
+              "color": "#FB923C",
+              "dx": 50,
+              "dy": 60,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "対岸のホテルから一部始終を目撃",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "text": "湖面に漂う煙がそのまま題名に",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "1972年発表",
+          "bigScore": "マシン・ヘッド",
+          "scoreSub": "この曲を収めたアルバム",
+          "color": "#A78BFA",
+          "rows": [
+            {
+              "k": "名物",
+              "v": "ロック史上屈指のギターリフ",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "k": "今も",
+              "v": "世界中で演奏される",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sng-take-on-me-rotoscope": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "film",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "a-ha",
+        "rightBadge": "伝説のMV",
+        "stat": "ロトスコープ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "撮影",
+              "icon": "clapper",
+              "title": "実写フィルムを撮る",
+              "sub": "人の動きを撮影",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "トレース",
+              "icon": "brush",
+              "title": "1コマずつなぞって絵に",
+              "sub": "絵に描き起こす",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "badge": "特徴",
+              "icon": "runner",
+              "title": "絵なのに動きがリアル",
+              "sub": "人の動きをそのまま写す",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "監督 スティーブ・バロン",
+          "bigScore": "6か月",
+          "scoreSub": "実写と鉛筆画が行き来する映像",
+          "color": "#38BDF8",
+          "rows": [
+            {
+              "k": "映像",
+              "v": "手描きと現実が溶け合う",
+              "color": "#A78BFA",
+              "beat": 1
+            },
+            {
+              "k": "反響",
+              "v": "視聴者に大きな衝撃",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "MV",
+            "sub": "6部門制覇",
+            "icon": "trophy"
+          },
+          "nodes": [
+            {
+              "tag": "1986年",
+              "title": "MTVアワード",
+              "sub": "6部門を制覇",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "tag": "1985年",
+              "title": "全米1位",
+              "sub": "楽曲が獲得",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "tag": "決め手",
+              "title": "世界的ヒット",
+              "sub": "MVが決定づけた",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sng-tentai-kansoku-dokkoisho": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "telescope",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "天体観測",
+        "rightBadge": "仮タイトル",
+        "stat": "どっこいしょ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "道具",
+              "icon": "gear",
+              "title": "シーケンサーで伴奏を組む",
+              "sub": "藤原基央の「音楽遊び」",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "誕生",
+              "icon": "music",
+              "title": "遊びの中から曲が生まれる",
+              "sub": "ボーカル藤原基央",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "badge": "仮タイトル",
+              "icon": "star",
+              "title": "『どっこいしょ』",
+              "sub": "制作中の呼び名",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "≠",
+          "left": {
+            "badge": "仮歌",
+            "icon": "mic",
+            "title": "どっこいしょ",
+            "big": "掛け声",
+            "desc": "重い物を持ち上げる",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          "right": {
+            "badge": "曲の題名",
+            "icon": "telescope",
+            "title": "天体観測",
+            "big": "星と夜空",
+            "desc": "まったく無関係",
+            "color": "#38BDF8",
+            "beat": 1
+          },
+          "footer": "旋律の一部を「どっこいしょ」と歌っていた"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 1,
+          "fromTag": "仮タイトル",
+          "fromText": "どっこいしょ",
+          "fromSub": "制作中の呼び名",
+          "toTag": "2001年",
+          "toText": "『天体観測』",
+          "toSub": "バンドの代表曲",
+          "explainTitle": "箱根で歌詞を書き上げて完成",
+          "explainSub": "BUMP OF CHICKENを象徴する名曲に"
+        }
+      }
+    ]
+  },
+  "sng-time-after-time-sf-film": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "tv",
+        "color": "#FFDA4D",
+        "secondary": "#F472B6",
+        "leftBadge": "名曲の題名",
+        "rightBadge": "テレビ雑誌",
+        "stat": "映画の題名"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "制作中",
+              "icon": "vinyl",
+              "title": "デビュー盤",
+              "sub": "アルバムの",
+              "sub2": "制作が進む",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "課題",
+              "icon": "warning",
+              "title": "あと1曲",
+              "sub": "収録曲が",
+              "sub2": "もう1曲必要",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "year": "共作",
+              "icon": "music",
+              "title": "2人で作曲",
+              "sub": "ローパーと",
+              "sub2": "ロブ・ハイマン",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "足りない1曲として生まれた名曲"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 1,
+          "fromTag": "1979年のSF映画",
+          "fromText": "映画",
+          "fromSub": "テレビ雑誌で発見",
+          "toTag": "そのまま採用",
+          "toText": "曲名",
+          "toSub": "同じ題名に",
+          "explainTitle": "『タイム・アフター・タイム』",
+          "explainSub": "テレビ雑誌で見た映画の題名をそのまま曲名に"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "1984年",
+          "bigScore": "全米1位",
+          "scoreSub": "デモ録音なしでスタジオ収録",
+          "color": "#F472B6",
+          "rows": [
+            {
+              "k": "カバー",
+              "v": "マイルス・デイヴィス",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "k": "肩書き",
+              "v": "ジャズの巨匠",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sng-yesterday-scrambled-egg": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "music",
+        "color": "#FFDA4D",
+        "secondary": "#FB923C",
+        "leftBadge": "ビートルズ",
+        "rightBadge": "イエスタデイ",
+        "stat": "Scrambled Egg"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "睡眠中",
+              "icon": "moon",
+              "title": "夢の中でメロディを聴く",
+              "sub": "ポール・マッカートニー",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "badge": "急いで",
+              "icon": "clock",
+              "title": "忘れないうちにコードを探す",
+              "sub": "旋律を逃さない",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "badge": "完成",
+              "icon": "music",
+              "title": "曲の形に仕上げる",
+              "sub": "のちの『イエスタデイ』",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 1,
+          "fromTag": "仮の題名",
+          "fromText": "卵料理",
+          "fromSub": "スクランブル・エッグ",
+          "toTag": "正式な題名",
+          "toText": "イエスタデイ",
+          "toSub": "1965年発表",
+          "explainTitle": "歌詞と題名がなかなか決まらず",
+          "explainSub": "メンバー内では朝食の卵料理の名で呼んだ"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "ビートルズ『イエスタデイ』",
+          "bigScore": "最多カバー曲",
+          "scoreSub": "世界で最も多くカバーされた曲に認定",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "仮題",
+              "v": "スクランブル・エッグ",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "k": "由来",
+              "v": "朝食の卵料理",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
   }
 }

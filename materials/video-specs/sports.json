@@ -1286,5 +1286,1951 @@
         }
       }
     ]
+  },
+  "spg-cycling-merckx": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "trophy",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "ベルギーの選手",
+        "rightBadge": "史上最高の選手",
+        "stat": "異名「カニバル」"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "あらゆるレースを勝ち尽くした",
+          "bigScore": "各5度制覇",
+          "scoreSub": "ツール・ド・フランスとジロ・デ・イタリア",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "ツール・ド・フランス",
+              "v": "5勝",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "ジロ・デ・イタリア",
+              "v": "5勝",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "k": "ブエルタ／世界選手権",
+              "v": "1勝／3勝",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 1,
+          "fromTag": "勝利への貪欲さ",
+          "fromText": "常に勝ちを狙う",
+          "fromSub": "大会の大小を問わず",
+          "toTag": "あだ名「カニバル」",
+          "toText": "人食い",
+          "toSub": "勝利を譲らない姿から",
+          "explainTitle": "ライバルに勝利を譲らない男",
+          "explainSub": "その貪欲さから「人食い」と呼ばれた"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "trophy",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#FB7185",
+          "subjectLabel": "エディ・メルクス",
+          "callouts": [
+            {
+              "title": "通算500勝以上",
+              "sub": "とてつもない勝利数",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "史上最高の選手",
+              "sub": "ロードレース界で称賛",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "勝利を求めた情熱",
+              "sub": "怖いあだ名の裏側",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "spg-oly-1924-nurmi": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "runner",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "長距離の王者",
+        "rightBadge": "時計を手に走る",
+        "stat": "パーヴォ・ヌルミ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "clock",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "パーヴォ・ヌルミ",
+          "callouts": [
+            {
+              "title": "ストップウォッチ",
+              "sub": "レース中も手に持つ",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "ペースを確認",
+              "sub": "確かめながら走る",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "圧倒的な強さ",
+              "sub": "空飛ぶフィンランド人",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "1924年パリ五輪の離れ業",
+          "bigScore": "約1時間で2冠",
+          "scoreSub": "1500mと5000mの両方で優勝",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "この大会の金メダル",
+              "v": "5個",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "k": "得意種目",
+              "v": "長距離で無類の強さ",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "3大会",
+              "icon": "medal",
+              "title": "金9・銀3",
+              "sub": "輝かしい成績",
+              "sub2": "1920〜1928年",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "year": "1924年",
+              "icon": "runner",
+              "title": "パリで5冠",
+              "sub": "約1時間で2冠",
+              "sub2": "長距離の伝説",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "1952年",
+              "icon": "flame",
+              "title": "聖火点火者",
+              "sub": "母国ヘルシンキ",
+              "sub2": "五輪で大役",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ],
+          "footer": "時計を味方に記録へ挑んだ長距離の伝説"
+        }
+      }
+    ]
+  },
+  "spg-oly-1928-sonja-henie": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "medal",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "ノルウェー",
+        "rightBadge": "女子フィギュア",
+        "stat": "史上唯一の3連覇"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "氷上の女王の記録",
+          "bigScore": "五輪3連覇",
+          "scoreSub": "女子シングル史上唯一（1928年〜3大会）",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "五輪の金メダル",
+              "v": "3大会連続",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "世界選手権",
+              "v": "10連覇",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "当時の主流",
+            "icon": "cross",
+            "title": "長いスカート",
+            "sub": "女子フィギュアの定番",
+            "note": "それまでの衣装",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "ヘニーの革新",
+            "icon": "star",
+            "title": "短いスカート",
+            "sub": "＋白いスケート靴",
+            "note": "✓ 華やかな演技で人気",
+            "color": "#FFDA4D"
+          },
+          "footer": "白い靴と短い衣装で女子フィギュアを一新！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "引退",
+              "icon": "medal",
+              "title": "競技を引退",
+              "sub": "五輪3連覇の女王",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "渡米",
+              "icon": "film",
+              "title": "ハリウッドのスター女優に",
+              "sub": "映画界へ転身",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "badge": "頂点",
+              "icon": "star",
+              "title": "スケートを見せる映画で人気",
+              "sub": "2つの世界で頂点を極める",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "spg-oly-1956-latynina": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "medal",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "ソ連の体操女王",
+        "rightBadge": "48年間最多",
+        "stat": "通算18個のメダル"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "1956年からの3大会の合計",
+          "bigScore": "18個",
+          "scoreSub": "金9・銀5・銅4の五輪メダル",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "金メダル",
+              "v": "9個",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "k": "最後の大会",
+              "v": "1964年 東京五輪",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {
+            "month": "ラチニナ",
+            "day": "1964",
+            "sub": "通算18個",
+            "note": "五輪史上最多に",
+            "color": "#FFDA4D"
+          },
+          "right": {
+            "month": "フェルプス",
+            "day": "2012",
+            "sub": "記録を更新",
+            "note": "それまで最多",
+            "color": "#38BDF8"
+          },
+          "jumpLabel": "48年間",
+          "footer": "男女・競技を問わず48年間トップの大記録！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "medal",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#FB7185",
+          "subjectLabel": "ラリサ・ラチニナ",
+          "callouts": [
+            {
+              "title": "女子選手の最多",
+              "sub": "今も語り継がれる記録",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "種目の多い体操",
+              "sub": "3大会にわたり活躍",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "ソ連の体操女王",
+              "sub": "ウクライナ出身",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "spg-oly-1960-muhammad-ali": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "medal",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "ローマ五輪",
+        "rightBadge": "本名はクレイ",
+        "stat": "モハメド・アリ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "カシアス・クレイの戦績",
+          "bigScore": "18歳で金",
+          "scoreSub": "1960年ローマ五輪 ライトヘビー級",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "プロ転向後",
+              "v": "世界ヘビー級王座 3度",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "1960年",
+              "icon": "medal",
+              "title": "カシアス・クレイ",
+              "sub": "本名でローマ五輪の金",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "改宗",
+              "icon": "star",
+              "title": "モハメド・アリへ改名",
+              "sub": "プロ転向後にイスラム教へ改宗",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "badge": "称賛",
+              "icon": "runner",
+              "title": "蝶のように舞い、蜂のように刺す",
+              "sub": "軽やかな動きを表す言葉",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "flame",
+          "iconColor": "#FB923C",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "1996年アトランタ五輪",
+          "callouts": [
+            {
+              "title": "聖火の最終点火者",
+              "sub": "開会式で大役",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "ローマから36年",
+              "sub": "再び五輪の舞台へ",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "伝説の物語",
+              "sub": "五輪から始まった",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "spg-oly-1994-koss": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "medal",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "地元ノルウェー",
+        "rightBadge": "賞金を寄付",
+        "stat": "全種目世界新で3冠"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "medal",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#38BDF8",
+          "subjectLabel": "1994年リレハンメル",
+          "callouts": [
+            {
+              "title": "3種目を制覇",
+              "sub": "1500mから10000mまで",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "すべて世界新記録",
+              "sub": "3種目とも記録更新",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "title": "地元の大声援",
+              "sub": "完璧な滑りで応えた",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "賞金",
+              "icon": "coin",
+              "title": "五輪で得た賞金",
+              "sub": "3冠の金メダリスト",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "badge": "寄付",
+              "icon": "heart",
+              "title": "慈善団体へ寄付",
+              "sub": "競技の外での行動",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "badge": "反響",
+              "icon": "globe",
+              "title": "世界中の心を動かす",
+              "sub": "結果だけでなく行動でも",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "コスが創設した国際NGO",
+          "bigScore": "ライト・トゥ・プレイ",
+          "scoreSub": "スポーツや遊びを通じて子どもを支援",
+          "color": "#34D399",
+          "rows": [
+            {
+              "k": "方法",
+              "v": "スポーツや遊び",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "k": "支援の対象",
+              "v": "世界の子どもたち",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "spg-oly-2000-thorpe": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "wave",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "足のサイズ35cm",
+        "rightBadge": "人間魚雷",
+        "stat": "イアン・ソープ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "イアン・ソープの武器と実績",
+          "bigScore": "足35cm",
+          "scoreSub": "足ひれのような推進力を生む",
+          "color": "#38BDF8",
+          "rows": [
+            {
+              "k": "地元シドニー五輪",
+              "v": "金メダル3個",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "k": "そのときの年齢",
+              "v": "17歳",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "fish",
+              "title": "黒いサメ肌水着",
+              "sub": "全身を覆う水着",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "wave",
+              "title": "力強い泳ぎ",
+              "sub": "世界中が注目",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "icon": "rocket",
+              "title": "愛称「ソーピード」",
+              "sub": "ソープ＋トーピード（魚雷）",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "シドニー五輪（2000年）",
+              "val": "金3個",
+              "num": 3,
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "label": "アテネ五輪（2004年）",
+              "val": "金2個",
+              "num": 2,
+              "sub": "自由形2冠",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "label": "五輪通算",
+              "val": "金5個",
+              "num": 5,
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "競泳界を代表するスター・イアン・ソープ"
+        }
+      }
+    ]
+  },
+  "spg-oly-2016-vanniekerk": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "runner",
+        "color": "#FFDA4D",
+        "secondary": "#34D399",
+        "leftBadge": "リオ五輪400m",
+        "rightBadge": "第8レーン",
+        "stat": "43秒03の世界新"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "400m",
+              "icon": "runner",
+              "title": "外側のレーンほど前から出走",
+              "sub": "一番外が第8レーン",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "視界",
+              "icon": "eye",
+              "title": "8レーンはライバルが見えない",
+              "sub": "前に誰もいない状態",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "badge": "不利",
+              "icon": "warning",
+              "title": "目標なしで自分のペースを守る",
+              "sub": "不利とされる位置",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "2016年リオ五輪 男子400m",
+          "bigScore": "43秒03",
+          "scoreSub": "17年ぶりの世界新記録で金メダル",
+          "color": "#34D399",
+          "rows": [
+            {
+              "k": "塗り替えた記録",
+              "v": "マイケル・ジョンソン",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "k": "走ったレーン",
+              "v": "不利な第8レーン",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "100m",
+              "val": "9秒台",
+              "num": 100,
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "label": "200m",
+              "val": "19秒台",
+              "num": 200,
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "label": "400m",
+              "val": "43秒台",
+              "num": 400,
+              "color": "#FFDA4D",
+              "beat": 0
+            }
+          ],
+          "footer": "3つをそろえたのは史上初！"
+        }
+      }
+    ]
+  },
+  "spg-oly-2024-noah-lyles": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "runner",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "パリ五輪100m",
+        "rightBadge": "写真判定",
+        "stat": "0.005秒差で金"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "パリ五輪 男子100m決勝",
+          "bigScore": "9秒79",
+          "scoreSub": "ライルズとトンプソンがともに同タイム",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "ノア・ライルズ",
+              "v": "9秒784",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "k": "キシェーン・トンプソン",
+              "v": "9秒789",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "判定",
+              "icon": "eye",
+              "title": "ゴールの瞬間を記録した写真",
+              "sub": "着順は写真判定で決定",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "ルール",
+              "icon": "runner",
+              "title": "胴体がラインに届いた順",
+              "sub": "陸上の着順の決め方",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "badge": "結果",
+              "icon": "check",
+              "title": "肉眼では分からない差を見極め",
+              "sub": "1000分の5秒差でライルズ",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "runner",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#38BDF8",
+          "subjectLabel": "ノア・ライルズ",
+          "callouts": [
+            {
+              "title": "米国勢20年ぶり",
+              "sub": "100mの金メダル",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "日本のアニメ好き",
+              "sub": "としても知られる",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "title": "個性あふれるスター",
+              "sub": "人気の存在",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "spg-olympics-1896-athens": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [
+          23.0,
+          38.6
+        ],
+        "scale": 2600,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [
+          23.73,
+          37.98
+        ],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {
+            "name": "Greece",
+            "color": "#0EA5E9"
+          }
+        ],
+        "labels": [
+          {
+            "lon": 22.0,
+            "lat": 39.6,
+            "text": "ギリシャ",
+            "color": "#E0F2FE",
+            "size": 18,
+            "beat": 0
+          }
+        ],
+        "pins": [
+          {
+            "lon": 23.73,
+            "lat": 37.98,
+            "label": "アテネ",
+            "sub": "1896年 第1回近代五輪",
+            "color": "#FFDA4D",
+            "dx": 40,
+            "dy": 46,
+            "beat": 0
+          }
+        ],
+        "chips": [
+          {
+            "text": "古代オリンピックの国ギリシャの首都",
+            "color": "#FFDA4D",
+            "beat": 0
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "提唱",
+              "icon": "person",
+              "title": "ピエール・ド・クーベルタン男爵",
+              "sub": "フランスから近代五輪を提唱",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "舞台",
+              "icon": "temple",
+              "title": "古代オリンピック発祥の地",
+              "sub": "第1回はギリシャに決定",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "badge": "開幕",
+              "icon": "flame",
+              "title": "1896年 アテネで第1回",
+              "sub": "近代オリンピックの始まり",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "第1回近代オリンピック（1896年）",
+          "bigScore": "14か国",
+          "scoreSub": "選手は約240人・全員が男子",
+          "color": "#38BDF8",
+          "rows": [
+            {
+              "k": "大会の規模",
+              "v": "今と比べると小さな大会",
+              "color": "#94A3B8",
+              "beat": 1
+            },
+            {
+              "k": "その後",
+              "v": "世界の祭典へ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {
+            "month": "第1回大会",
+            "day": "1896",
+            "sub": "主会場",
+            "note": "大理石で再建",
+            "color": "#38BDF8"
+          },
+          "right": {
+            "month": "再び開催",
+            "day": "2004",
+            "sub": "アテネ五輪",
+            "note": "競技場が再び舞台",
+            "color": "#FFDA4D"
+          },
+          "jumpLabel": "再び！",
+          "footer": "大理石のパナシナイコ・スタジアム"
+        }
+      }
+    ]
+  },
+  "spg-rugby-allblacks-haka": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "ball",
+        "color": "#E2E8F0",
+        "secondary": "#FFDA4D",
+        "leftBadge": "試合前にハカ",
+        "rightBadge": "NZ代表",
+        "stat": "オールブラックス"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "person",
+          "iconColor": "#E2E8F0",
+          "iconAccent": "#94A3B8",
+          "subjectLabel": "NZ代表のユニフォーム",
+          "callouts": [
+            {
+              "title": "黒一色",
+              "sub": "上から下まで黒",
+              "color": "#E2E8F0",
+              "beat": 0
+            },
+            {
+              "title": "愛称の由来",
+              "sub": "オールブラックス",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "銀色のシダ",
+              "sub": "胸のシルバーファーン",
+              "color": "#94A3B8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "ハカ",
+            "sub": "伝統の舞",
+            "icon": "hand"
+          },
+          "nodes": [
+            {
+              "tag": "伝えてきた人々",
+              "title": "先住民マオリ",
+              "sub": "戦いの舞",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "動き",
+              "title": "声をそろえる",
+              "sub": "全員で力強く",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "tag": "動き",
+              "title": "体を打つ",
+              "sub": "スポーツ界屈指の名物",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1987年",
+              "icon": "trophy",
+              "title": "初代王者",
+              "sub": "第1回ラグビーW杯",
+              "sub2": "で優勝",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "2011年",
+              "icon": "medal",
+              "title": "2度目の優勝",
+              "sub": "W杯で再び",
+              "sub2": "頂点に",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "year": "2015年",
+              "icon": "star",
+              "title": "史上初の連覇",
+              "sub": "通算3度目の",
+              "sub2": "W杯優勝",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "W杯3度優勝を誇る強豪オールブラックス"
+        }
+      }
+    ]
+  },
+  "spj-npb-ichiro-210": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "ball",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "1994年",
+        "rightBadge": "登録名を変更",
+        "stat": "210安打"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "本名",
+            "icon": "person",
+            "title": "鈴木一朗",
+            "sub": "漢字の本名",
+            "note": "1994年に登録名を変更",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "1994年から",
+            "icon": "star",
+            "title": "イチロー",
+            "sub": "カタカナの登録名",
+            "note": "✓ 仰木彬監督が抜擢",
+            "color": "#FFDA4D"
+          },
+          "footer": "新しい名前でレギュラーとして大活躍"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "1994年シーズン",
+          "bigScore": "210安打",
+          "scoreSub": "史上初のシーズン200安打超え",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "打率",
+              "v": ".385",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "k": "首位打者",
+              "v": "ここから7年連続",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            -165.0,
+            42.0
+          ],
+          "scale": 205,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "highlightCountries": [
+            {
+              "name": "Japan",
+              "color": "#FB7185"
+            },
+            {
+              "name": "United States of America",
+              "color": "#0EA5E9"
+            }
+          ],
+          "pins": [
+            {
+              "lon": 138.5,
+              "lat": 36.5,
+              "label": "日本",
+              "sub": "シーズン210安打",
+              "color": "#FB7185",
+              "dx": 30,
+              "dy": 56,
+              "beat": 0
+            },
+            {
+              "lon": -98.0,
+              "lat": 39.0,
+              "label": "メジャー",
+              "sub": "シーズン262安打",
+              "color": "#FFDA4D",
+              "dx": -20,
+              "dy": 58,
+              "beat": 0
+            }
+          ],
+          "routes": [
+            {
+              "points": [
+                [
+                  138.5,
+                  36.5
+                ],
+                [
+                  -98.0,
+                  39.0
+                ]
+              ],
+              "color": "#FFDA4D",
+              "style": "dashed",
+              "label": "海を渡る",
+              "beat": 0,
+              "animated": true,
+              "labelAt": [
+                -161.0,
+                57.5
+              ]
+            }
+          ],
+          "chips": [
+            {
+              "text": "2025年 日本人初の米野球殿堂入り",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "spj-oly-1932-nishi": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "medal",
+        "color": "#FFDA4D",
+        "secondary": "#FB923C",
+        "leftBadge": "ロス五輪",
+        "rightBadge": "馬術",
+        "stat": "バロン西"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "person",
+              "title": "西竹一",
+              "sub": "陸軍の軍人",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "paw",
+              "title": "愛馬ウラヌス",
+              "sub": "大障害飛越に挑む",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "medal",
+              "title": "個人の金メダル",
+              "sub": "人馬一体の跳躍",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "temple",
+              "word": "男爵",
+              "meaning": "英語でバロン",
+              "lang": "生まれた家",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "person",
+              "word": "西",
+              "meaning": "西竹一",
+              "lang": "名字",
+              "color": "#38BDF8",
+              "beat": 0
+            }
+          ],
+          "resultTag": "アメリカでも人気",
+          "result": "バロン西",
+          "resultSub": "社交的な人柄で親しまれる"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            138.5,
+            28.0
+          ],
+          "scale": 1500,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "highlightCountries": [
+            {
+              "name": "Japan",
+              "color": "#475569"
+            }
+          ],
+          "pins": [
+            {
+              "lon": 141.32,
+              "lat": 24.78,
+              "label": "硫黄島",
+              "sub": "1945年 この地で戦死",
+              "color": "#FB7185",
+              "dx": 70,
+              "dy": -40,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "硫黄島の戦い（1945年）",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "text": "映画『硫黄島からの手紙』に描かれる",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "spj-oly-1936-maehata": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [
+          11.5,
+          50.6
+        ],
+        "scale": 1800,
+        "zoomFrom": 0.9,
+        "zoomTo": 1.0,
+        "highlightCountries": [
+          {
+            "name": "Germany",
+            "color": "#0EA5E9"
+          }
+        ],
+        "pins": [
+          {
+            "lon": 13.4,
+            "lat": 52.52,
+            "label": "ベルリン五輪",
+            "sub": "1936年 金メダル",
+            "color": "#FFDA4D",
+            "dx": 20,
+            "dy": 58,
+            "beat": 0
+          }
+        ],
+        "chips": [
+          {
+            "text": "日本人女性初の金メダル",
+            "color": "#FFDA4D",
+            "beat": 0
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {
+            "month": "1932年ロス五輪",
+            "day": "銀",
+            "sub": "わずか0.1秒差",
+            "note": "悔しい2位",
+            "color": "#94A3B8"
+          },
+          "right": {
+            "month": "1936年ベルリン",
+            "day": "金",
+            "sub": "4年越しの雪辱",
+            "note": "練習を重ねて",
+            "color": "#FFDA4D"
+          },
+          "jumpLabel": "4年後",
+          "footer": "0.1秒差の悔しさを胸に4年間練習を重ねた"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "mic",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#38BDF8",
+          "subjectLabel": "NHKの実況",
+          "callouts": [
+            {
+              "title": "河西三省アナ",
+              "sub": "レースを実況",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "前畑ガンバレ！",
+              "sub": "何度も繰り返す",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "title": "伝説の実況",
+              "sub": "今も語り継がれる",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "2大会連続のメダル",
+          "bigScore": "銀 → 金",
+          "scoreSub": "ロス五輪からベルリン五輪へ",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "1936年の金",
+              "v": "日本人女性初",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "k": "始まり",
+              "v": "女子スポーツの新たな歴史",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "spj-oly-1964-toyo-no-majo": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "ball",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "東京五輪",
+        "rightBadge": "女子バレー",
+        "stat": "東洋の魔女"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "person",
+              "title": "日紡貝塚の選手",
+              "sub": "チームの中心",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "flame",
+              "title": "鬼の大松",
+              "sub": "大松博文監督の猛特訓",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "icon": "trophy",
+              "title": "女子バレー日本代表",
+              "sub": "のちの東洋の魔女",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "武器",
+              "icon": "ball",
+              "title": "回転レシーブ",
+              "sub": "転がりながら",
+              "sub2": "ボールを拾う",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "快進撃",
+              "icon": "trophy",
+              "title": "連勝を重ねる",
+              "sub": "国際試合で",
+              "sub2": "勝ち続ける",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "year": "命名",
+              "icon": "globe",
+              "title": "東洋の魔女",
+              "sub": "海外メディアが",
+              "sub2": "そう呼んだ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "守備の武器が世界を驚かせた"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "1964年 東京五輪",
+          "bigScore": "初採用",
+          "scoreSub": "女子バレーは新しい競技",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "優勝を懸けた一戦",
+              "v": "宿敵ソ連を撃破",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "k": "結果",
+              "v": "初代の金メダル",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "spj-oly-2006-arakawa": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [
+          11.0,
+          43.6
+        ],
+        "scale": 1700,
+        "zoomFrom": 0.9,
+        "zoomTo": 1.0,
+        "highlightCountries": [
+          {
+            "name": "Italy",
+            "color": "#0EA5E9"
+          }
+        ],
+        "pins": [
+          {
+            "lon": 7.69,
+            "lat": 45.07,
+            "label": "トリノ五輪",
+            "sub": "2006年 アジア人初の金",
+            "color": "#FFDA4D",
+            "dx": 30,
+            "dy": 58,
+            "beat": 0
+          }
+        ],
+        "chips": [
+          {
+            "text": "フィギュア女子 荒川静香",
+            "color": "#FFDA4D",
+            "beat": 0
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "2006年 トリノ五輪",
+          "bigScore": "金メダル",
+          "scoreSub": "フィギュアでアジア人初",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "日本選手団のメダル",
+              "v": "唯一のメダル",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "person",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "荒川静香のフリー",
+          "callouts": [
+            {
+              "title": "トゥーランドット",
+              "sub": "フリーの曲",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "背中を反らす技",
+              "sub": "観客を魅了",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "流行語大賞",
+              "sub": "イナバウアーが大流行",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 1,
+          "fromTag": "考案したドイツの選手",
+          "fromText": "イナ・バウアー",
+          "fromSub": "人の名前",
+          "toTag": "技の名前",
+          "toText": "イナバウアー",
+          "toSub": "荒川さんの代名詞",
+          "explainTitle": "背中を大きく反らす形で披露",
+          "explainSub": "選手の名前が由来の技を自分の代名詞に"
+        }
+      }
+    ]
+  },
+  "spj-oly-2020-irie-sena": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "medal",
+        "color": "#FFDA4D",
+        "secondary": "#34D399",
+        "leftBadge": "東京五輪",
+        "rightBadge": "ボクシング",
+        "stat": "カエル研究へ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            136.6,
+            35.6
+          ],
+          "scale": 4200,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "highlightPrefectures": [
+            {
+              "name": "鳥取県",
+              "color": "#0369A1"
+            },
+            {
+              "name": "東京都",
+              "color": "#B45309"
+            }
+          ],
+          "pins": [
+            {
+              "lon": 133.33,
+              "lat": 35.43,
+              "label": "米子市",
+              "sub": "鳥取県出身",
+              "color": "#38BDF8",
+              "dx": -10,
+              "dy": 58,
+              "beat": 0
+            },
+            {
+              "lon": 139.69,
+              "lat": 35.69,
+              "label": "東京五輪",
+              "sub": "2021年 フェザー級",
+              "color": "#FFDA4D",
+              "dx": -10,
+              "dy": 58,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "きっかけは漫画『がんばれ元気』",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "text": "フェザー級で頂点に",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "東京五輪 ボクシング女子フェザー級",
+          "bigScore": "金メダル",
+          "scoreSub": "日本女子ボクシング史上初",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "その後",
+              "v": "一躍時の人に",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "現役時代",
+            "icon": "medal",
+            "title": "ボクシング",
+            "sub": "五輪金メダリスト",
+            "note": "大学卒業を機に引退",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "大学院へ",
+            "icon": "microscope",
+            "title": "カエルの研究",
+            "sub": "東京農工大学大学院",
+            "note": "✓ 意外な転身が話題に",
+            "color": "#34D399"
+          },
+          "footer": "大好きなことを貫く新しい道"
+        }
+      }
+    ]
+  },
+  "spj-sumo-futabayama-69": {
+    "v2": true,
+    "skin": "stadium",
+    "bgmStyle": "stadium",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "trophy",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "第35代横綱",
+        "rightBadge": "昭和の大横綱",
+        "stat": "69連勝"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "双葉山",
+              "val": "69連勝",
+              "num": 69,
+              "sub": "1936年から3年",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "label": "谷風",
+              "val": "63連勝",
+              "num": 63,
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "label": "白鵬",
+              "val": "63連勝",
+              "num": 63,
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ],
+          "footer": "今も破られない不滅の記録"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "受ける",
+              "icon": "hand",
+              "title": "相手を受け止める",
+              "sub": "受けて立つ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "先を取る",
+              "icon": "bolt",
+              "title": "先に有利な体勢を取る",
+              "sub": "これが「後の先」",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "badge": "結果",
+              "icon": "trophy",
+              "title": "3年間負けなし",
+              "sub": "完璧な取り口",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {
+            "month": "1939年1月",
+            "day": "69",
+            "sub": "連勝が止まる",
+            "note": "安藝ノ海に敗れる",
+            "color": "#94A3B8"
+          },
+          "right": {
+            "month": "その時の電報",
+            "day": "木鶏",
+            "sub": "ワレ未ダ木鶏タリ得ズ",
+            "note": "と伝えられる",
+            "color": "#FFDA4D"
+          },
+          "jumpLabel": "電報",
+          "footer": "敗れた日にも自分を省みた大横綱"
+        }
+      }
+    ]
   }
 }

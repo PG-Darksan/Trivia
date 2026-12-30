@@ -1824,5 +1824,2081 @@
         }
       }
     ]
+  },
+  "cul-checkmate-persian-king": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "letter",
+        "color": "#FFDA4D",
+        "secondary": "#A78BFA",
+        "leftBadge": "ペルシャ語由来",
+        "rightBadge": "Shāh māt",
+        "stat": "Shāh＝王"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "person",
+              "word": "Shāh",
+              "meaning": "王",
+              "lang": "イランの君主の称号",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "icon": "warning",
+              "word": "māt",
+              "meaning": "行き詰まった・死んだ",
+              "lang": "ペルシャ語",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ],
+          "resultTag": "合わせると",
+          "result": "王が逃げ場を失った",
+          "resultSub": "チェスの「詰み」checkmateの語源"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "ペルシャ語",
+              "icon": "scroll",
+              "title": "Shāh māt",
+              "sub": "王が行き詰まった",
+              "sub2": "表現の始まり",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "year": "経由",
+              "icon": "book",
+              "title": "アラビア語",
+              "sub": "古フランス語へと",
+              "sub2": "受け継がれる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "英語",
+              "icon": "letter",
+              "title": "checkmate",
+              "sub": "王手のcheckも",
+              "sub2": "シャーが由来",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ],
+          "footer": "ペルシャ語の決めぜりふが英語のチェス用語に"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            48.0,
+            34.0
+          ],
+          "scale": 420,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "highlightCountries": [
+            {
+              "name": "Iran",
+              "color": "#7C3AED"
+            },
+            {
+              "name": "India",
+              "color": "#B45309"
+            }
+          ],
+          "routes": [
+            {
+              "points": [
+                [
+                  78.5,
+                  22.5
+                ],
+                [
+                  66.0,
+                  28.0
+                ],
+                [
+                  53.5,
+                  32.5
+                ]
+              ],
+              "color": "#FB923C",
+              "width": 4,
+              "style": "dashed",
+              "beat": 1
+            },
+            {
+              "points": [
+                [
+                  53.5,
+                  32.5
+                ],
+                [
+                  40.0,
+                  37.0
+                ],
+                [
+                  26.0,
+                  42.0
+                ],
+                [
+                  10.0,
+                  47.5
+                ]
+              ],
+              "color": "#FFDA4D",
+              "width": 4,
+              "style": "dashed",
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {
+              "lon": 53.5,
+              "lat": 32.5,
+              "label": "ペルシャ",
+              "sub": "ルーク＝rukh（戦車）",
+              "color": "#A78BFA",
+              "dx": 0,
+              "dy": -62,
+              "beat": 0
+            },
+            {
+              "lon": 78.5,
+              "lat": 22.5,
+              "label": "インド",
+              "sub": "ゲームの生まれ",
+              "color": "#FB923C",
+              "dx": -10,
+              "dy": -58,
+              "beat": 1
+            },
+            {
+              "lon": 10.0,
+              "lat": 47.5,
+              "label": "ヨーロッパへ",
+              "sub": "言葉ごと渡った",
+              "color": "#FFDA4D",
+              "dx": 40,
+              "dy": 60,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "城の形の駒ルーク＝ペルシャ語の「戦車」",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "text": "インド→ペルシャ→ヨーロッパ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "cul-clapperboard-audio-sync": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "clapper",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "撮影現場の合図",
+        "rightBadge": "閉じた瞬間",
+        "stat": "映像と音声を同期"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "別々",
+          "left": {
+            "badge": "映像",
+            "icon": "film",
+            "title": "カメラ",
+            "big": "絵を記録",
+            "desc": "撮影用カメラで撮る",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "音声",
+            "icon": "mic",
+            "title": "別の録音機",
+            "big": "音を記録",
+            "desc": "映像とは別に記録",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          "footer": "編集で2つをぴったり合わせる目印が必要！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "film",
+              "title": "棒が閉じた瞬間のコマ",
+              "sub": "閉じる一瞬が映る",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "soundwave",
+              "title": "「カチン」の波形",
+              "sub": "鋭い音がくっきり残る",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "icon": "check",
+              "title": "口の動きと声がずれない",
+              "sub": "2つを重ねて映像と音声を同期",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "clapper",
+          "iconColor": "#E2E8F0",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "カチンコの板",
+          "callouts": [
+            {
+              "title": "シーン番号",
+              "sub": "どの場面か分かる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "テイク数",
+              "sub": "何回目の撮影か",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "title": "合図＋記録",
+              "sub": "現場の頼れる名脇役",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "cul-dasoku-wine-prize": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bottle",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "故事成語の蛇足",
+        "rightBadge": "1杯の酒で勝負",
+        "stat": "賞品は「酒」"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "楚の国の話",
+              "icon": "book",
+              "title": "『戦国策』",
+              "sub": "中国の古典に",
+              "sub2": "収められた故事",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "主君から",
+              "icon": "bottle",
+              "title": "1杯分の酒",
+              "sub": "召使いたちが",
+              "sub2": "もらった酒",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "ルール",
+              "icon": "brush",
+              "title": "蛇を描く競争",
+              "sub": "一番早く描いた者が",
+              "sub2": "ひとりで飲める",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "みんなで分けるには少ない1杯をかけた勝負"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "逆転",
+          "left": {
+            "badge": "一番乗りの男",
+            "icon": "brush",
+            "title": "余裕を見せて",
+            "big": "足を描き足す",
+            "desc": "蛇に足まで描き始める",
+            "color": "#38BDF8",
+            "meter": 0.9,
+            "beat": 0
+          },
+          "right": {
+            "badge": "次に描けた男",
+            "icon": "bottle",
+            "title": "酒を飲んでしまう",
+            "big": "蛇に足はない",
+            "desc": "そう言って勝ちをさらう",
+            "color": "#FFDA4D",
+            "meter": 0.6,
+            "beat": 1
+          },
+          "footer": "余計なひと手間で勝ちを逃してしまった"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "故事",
+            "icon": "brush",
+            "title": "蛇に足を描いた",
+            "sub": "描き足して負けた",
+            "note": "→ 余計な付け足しの意味に",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "今の使い方",
+            "icon": "letter",
+            "title": "「蛇足ながら」",
+            "sub": "話を付け加える前置き",
+            "note": "✓ へりくだった言い方",
+            "color": "#FFDA4D"
+          },
+          "footer": "なくてもよい余計な付け足し＝蛇足"
+        }
+      }
+    ]
+  },
+  "cul-greek-question-mark": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "letter",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "現代ギリシャ語",
+        "rightBadge": "セミコロンの形",
+        "stat": "疑問符は「;」"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＝",
+          "left": {
+            "badge": "ギリシャ語",
+            "icon": "letter",
+            "title": "疑問文の最後に",
+            "big": "「;」",
+            "desc": "付けて質問を表す",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "英語",
+            "icon": "check",
+            "title": "クエスチョン",
+            "big": "「?」",
+            "desc": "これと同じ働き",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "この記号の名前は「エロティマティコ」"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 1,
+          "fromTag": "ギリシャ語の疑問符",
+          "fromText": ";",
+          "fromSub": "セミコロンと同じ文字",
+          "toTag": "セミコロンの役目",
+          "toText": "·",
+          "toSub": "行の上の方に打つ点",
+          "explainTitle": "Unicodeには専用の文字もある",
+          "explainSub": "でもセミコロンと同じ文字として扱われる"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "・",
+          "parts": [
+            {
+              "icon": "letter",
+              "word": "¿",
+              "meaning": "文の始めに逆さ",
+              "lang": "スペイン語",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "letter",
+              "word": "؟",
+              "meaning": "左右反転した形",
+              "lang": "アラビア語",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "icon": "letter",
+              "word": ";",
+              "meaning": "セミコロンの形",
+              "lang": "ギリシャ語",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ],
+          "resultTag": "同じ「問いかけ」でも",
+          "result": "言語ごとにさまざま",
+          "resultSub": "疑問符の形は言語によって違う"
+        }
+      }
+    ]
+  },
+  "cul-jack-o-lantern-turnip": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flame",
+        "color": "#FB923C",
+        "secondary": "#A78BFA",
+        "leftBadge": "ハロウィン",
+        "rightBadge": "もとはカブ",
+        "stat": "カブのランタン"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "伝説",
+              "icon": "person",
+              "title": "けちなジャック",
+              "sub": "天国にも地獄にも",
+              "sub2": "入れない男",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "year": "悪魔から",
+              "icon": "flame",
+              "title": "燃える石炭",
+              "sub": "悪魔にもらった",
+              "sub2": "石炭のかけら",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "year": "さまよう",
+              "icon": "lightbulb",
+              "title": "カブの明かり",
+              "sub": "くり抜いたカブに",
+              "sub2": "入れて灯りに",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "けちなジャックの伝説がランタンのルーツ"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            -40.0,
+            48.0
+          ],
+          "scale": 340,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "highlightCountries": [
+            {
+              "name": "Ireland",
+              "color": "#15803D"
+            },
+            {
+              "name": "United States of America",
+              "color": "#B45309"
+            },
+            {
+              "name": "Canada",
+              "color": "#92400E"
+            }
+          ],
+          "labels": [
+            {
+              "lon": -38.0,
+              "lat": 38.5,
+              "text": "大西洋",
+              "color": "#7DD3FC",
+              "size": 17
+            }
+          ],
+          "routes": [
+            {
+              "points": [
+                [
+                  -9.0,
+                  53.0
+                ],
+                [
+                  -30.0,
+                  52.0
+                ],
+                [
+                  -50.0,
+                  47.0
+                ],
+                [
+                  -72.0,
+                  41.0
+                ]
+              ],
+              "color": "#FFDA4D",
+              "width": 4,
+              "style": "dashed",
+              "label": "移民が海を渡る",
+              "labelAt": [
+                -40.0,
+                50.5
+              ],
+              "dy": -18,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {
+              "lon": -8.0,
+              "lat": 53.3,
+              "label": "アイルランド",
+              "sub": "身近なカブをくり抜く",
+              "color": "#34D399",
+              "dx": -30,
+              "dy": -62,
+              "beat": 0
+            },
+            {
+              "lon": -74.0,
+              "lat": 41.0,
+              "label": "北米",
+              "sub": "彫りやすいカボチャ",
+              "color": "#FB923C",
+              "dx": 40,
+              "dy": 64,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "カブ → 大きくて彫りやすいカボチャへ",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "起源",
+            "icon": "flame",
+            "title": "古代ケルトの祭り",
+            "sub": "アイルランドなど",
+            "note": "ハロウィンのルーツ",
+            "color": "#A78BFA"
+          },
+          "after": {
+            "badge": "北米で拡大",
+            "icon": "star",
+            "title": "カボチャが主役",
+            "sub": "移民とともに広まる",
+            "note": "✓ にぎやかなお祭りへ",
+            "color": "#FB923C"
+          },
+          "footer": "移民とともに海を渡り、今のハロウィンに"
+        }
+      }
+    ]
+  },
+  "cul-kabuki-juhachiban": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "star",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "十八番＝おはこ",
+        "rightBadge": "歌舞伎十八番",
+        "stat": "市川團十郎家"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "歌舞伎十八番",
+          "bigScore": "18演目",
+          "scoreSub": "代々の團十郎の当たり役から選定",
+          "color": "#FB7185",
+          "rows": [
+            {
+              "k": "選んだ人",
+              "v": "七代目市川團十郎",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "k": "時期",
+              "v": "天保年間（1832〜1840年頃）",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "位置づけ",
+              "v": "團十郎家が誇る家の芸",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 1,
+          "fromTag": "十八番の台本",
+          "fromText": "箱",
+          "fromSub": "箱に入れて大切に",
+          "toTag": "読み方",
+          "toText": "おはこ",
+          "toSub": "得意な芸のこと",
+          "explainTitle": "台本を箱に入れて大切にした説",
+          "explainSub": "そこから得意な芸を広く「おはこ」と呼ぶ"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "十八番",
+            "sub": "家の看板芸",
+            "icon": "star"
+          },
+          "nodes": [
+            {
+              "tag": "弁慶が活躍",
+              "title": "『勧進帳』",
+              "sub": "歌舞伎十八番",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "人気の演目",
+              "title": "『助六』",
+              "sub": "歌舞伎十八番",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "tag": "今では",
+              "title": "おはこ",
+              "sub": "私たちの得意技",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "cul-koharubiyori-season": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "sun",
+        "color": "#FFDA4D",
+        "secondary": "#FB923C",
+        "leftBadge": "ぽかぽか陽気",
+        "rightBadge": "実は晩秋〜初冬",
+        "stat": "小春日和"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {
+            "month": "旧暦",
+            "day": "10",
+            "sub": "「小春」の別名",
+            "note": "旧暦10月のこと",
+            "color": "#38BDF8"
+          },
+          "right": {
+            "month": "今の暦",
+            "day": "11",
+            "sub": "11月ごろ",
+            "note": "冬の入り口",
+            "color": "#FFDA4D"
+          },
+          "jumpLabel": "今なら",
+          "footer": "冬の入り口に春のように暖かい晴れの日"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "よくある誤解",
+            "icon": "flower",
+            "title": "早春の暖かい日",
+            "sub": "「春」の字につられて",
+            "note": "文化庁の調査でも話題",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "春先の暖かさは",
+            "icon": "sun",
+            "title": "春うらら・陽春",
+            "sub": "こちらがぴったり",
+            "note": "✓ 小春日和は冬の入り口",
+            "color": "#FFDA4D"
+          },
+          "footer": "「小春日和」は春ではなく晩秋〜初冬の言葉"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "比喩",
+          "left": {
+            "badge": "アメリカなど",
+            "icon": "sun",
+            "title": "晩秋の暖かい日",
+            "big": "「夏」",
+            "desc": "インディアンサマー",
+            "color": "#FB923C",
+            "beat": 0
+          },
+          "right": {
+            "badge": "日本",
+            "icon": "flower",
+            "title": "小春日和",
+            "big": "「春」",
+            "desc": "冬の前の穏やかな晴天",
+            "color": "#FB7185",
+            "beat": 1
+          },
+          "footer": "日本は「春」、欧米は「夏」にたとえる"
+        }
+      }
+    ]
+  },
+  "cul-mottainai-maathai": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "leaf",
+        "color": "#34D399",
+        "secondary": "#FFDA4D",
+        "leftBadge": "日本語を世界へ",
+        "rightBadge": "ケニアの活動家",
+        "stat": "ワンガリ・マータイ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            36.0,
+            0.0
+          ],
+          "scale": 1000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [
+            37.9,
+            0.3
+          ],
+          "insetPos": "tr",
+          "highlightCountries": [
+            {
+              "name": "Kenya",
+              "color": "#15803D"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 24.5,
+              "lat": 4.0,
+              "text": "アフリカ",
+              "color": "#D1FAE5",
+              "size": 18
+            }
+          ],
+          "pins": [
+            {
+              "lon": 37.9,
+              "lat": 0.3,
+              "label": "ケニア",
+              "sub": "木を植える運動",
+              "color": "#34D399",
+              "dx": -90,
+              "dy": -50,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "2004年 環境分野で初のノーベル平和賞",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "globe",
+              "title": "2005年に来日",
+              "sub": "「もったいない」に出会う",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "leaf",
+              "title": "3Rの精神",
+              "sub": "削減・再使用・再資源化",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "icon": "heart",
+              "title": "もったいない",
+              "sub": "3Rの精神を一言で表せる言葉！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "leaf",
+              "word": "3R",
+              "meaning": "削減・再使用・再資源化",
+              "lang": "もったいないの精神",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "icon": "heart",
+              "word": "敬意",
+              "meaning": "資源へのリスペクト",
+              "lang": "かけがえのない資源",
+              "color": "#FB7185",
+              "beat": 0
+            }
+          ],
+          "resultTag": "環境を守る世界共通語に",
+          "result": "MOTTAINAI",
+          "resultSub": "マータイさんが世界に呼びかけた"
+        }
+      }
+    ]
+  },
+  "cul-orgel-dutch": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "music",
+        "color": "#A78BFA",
+        "secondary": "#FFDA4D",
+        "leftBadge": "オランダ語orgel",
+        "rightBadge": "本来はオルガン",
+        "stat": "オルゴール"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 1,
+          "fromTag": "オランダ語",
+          "fromText": "orgel",
+          "fromSub": "オルガン類を指す",
+          "toTag": "日本では",
+          "toText": "オルゴール♪",
+          "toSub": "小さな箱の自動演奏装置",
+          "explainTitle": "ドイツ語でもOrgel＝オルガン",
+          "explainSub": "その名前が日本では小箱の名前に"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "江戸時代",
+              "icon": "piano",
+              "title": "自動演奏の",
+              "sub": "オルガンが",
+              "sub2": "オルゴールと呼ばれる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "幕末",
+              "icon": "ship",
+              "title": "小さな装置",
+              "sub": "自動演奏の小箱が",
+              "sub2": "日本に伝わる",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "year": "その後",
+              "icon": "music",
+              "title": "同じ名前に",
+              "sub": "小箱も",
+              "sub2": "オルゴールと呼ぶ",
+              "color": "#A78BFA",
+              "beat": 1
+            }
+          ],
+          "footer": "自動演奏の名前がオルガンから小箱へ引っ越し"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "呼び名",
+            "sub": "オルゴールの",
+            "icon": "music"
+          },
+          "nodes": [
+            {
+              "tag": "オランダでは",
+              "title": "speeldoos",
+              "sub": "「演奏する箱」",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "明治時代",
+              "title": "自鳴琴",
+              "sub": "という呼び名も",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "tag": "先祖",
+              "title": "カリヨン",
+              "sub": "鐘を自動で鳴らす",
+              "color": "#A78BFA",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "cul-pajamas-persian-leg": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "person",
+        "color": "#A78BFA",
+        "secondary": "#38BDF8",
+        "leftBadge": "寝巻きの名前",
+        "rightBadge": "ペルシャ語由来",
+        "stat": "「脚の衣服」"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "runner",
+              "word": "pāy",
+              "meaning": "脚・足",
+              "lang": "ペルシャ語",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "person",
+              "word": "jāma",
+              "meaning": "衣服",
+              "lang": "ペルシャ語",
+              "color": "#A78BFA",
+              "beat": 0
+            }
+          ],
+          "resultTag": "直訳すると",
+          "result": "脚の衣服",
+          "resultSub": "上着ではなく下半身に履くもの"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            66.0,
+            27.0
+          ],
+          "scale": 700,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [
+            66.0,
+            27.0
+          ],
+          "insetPos": "tr",
+          "highlightCountries": [
+            {
+              "name": "Iran",
+              "color": "#7C3AED"
+            },
+            {
+              "name": "India",
+              "color": "#B45309"
+            }
+          ],
+          "pins": [
+            {
+              "lon": 53.7,
+              "lat": 32.4,
+              "label": "ペルシャ",
+              "sub": "ゆったりしたズボン",
+              "color": "#A78BFA",
+              "dx": -20,
+              "dy": -60,
+              "beat": 0
+            },
+            {
+              "lon": 78.9,
+              "lat": 22.5,
+              "label": "インド",
+              "sub": "広く履かれた",
+              "color": "#FB923C",
+              "dx": 0,
+              "dy": 60,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "体を締めつけない くつろぎの服",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "もとは",
+              "icon": "runner",
+              "title": "ゆったりズボン",
+              "sub": "インドや",
+              "sub2": "ペルシャの服",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "year": "19世紀",
+              "icon": "ship",
+              "title": "イギリスへ",
+              "sub": "イギリスを通じて",
+              "sub2": "寝巻きとして広まる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "やがて",
+              "icon": "moon",
+              "title": "上下セット",
+              "sub": "上着と組み合わせ",
+              "sub2": "パジャマと呼ぶ",
+              "color": "#818CF8",
+              "beat": 1
+            }
+          ],
+          "footer": "ズボンの名前が上下揃いの寝巻きの名前に"
+        }
+      }
+    ]
+  },
+  "cul-panic-god-pan": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "music",
+        "color": "#34D399",
+        "secondary": "#FB7185",
+        "leftBadge": "ギリシャ神話",
+        "rightBadge": "森の神の名前",
+        "stat": "panic ← Pan"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "person",
+          "iconColor": "#A16207",
+          "iconAccent": "#34D399",
+          "subjectLabel": "森と羊飼いの神パーン",
+          "callouts": [
+            {
+              "title": "ヤギの角",
+              "sub": "頭に生えた角",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "title": "ヤギの脚",
+              "sub": "下半身はヤギの姿",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "title": "葦の笛",
+              "sub": "山や森で吹くのが得意",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "静かな森で",
+              "icon": "tree",
+              "title": "突然の恐怖や混乱",
+              "sub": "わけもなく湧き起こる",
+              "color": "#94A3B8",
+              "beat": 0
+            },
+            {
+              "badge": "原因は？",
+              "icon": "soundwave",
+              "title": "パーンの叫び声",
+              "sub": "のせいだと信じられた",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "badge": "昼寝の邪魔",
+              "icon": "warning",
+              "title": "怒って叫ぶと大混乱",
+              "sub": "昼寝を邪魔されたパーンが叫ぶ",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "パーン",
+            "sub": "森の神",
+            "icon": "tree"
+          },
+          "nodes": [
+            {
+              "tag": "楽器",
+              "title": "パンフルート",
+              "sub": "パーンの笛にちなむ",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "tag": "恐怖の言葉",
+              "title": "パニック",
+              "sub": "突然の恐怖や混乱",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "cul-soccer-association": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "ball",
+        "color": "#34D399",
+        "secondary": "#FFDA4D",
+        "leftBadge": "サッカーの語源",
+        "rightBadge": "「協会」の意味",
+        "stat": "association"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1863年",
+              "icon": "book",
+              "title": "協会が誕生",
+              "sub": "イングランドで",
+              "sub2": "ルールを定める",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "協会のルール",
+              "icon": "ball",
+              "title": "協会式の競技",
+              "sub": "アソシエーション",
+              "sub2": "・フットボール",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "year": "呼び分け",
+              "icon": "ball",
+              "title": "ラグビー式",
+              "sub": "とは区別して",
+              "sub2": "呼ばれた",
+              "color": "#94A3B8",
+              "beat": 1
+            }
+          ],
+          "footer": "協会のルールの競技＝アソシエーション・フットボール"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "book",
+              "word": "Assoc.",
+              "meaning": "associationの略",
+              "lang": "協会",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "person",
+              "word": "-er",
+              "meaning": "学生に流行の語尾",
+              "lang": "オックスフォード大学",
+              "color": "#A78BFA",
+              "beat": 0
+            }
+          ],
+          "resultTag": "こうして生まれた俗語",
+          "result": "soccer",
+          "resultSub": "ラグビーも同じ作りで「rugger」"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "イギリス",
+            "icon": "ball",
+            "title": "発祥の地",
+            "big": "フットボール",
+            "desc": "今もこう呼ぶのが一般的",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "昔の日本",
+            "icon": "ball",
+            "title": "昔の呼び名",
+            "big": "ア式蹴球",
+            "desc": "アはアソシエーションのア",
+            "color": "#FB7185",
+            "beat": 1
+          },
+          "footer": "日本でも昔は「ア式蹴球」と呼ばれた"
+        }
+      }
+    ]
+  },
+  "cul-spa-belgium-town": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "drop",
+        "color": "#38BDF8",
+        "secondary": "#FB923C",
+        "leftBadge": "温浴施設スパ",
+        "rightBadge": "ベルギーの町",
+        "stat": "Spa"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            4.9,
+            50.5
+          ],
+          "scale": 8000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [
+            5.8667,
+            50.4925
+          ],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {
+              "name": "Belgium",
+              "color": "#7C3AED"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 4.55,
+              "lat": 50.2,
+              "text": "ワロン地域",
+              "color": "#EDE9FE",
+              "size": 18,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": 5.8667,
+              "lat": 50.4925,
+              "label": "温泉町スパ",
+              "sub": "ベルギー東部",
+              "color": "#FFDA4D",
+              "dx": 10,
+              "dy": -70,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "14世紀頃から鉄分を含む鉱泉が評判",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 1,
+          "fromTag": "ベルギーの町",
+          "fromText": "Spa",
+          "fromSub": "王侯貴族が訪れる保養地",
+          "toTag": "一般名詞",
+          "toText": "spa",
+          "toSub": "温泉や保養地を指す言葉",
+          "explainTitle": "16世紀以降 各地の王侯貴族が訪れた",
+          "explainSub": "町の名前そのものが一般的な言葉に"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "温泉",
+          "left": {
+            "badge": "ドイツ",
+            "icon": "drop",
+            "title": "「バート」の付く地名",
+            "big": "バーデン＝バーデン",
+            "desc": "バートの付く温泉地が多い",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "古代ローマ",
+            "icon": "temple",
+            "title": "公衆浴場",
+            "big": "テルマエ",
+            "desc": "温泉文化が言葉に残る",
+            "color": "#F59E0B",
+            "beat": 1
+          },
+          "footer": "ヨーロッパの温泉文化は言葉にも残っている"
+        }
+      }
+    ]
+  },
+  "cul-toryumon-carp": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "fish",
+        "color": "#FB923C",
+        "secondary": "#38BDF8",
+        "leftBadge": "出世の関門",
+        "rightBadge": "コイが竜になる",
+        "stat": "登竜門"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "黄河の中流",
+            "icon": "wave",
+            "title": "急流「竜門」",
+            "sub": "とても流れが激しい",
+            "note": "多くの魚が登れない",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "登り切ったコイは",
+            "icon": "fish",
+            "title": "竜に姿を変える",
+            "sub": "と伝えられた",
+            "note": "✓ 登竜門の伝説",
+            "color": "#FB923C"
+          },
+          "footer": "激しい急流を登り切ったコイが竜になる"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "runner",
+              "word": "登",
+              "meaning": "登り切る",
+              "lang": "急流に挑む",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "icon": "wave",
+              "word": "竜門",
+              "meaning": "黄河の急流",
+              "lang": "難しい関門",
+              "color": "#38BDF8",
+              "beat": 0
+            }
+          ],
+          "resultTag": "突破すれば大きく出世できる関門",
+          "result": "登竜門",
+          "resultSub": "「新人賞は若手の登竜門」＝成功への入り口"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "→",
+          "left": {
+            "badge": "中国の伝説",
+            "icon": "fish",
+            "title": "竜門を登るコイ",
+            "big": "竜になる",
+            "desc": "急流を登り切る",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "端午の節句",
+            "icon": "fish",
+            "title": "鯉のぼり",
+            "big": "出世の願い",
+            "desc": "子供がたくましく育つように",
+            "color": "#FB923C",
+            "beat": 1
+          },
+          "footer": "鯉のぼりも登竜門の伝説にならったもの"
+        }
+      }
+    ]
+  },
+  "cul-venus-de-milo-island": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "person",
+        "color": "#E2E8F0",
+        "secondary": "#38BDF8",
+        "leftBadge": "ヴィーナス像",
+        "rightBadge": "発見された島",
+        "stat": "ミロ＝島の名"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            24.0,
+            37.8
+          ],
+          "scale": 2600,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [
+            24.43,
+            36.72
+          ],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {
+              "name": "Greece",
+              "color": "#4D7C0F"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 25.6,
+              "lat": 38.9,
+              "text": "エーゲ海",
+              "color": "#7DD3FC",
+              "size": 18
+            }
+          ],
+          "pins": [
+            {
+              "lon": 24.43,
+              "lat": 36.72,
+              "label": "ミロス島",
+              "sub": "1820年 農夫が発見",
+              "color": "#FFDA4D",
+              "dx": -10,
+              "dy": 62,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "メロス島とも呼ばれる",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "text": "島の名前がそのまま作品名に",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "≠",
+          "left": {
+            "badge": "推定される作者",
+            "icon": "brush",
+            "title": "アンティオキアの",
+            "big": "アレクサンドロス",
+            "desc": "台座の銘文の記録から",
+            "color": "#A78BFA",
+            "beat": 0
+          },
+          "right": {
+            "badge": "使われた石材",
+            "icon": "mountain",
+            "title": "別の島の大理石",
+            "big": "パロス島産",
+            "desc": "石の産地もミロではない",
+            "color": "#E2E8F0",
+            "beat": 1
+          },
+          "footer": "ミロは作者の名前でも石の産地でもない"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "女神像",
+            "sub": "ルーヴル",
+            "icon": "person"
+          },
+          "nodes": [
+            {
+              "tag": "ローマ神話",
+              "title": "ヴィーナス",
+              "sub": "美の女神の名",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "tag": "ギリシャ神話",
+              "title": "アフロディテ",
+              "sub": "同じ女神に当たる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "別の呼び名",
+              "title": "ミロスのアフロディテ",
+              "sub": "両腕のない姿",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "cul-wednesday-woden": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "calendar",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "水曜日",
+        "rightBadge": "オーディンの日",
+        "stat": "Wednesday"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 1,
+          "fromTag": "古英語",
+          "fromText": "Wōdnesdæg",
+          "fromSub": "ウォーデンの日",
+          "toTag": "英語",
+          "toText": "Wednesday",
+          "toSub": "水曜日",
+          "explainTitle": "ウォーデン＝オーディン",
+          "explainSub": "北欧神話の最高神の古英語での名前"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "ローマ",
+              "icon": "planet",
+              "title": "メルクリウスの日",
+              "sub": "古代ローマの曜日の名前",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "badge": "ゲルマン",
+              "icon": "person",
+              "title": "ウォーデンの日に置き換え",
+              "sub": "ゲルマンの神の名前に",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "ほかの言葉では",
+              "icon": "planet",
+              "title": "フランス語 mercredi",
+              "sub": "メルクリウス由来／日本語の水曜日は水星の日",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "英語の曜日と北欧の神々",
+          "bigScore": "火・木・金",
+          "scoreSub": "ほかの曜日にも神々の名前",
+          "color": "#38BDF8",
+          "rows": [
+            {
+              "k": "Thursday",
+              "v": "雷神トールの日",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "k": "Tuesday",
+              "v": "軍神ティウの日",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "k": "Friday",
+              "v": "女神フリッグの日",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "cul-world-book-day-1616": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "book",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "ユネスコ制定",
+        "rightBadge": "2人の文豪の命日",
+        "stat": "4月23日"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＆",
+          "left": {
+            "badge": "スペイン",
+            "icon": "book",
+            "title": "セルバンテス",
+            "big": "1616年",
+            "desc": "『ドン・キホーテ』",
+            "color": "#FB923C",
+            "beat": 0
+          },
+          "right": {
+            "badge": "イングランド",
+            "icon": "person",
+            "title": "シェイクスピア",
+            "big": "1616年",
+            "desc": "劇作家",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "footer": "命日とされるのはどちらも4月23日"
+        }
+      },
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {
+            "month": "4月",
+            "day": "23",
+            "sub": "スペイン",
+            "note": "新しいグレゴリオ暦",
+            "color": "#FB923C"
+          },
+          "right": {
+            "month": "4月",
+            "day": "23",
+            "sub": "イングランド",
+            "note": "古いユリウス暦",
+            "color": "#38BDF8"
+          },
+          "jumpLabel": "10日ほど",
+          "footer": "同じ「4月23日」でも実際は別の日だった"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            -2.5,
+            40.3
+          ],
+          "scale": 2300,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [
+            1.5,
+            41.8
+          ],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {
+              "name": "Spain",
+              "color": "#B45309"
+            }
+          ],
+          "labels": [
+            {
+              "lon": -4.0,
+              "lat": 39.6,
+              "text": "スペイン",
+              "color": "#FDE68A",
+              "size": 20
+            }
+          ],
+          "pins": [
+            {
+              "lon": 1.5,
+              "lat": 41.8,
+              "label": "カタルーニャ地方",
+              "sub": "本とバラを贈り合う",
+              "color": "#FB7185",
+              "dx": -20,
+              "dy": -64,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "この日に本とバラを贈る習慣",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "text": "1995年 ユネスコが世界本と著作権の日に",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "cul-yakubusoku-original-meaning": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "person",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "役不足",
+        "rightBadge": "本来の意味は",
+        "stat": "役が軽すぎる"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "scroll",
+              "word": "役",
+              "meaning": "役者に割り当てる役",
+              "lang": "芝居の言葉",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "icon": "warning",
+              "word": "不足",
+              "meaning": "役が軽すぎて物足りない",
+              "lang": "役者の不満",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ],
+          "resultTag": "本来の意味",
+          "result": "役不足",
+          "resultSub": "役者の技量に比べて役が軽すぎること"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "足りないのは力",
+            "icon": "person",
+            "title": "力不足",
+            "big": "本人の力",
+            "desc": "実力が足りない",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "足りないのは役",
+            "icon": "scroll",
+            "title": "役不足",
+            "big": "役の大きさ",
+            "desc": "役が軽すぎる",
+            "color": "#FB7185",
+            "beat": 0
+          },
+          "footer": "謙遜で「私には役不足」は逆の意味に"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "文化庁の世論調査",
+          "bigScore": "逆の意味が多数",
+          "scoreSub": "力不足の意味で使う人の方が多い結果も",
+          "color": "#FB7185",
+          "rows": [
+            {
+              "k": "多い使い方",
+              "v": "力不足の意味で使う",
+              "color": "#94A3B8",
+              "beat": 0
+            },
+            {
+              "k": "改まった場では",
+              "v": "本来の意味で使うのが安心",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
   }
 }

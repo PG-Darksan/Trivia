@@ -1341,5 +1341,1973 @@
         }
       }
     ]
+  },
+  "mus-castanets-chestnut": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "music",
+        "color": "#FFDA4D",
+        "secondary": "#FB923C",
+        "leftBadge": "2枚の木片",
+        "rightBadge": "スペイン語由来",
+        "stat": "語源は「栗」"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "leaf",
+              "word": "castaña",
+              "meaning": "カスターニャ＝栗",
+              "lang": "スペイン語",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "spark",
+              "word": "接尾辞",
+              "meaning": "小さなものを表す",
+              "lang": "言葉の尻尾に付く",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ],
+          "resultTag": "名前の元とされる言葉",
+          "result": "castañeta",
+          "resultSub": "カスタニェータ＝「小さな栗」"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＆",
+          "left": {
+            "badge": "見た目",
+            "icon": "eye",
+            "title": "丸みのある形",
+            "big": "栗の実に似る",
+            "desc": "2枚を合わせた姿",
+            "color": "#FB923C",
+            "beat": 0
+          },
+          "right": {
+            "badge": "材料",
+            "icon": "tree",
+            "title": "かつての素材",
+            "big": "栗の木",
+            "desc": "栗の木を材料に作った",
+            "color": "#34D399",
+            "beat": 1
+          },
+          "footer": "形と材料の両方が「栗」の名につながった"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "見た目の印象",
+            "icon": "eye",
+            "title": "二枚貝そっくり？",
+            "sub": "ぱかっと開く姿",
+            "note": "✕ 語源は貝ではない",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "本当の語源",
+            "icon": "leaf",
+            "title": "植物の実＝栗",
+            "sub": "名前に秋の味覚",
+            "note": "✓ 学校で叩いたあの楽器",
+            "color": "#FFDA4D"
+          },
+          "footer": "貝にも見えるけど、名前のルーツは木の実の方！"
+        }
+      }
+    ]
+  },
+  "mus-cello-baroque-legs": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "music",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "エンドピンなし",
+        "rightBadge": "バロック時代",
+        "stat": "両脚で挟んで演奏"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "現在のチェロ",
+            "icon": "check",
+            "title": "エンドピン",
+            "big": "床に立てる",
+            "desc": "胴の下から伸びる棒",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "バロック時代",
+            "icon": "cross",
+            "title": "エンドピンなし",
+            "big": "棒がない！",
+            "desc": "支える棒が付いていない",
+            "color": "#FB923C",
+            "beat": 1
+          }
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "person",
+          "iconColor": "#FB923C",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "バロック時代の構え",
+          "callouts": [
+            {
+              "title": "椅子に座る",
+              "sub": "座って演奏する",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "ふくらはぎ・膝",
+              "sub": "胴体を直接挟んで支える",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "title": "肩に載せるのは",
+              "sub": "ヴァイオリンやヴィオラ",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "バロック時代",
+              "icon": "person",
+              "title": "両脚で挟む",
+              "sub": "エンドピンなし",
+              "sub2": "膝などで支える",
+              "color": "#94A3B8",
+              "beat": 0
+            },
+            {
+              "year": "1845年頃",
+              "icon": "star",
+              "title": "セルヴェ",
+              "sub": "ベルギーの奏者",
+              "sub2": "大型の名器に棒",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "現在",
+              "icon": "check",
+              "title": "床に立てる",
+              "sub": "次第に広まり",
+              "sub2": "当たり前の構えに",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ],
+          "footer": "当たり前の構え方にも楽器の進化の歴史がある"
+        }
+      }
+    ]
+  },
+  "mus-charango-armadillo": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "music",
+        "color": "#FB923C",
+        "secondary": "#34D399",
+        "leftBadge": "南米アンデス",
+        "rightBadge": "小型の弦楽器",
+        "stat": "アルマジロの甲羅"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            -36.0,
+            12.0
+          ],
+          "scale": 225,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "highlightCountries": [
+            {
+              "name": "Spain",
+              "color": "#FB923C"
+            }
+          ],
+          "pins": [
+            {
+              "lon": -3.7,
+              "lat": 40.4,
+              "label": "スペイン",
+              "sub": "弦楽器が伝わる",
+              "color": "#FB923C",
+              "dx": 20,
+              "dy": -44,
+              "beat": 0
+            },
+            {
+              "lon": -68.0,
+              "lat": -16.0,
+              "label": "アンデス地方",
+              "sub": "チャランゴ誕生",
+              "color": "#34D399",
+              "dx": 40,
+              "dy": -52,
+              "beat": 0
+            }
+          ],
+          "routes": [
+            {
+              "points": [
+                [
+                  -3.7,
+                  40.4
+                ],
+                [
+                  -68.0,
+                  -16.0
+                ]
+              ],
+              "color": "#FFDA4D",
+              "style": "dashed",
+              "animated": true,
+              "label": "伝来",
+              "beat": 0,
+              "labelAt": [
+                -40.0,
+                14.3
+              ]
+            }
+          ],
+          "chips": [
+            {
+              "text": "2本1組の弦が5組 ＝ 5コース10弦",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "paw",
+          "iconColor": "#FB923C",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "アルマジロの甲羅",
+          "callouts": [
+            {
+              "title": "身を守る甲羅",
+              "sub": "体を丸めて防御",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "title": "乾燥させて加工",
+              "sub": "チャランゴの共鳴胴に",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "竪琴リラは",
+              "sub": "カメの甲羅を胴に使用",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "→",
+          "left": {
+            "badge": "伝統",
+            "icon": "paw",
+            "title": "アルマジロの甲羅",
+            "big": "甲羅の胴",
+            "desc": "乾燥させた甲羅を使用",
+            "color": "#FB923C",
+            "beat": 0
+          },
+          "right": {
+            "badge": "現在の主流",
+            "icon": "tree",
+            "title": "木をくり抜いた胴",
+            "big": "木製の胴",
+            "desc": "野生動物保護の観点から",
+            "color": "#34D399",
+            "beat": 0
+          },
+          "footer": "伝統を受け継ぎ、素材は時代に合わせて変化"
+        }
+      }
+    ]
+  },
+  "mus-clarinet-grenadilla-wood": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "tree",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "クラリネット",
+        "rightBadge": "グラナディラ材",
+        "stat": "水に沈む木！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            36.0,
+            -11.5
+          ],
+          "scale": 720,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "highlightCountries": [
+            {
+              "name": "Tanzania",
+              "color": "#B45309"
+            },
+            {
+              "name": "Mozambique",
+              "color": "#92400E"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 34.5,
+              "lat": -5.8,
+              "text": "タンザニア",
+              "color": "#FEF3C7",
+              "size": 18,
+              "beat": 0
+            },
+            {
+              "lon": 38.6,
+              "lat": -15.2,
+              "text": "モザンビーク",
+              "color": "#FEF3C7",
+              "size": 16,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "別名アフリカン・ブラックウッド",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "text": "比重 約1.2〜1.3 → 水に沈む！",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "tree",
+          "iconColor": "#B45309",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "グラナディラ材",
+          "callouts": [
+            {
+              "title": "とても硬い",
+              "sub": "金属と同じ方法で削る",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "緻密な木材",
+              "sub": "息の湿気にも強い",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "管楽器にぴったり",
+              "sub": "豊かな響きを生む",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "グラナディラ（管体）",
+              "val": "約1.2〜1.3",
+              "num": 1.25,
+              "color": "#B45309",
+              "beat": 0
+            },
+            {
+              "label": "水（基準）",
+              "val": "1.0",
+              "num": 1.0,
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "label": "コルク（つなぎ目）",
+              "val": "約0.2",
+              "num": 0.2,
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "重い木と軽いコルクが1本の楽器で手を組む"
+        }
+      }
+    ]
+  },
+  "mus-electric-guitar-nylon-strings": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "magnet",
+        "color": "#FB7185",
+        "secondary": "#38BDF8",
+        "leftBadge": "エレキギター",
+        "rightBadge": "ナイロン弦",
+        "stat": "アンプは無音！"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "中身",
+              "icon": "magnet",
+              "title": "ピックアップに磁石とコイル",
+              "sub": "弦の下に取り付けられている",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "振動",
+              "icon": "soundwave",
+              "title": "金属弦が磁界の中で揺れる",
+              "sub": "鉄やニッケルなど磁性体を含む弦",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "badge": "発電",
+              "icon": "bolt",
+              "title": "コイルに電気信号が生まれる",
+              "sub": "アンプで大きな音に",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "wave",
+          "mode": "spectrum",
+          "bands": [
+            {
+              "label": "ナイロン弦の振動",
+              "color": "#FFDA4D",
+              "freq": 0.09,
+              "amp": 15,
+              "note": "弦は震えている",
+              "reach": 1.0,
+              "beat": 0
+            },
+            {
+              "label": "磁界の変化",
+              "color": "#94A3B8",
+              "freq": 0.05,
+              "amp": 1,
+              "note": "変化しない",
+              "reach": 1.0,
+              "beat": 0
+            },
+            {
+              "label": "アンプの音",
+              "color": "#FB7185",
+              "freq": 0.05,
+              "amp": 1,
+              "note": "何も聞こえない",
+              "reach": 1.0,
+              "beat": 1
+            }
+          ],
+          "footer": "生音は鳴っていても、アンプからは無音！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "bolt",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#38BDF8",
+          "subjectLabel": "ピエゾ・ピックアップ",
+          "callouts": [
+            {
+              "title": "ナイロン弦も増幅",
+              "sub": "電気で鳴らせる",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "振動の圧力",
+              "sub": "直接電気に変える",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "素材を選ばない",
+              "sub": "どんな弦でもOK",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "mus-encore-french-again": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "music",
+        "color": "#FFDA4D",
+        "secondary": "#A78BFA",
+        "leftBadge": "フランス語",
+        "rightBadge": "encore",
+        "stat": "もう一度・更に"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "・",
+          "parts": [
+            {
+              "icon": "music",
+              "word": "もう一度",
+              "meaning": "意味 ①",
+              "lang": "encore",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "spark",
+              "word": "更に",
+              "meaning": "意味 ②",
+              "lang": "encore",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "icon": "clock",
+              "word": "まだ",
+              "meaning": "意味 ③",
+              "lang": "encore",
+              "color": "#FB7185",
+              "beat": 0
+            }
+          ],
+          "resultTag": "もう1曲聴きたい！にぴったり",
+          "result": "アンコール！",
+          "resultSub": "終演後に追加の演奏を求める掛け声"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            0.5,
+            49.8
+          ],
+          "scale": 1700,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "highlightCountries": [
+            {
+              "name": "France",
+              "color": "#6366F1"
+            },
+            {
+              "name": "United Kingdom",
+              "color": "#DC2626"
+            }
+          ],
+          "pins": [
+            {
+              "lon": 2.5,
+              "lat": 46.8,
+              "label": "フランス語",
+              "sub": "encore",
+              "color": "#A78BFA",
+              "dx": 60,
+              "dy": 40,
+              "beat": 0
+            },
+            {
+              "lon": -1.5,
+              "lat": 52.6,
+              "label": "イギリス",
+              "sub": "18世紀頃に定着",
+              "color": "#FFDA4D",
+              "dx": -30,
+              "dy": -50,
+              "beat": 0
+            }
+          ],
+          "routes": [
+            {
+              "points": [
+                [
+                  2.5,
+                  46.8
+                ],
+                [
+                  -1.5,
+                  52.6
+                ]
+              ],
+              "color": "#FFDA4D",
+              "style": "dashed",
+              "animated": true,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "再演を求める掛け声に",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "text": "コンサートの定番へ",
+              "color": "#A78BFA",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "≠",
+          "left": {
+            "badge": "おなじみの掛け声",
+            "icon": "music",
+            "title": "アンコール！",
+            "big": "encore",
+            "desc": "「もう一度・更に」",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "今のフランス",
+            "icon": "star",
+            "title": "ビス！",
+            "big": "Bis!",
+            "desc": "「2度目」を意味する",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          "footer": "本場フランスでは別の言葉「ビス！」を使う"
+        }
+      }
+    ]
+  },
+  "mus-english-horn-oboe": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "music",
+        "color": "#FFDA4D",
+        "secondary": "#A78BFA",
+        "leftBadge": "「ホルン」の名",
+        "rightBadge": "ダブルリード",
+        "stat": "オーボエの仲間"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "≠",
+          "left": {
+            "badge": "イングリッシュホルン",
+            "icon": "music",
+            "title": "2枚のリード",
+            "big": "木管楽器",
+            "desc": "リードをくわえて吹く",
+            "color": "#A78BFA",
+            "beat": 0
+          },
+          "right": {
+            "badge": "金管のホルン",
+            "icon": "soundwave",
+            "title": "唇を震わせる",
+            "big": "金管楽器",
+            "desc": "発音の仕組みが違う",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "名前は似ていても、音の出し方はまったく別"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "music",
+          "iconColor": "#A78BFA",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "イングリッシュホルン",
+          "callouts": [
+            {
+              "title": "完全5度低い",
+              "sub": "オーボエと比べた音域",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "F管の木管楽器",
+              "sub": "深みのある響き",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "title": "卵形のベル",
+              "sub": "管の先がふくらむ",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "ドヴォルザーク『新世界より』",
+          "bigScore": "第2楽章「家路」",
+          "scoreSub": "物悲しい独奏旋律で知られる",
+          "color": "#A78BFA",
+          "rows": [
+            {
+              "k": "フランス語名",
+              "v": "コールアングレ",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "k": "正体",
+              "v": "オーボエの仲間",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "mus-grammy-gramophone-berliner": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "vinyl",
+        "color": "#FFDA4D",
+        "secondary": "#FB923C",
+        "leftBadge": "グラミー賞",
+        "rightBadge": "トロフィーの形",
+        "stat": "蓄音機グラモフォン"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "グラモフォン",
+            "icon": "vinyl",
+            "title": "平らな円盤",
+            "big": "円盤式",
+            "desc": "溝を刻んで記録・再生",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          "right": {
+            "badge": "エジソン 1877年",
+            "icon": "lightbulb",
+            "title": "フォノグラフ",
+            "big": "円筒式",
+            "desc": "円筒に音を刻む",
+            "color": "#38BDF8",
+            "beat": 1
+          }
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            -42.0,
+            45.0
+          ],
+          "scale": 210,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "highlightCountries": [
+            {
+              "name": "Germany",
+              "color": "#FB923C"
+            },
+            {
+              "name": "United States of America",
+              "color": "#0EA5E9"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 10.4,
+              "lat": 54.8,
+              "text": "ドイツ生まれ",
+              "color": "#FED7AA",
+              "size": 19,
+              "beat": 0
+            },
+            {
+              "lon": -98.0,
+              "lat": 43.0,
+              "text": "アメリカで活躍",
+              "color": "#E0F2FE",
+              "size": 19,
+              "beat": 0
+            }
+          ],
+          "routes": [
+            {
+              "points": [
+                [
+                  10.4,
+                  51.2
+                ],
+                [
+                  -98.0,
+                  39.0
+                ]
+              ],
+              "color": "#FFDA4D",
+              "style": "dashed",
+              "animated": true,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "発明者 エミール・ベルリナー",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "text": "円盤式が今のレコードの直接の元祖",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "候補の一つ",
+            "icon": "lightbulb",
+            "title": "エディー賞",
+            "sub": "エジソンにちなむ案",
+            "note": "賞の名前を決める際に",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "最終的に採用",
+            "icon": "vinyl",
+            "title": "グラミー賞",
+            "sub": "グラモフォンにちなむ",
+            "note": "✓ トロフィーもその形",
+            "color": "#FFDA4D"
+          },
+          "footer": "音楽界を代表する賞の名前にはレコードの元祖が！"
+        }
+      }
+    ]
+  },
+  "mus-karaoke-empty-orchestra": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "mic",
+        "color": "#FFDA4D",
+        "secondary": "#F472B6",
+        "leftBadge": "日本発祥",
+        "rightBadge": "世界共通語",
+        "stat": "オケ＝オーケストラ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "bowl",
+              "word": "空（から）",
+              "meaning": "空っぽ",
+              "lang": "楽団がいない",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "music",
+              "word": "オケ",
+              "meaning": "オーケストラの略",
+              "lang": "楽団",
+              "color": "#F472B6",
+              "beat": 0
+            }
+          ],
+          "resultTag": "日本生まれの和製語",
+          "result": "カラオケ",
+          "resultSub": "録音された伴奏だけで歌える"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "カラオケ",
+            "sub": "1970年代",
+            "icon": "mic"
+          },
+          "nodes": [
+            {
+              "tag": "広まった場所",
+              "title": "放送業界",
+              "sub": "日本の放送の現場",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "広まった場所",
+              "title": "飲食店",
+              "sub": "街の店から",
+              "color": "#F472B6",
+              "beat": 0
+            },
+            {
+              "tag": "新しい楽しみ方",
+              "title": "録音の伴奏",
+              "sub": "生演奏の代わりに",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "→",
+          "left": {
+            "badge": "日本生まれ",
+            "icon": "mic",
+            "title": "和製語",
+            "big": "カラオケ",
+            "desc": "空＋オケ",
+            "color": "#F472B6",
+            "beat": 0
+          },
+          "right": {
+            "badge": "世界へ",
+            "icon": "globe",
+            "title": "国際語",
+            "big": "karaoke",
+            "desc": "英語の辞書にも載る",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          "footer": "翻訳されずにそのまま日本発の世界共通語に"
+        }
+      }
+    ]
+  },
+  "mus-koto-so-vs-kin": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "music",
+        "color": "#FFDA4D",
+        "secondary": "#34D399",
+        "leftBadge": "箏と琴",
+        "rightBadge": "読みは「こと」",
+        "stat": "違いは柱（じ）"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "music",
+          "iconColor": "#34D399",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "箏（そう）",
+          "callouts": [
+            {
+              "title": "柱（じ）",
+              "sub": "弦の下に立てる駒",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "可動式",
+              "sub": "動かして音程を合わせる",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "title": "弦ごとに調節",
+              "sub": "山形の小さな柱",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "箏（そう）",
+            "icon": "music",
+            "title": "柱で音程",
+            "big": "柱を動かす",
+            "desc": "弦の下に柱を立てる",
+            "color": "#34D399",
+            "beat": 0
+          },
+          "right": {
+            "badge": "琴（きん）",
+            "icon": "hand",
+            "title": "柱を持たない",
+            "big": "左手で押さえる",
+            "desc": "直接弦を押さえる",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          "footer": "中国の古琴などは「琴」の仲間、弾き方も別"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 1,
+          "fromTag": "本来の字",
+          "fromText": "箏",
+          "fromSub": "柱を使う13弦",
+          "toTag": "よく使われる字",
+          "toText": "琴",
+          "toSub": "「箏」は常用漢字外",
+          "explainTitle": "13弦の「こと」は厳密には「箏」",
+          "explainSub": "常用漢字にないため「琴」の字で書かれることも"
+        }
+      }
+    ]
+  },
+  "mus-louis-armstrong-satchmo": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "music",
+        "color": "#FFDA4D",
+        "secondary": "#FB923C",
+        "leftBadge": "ジャズの巨匠",
+        "rightBadge": "愛称サッチモ",
+        "stat": "大きな口が由来"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "person",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#FB923C",
+          "subjectLabel": "少年時代のルイ",
+          "callouts": [
+            {
+              "title": "大きな口",
+              "sub": "トレードマーク",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "満面の笑顔",
+              "sub": "いつも笑顔",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "title": "サッチェル・マウス",
+              "sub": "かばんのような口",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 1,
+          "fromTag": "少年時代のあだ名",
+          "fromText": "Satchel Mouth",
+          "fromSub": "かばんのような口",
+          "toTag": "聞き違えて",
+          "toText": "Satchmo",
+          "toSub": "世界的な愛称に",
+          "explainTitle": "1932年、イギリスの音楽誌の編集者",
+          "explainSub": "聞き違えたまま「サッチモ」と紹介"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＆",
+          "left": {
+            "badge": "もう1つの愛称",
+            "icon": "bowl",
+            "title": "ディッパーマウス",
+            "big": "ひしゃく口",
+            "desc": "大きな口にちなむ",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "世界的な愛称",
+            "icon": "music",
+            "title": "サッチモ",
+            "big": "かばんの口",
+            "desc": "これも大きな口から",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "トランペットを吹く口元こそ彼の象徴"
+        }
+      }
+    ]
+  },
+  "mus-noh-otsuzumi-charcoal": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flame",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "能楽の大鼓",
+        "rightBadge": "本番前の準備",
+        "stat": "炭火で焙る"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "1〜2時間前",
+              "icon": "clock",
+              "title": "楽屋で革を焙り始める",
+              "sub": "炭火や電熱器で",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "焙る",
+              "icon": "flame",
+              "title": "革の水分を飛ばす",
+              "sub": "じっくり火にかざす",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "badge": "準備完了",
+              "icon": "check",
+              "title": "十分に乾燥した革に",
+              "sub": "本番に向けて",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "⇔",
+          "left": {
+            "badge": "小鼓",
+            "icon": "drop",
+            "title": "湿り気を与える",
+            "big": "湿らせる",
+            "desc": "柔らかな音を出す",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "大鼓",
+            "icon": "flame",
+            "title": "水分を飛ばす",
+            "big": "乾かす",
+            "desc": "正反対の準備",
+            "color": "#FB923C",
+            "beat": 1
+          },
+          "footer": "同じ鼓でも、革の扱いはまったく逆"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "soundwave",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#FB923C",
+          "subjectLabel": "大鼓（大皮）",
+          "callouts": [
+            {
+              "title": "乾いた革",
+              "sub": "十分に乾燥",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "title": "麻ひも",
+              "sub": "固く締め上げる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "「カーン」",
+              "sub": "鋭く硬質な高音",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "mus-piano-una-corda-pedal": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "piano",
+        "color": "#FFDA4D",
+        "secondary": "#A78BFA",
+        "leftBadge": "グランドピアノ",
+        "rightBadge": "左ペダル",
+        "stat": "全体が右へずれる"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "普段",
+            "icon": "piano",
+            "title": "3本の弦を打つ",
+            "sub": "中音域〜高音域",
+            "note": "1つの鍵盤に弦が3本",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "左ペダルを踏むと",
+            "icon": "hand",
+            "title": "2本だけ打つ",
+            "sub": "全体が右へずれる",
+            "note": "✓ 打つ弦が1本減る",
+            "color": "#FFDA4D"
+          },
+          "footer": "鍵盤とハンマー全体がわずかに右へ"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "piano",
+          "iconColor": "#A78BFA",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "ハンマー",
+          "callouts": [
+            {
+              "title": "柔らかい部分",
+              "sub": "普段は当たらない",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "title": "音量が下がる",
+              "sub": "弱く響く",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "音色もまろやか",
+              "sub": "柔らかな音に",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "≠",
+          "left": {
+            "badge": "グランド",
+            "icon": "piano",
+            "title": "ウナ・コルダ",
+            "big": "右へずれる",
+            "desc": "意味は「1本の弦」",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          "right": {
+            "badge": "アップライト",
+            "icon": "hand",
+            "title": "同じ左ペダル",
+            "big": "弦に近づく",
+            "desc": "まったく別の仕組み",
+            "color": "#38BDF8",
+            "beat": 1
+          },
+          "footer": "同じ左ペダルでも、ピアノの形で仕組みが違う"
+        }
+      }
+    ]
+  },
+  "mus-pipe-organ-stopped-pipe": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "soundwave",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "パイプオルガン",
+        "rightBadge": "先端を閉じる",
+        "stat": "1オクターブ低く"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "wave",
+          "mode": "spectrum",
+          "bands": [
+            {
+              "label": "開管（先端が開いている）",
+              "color": "#38BDF8",
+              "freq": 0.09,
+              "amp": 14,
+              "note": "波の長さ ×1",
+              "reach": 1.0,
+              "beat": 0
+            },
+            {
+              "label": "閉管（空気が往復する）",
+              "color": "#FFDA4D",
+              "freq": 0.045,
+              "amp": 14,
+              "note": "波の長さ ×2",
+              "reach": 1.0,
+              "beat": 1
+            }
+          ],
+          "footer": "波の長さが2倍になり、1オクターブ低い音に"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "開管で低音を出すと",
+              "val": "長いパイプ",
+              "num": 2,
+              "sub": "低い音ほど長く",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "label": "閉管なら同じ高さが",
+              "val": "半分の長さ",
+              "num": 1,
+              "color": "#FFDA4D",
+              "beat": 0
+            }
+          ],
+          "footer": "天井の高さが限られた教会でも重厚な低音を"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "音色",
+            "sub": "使い分け",
+            "icon": "music"
+          },
+          "nodes": [
+            {
+              "tag": "閉管",
+              "title": "倍音が少ない",
+              "sub": "柔らかく丸い音色",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "tag": "開管",
+              "title": "開いたパイプ",
+              "sub": "閉管と使い分け",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "tag": "結果",
+              "title": "多彩な音色",
+              "sub": "オルガンの魅力",
+              "color": "#A78BFA",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "mus-take-five-time-signature": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "music",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "ジャズの名曲",
+        "rightBadge": "5/4拍子",
+        "stat": "1小節に5拍"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "1959年発表『テイク・ファイヴ』",
+          "bigScore": "5/4拍子",
+          "scoreSub": "1小節に四分音符5つ",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "作曲",
+              "v": "ポール・デスモンド",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "k": "担当楽器",
+              "v": "アルトサックス",
+              "color": "#A78BFA",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "clock",
+              "word": "Take Five",
+              "meaning": "ちょっと5分休憩",
+              "lang": "英語の慣用句",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "music",
+              "word": "5拍子",
+              "meaning": "1小節に5拍",
+              "lang": "曲の拍子",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "resultTag": "2つを掛けた題名",
+          "result": "テイク・ファイヴ",
+          "resultSub": "しゃれの効いたネーミング"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "vinyl",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#38BDF8",
+          "subjectLabel": "『タイム・アウト』",
+          "callouts": [
+            {
+              "title": "5/4拍子",
+              "sub": "テイク・ファイヴ",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "9/8拍子",
+              "sub": "もう1つの名曲",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "歴史的な大ヒット",
+              "sub": "珍しい拍子に挑んで",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "mus-tempo-rubato-stolen": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "clock",
+        "color": "#FFDA4D",
+        "secondary": "#A78BFA",
+        "leftBadge": "イタリア語",
+        "rightBadge": "ルバート",
+        "stat": "「盗まれた」"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "盗む",
+            "icon": "hand",
+            "title": "音符を少し短く",
+            "sub": "長さを少し盗む",
+            "note": "直訳は「盗まれた時間」",
+            "color": "#A78BFA"
+          },
+          "after": {
+            "badge": "返す",
+            "icon": "check",
+            "title": "別の音符で返す",
+            "sub": "盗んだ分を戻す",
+            "note": "✓ 全体の速さは保つ",
+            "color": "#FFDA4D"
+          },
+          "footer": "tempo rubato 本来の技法"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "piano",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#A78BFA",
+          "subjectLabel": "ショパンの教え",
+          "callouts": [
+            {
+              "title": "右手は自由",
+              "sub": "旋律を揺らす",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "左手は正確",
+              "sub": "テンポを保つ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "歌うような表情",
+              "sub": "伴奏が拍を刻むから",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "≒",
+          "left": {
+            "badge": "19世紀以降",
+            "icon": "clock",
+            "title": "テンポ・ルバート",
+            "big": "柔軟に変える",
+            "desc": "意味が広がった",
+            "color": "#A78BFA",
+            "beat": 0
+          },
+          "right": {
+            "badge": "似た指示",
+            "icon": "hand",
+            "title": "アド・リビトゥム",
+            "big": "随意に",
+            "desc": "「随意に」を表す",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "どちらも演奏に自由をもたらす言葉"
+        }
+      }
+    ]
+  },
+  "mus-ukulele-madeira": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "music",
+        "color": "#FFDA4D",
+        "secondary": "#34D399",
+        "leftBadge": "ハワイの楽器",
+        "rightBadge": "ウクレレ",
+        "stat": "ポルトガル移民"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            -87.0,
+            27.0
+          ],
+          "scale": 220,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "highlightCountries": [
+            {
+              "name": "Portugal",
+              "color": "#34D399"
+            }
+          ],
+          "pins": [
+            {
+              "lon": -16.95,
+              "lat": 32.75,
+              "label": "マデイラ島",
+              "sub": "大西洋に浮かぶ島",
+              "color": "#34D399",
+              "dx": -10,
+              "dy": 58,
+              "beat": 0
+            },
+            {
+              "lon": -157.86,
+              "lat": 21.31,
+              "label": "ハワイ",
+              "sub": "1879年頃に到着",
+              "color": "#FFDA4D",
+              "dx": 20,
+              "dy": 58,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "1879年頃 移民がハワイへ",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "text": "小型弦楽器「マシェーテ」を持ち込む",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "person",
+              "title": "家具職人3人",
+              "sub": "マデイラ出身",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "icon": "tree",
+              "title": "木工の腕",
+              "sub": "楽器づくりに生かす",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "icon": "music",
+              "title": "最初のウクレレ製作者",
+              "sub": "ハワイに根付かせた",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "ウクレレ",
+            "sub": "島の楽器",
+            "icon": "music"
+          },
+          "nodes": [
+            {
+              "tag": "ハワイ語",
+              "title": "跳ねるノミ",
+              "sub": "よくある訳",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "tag": "愛好者",
+              "title": "カラカウア王",
+              "sub": "ハワイ王国",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "tag": "今では",
+              "title": "島の音楽",
+              "sub": "欠かせない楽器",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "mus-vivaldi-red-priest": {
+    "v2": true,
+    "skin": "studio",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "music",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "『四季』作曲家",
+        "rightBadge": "あだ名",
+        "stat": "赤毛の司祭"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "flame",
+              "word": "赤毛",
+              "meaning": "父譲り",
+              "lang": "鮮やかな髪",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "icon": "temple",
+              "word": "司祭",
+              "meaning": "1703年に叙階",
+              "lang": "カトリック",
+              "color": "#FFDA4D",
+              "beat": 0
+            }
+          ],
+          "resultTag": "そのままのあだ名",
+          "result": "赤毛の司祭",
+          "resultSub": "il Prete Rosso"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "司祭として",
+            "icon": "cross",
+            "title": "ミサの執行",
+            "sub": "持病の呼吸器疾患",
+            "note": "間もなく免除に",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "その後",
+            "icon": "music",
+            "title": "作曲と音楽指導",
+            "sub": "孤児院で教える",
+            "note": "✓ 音楽に情熱を注ぐ",
+            "color": "#FFDA4D"
+          },
+          "footer": "司祭の務めより音楽の道へ"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "≠",
+          "left": {
+            "badge": "よくある誤解",
+            "icon": "cross",
+            "title": "赤い祭服",
+            "big": "無関係",
+            "desc": "特定の典礼日に使う",
+            "color": "#94A3B8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "本当の由来",
+            "icon": "person",
+            "title": "外見と経歴",
+            "big": "そのまま",
+            "desc": "赤毛で本物の司祭",
+            "color": "#FB7185",
+            "beat": 1
+          },
+          "footer": "あだ名は比喩ではなかった"
+        }
+      }
+    ]
   }
 }

@@ -2171,5 +2171,1653 @@
         }
       }
     ]
+  },
+  "biz-asics-latin-proverb": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "runner",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "ラテン語の格言",
+        "rightBadge": "5語の頭文字",
+        "stat": "A・S・I・C・S"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "brain",
+              "word": "Anima Sana",
+              "meaning": "健全な精神",
+              "lang": "頭文字 A・S",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "letter",
+              "word": "In",
+              "meaning": "〜に",
+              "lang": "頭文字 I",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "icon": "runner",
+              "word": "Corpore Sano",
+              "meaning": "健全な身体",
+              "lang": "頭文字 C・S",
+              "color": "#34D399",
+              "beat": 0
+            }
+          ],
+          "resultTag": "5語の頭文字を並べると",
+          "result": "ASICS",
+          "resultSub": "意味は「健全な身体に健全な精神」"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "古代ローマ",
+              "icon": "scroll",
+              "title": "詩人ユウェナリスの一節",
+              "sub": "「祈るならば」に続く言葉",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "本来の意味",
+              "icon": "heart",
+              "title": "健全な身体に健全な精神を",
+              "sub": "そう宿るよう祈るべきだ",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "badge": "社名へ",
+              "icon": "runner",
+              "title": "格言の頭文字＝ASICS",
+              "sub": "社名そのものが会社の理念",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            135.0,
+            34.85
+          ],
+          "scale": 7000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [
+            135.19,
+            34.69
+          ],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {
+              "name": "兵庫県",
+              "color": "#0369A1"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 134.75,
+              "lat": 35.1,
+              "text": "兵庫県",
+              "color": "#BAE6FD",
+              "size": 17
+            }
+          ],
+          "zones": [
+            {
+              "lon": 135.19,
+              "lat": 34.69,
+              "radiusPx": 34,
+              "color": "#FFDA4D",
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": 135.19,
+              "lat": 34.69,
+              "label": "神戸",
+              "sub": "鬼塚喜八郎がオニツカを興す",
+              "color": "#FFDA4D",
+              "dx": 40,
+              "dy": 58,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "原点は神戸のオニツカ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "text": "1977年 3社合併でアシックス誕生",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "biz-calbee-vitamin-b1": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bowl",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "カルシウム",
+        "rightBadge": "ビタミンB1",
+        "stat": "カル＋ビー"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "bone",
+              "word": "カル",
+              "meaning": "カルシウム",
+              "lang": "当時不足しがちな栄養素",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "drop",
+              "word": "ビー",
+              "meaning": "ビタミンB1",
+              "lang": "当時不足しがちな栄養素",
+              "color": "#FB7185",
+              "beat": 0
+            }
+          ],
+          "resultTag": "2つの栄養素を合わせた造語",
+          "result": "カルビー",
+          "resultSub": "どちらも当時の日本人に不足しがちだった"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            132.7,
+            34.55
+          ],
+          "scale": 7000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [
+            132.46,
+            34.39
+          ],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {
+              "name": "広島県",
+              "color": "#0369A1"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 132.95,
+              "lat": 34.75,
+              "text": "広島県",
+              "color": "#BAE6FD",
+              "size": 17
+            }
+          ],
+          "pins": [
+            {
+              "lon": 132.46,
+              "lat": 34.39,
+              "label": "広島市",
+              "sub": "1949年 松尾糧食工業",
+              "color": "#FFDA4D",
+              "dx": 20,
+              "dy": 60,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "1949年 広島市で設立",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "text": "1955年「カルビー」へ社名変更",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1964年",
+              "icon": "fish",
+              "title": "かっぱえびせん",
+              "sub": "おやつの定番",
+              "sub2": "を発売",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "1975年",
+              "icon": "bowl",
+              "title": "ポテトチップス",
+              "sub": "おやつの定番",
+              "sub2": "を発売",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "社名の願い",
+              "icon": "heart",
+              "title": "健康への願い",
+              "sub": "カルシウムと",
+              "sub2": "ビタミンB1",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "おやつの定番を生んだ社名は健康への願い！"
+        }
+      }
+    ]
+  },
+  "biz-capcom-capsule-computers": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "tv",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "カプセル",
+        "rightBadge": "コンピュータ",
+        "stat": "CAP＋COM"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "bottle",
+              "title": "CAP",
+              "sub": "カプセルの頭3文字",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "tv",
+              "title": "COM",
+              "sub": "コンピュータの頭3文字",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "icon": "spark",
+              "title": "CAPCOM",
+              "sub": "楽しさをぎゅっと詰めたコンピュータ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "1981年",
+            "icon": "building",
+            "title": "子会社を設立",
+            "sub": "創業者・辻本憲三",
+            "note": "前身企業の子会社",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "社名のルーツ",
+            "icon": "star",
+            "title": "縮めて社名に",
+            "sub": "日本カプセルコンピュータ",
+            "note": "→ カプコンが会社の顔",
+            "color": "#FFDA4D"
+          },
+          "footer": "子会社の名前を縮めた「カプコン」が看板に！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "person",
+              "word": "キャプテン",
+              "meaning": "頭文字は CAP",
+              "lang": "社名の前半",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "star",
+              "word": "コマンドー",
+              "meaning": "頭文字は COM",
+              "lang": "社名の後半",
+              "color": "#FB7185",
+              "beat": 0
+            }
+          ],
+          "resultTag": "1991年 社名から逆算したヒーロー",
+          "result": "キャプテンコマンドー",
+          "resultSub": "CAPとCOMを持つ、社名をまとった存在"
+        }
+      }
+    ]
+  },
+  "biz-chateraise-castle": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "building",
+        "color": "#FFDA4D",
+        "secondary": "#A78BFA",
+        "leftBadge": "フランス語",
+        "rightBadge": "城＋ぶどう",
+        "stat": "ぶどうの城"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "building",
+              "word": "シャトー",
+              "meaning": "城",
+              "lang": "Château",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "leaf",
+              "word": "レザン",
+              "meaning": "ぶどう",
+              "lang": "Raisins",
+              "color": "#A78BFA",
+              "beat": 0
+            }
+          ],
+          "resultTag": "フランス語を組み合わせた造語",
+          "result": "ぶどうの城",
+          "resultSub": "フランスではワイン醸造所もシャトーと呼ぶ"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            138.6,
+            35.55
+          ],
+          "scale": 7500,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [
+            138.57,
+            35.66
+          ],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {
+              "name": "山梨県",
+              "color": "#7C3AED"
+            }
+          ],
+          "pins": [
+            {
+              "lon": 138.57,
+              "lat": 35.66,
+              "label": "山梨県",
+              "sub": "シャトレーゼの本社",
+              "color": "#FFDA4D",
+              "dx": 70,
+              "dy": 70,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "日本有数のぶどうの産地",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "text": "名産ぶどう×フランス風の響き",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "製造",
+              "icon": "building",
+              "title": "自社工場でお菓子づくり",
+              "sub": "お菓子を自社の工場で作る",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "直送",
+              "icon": "pin",
+              "title": "工場から店へ直送",
+              "sub": "作ったお菓子を店舗へ届ける",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "badge": "姿勢",
+              "icon": "heart",
+              "title": "地元に根ざしたものづくり",
+              "sub": "おしゃれな社名の裏にある実直さ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "biz-honda-fujisawa-takeo": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "gear",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "ホンダの名参謀",
+        "rightBadge": "経営の全権",
+        "stat": "藤沢武夫"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＆",
+          "left": {
+            "badge": "創業者",
+            "icon": "gear",
+            "title": "本田宗一郎",
+            "big": "技術",
+            "desc": "技術開発に専念",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "名参謀",
+            "icon": "coin",
+            "title": "藤沢武夫",
+            "big": "経営",
+            "desc": "財務や販売の仕組みを築く",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          "footer": "1949年に出会った2人は完全な役割分担！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "hand",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#FB7185",
+          "subjectLabel": "藤沢武夫の役割",
+          "callouts": [
+            {
+              "title": "実印を預かる",
+              "sub": "本田からの全面的な信頼",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "経営の全権",
+              "sub": "会社の経営を任される",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "title": "役員大部屋制",
+              "sub": "役員が同じ部屋で議論",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "1973年 名コンビの引き際",
+          "bigScore": "そろって引退",
+          "scoreSub": "創業25周年を前に2人で現役を退く",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "本田宗一郎",
+              "v": "現役を引退",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "藤沢武夫",
+              "v": "現役を引退",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "k": "その姿勢",
+              "v": "潔く後進に道を譲る",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "biz-kao-face-soap": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "drop",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "花王石鹸",
+        "rightBadge": "顔を洗う石鹸",
+        "stat": "「かおう」は「顔」"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "目標",
+            "icon": "ship",
+            "title": "輸入品の石鹸",
+            "sub": "これに負けない石鹸を",
+            "note": "創業者・長瀬富郎の挑戦",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "1890年",
+            "icon": "drop",
+            "title": "花王石鹸を発売",
+            "sub": "国産の高級石鹸",
+            "note": "✓ のちの社名の由来",
+            "color": "#FFDA4D"
+          },
+          "footer": "輸入品に負けない国産の高級石鹸が誕生！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 1,
+          "fromTag": "上質な化粧石鹸",
+          "fromText": "顔洗い",
+          "fromSub": "洗濯用と区別した呼び名",
+          "toTag": "縁起のよい漢字",
+          "toText": "花王",
+          "toSub": "「かお」に花と王の字",
+          "explainTitle": "「顔洗い」の「かお」が社名に！",
+          "explainSub": "縁起のよい花と王の字を当てて「花王」"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "1890年",
+              "icon": "drop",
+              "title": "顔洗い用の花王石鹸",
+              "sub": "社名の由来になった石鹸",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "1932年",
+              "icon": "spark",
+              "title": "日本初のシャンプーを発売",
+              "sub": "石鹸から広がった製品",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "badge": "いま",
+              "icon": "building",
+              "title": "日用品の大手へ",
+              "sub": "石鹸が第一歩だった",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "biz-mitsubishi-three-diamonds": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "crystal",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "岩崎家：三階菱",
+        "rightBadge": "山内家：三つ柏",
+        "stat": "スリーダイヤ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "crystal",
+              "title": "三階菱",
+              "sub": "岩崎家・菱形を重ねた紋",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "icon": "leaf",
+              "title": "三つ柏",
+              "sub": "3方向に葉が広がる紋",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "icon": "star",
+              "title": "スリーダイヤの原型",
+              "sub": "2つの家紋を合わせた三角菱",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            133.4,
+            33.3
+          ],
+          "scale": 8000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [
+            133.5,
+            33.55
+          ],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {
+              "name": "高知県",
+              "color": "#BE123C"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 133.25,
+              "lat": 33.6,
+              "text": "土佐",
+              "color": "#FFFFFF",
+              "size": 24
+            }
+          ],
+          "chips": [
+            {
+              "text": "岩崎弥太郎は土佐の出身",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "text": "山内家は土佐藩を治めた藩主の家",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "text": "自分の家と旧主家の家紋をひとつに",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 1,
+          "fromTag": "船の旗印のマーク",
+          "fromText": "菱×3",
+          "fromSub": "九十九商会の船旗",
+          "toTag": "やがて社名に",
+          "toText": "三菱",
+          "toSub": "3つの菱から命名",
+          "explainTitle": "1870年設立の海運会社・九十九商会",
+          "explainSub": "3つの菱のマークから社名「三菱」が誕生"
+        }
+      }
+    ]
+  },
+  "biz-omron-omuro": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "temple",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "旧・立石電機",
+        "rightBadge": "京都の地名",
+        "stat": "御室（おむろ）"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            135.5,
+            35.2
+          ],
+          "scale": 14000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [
+            135.714,
+            35.031
+          ],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {
+              "name": "京都府",
+              "color": "#7C3AED"
+            }
+          ],
+          "pins": [
+            {
+              "lon": 135.714,
+              "lat": 35.031,
+              "label": "御室",
+              "sub": "世界遺産・仁和寺がある",
+              "color": "#FFDA4D",
+              "dx": 60,
+              "dy": 80,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "京都市右京区の地域の名前",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "text": "戦後、立石電機がここに本社",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1933年",
+              "icon": "building",
+              "title": "立石一真が創業",
+              "sub": "立石電機製作所",
+              "sub2": "のちの立石電機",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "1959年",
+              "icon": "check",
+              "title": "商標に採用",
+              "sub": "地名にちなむ",
+              "sub2": "「OMRON」を",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "1990年",
+              "icon": "star",
+              "title": "社名も変更",
+              "sub": "社名そのものも",
+              "sub2": "オムロン株式会社に",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "商標から始まり、社名になるまで"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "地名",
+              "icon": "temple",
+              "title": "京都の地名「御室」",
+              "sub": "読みは「おむろ」",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "命名",
+              "icon": "letter",
+              "title": "響きをもとに「OMRON」",
+              "sub": "地名から生まれた名前",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "badge": "いま",
+              "icon": "thermometer",
+              "title": "世界に知られる名前に",
+              "sub": "体温計や血圧計など",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "biz-rakuten-rakuichi": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "coin",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "社名「楽天」",
+        "rightBadge": "織田信長",
+        "stat": "楽市・楽座"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "それまで",
+            "icon": "scroll",
+            "title": "座の特権",
+            "sub": "商人の組合「座」",
+            "note": "この特権をなくす",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "楽市・楽座",
+            "icon": "building",
+            "title": "誰でも自由に商売",
+            "sub": "城下町がにぎわう",
+            "note": "✓ 自由な市場",
+            "color": "#FFDA4D"
+          },
+          "footer": "特権をなくして、誰でも商売できる市場に！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "building",
+              "word": "楽市・楽座",
+              "meaning": "自由でにぎわう市場",
+              "lang": "安土桃山時代の政策",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "sun",
+              "word": "楽天主義",
+              "meaning": "前向きに進む",
+              "lang": "もう1つの意味",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ],
+          "resultTag": "ネット上に自由な市場を",
+          "result": "楽天",
+          "resultSub": "2つの意味を重ねた社名"
+        }
+      },
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {
+            "month": "起業＆開設",
+            "day": "1997",
+            "sub": "楽天市場を開設",
+            "note": "三木谷浩史氏らが起業",
+            "color": "#38BDF8"
+          },
+          "right": {
+            "month": "社名を変更",
+            "day": "1999",
+            "sub": "社名も「楽天」に",
+            "note": "市場の名前が会社の名前に",
+            "color": "#FFDA4D"
+          },
+          "jumpLabel": "市場→社名",
+          "footer": "小さな会社から始まった「楽天」の歩み"
+        }
+      }
+    ]
+  },
+  "biz-shibusawa-paris-expo": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "globe",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "渋沢栄一",
+        "rightBadge": "1867年",
+        "stat": "パリ万博"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            2.5,
+            47.0
+          ],
+          "scale": 2600,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [
+            2.35,
+            48.86
+          ],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {
+              "name": "France",
+              "color": "#1D4ED8"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 2.4,
+              "lat": 46.3,
+              "text": "フランス",
+              "color": "#FFFFFF",
+              "size": 22
+            }
+          ],
+          "pins": [
+            {
+              "lon": 2.35,
+              "lat": 48.86,
+              "label": "パリ",
+              "sub": "1867年 万国博覧会",
+              "color": "#FFDA4D",
+              "dx": 90,
+              "dy": -50,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "徳川昭武の随員としてフランスへ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "text": "幕臣としてパリ万博を視察",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "欧州で学ぶ",
+            "icon": "book",
+            "title": "株式会社と銀行",
+            "sub": "その仕組みを学ぶ",
+            "note": "ヨーロッパ滞在中に",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "帰国後",
+            "icon": "building",
+            "title": "約500社の設立",
+            "sub": "第一国立銀行など",
+            "note": "✓ 生涯で関わった数",
+            "color": "#FFDA4D"
+          },
+          "footer": "欧州で学んだ仕組みを日本に！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "渋沢栄一",
+            "sub": "パリで学ぶ",
+            "icon": "person"
+          },
+          "nodes": [
+            {
+              "tag": "呼び名",
+              "title": "日本資本主義の父",
+              "sub": "仕組みを日本へ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "生涯で",
+              "title": "約500社に関与",
+              "sub": "第一国立銀行など",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "tag": "2024年",
+              "title": "新一万円札",
+              "sub": "その肖像に",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "biz-shiseido-iching": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "scroll",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "中国の古典",
+        "rightBadge": "万物資りて生ず",
+        "stat": "『易経』"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "mountain",
+              "word": "至哉坤元",
+              "meaning": "至れるかな坤元",
+              "lang": "大地の徳をたたえる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "leaf",
+              "word": "萬物資生",
+              "meaning": "万物資りて生ず",
+              "lang": "社名のもとになった句",
+              "color": "#FB7185",
+              "beat": 0
+            }
+          ],
+          "resultTag": "『易経』の一節から命名",
+          "result": "資生堂",
+          "resultSub": "大地の徳は素晴らしい、全ては大地から生まれる"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "『易経』",
+            "sub": "中国の古典",
+            "icon": "scroll"
+          },
+          "nodes": [
+            {
+              "tag": "説く思想",
+              "title": "陰陽・八卦",
+              "sub": "その思想を説く",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "位置づけ",
+              "title": "五経の筆頭",
+              "sub": "儒教の古典",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "tag": "大地が万物を育むように",
+              "title": "新しい価値",
+              "sub": "を生み出す思い",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            139.75,
+            35.672
+          ],
+          "scale": 42000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [
+            139.765,
+            35.671
+          ],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {
+              "name": "東京都",
+              "color": "#1E3A5F"
+            }
+          ],
+          "pins": [
+            {
+              "lon": 139.765,
+              "lat": 35.671,
+              "label": "銀座",
+              "sub": "日本初の洋風調剤薬局",
+              "color": "#FFDA4D",
+              "dx": -120,
+              "dy": -70,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "1872年 福原有信が銀座で創業",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "text": "1902年 ソーダ・ファウンテンも開く",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "text": "今の資生堂パーラーへ発展",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "biz-sony-tokyo-tsushin": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "soundwave",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "旧社名",
+        "rightBadge": "略称：東通工",
+        "stat": "東京通信工業"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "person",
+              "title": "井深大",
+              "sub": "1946年に設立",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "person",
+              "title": "盛田昭夫",
+              "sub": "日本橋・白木屋の一室で",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "building",
+              "title": "東京通信工業",
+              "sub": "略して東通工、世界企業の出発点",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "soundwave",
+              "word": "Sonic",
+              "meaning": "音を意味する",
+              "lang": "英語",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "person",
+              "word": "Sonny",
+              "meaning": "坊やを意味する",
+              "lang": "英語",
+              "color": "#FB923C",
+              "beat": 0
+            }
+          ],
+          "resultTag": "1955年から商標に",
+          "result": "Sony",
+          "resultSub": "覚えやすく世界で通じる名前"
+        }
+      },
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {
+            "month": "日本初の製品",
+            "day": "1950",
+            "sub": "テープレコーダー",
+            "note": "東京通信工業が発売",
+            "color": "#38BDF8"
+          },
+          "right": {
+            "month": "社名変更",
+            "day": "1958",
+            "sub": "正式社名「ソニー」",
+            "note": "ブランド名が社名に",
+            "color": "#FFDA4D"
+          },
+          "jumpLabel": "社名に",
+          "footer": "ブランド名が、そのまま社名に！"
+        }
+      }
+    ]
+  },
+  "biz-starbucks-moby-dick": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "ship",
+        "color": "#34D399",
+        "secondary": "#FFDA4D",
+        "leftBadge": "名作小説",
+        "rightBadge": "一等航海士",
+        "stat": "『白鯨』"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "1851年",
+              "icon": "book",
+              "title": "メルヴィルの小説『白鯨』",
+              "sub": "巨大な白いクジラを追う物語",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "登場人物",
+              "icon": "ship",
+              "title": "一等航海士スターバック",
+              "sub": "捕鯨船の乗組員",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "badge": "由来",
+              "icon": "star",
+              "title": "店名「スターバックス」",
+              "sub": "この名前から取られた",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            -121.6,
+            47.6
+          ],
+          "scale": 3200,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [
+            -122.33,
+            47.61
+          ],
+          "insetPos": "tr",
+          "highlightCountries": [
+            {
+              "name": "United States of America",
+              "color": "#1D4ED8"
+            }
+          ],
+          "pins": [
+            {
+              "lon": -122.33,
+              "lat": 47.61,
+              "label": "シアトル",
+              "sub": "1971年に開業",
+              "color": "#FFDA4D",
+              "dx": 90,
+              "dy": 60,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "近郊の「スターボ採掘場」の名もヒントに",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "text": "港町シアトルに海の物語の名前",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＆",
+          "steps": [
+            {
+              "icon": "ship",
+              "title": "店名：スターバック",
+              "sub": "捕鯨船の一等航海士",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "wave",
+              "title": "ロゴ：セイレーン",
+              "sub": "ギリシャ神話の海の怪物",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "icon": "heart",
+              "title": "どちらも船乗りと縁が深い",
+              "sub": "歌声で船乗りを誘うセイレーン",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "biz-yamaha-organ": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "salon",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "piano",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "1887年",
+        "rightBadge": "小学校で修理",
+        "stat": "オルガン"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            138.0,
+            34.6
+          ],
+          "scale": 7000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [
+            137.73,
+            34.71
+          ],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {
+              "name": "静岡県",
+              "color": "#0E7490"
+            }
+          ],
+          "pins": [
+            {
+              "lon": 137.73,
+              "lat": 34.71,
+              "label": "浜松",
+              "sub": "小学校でオルガン修理",
+              "color": "#FFDA4D",
+              "dx": -100,
+              "dy": -80,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "医療器械の修理工だった山葉寅楠",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "text": "故障していたのは米国製のオルガン",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {
+            "month": "国産初の本格的",
+            "day": "1888",
+            "sub": "オルガン",
+            "note": "修理の翌年に完成",
+            "color": "#38BDF8"
+          },
+          "right": {
+            "month": "国産初の",
+            "day": "1900",
+            "sub": "アップライトピアノ",
+            "note": "日本楽器製造を興して",
+            "color": "#FFDA4D"
+          },
+          "jumpLabel": "ピアノへ",
+          "footer": "国産オルガンから、ピアノへ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＆",
+          "left": {
+            "badge": "社名",
+            "icon": "person",
+            "title": "ヤマハ",
+            "big": "山葉の名字",
+            "desc": "創業者・山葉寅楠から",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "ロゴ",
+            "icon": "music",
+            "title": "3本の線",
+            "big": "音叉×3",
+            "desc": "音の高さを合わせる道具",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "今の社名になったのは後のこと"
+        }
+      }
+    ]
   }
 }

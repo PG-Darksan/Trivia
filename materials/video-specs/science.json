@@ -1292,5 +1292,1894 @@
         }
       }
     ]
+  },
+  "sci-aist-silicon28-sphere": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "crystal",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "約1kgの球",
+        "rightBadge": "基準の見直し",
+        "stat": "シリコン28の結晶"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            2.4,
+            47.2
+          ],
+          "scale": 2300,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [
+            2.22,
+            48.83
+          ],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {
+              "name": "France",
+              "color": "#0EA5E9"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 2.6,
+              "lat": 46.4,
+              "text": "フランス",
+              "color": "#BAE6FD",
+              "size": 20
+            }
+          ],
+          "pins": [
+            {
+              "lon": 2.22,
+              "lat": 48.83,
+              "label": "キログラム原器",
+              "sub": "パリ郊外で保管",
+              "color": "#FFDA4D",
+              "dx": 60,
+              "dy": -52,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "130年続いた金属の分銅",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "text": "年月とともに質量のずれが心配に",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "crystal",
+              "title": "球の体積",
+              "sub": "磨いた球を精密に測定",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "microscope",
+              "title": "原子の間隔",
+              "sub": "結晶の中の並びを測定",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "icon": "atom",
+              "title": "球の原子の数を求める",
+              "sub": "アボガドロ定数の測定に活用",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "2019年 1kgの新しい決め方",
+          "bigScore": "プランク定数",
+          "scoreSub": "こうした測定をもとに1kgを定義",
+          "color": "#38BDF8",
+          "rows": [
+            {
+              "k": "以前の基準",
+              "v": "物（キログラム原器）",
+              "color": "#94A3B8",
+              "beat": 1
+            },
+            {
+              "k": "新しい基準",
+              "v": "自然の定数",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "k": "日本の技術",
+              "v": "大きく貢献",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sci-argon-third-gas": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "atom",
+        "color": "#A78BFA",
+        "secondary": "#38BDF8",
+        "leftBadge": "窒素・酸素の次",
+        "rightBadge": "空気の約0.93%",
+        "stat": "アルゴン"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "アルゴン",
+              "val": "約0.93%",
+              "num": 0.93,
+              "color": "#A78BFA",
+              "highlight": true,
+              "beat": 0
+            },
+            {
+              "label": "二酸化炭素",
+              "val": "約0.04%",
+              "num": 0.04,
+              "color": "#94A3B8",
+              "beat": 0
+            }
+          ],
+          "footer": "アルゴンは二酸化炭素の20倍以上！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "きっかけ",
+              "icon": "flask",
+              "title": "窒素が少し重い",
+              "sub": "空気から取った窒素に",
+              "sub2": "小さな重さのずれ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "1894年",
+              "icon": "atom",
+              "title": "アルゴン発見",
+              "sub": "レイリーとラムゼーが",
+              "sub2": "未知の気体を発見",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "小さなずれから見つかった未知の気体"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "アルゴン",
+            "sub": "語源は怠け者",
+            "icon": "atom"
+          },
+          "nodes": [
+            {
+              "tag": "性質",
+              "title": "ほぼ反応しない",
+              "sub": "他の物質と結びつかない",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "tag": "活躍 ①",
+              "title": "溶接",
+              "sub": "金属を空気から守る",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "tag": "活躍 ②",
+              "title": "電球",
+              "sub": "怠け者が役に立つ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sci-carat-mass": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "crystal",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "宝石の重さ",
+        "rightBadge": "200ミリグラム",
+        "stat": "1カラット＝0.2g"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "由来",
+              "icon": "leaf",
+              "title": "イナゴマメの種",
+              "sub": "粒の重さがそろうとされた",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "badge": "昔のはかり",
+              "icon": "coin",
+              "title": "種を重りに使う",
+              "sub": "宝石の重さを比べていた",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "badge": "語源",
+              "icon": "crystal",
+              "title": "宝石の単位カラットへ",
+              "sub": "種の名が語源といわれる",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "昔",
+            "icon": "globe",
+            "title": "地域でバラバラ",
+            "sub": "重さが少しずつ違う",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "1907年",
+            "icon": "check",
+            "title": "200mgに統一",
+            "sub": "国際的に統一された",
+            "note": "✓ 世界共通の単位に",
+            "color": "#FFDA4D"
+          },
+          "footer": "1カラット＝200mg＝0.2g"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "24金",
+              "val": "純金",
+              "num": 24,
+              "color": "#FFDA4D",
+              "highlight": true,
+              "beat": 0
+            },
+            {
+              "label": "18金",
+              "val": "金は75%",
+              "num": 18,
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ],
+          "footer": "金のカラットは純度を表す24分率"
+        }
+      }
+    ]
+  },
+  "sci-jade-national-stone": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "crystal",
+        "color": "#34D399",
+        "secondary": "#FFDA4D",
+        "leftBadge": "2016年に選定",
+        "rightBadge": "日本の国石",
+        "stat": "ひすい"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "2016年9月 日本鉱物科学会の総会",
+          "bigScore": "専門家の投票",
+          "scoreSub": "金沢大学で開かれた総会で決定",
+          "color": "#34D399",
+          "rows": [
+            {
+              "k": "選ばれた石",
+              "v": "ひすい",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "k": "国の花や鳥のように",
+              "v": "日本を代表する国の石",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            138.6,
+            37.35
+          ],
+          "scale": 5600,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [
+            137.86,
+            37.04
+          ],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {
+              "name": "新潟県",
+              "color": "#34D399"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 139.2,
+              "lat": 37.65,
+              "text": "新潟県",
+              "color": "#D1FAE5",
+              "size": 20
+            }
+          ],
+          "pins": [
+            {
+              "lon": 137.86,
+              "lat": 37.04,
+              "label": "糸魚川地域",
+              "sub": "ひすいが採れる",
+              "color": "#FFDA4D",
+              "dx": -40,
+              "dy": -56,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "新潟県の糸魚川地域などで採れる",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "text": "縄文時代から装飾品に加工",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 0.01,
+          "fromTag": "漢字「翡翠」の意味",
+          "fromText": "翡翠",
+          "fromSub": "鳥のカワセミのこと",
+          "toTag": "名の由来",
+          "toText": "ひすい",
+          "toSub": "羽の色に似た緑の石",
+          "explainTitle": "美しさと長い歴史が国石にふさわしい！",
+          "explainSub": "縄文から続く緑の宝石"
+        }
+      }
+    ]
+  },
+  "sci-maglev-figure-eight-coils": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "magnet",
+        "color": "#38BDF8",
+        "secondary": "#FB7185",
+        "leftBadge": "超電導リニア",
+        "rightBadge": "走行路の壁",
+        "stat": "8の字のコイル"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "極低温",
+              "icon": "ice",
+              "title": "電気抵抗がゼロに",
+              "sub": "極低温に冷やすと起こる超電導",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "車両側",
+              "icon": "magnet",
+              "title": "超電導磁石を積む",
+              "sub": "電流が流れ続ける",
+              "color": "#A78BFA",
+              "beat": 1
+            },
+            {
+              "badge": "結果",
+              "icon": "bolt",
+              "title": "とても強い磁力",
+              "sub": "強い磁力を生み出せる",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "8の字の上の輪",
+              "sub": "上から引き上げる（吸引力）",
+              "depth": "引き上げ",
+              "color": "#0369A1",
+              "beat": 1
+            },
+            {
+              "label": "8の字の下の輪",
+              "sub": "下から押し上げる（反発力）",
+              "depth": "押し上げ",
+              "color": "#6D28D9",
+              "beat": 1
+            }
+          ],
+          "movers": [
+            {
+              "icon": "magnet",
+              "x": 330,
+              "fromY": 320,
+              "toY": 206,
+              "color": "#FFDA4D",
+              "beat": 0
+            }
+          ],
+          "footer": "中心より少し下を磁石が通ると車両が浮く"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "浮いて走る超電導リニア",
+          "bigScore": "約10cm",
+          "scoreSub": "速度が上がると浮き上がって走る",
+          "color": "#38BDF8",
+          "rows": [
+            {
+              "k": "低速のとき",
+              "v": "タイヤで走る",
+              "color": "#94A3B8",
+              "beat": 0
+            },
+            {
+              "k": "2015年 有人走行",
+              "v": "時速603km",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sci-microwave-water": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "drop",
+        "color": "#38BDF8",
+        "secondary": "#FB923C",
+        "leftBadge": "マイクロ波",
+        "rightBadge": "水分子を揺らす",
+        "stat": "水分子"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "atom",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FB7185",
+          "subjectLabel": "水分子",
+          "callouts": [
+            {
+              "title": "酸素側がマイナス",
+              "sub": "電気が偏っている",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "水素側がプラス",
+              "sub": "反対側はプラスに",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "title": "くるくる回転",
+              "sub": "電気の波で向きを変える",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "wave",
+          "mode": "pulse",
+          "coreLabel": "水分子",
+          "coreColor": "#38BDF8",
+          "pulseColor": "#FB923C",
+          "callouts": [
+            {
+              "val": "約2.45GHz",
+              "label": "マイクロ波の周波数",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "val": "24億5000万回",
+              "label": "1秒間の振動",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "val": "熱になる",
+              "label": "ぶつかり合う動き",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "水分の多い食品",
+            "icon": "drop",
+            "title": "早く温まる",
+            "big": "水分たっぷり",
+            "desc": "揺らす水分子が多い",
+            "color": "#38BDF8",
+            "meter": 0.9,
+            "beat": 0
+          },
+          "right": {
+            "badge": "乾いた陶器・乾麺",
+            "icon": "bowl",
+            "title": "温まりにくい",
+            "big": "乾き切った物",
+            "desc": "揺らす水分子が少ない",
+            "color": "#94A3B8",
+            "meter": 0.2,
+            "beat": 0
+          },
+          "footer": "器が熱いのは温まった食品の熱が伝わるため"
+        }
+      }
+    ]
+  },
+  "sci-nakaya-artificial-snow": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "spark",
+        "color": "#BAE6FD",
+        "secondary": "#FFDA4D",
+        "leftBadge": "1936年",
+        "rightBadge": "世界初の人工雪",
+        "stat": "中谷宇吉郎"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "thermometer",
+              "title": "低温実験室",
+              "sub": "雲の中に近い環境",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "paw",
+              "title": "ウサギの毛",
+              "sub": "毛の先を結晶の足場に",
+              "color": "#E2E8F0",
+              "beat": 1
+            },
+            {
+              "icon": "spark",
+              "title": "雪の結晶が育つ",
+              "sub": "北海道帝国大学で人工雪に成功",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "雪の形は空の状態で決まる",
+          "bigScore": "気温×水蒸気",
+          "scoreSub": "この2つで雪の結晶の形が決まる",
+          "color": "#38BDF8",
+          "rows": [
+            {
+              "k": "条件 ①",
+              "v": "気温",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "k": "条件 ②",
+              "v": "水蒸気の量",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "関係をまとめた図",
+              "v": "中谷ダイヤグラム",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            138.9,
+            39.6
+          ],
+          "scale": 1900,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "highlightPrefectures": [
+            {
+              "name": "北海道",
+              "color": "#0369A1"
+            },
+            {
+              "name": "石川県",
+              "color": "#B45309"
+            }
+          ],
+          "pins": [
+            {
+              "lon": 141.34,
+              "lat": 43.07,
+              "label": "北海道帝国大学",
+              "sub": "人工雪の実験",
+              "color": "#38BDF8",
+              "dx": -70,
+              "dy": 44,
+              "beat": 0
+            },
+            {
+              "lon": 136.31,
+              "lat": 36.3,
+              "label": "石川県加賀市",
+              "sub": "故郷・雪の科学館",
+              "color": "#FFDA4D",
+              "dx": 70,
+              "dy": 46,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "雪は天から送られた手紙",
+              "color": "#BAE6FD",
+              "beat": 0
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sci-nautical-mile": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "ship",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "船や航空機",
+        "rightBadge": "緯度1分ぶん",
+        "stat": "1海里＝1852m"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "地球1周",
+              "icon": "globe",
+              "title": "南北に約4万km",
+              "sub": "角度にすると360度",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "分に直す",
+              "icon": "compass",
+              "title": "360度×60分＝21600分",
+              "sub": "1度は60分",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "badge": "割り算",
+              "icon": "ship",
+              "title": "4万km÷21600≒約1852m",
+              "sub": "これが1海里",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "1海里",
+            "sub": "＝緯度1分",
+            "icon": "compass"
+          },
+          "nodes": [
+            {
+              "tag": "海図",
+              "title": "目盛りで測る",
+              "sub": "緯度の目盛りが距離に",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "広い海",
+              "title": "船",
+              "sub": "海を進む距離に",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "tag": "広い空",
+              "title": "航空機",
+              "sub": "空を進む距離に",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 0.01,
+          "fromTag": "昔の測り方",
+          "fromText": "結び目",
+          "fromSub": "ロープの結び目を数えた",
+          "toTag": "船の速さの単位",
+          "toText": "ノット",
+          "toSub": "結び目が名の由来",
+          "explainTitle": "1ノット＝1時間に1海里進む速さ",
+          "explainSub": "昔は結び目を数えて船の速さを測った"
+        }
+      }
+    ]
+  },
+  "sci-neon-sign-color": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "lightbulb",
+        "color": "#FB923C",
+        "secondary": "#FB7185",
+        "leftBadge": "ネオンだけ",
+        "rightBadge": "管で放電",
+        "stat": "赤橙色"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "ネオン",
+            "icon": "lightbulb",
+            "title": "赤側の光が多い",
+            "big": "赤橙色",
+            "desc": "ネオンだけを封じた管",
+            "color": "#FB923C",
+            "beat": 0
+          },
+          "right": {
+            "badge": "アルゴン",
+            "icon": "lightbulb",
+            "title": "透明な管",
+            "big": "青色",
+            "desc": "アルゴンを封じた管",
+            "color": "#38BDF8",
+            "beat": 1
+          },
+          "footer": "放電で光る色は気体の種類で決まる"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "bolt",
+              "title": "放電で出る光",
+              "sub": "気体が光を放つ",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "brush",
+              "title": "管の内側の蛍光物質",
+              "sub": "光を別の色に変える",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "icon": "lightbulb",
+              "title": "カラフルな看板に",
+              "sub": "緑やピンクなども作れる",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 0.01,
+          "fromTag": "ギリシャ語の意味",
+          "fromText": "新しい",
+          "fromSub": "新発見の気体にぴったり",
+          "toTag": "1898年に発見",
+          "toText": "ネオン",
+          "toSub": "空気中で見つかった希ガス",
+          "explainTitle": "1898年、空気の中から見つかった元素",
+          "explainSub": "名前はギリシャ語の「新しい」が由来"
+        }
+      }
+    ]
+  },
+  "sci-piezoelectric-effect": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bolt",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "押すと電気",
+        "rightBadge": "ピエゾ効果",
+        "stat": "圧電効果"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "⇄",
+          "left": {
+            "badge": "力を加える",
+            "icon": "hand",
+            "title": "結晶を押す",
+            "big": "電圧が発生",
+            "desc": "力が電気に変わる",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "電圧をかける",
+            "icon": "bolt",
+            "title": "電気を流す",
+            "big": "結晶が変形",
+            "desc": "電気が形を変える",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          "footer": "1880年、キュリー兄弟が発見"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "押す",
+              "icon": "hand",
+              "title": "圧電素子をたたく",
+              "sub": "電池のいらないガスライター",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "圧電効果",
+              "icon": "bolt",
+              "title": "高い電圧が生まれる",
+              "sub": "たたいた力が電気に変わる",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "badge": "点火",
+              "icon": "flame",
+              "title": "火花でガスに火がつく",
+              "sub": "電池なしで着火できる",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "wave",
+          "mode": "pulse",
+          "coreLabel": "水晶",
+          "coreColor": "#BAE6FD",
+          "pulseColor": "#38BDF8",
+          "callouts": [
+            {
+              "val": "電圧で振動",
+              "label": "一定のリズムで",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "val": "32768回",
+              "label": "1秒間の振動（多く）",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "val": "正確な時",
+              "label": "振動を数えて刻む",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sci-shinkai-glass-buoyancy": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "ship",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "しんかい6500",
+        "rightBadge": "浮力材の正体",
+        "stat": "中空ガラス球"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "地上・海面",
+              "sub": "ふだんの圧力",
+              "depth": "0m",
+              "color": "#0EA5E9",
+              "ratio": 0.8,
+              "beat": 0
+            },
+            {
+              "label": "水深6500m",
+              "sub": "水圧は地上の約650倍",
+              "depth": "約650倍",
+              "color": "#1E3A8A",
+              "ratio": 1.5,
+              "beat": 0
+            }
+          ],
+          "movers": [
+            {
+              "icon": "ship",
+              "x": 390,
+              "fromY": 70,
+              "toY": 270,
+              "color": "#FFDA4D",
+              "beat": 0
+            }
+          ],
+          "footer": "普通の浮き袋や発泡材は押しつぶされる"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "crystal",
+              "title": "中空ガラス球",
+              "sub": "中が空洞の小さな球",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "drop",
+              "title": "エポキシ樹脂",
+              "sub": "ガラス球を固める",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "ship",
+              "title": "圧力に強く浮く素材",
+              "sub": "小さな球は圧力に強く空洞が浮く力に",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "ship",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "しんかい6500",
+          "callouts": [
+            {
+              "title": "重さを打ち消す",
+              "sub": "重い船体や機器を支える",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "形を保つ",
+              "sub": "深海でもつぶれない",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "title": "安全に浮上",
+              "sub": "深海から帰れる",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sci-tinplate-buriki": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "coin",
+        "color": "#CBD5E1",
+        "secondary": "#38BDF8",
+        "leftBadge": "缶詰の缶",
+        "rightBadge": "鉄板にめっき",
+        "stat": "スズ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "鉄板",
+            "sub": "めっきで守る",
+            "icon": "coin"
+          },
+          "nodes": [
+            {
+              "tag": "スズをめっき",
+              "title": "ブリキ",
+              "sub": "缶詰の缶に",
+              "color": "#CBD5E1",
+              "beat": 0
+            },
+            {
+              "tag": "亜鉛をめっき",
+              "title": "トタン",
+              "sub": "屋根などに",
+              "color": "#38BDF8",
+              "beat": 0
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "トタン（亜鉛）",
+            "icon": "check",
+            "title": "傷がついても",
+            "big": "亜鉛が先に溶ける",
+            "desc": "鉄のさびを遅らせる",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "ブリキ（スズ）",
+            "icon": "warning",
+            "title": "表面を守る壁",
+            "big": "傷に弱い",
+            "desc": "傷つくと鉄がさびやすい",
+            "color": "#FB7185",
+            "beat": 1
+          },
+          "footer": "さびの防ぎ方がまるで違う"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 0.01,
+          "fromTag": "オランダ語などで",
+          "fromText": "薄い金属の板",
+          "fromSub": "を表す言葉が由来とされる",
+          "toTag": "生まれた名前",
+          "toText": "ブリキ",
+          "toSub": "スズをめっきした鉄板",
+          "explainTitle": "鉄の丈夫さ＋スズのさびにくさ",
+          "explainSub": "缶詰の缶を支えてきたブリキの強み"
+        }
+      }
+    ]
+  },
+  "sci-tungsten-filament": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "lightbulb",
+        "color": "#FFDA4D",
+        "secondary": "#FB923C",
+        "leftBadge": "白熱電球",
+        "rightBadge": "融点が最も高い",
+        "stat": "タングステン"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "タングステンの融点",
+          "bigScore": "約3422℃",
+          "scoreSub": "金属元素の中で最も高い",
+          "color": "#FB923C",
+          "rows": [
+            {
+              "k": "鉄と比べると",
+              "v": "2倍以上の高さ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "高温で光らせても",
+              "v": "溶けにくい",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "k": "使われた所",
+              "v": "白熱電球のフィラメント",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "エジソン",
+            "icon": "leaf",
+            "title": "京都の竹",
+            "sub": "も使ったといわれる",
+            "note": "電球の材料を探して",
+            "color": "#34D399"
+          },
+          "after": {
+            "badge": "その後",
+            "icon": "lightbulb",
+            "title": "タングステン",
+            "sub": "より溶けにくい",
+            "note": "✓ フィラメントの主役",
+            "color": "#FFDA4D"
+          },
+          "footer": "フィラメントは竹からタングステンへ"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 0.01,
+          "fromTag": "スウェーデン語で",
+          "fromText": "重い石",
+          "fromSub": "その名の通りとても重い",
+          "toTag": "金属の名前",
+          "toText": "タングステン",
+          "toSub": "元素記号はW",
+          "explainTitle": "元素記号のWは別名から",
+          "explainSub": "別名「ウォルフラム」に由来"
+        }
+      }
+    ]
+  },
+  "sci-water-density-4c": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "drop",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "0℃ではなく",
+        "rightBadge": "密度が最大",
+        "stat": "約4℃"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "ふつうの物",
+            "icon": "ball",
+            "title": "冷やすと",
+            "big": "縮む",
+            "desc": "温度が下がると小さく",
+            "color": "#94A3B8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "約4℃より下の水",
+            "icon": "drop",
+            "title": "冷やすと",
+            "big": "膨らむ",
+            "desc": "凍るとさらに膨らむ",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "footer": "だから氷は水に浮く"
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "表面の氷",
+              "sub": "湖は表面から凍る",
+              "depth": "表面",
+              "color": "#BAE6FD",
+              "textColor": "#0F172A",
+              "ratio": 0.75,
+              "beat": 1
+            },
+            {
+              "label": "冷たい水",
+              "sub": "冷たい水と氷は上に浮く",
+              "depth": "上の層",
+              "color": "#0EA5E9",
+              "ratio": 0.95,
+              "beat": 1
+            },
+            {
+              "label": "約4℃の重い水",
+              "sub": "底に沈んでたまる",
+              "depth": "湖の底",
+              "color": "#1E3A8A",
+              "ratio": 1.2,
+              "beat": 0
+            }
+          ],
+          "movers": [
+            {
+              "icon": "drop",
+              "x": 390,
+              "fromY": 60,
+              "toY": 300,
+              "color": "#FFDA4D",
+              "beat": 0
+            }
+          ],
+          "footer": "冬の湖は表面から凍る"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "fish",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "氷の下の魚",
+          "callouts": [
+            {
+              "title": "氷のふた",
+              "sub": "冷たい空気をさえぎる",
+              "color": "#BAE6FD",
+              "beat": 0
+            },
+            {
+              "title": "底の水",
+              "sub": "凍りにくい",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "冬を越せる",
+              "sub": "魚は氷の下で生きのびる",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sci-yakusugi-carbon14": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "tree",
+        "color": "#34D399",
+        "secondary": "#FFDA4D",
+        "leftBadge": "屋久杉の年輪",
+        "rightBadge": "宇宙線の痕跡",
+        "stat": "炭素14"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "宇宙線",
+              "icon": "star",
+              "title": "大気にぶつかる",
+              "sub": "宇宙から降り注ぐ",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "badge": "炭素14",
+              "icon": "atom",
+              "title": "放射性の炭素ができる",
+              "sub": "宇宙線が大気にぶつかって",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "記録",
+              "icon": "tree",
+              "title": "木が光合成で取り込む",
+              "sub": "その年の量を年輪ごとに記録",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "研究チーム",
+            "icon": "tree",
+            "title": "屋久杉の年輪",
+            "sub": "1年ごとに細かく測定",
+            "note": "名古屋大学など",
+            "color": "#34D399"
+          },
+          "after": {
+            "badge": "774〜775年",
+            "icon": "warning",
+            "title": "炭素14が急上昇",
+            "sub": "宇宙線が増えた痕跡",
+            "note": "✓ 年輪に記録",
+            "color": "#FFDA4D"
+          },
+          "footer": "1年ごとに測って見つかった急上昇"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "通常の太陽活動の変動",
+              "val": "1とすると",
+              "num": 1,
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "label": "774〜775年の増加",
+              "val": "約20倍",
+              "num": 20,
+              "color": "#FFDA4D",
+              "highlight": true,
+              "beat": 0
+            }
+          ],
+          "footer": "原因は巨大な太陽フレアなど？決着はまだ"
+        }
+      }
+    ]
+  },
+  "supp-070-first-web-server-next": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "globe",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "世界最初",
+        "rightBadge": "ウェブサーバー",
+        "stat": "NeXT"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            7.6,
+            46.7
+          ],
+          "scale": 4200,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [
+            6.05,
+            46.23
+          ],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {
+              "name": "Switzerland",
+              "color": "#0EA5E9"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 8.9,
+              "lat": 46.6,
+              "text": "スイス",
+              "color": "#BAE6FD",
+              "size": 20
+            }
+          ],
+          "pins": [
+            {
+              "lon": 6.05,
+              "lat": 46.23,
+              "label": "CERN",
+              "sub": "スイスの研究所",
+              "color": "#FFDA4D",
+              "dx": -20,
+              "dy": -66,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "バーナーズ＝リーがウェブを開発",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "text": "開発にも最初のサーバーにもNeXT",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "NeXT",
+            "sub": "ジョブズが設立",
+            "icon": "building"
+          },
+          "nodes": [
+            {
+              "tag": "設立",
+              "title": "ジョブズ",
+              "sub": "Appleを離れた後に",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "のちに買収",
+              "title": "Apple",
+              "sub": "NeXTを買収",
+              "color": "#A78BFA",
+              "beat": 1
+            },
+            {
+              "tag": "技術が基礎に",
+              "title": "今のMac",
+              "sub": "NeXTの技術から",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "本体に貼られた注意書き",
+          "bigScore": "電源を切るな",
+          "scoreSub": "サーバーなので止めてはいけない",
+          "color": "#FB7185",
+          "rows": [
+            {
+              "k": "貼られていた所",
+              "v": "NeXTの本体",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "世界最初のウェブサイト",
+              "v": "この1台から発信",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "supp-072-qr-code-finder-ratio": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "pin",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "角の目印",
+        "rightBadge": "黒白の幅の比",
+        "stat": "1:1:3:1:1"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "pin",
+          "subjectLabel": "位置検出マーク",
+          "svgFragment": "<rect x=\"-74\" y=\"-74\" width=\"148\" height=\"148\" rx=\"6\" fill=\"#F8FAFC\"/><rect x=\"-63\" y=\"-63\" width=\"126\" height=\"126\" fill=\"#0F172A\"/><rect x=\"-45\" y=\"-45\" width=\"90\" height=\"90\" fill=\"#F8FAFC\"/><rect x=\"-27\" y=\"-27\" width=\"54\" height=\"54\" fill=\"#0F172A\"/><line x1=\"-88\" y1=\"0\" x2=\"88\" y2=\"0\" stroke=\"#FFDA4D\" stroke-width=\"4\" stroke-dasharray=\"7 4\"/>",
+          "callouts": [
+            {
+              "title": "3つの角の目印",
+              "sub": "位置と向きを知らせる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "縦でも横でも",
+              "sub": "中心を横切れば",
+              "color": "#A78BFA",
+              "beat": 1
+            },
+            {
+              "title": "1:1:3:1:1",
+              "sub": "同じ比率になる",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "ふつうの印刷物",
+            "icon": "book",
+            "title": "文字や絵",
+            "big": "めったにない",
+            "desc": "この比率は現れにくい",
+            "color": "#94A3B8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "QRコードの目印",
+            "icon": "eye",
+            "title": "見間違えない",
+            "big": "1:1:3:1:1",
+            "desc": "目印だけをすばやく探せる",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "開発チームが選んだ印刷物にめったにない比率"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1994年",
+              "icon": "lightbulb",
+              "title": "QRコード発表",
+              "sub": "デンソーウェーブの",
+              "sub2": "前身の部門が発表",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "名前のQR",
+              "icon": "bolt",
+              "title": "クイックレスポンス",
+              "sub": "素早く読めることへ",
+              "sub2": "のこだわり",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "日本生まれの世界標準コード"
+        }
+      }
+    ]
+  },
+  "supp-118-earthquake-magnitude-energy": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "wave",
+        "color": "#FB923C",
+        "secondary": "#38BDF8",
+        "leftBadge": "M1の差",
+        "rightBadge": "エネルギー",
+        "stat": "約32倍"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "地震波の振幅",
+              "val": "約10倍",
+              "num": 10,
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "label": "放出エネルギー",
+              "val": "約32倍",
+              "num": 32,
+              "color": "#FB923C",
+              "highlight": true,
+              "beat": 1
+            }
+          ],
+          "footer": "マグニチュード1の差でも増え方が違う"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {
+              "icon": "wave",
+              "title": "1の差で約32倍",
+              "sub": "エネルギーの増え方",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "wave",
+              "title": "さらに1の差で約32倍",
+              "sub": "32倍の32倍",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "warning",
+              "title": "2の差で約1000倍",
+              "sub": "M7とM9では1000倍もの差",
+              "color": "#FFDA4D",
+              "beat": 0
+            }
+          ],
+          "footer": "小さな数字の差がけた違いの規模に"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "≠",
+          "left": {
+            "badge": "マグニチュード",
+            "icon": "bolt",
+            "title": "地震そのものの規模",
+            "big": "1つの値",
+            "desc": "1つの地震に1つ",
+            "color": "#FB923C",
+            "beat": 0
+          },
+          "right": {
+            "badge": "震度",
+            "icon": "building",
+            "title": "各地の揺れの強さ",
+            "big": "場所ごと",
+            "desc": "距離や地盤で変わる",
+            "color": "#38BDF8",
+            "beat": 1
+          },
+          "footer": "マグニチュードは規模、震度は各地の揺れ"
+        }
+      }
+    ]
   }
 }

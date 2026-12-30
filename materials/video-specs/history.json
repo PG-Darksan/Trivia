@@ -1670,5 +1670,2448 @@
         }
       }
     ]
+  },
+  "his-appian-way": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "temple",
+        "color": "#FFDA4D",
+        "secondary": "#FB923C",
+        "leftBadge": "紀元前312年着工",
+        "rightBadge": "古代ローマの道",
+        "stat": "街道の女王"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "person",
+              "word": "アッピウス",
+              "meaning": "建設を主導した監察官",
+              "lang": "クラウディウス・カエクス",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "pin",
+              "word": "街道",
+              "meaning": "古代ローマの道",
+              "lang": "紀元前312年着工",
+              "color": "#FB923C",
+              "beat": 0
+            }
+          ],
+          "resultTag": "その名にちなんで",
+          "result": "アッピア街道",
+          "resultSub": "監察官の名前がそのまま道の名に"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            13.4,
+            41.55
+          ],
+          "scale": 6400,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [
+            13.3,
+            41.5
+          ],
+          "insetPos": "tr",
+          "highlightCountries": [
+            {
+              "name": "Italy",
+              "color": "#B45309"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 15.3,
+              "lat": 40.9,
+              "text": "イタリア",
+              "color": "#FDE68A",
+              "size": 18
+            }
+          ],
+          "routes": [
+            {
+              "points": [
+                [
+                  12.4964,
+                  41.9028
+                ],
+                [
+                  12.65,
+                  41.72
+                ],
+                [
+                  13.0,
+                  41.45
+                ],
+                [
+                  13.25,
+                  41.29
+                ],
+                [
+                  13.6,
+                  41.25
+                ],
+                [
+                  13.85,
+                  41.22
+                ],
+                [
+                  14.21,
+                  41.106
+                ]
+              ],
+              "color": "#FFDA4D",
+              "width": 5,
+              "label": "アッピア街道",
+              "labelAt": [
+                13.0,
+                41.45
+              ],
+              "dx": -40,
+              "dy": 34,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": 12.4964,
+              "lat": 41.9028,
+              "label": "ローマ",
+              "sub": "古代ローマの中心",
+              "color": "#FFDA4D",
+              "dx": -30,
+              "dy": -56,
+              "beat": 0
+            },
+            {
+              "lon": 14.21,
+              "lat": 41.106,
+              "label": "カプア",
+              "sub": "ローマの南の町",
+              "color": "#38BDF8",
+              "dx": 40,
+              "dy": -64,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "軍隊が素早く動ける軍用道路",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "紀元前312年",
+              "icon": "temple",
+              "title": "建設開始",
+              "sub": "古代ローマの道",
+              "sub2": "ローマ〜カプア",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "古代ローマ",
+              "icon": "star",
+              "title": "街道の女王",
+              "sub": "その重要さから",
+              "sub2": "こう呼ばれる",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "2024年",
+              "icon": "medal",
+              "title": "世界遺産",
+              "sub": "ユネスコに",
+              "sub2": "登録された！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "2,000年以上前の道が、今も世界の宝"
+        }
+      }
+    ]
+  },
+  "his-dead-sea-scrolls": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "scroll",
+        "color": "#F5C451",
+        "secondary": "#38BDF8",
+        "leftBadge": "1947年に発見",
+        "rightBadge": "洞窟の壺の中",
+        "stat": "死海文書"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            35.6,
+            31.6
+          ],
+          "scale": 5200,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [
+            35.46,
+            31.74
+          ],
+          "insetPos": "bl",
+          "zones": [
+            {
+              "lon": 35.5,
+              "lat": 31.45,
+              "radiusPx": 32,
+              "color": "#38BDF8",
+              "label": "死海",
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": 35.459,
+              "lat": 31.741,
+              "label": "クムランの洞窟",
+              "sub": "死海の北西岸",
+              "color": "#FFDA4D",
+              "dx": -120,
+              "dy": -50,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "1947年 羊飼いの少年が壺から発見",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "text": "周辺の洞窟からも 計約800〜900点",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "死海文書が変えた写本の歴史",
+          "bigScore": "約1,000年",
+          "scoreSub": "旧約聖書の写本の年代をさかのぼらせた",
+          "color": "#F5C451",
+          "rows": [
+            {
+              "k": "書かれた時代",
+              "v": "紀元前3世紀〜紀元1世紀頃",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "主な言語",
+              "v": "ヘブライ語など",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "k": "写本の年代",
+              "v": "一挙に約1,000年さかのぼる",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 1,
+          "fromTag": "塩分の濃い湖",
+          "fromText": "死海",
+          "fromSub": "発見場所の近く",
+          "toTag": "写本の呼び名に",
+          "toText": "「死海文書」",
+          "toSub": "湖の名前そのまま",
+          "explainTitle": "20世紀最大の考古学的発見の一つ",
+          "explainSub": "近くの湖「死海」の名がそのまま写本の名に"
+        }
+      }
+    ]
+  },
+  "his-inca-quipu": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "scroll",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "文字のない帝国",
+        "rightBadge": "結び目の紐",
+        "stat": "キープ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "scroll",
+          "iconColor": "#FB923C",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "記録の道具キープ",
+          "callouts": [
+            {
+              "title": "羊毛などの紐",
+              "sub": "紐の色にも意味",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "title": "結び目の形と位置",
+              "sub": "形と位置で数を表す",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "十進法",
+              "sub": "数の記録に使われた",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "専門の役人",
+              "icon": "person",
+              "title": "キープカマヨック",
+              "sub": "記録を扱う役人",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "badge": "仕事",
+              "icon": "scroll",
+              "title": "キープを作り、読み解く",
+              "sub": "紐の結び目で数を記録",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "管理",
+              "icon": "building",
+              "title": "帝国の人口や作物の数",
+              "sub": "紐の記録として管理した",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "記録",
+              "icon": "scroll",
+              "title": "キープ",
+              "sub": "結び目の紐に",
+              "sub2": "数を残す",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "伝達",
+              "icon": "runner",
+              "title": "チャスキ",
+              "sub": "インカ道を",
+              "sub2": "リレーで走る",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "計算",
+              "icon": "gear",
+              "title": "ユパナ",
+              "sub": "計算は別の器具",
+              "sub2": "記録と分けた",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "記録・伝達・計算を分けたインカの知恵"
+        }
+      }
+    ]
+  },
+  "his-iwami-ginzan": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [
+          132.6,
+          35.0
+        ],
+        "scale": 6000,
+        "zoomFrom": 0.86,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [
+          132.44,
+          35.11
+        ],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {
+            "name": "島根県",
+            "color": "#B45309"
+          }
+        ],
+        "pins": [
+          {
+            "lon": 132.437,
+            "lat": 35.113,
+            "label": "石見銀山",
+            "sub": "島根県大田市",
+            "color": "#FFDA4D",
+            "dx": 90,
+            "dy": -44
+          }
+        ],
+        "chips": [
+          {
+            "text": "日本の銀が世界の約3分の1を占めた時代の中心",
+            "color": "#FFDA4D"
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "朝鮮から",
+              "icon": "flame",
+              "title": "灰吹法",
+              "sub": "銀の精錬技術が",
+              "sub2": "日本へ伝わる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "1533年",
+              "icon": "person",
+              "title": "神屋寿禎ら",
+              "sub": "博多商人が",
+              "sub2": "石見銀山に導入",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "その結果",
+              "icon": "coin",
+              "title": "産出量が急増",
+              "sub": "精錬が飛躍的に",
+              "sub2": "進んだ！",
+              "color": "#E2E8F0",
+              "beat": 1
+            }
+          ],
+          "footer": "朝鮮伝来の灰吹法で銀の産出が一気に増えた"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "工程①",
+              "icon": "flame",
+              "title": "鉱石を鉛と一緒に溶かす",
+              "sub": "銀が鉛に溶け込む",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "badge": "工程②",
+              "icon": "thermometer",
+              "title": "灰の上で熱する",
+              "sub": "鉛だけが灰に染み込む",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "badge": "結果",
+              "icon": "coin",
+              "title": "銀だけが残る！",
+              "sub": "これが灰吹法の仕組み",
+              "color": "#E2E8F0",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "石見の銀",
+            "sub": "世界へ広く流通",
+            "icon": "coin"
+          },
+          "nodes": [
+            {
+              "tag": "交易先",
+              "title": "東アジア",
+              "sub": "交易で広く流通",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "交易先",
+              "title": "ヨーロッパ",
+              "sub": "世界を巡った銀",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "tag": "2007年",
+              "title": "世界文化遺産",
+              "sub": "その歴史を評価",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "his-jiaozi": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [
+          106.0,
+          32.0
+        ],
+        "scale": 820,
+        "zoomFrom": 0.86,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [
+          104.07,
+          30.67
+        ],
+        "insetPos": "tr",
+        "highlightCountries": [
+          {
+            "name": "China",
+            "color": "#B45309"
+          }
+        ],
+        "zones": [
+          {
+            "lon": 104.07,
+            "lat": 30.67,
+            "radiusPx": 30,
+            "color": "#FFDA4D"
+          }
+        ],
+        "pins": [
+          {
+            "lon": 104.07,
+            "lat": 30.67,
+            "label": "四川",
+            "sub": "北宋の時代",
+            "color": "#FFDA4D",
+            "dx": -70,
+            "dy": -50
+          }
+        ],
+        "chips": [
+          {
+            "text": "世界最古とされる紙幣「交子」",
+            "color": "#FFDA4D"
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "四川の鉄銭",
+            "icon": "coin",
+            "title": "重くて価値が低い",
+            "sub": "取引にとても不便",
+            "note": "持ち運びが大変",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "商人の証書",
+            "icon": "scroll",
+            "title": "鉄銭を預かる",
+            "sub": "代わりに証書を発行",
+            "note": "✓ 紙で軽い預り証",
+            "color": "#FFDA4D"
+          },
+          "footer": "重い鉄銭の代わりに紙の預り証が登場"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "はじまり",
+              "icon": "scroll",
+              "title": "商人の証書",
+              "sub": "紙幣として",
+              "sub2": "使われ始める",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "1023年",
+              "icon": "building",
+              "title": "政府が独占",
+              "sub": "交子の発行を",
+              "sub2": "政府が握る",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "その後",
+              "icon": "coin",
+              "title": "国の仕組みに",
+              "sub": "民間のアイデアが",
+              "sub2": "国のお金へ",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ],
+          "footer": "民間の預り証が国のお金の仕組みへ育った"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "失敗",
+              "icon": "scroll",
+              "title": "交子を発行しすぎる",
+              "sub": "紙幣が増えすぎた",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "badge": "結果",
+              "icon": "warning",
+              "title": "価値が下がってしまう",
+              "sub": "刷りすぎて価値が下落",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "badge": "1107年",
+              "icon": "coin",
+              "title": "「銭引」に切り替え",
+              "sub": "新しい紙幣へ交代",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "his-koishikawa-yojosho": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "heart",
+        "color": "#34D399",
+        "secondary": "#FFDA4D",
+        "leftBadge": "目安箱への投書",
+        "rightBadge": "江戸の医療施設",
+        "stat": "小石川養生所"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "享保の改革",
+              "icon": "person",
+              "title": "徳川吉宗",
+              "sub": "8代将軍が",
+              "sub2": "改革を進める",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "目安箱",
+              "icon": "letter",
+              "title": "庶民の声",
+              "sub": "意見を投書で",
+              "sub2": "集める仕組み",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "投書",
+              "icon": "scroll",
+              "title": "小川笙船",
+              "sub": "町医者が貧しい",
+              "sub2": "人の医療を提案",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ],
+          "footer": "町医者の1通の投書が幕府を動かした"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "scroll",
+              "title": "小川笙船の提案",
+              "sub": "目安箱への投書",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "leaf",
+              "title": "小石川御薬園",
+              "sub": "幕府の薬草園の中に",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "icon": "building",
+              "title": "小石川養生所",
+              "sub": "笙船自身が責任者の肝煎に",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            139.62,
+            35.7
+          ],
+          "scale": 16000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [
+            139.7468,
+            35.7178
+          ],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {
+              "name": "東京都",
+              "color": "#B45309"
+            }
+          ],
+          "zones": [
+            {
+              "lon": 139.7468,
+              "lat": 35.7178,
+              "radiusPx": 26,
+              "color": "#34D399",
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": 139.7468,
+              "lat": 35.7178,
+              "label": "小石川植物園",
+              "sub": "東京大学・養生所の跡地",
+              "color": "#34D399",
+              "dx": -40,
+              "dy": -70,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "跡地は東京大学の植物園の一部",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "text": "国の史跡・名勝に指定",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "his-mizuki-dazaifu": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [
+          130.45,
+          33.57
+        ],
+        "scale": 26000,
+        "zoomFrom": 0.86,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [
+          130.497,
+          33.5195
+        ],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {
+            "name": "福岡県",
+            "color": "#B45309"
+          }
+        ],
+        "labels": [
+          {
+            "lon": 130.33,
+            "lat": 33.655,
+            "text": "博多湾",
+            "color": "#7DD3FC",
+            "size": 17
+          },
+          {
+            "lon": 130.56,
+            "lat": 33.49,
+            "text": "大宰府",
+            "color": "#FDE68A",
+            "size": 17
+          }
+        ],
+        "pins": [
+          {
+            "lon": 130.497,
+            "lat": 33.5195,
+            "label": "水城",
+            "sub": "大宰府を守る土塁",
+            "color": "#FFDA4D",
+            "dx": -110,
+            "dy": 20
+          }
+        ],
+        "chips": [
+          {
+            "text": "白村江の戦いの翌年に築かれた",
+            "color": "#FFDA4D"
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "663年",
+              "icon": "ship",
+              "title": "白村江の戦い",
+              "sub": "日本が敗れる",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "year": "危機",
+              "icon": "warning",
+              "title": "侵攻に備える",
+              "sub": "唐と新羅が",
+              "sub2": "攻めてくる恐れ",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "664年",
+              "icon": "border",
+              "title": "水城を築く",
+              "sub": "天智天皇の命",
+              "sub2": "『日本書紀』より",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "白村江の敗北が国の守りを大きく変えた"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "border",
+          "iconColor": "#A16207",
+          "iconAccent": "#38BDF8",
+          "subjectLabel": "水城の土塁と濠",
+          "callouts": [
+            {
+              "title": "長さ約1.2km",
+              "sub": "平野のくびれをふさぐ",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "高さ約10m",
+              "sub": "巨大な土の壁",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "title": "幅約60mの濠",
+              "sub": "水をたたえ名前の由来",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "大宰府",
+            "sub": "古代の防衛網",
+            "icon": "building"
+          },
+          "nodes": [
+            {
+              "tag": "北の山城",
+              "title": "大野城",
+              "sub": "翌年に築かれる",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "tag": "土塁と濠",
+              "title": "水城",
+              "sub": "博多湾側の守り",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "tag": "南の山城",
+              "title": "基肄城",
+              "sub": "翌年に築かれる",
+              "color": "#38BDF8",
+              "beat": 0
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "his-nz-womens-suffrage": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [
+          173.0,
+          -41.0
+        ],
+        "scale": 1050,
+        "zoomFrom": 0.86,
+        "zoomTo": 1.0,
+        "inset": "pacific",
+        "insetFocus": [
+          174.0,
+          -41.0
+        ],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {
+            "name": "New Zealand",
+            "color": "#15803D"
+          }
+        ],
+        "labels": [
+          {
+            "lon": 165.5,
+            "lat": -44.5,
+            "text": "ニュージーランド",
+            "color": "#E0F2FE",
+            "size": 18
+          }
+        ],
+        "chips": [
+          {
+            "text": "1893年 世界初の全女性への国政投票権",
+            "color": "#FFDA4D"
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "請願運動",
+              "icon": "person",
+              "title": "ケイト・シェパードらが率いる",
+              "sub": "女性参政権を求める運動",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "badge": "署名",
+              "icon": "scroll",
+              "title": "約3万2,000人分を集める",
+              "sub": "請願として国に提出",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "1893年9月19日",
+              "icon": "check",
+              "title": "選挙法が裁可された！",
+              "sub": "請願が実を結び女性参政権が実現",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "差",
+          "left": {
+            "badge": "イギリス",
+            "icon": "person",
+            "title": "男女平等の選挙権",
+            "big": "1928年",
+            "desc": "アメリカでも1920年",
+            "color": "#94A3B8",
+            "meter": 0.35,
+            "beat": 0
+          },
+          "right": {
+            "badge": "ニュージーランド",
+            "icon": "star",
+            "title": "全ての女性に",
+            "big": "1893年",
+            "desc": "数十年も早く実現",
+            "color": "#FFDA4D",
+            "meter": 0.95,
+            "beat": 1
+          },
+          "footer": "イギリスやアメリカより数十年も早かった"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "請願書",
+            "sub": "1893年",
+            "icon": "scroll"
+          },
+          "nodes": [
+            {
+              "tag": "ユネスコ",
+              "title": "世界の記憶",
+              "sub": "請願書が登録",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "ケイト・シェパード",
+              "title": "10ドル紙幣",
+              "sub": "肖像に描かれる",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "his-olympia-olive-crown": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "leaf",
+        "color": "#34D399",
+        "secondary": "#FFDA4D",
+        "leftBadge": "古代五輪",
+        "rightBadge": "優勝者の冠",
+        "stat": "オリーブの葉冠"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "leaf",
+          "iconColor": "#34D399",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "オリーブの葉冠",
+          "callouts": [
+            {
+              "title": "ゼウスの神官",
+              "sub": "優勝者に冠を授けた",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "オリンピア",
+              "sub": "古代オリンピックの地",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "葉の冠だけ",
+              "sub": "お金や宝物ではない",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            22.2,
+            38.0
+          ],
+          "scale": 9000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [
+            22.0,
+            38.0
+          ],
+          "insetPos": "tr",
+          "highlightCountries": [
+            {
+              "name": "Greece",
+              "color": "#4D7C0F"
+            }
+          ],
+          "pins": [
+            {
+              "lon": 21.63,
+              "lat": 37.638,
+              "label": "オリンピア",
+              "sub": "オリーブの冠",
+              "color": "#34D399",
+              "dx": -50,
+              "dy": 62,
+              "beat": 0
+            },
+            {
+              "lon": 22.501,
+              "lat": 38.482,
+              "label": "デルポイ",
+              "sub": "月桂樹の冠",
+              "color": "#FFDA4D",
+              "dx": -20,
+              "dy": -52,
+              "beat": 0
+            },
+            {
+              "lon": 22.71,
+              "lat": 37.81,
+              "label": "ネメア",
+              "sub": "野生のセロリの冠",
+              "color": "#FB923C",
+              "dx": 96,
+              "dy": 46,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "大会ごとに冠の植物が違った",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "古代ギリシャの大きな競技祭",
+          "bigScore": "冠の競技会",
+          "scoreSub": "賞品が冠だけだったことからの呼び名",
+          "color": "#34D399",
+          "rows": [
+            {
+              "k": "賞品",
+              "v": "葉の冠だけ",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "k": "競う目的",
+              "v": "お金ではなく名誉",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "his-statue-of-liberty-eiffel": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "gear",
+        "color": "#34D399",
+        "secondary": "#FFDA4D",
+        "leftBadge": "自由の女神",
+        "rightBadge": "鉄の骨組み",
+        "stat": "エッフェルの設計"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＋",
+          "left": {
+            "badge": "外見のデザイン",
+            "icon": "brush",
+            "title": "バルトルディ",
+            "big": "彫刻家",
+            "desc": "女神の姿をデザイン",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "内部の構造",
+            "icon": "gear",
+            "title": "エッフェル",
+            "big": "技師",
+            "desc": "鉄の骨組みを設計",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "見た目と中身は別の人がつくった"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "gear",
+              "title": "技師エッフェル",
+              "sub": "鉄橋の設計で名を上げた",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "person",
+              "title": "モーリス・ケクラン",
+              "sub": "エッフェル社の技術者",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "icon": "building",
+              "title": "像を内側から支える鉄骨",
+              "sub": "鉄橋の技術を巨大像の内部に",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            -36.0,
+            47.0
+          ],
+          "scale": 330,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "highlightCountries": [
+            {
+              "name": "United States of America",
+              "color": "#B45309"
+            },
+            {
+              "name": "France",
+              "color": "#7C3AED"
+            }
+          ],
+          "routes": [
+            {
+              "from": [
+                -74.0445,
+                40.6892
+              ],
+              "to": [
+                2.2945,
+                48.8584
+              ],
+              "color": "#FFDA4D",
+              "width": 4,
+              "style": "dashed",
+              "label": "女神で試した技術",
+              "labelAt": [
+                -36.0,
+                51.0
+              ],
+              "dy": -16,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {
+              "lon": -74.0445,
+              "lat": 40.6892,
+              "label": "自由の女神",
+              "sub": "1886年 ニューヨーク",
+              "color": "#34D399",
+              "dx": 10,
+              "dy": 62,
+              "beat": 0
+            },
+            {
+              "lon": 2.2945,
+              "lat": 48.8584,
+              "label": "エッフェル塔",
+              "sub": "3年後 パリで完成",
+              "color": "#FFDA4D",
+              "dx": -10,
+              "dy": 64,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "1886年 → 1889年",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "his-tenochtitlan": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "temple",
+        "color": "#F59E0B",
+        "secondary": "#38BDF8",
+        "leftBadge": "アステカの首都",
+        "rightBadge": "湖に浮かぶ都",
+        "stat": "テノチティトラン"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            -101.5,
+            22.0
+          ],
+          "scale": 950,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [
+            -99.133,
+            19.433
+          ],
+          "insetPos": "tr",
+          "highlightCountries": [
+            {
+              "name": "Mexico",
+              "color": "#B45309"
+            }
+          ],
+          "labels": [
+            {
+              "lon": -104.5,
+              "lat": 25.5,
+              "text": "メキシコ",
+              "color": "#FDE68A",
+              "size": 20
+            }
+          ],
+          "zones": [
+            {
+              "lon": -99.133,
+              "lat": 19.433,
+              "radiusPx": 26,
+              "color": "#38BDF8",
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": -99.133,
+              "lat": 19.433,
+              "label": "テノチティトラン",
+              "sub": "テスココ湖の島に建設",
+              "color": "#FFDA4D",
+              "dx": 30,
+              "dy": 72,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "14世紀 メキシコ盆地の湖の上に",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "text": "島と岸を堤道で結ぶ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "アステカの首都",
+            "icon": "temple",
+            "title": "テノチティトラン",
+            "sub": "1521年 コルテス軍が征服",
+            "note": "スペインによる征服",
+            "color": "#F59E0B"
+          },
+          "after": {
+            "badge": "その跡地の上に",
+            "icon": "building",
+            "title": "メキシコシティ",
+            "sub": "現在のメキシコの首都",
+            "note": "✓ 湖上の都の跡に建つ",
+            "color": "#38BDF8"
+          },
+          "footer": "征服された湖上の都の上に今の首都が誕生"
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "メキシコシティ",
+              "sub": "現代の大都会",
+              "depth": "地上",
+              "color": "#475569",
+              "ratio": 0.9,
+              "beat": 0
+            },
+            {
+              "label": "テンプロ・マヨール",
+              "sub": "アステカの大神殿の遺跡を発掘中",
+              "depth": "中心部の下",
+              "color": "#B45309",
+              "ratio": 1.0,
+              "beat": 0
+            },
+            {
+              "label": "湖上の都の記憶",
+              "sub": "大都会の足元に眠る",
+              "depth": "足元",
+              "color": "#0369A1",
+              "ratio": 1.0,
+              "beat": 1
+            }
+          ],
+          "footer": "見慣れた街の下に、別の都が眠っている"
+        }
+      }
+    ]
+  },
+  "his-tsuda-umeko-iwakura": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "ship",
+        "color": "#A78BFA",
+        "secondary": "#FFDA4D",
+        "leftBadge": "1871年",
+        "rightBadge": "最年少・満6歳",
+        "stat": "津田梅子"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            -171.0,
+            45.0
+          ],
+          "scale": 300,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "highlightCountries": [
+            {
+              "name": "Japan",
+              "color": "#B91C1C"
+            },
+            {
+              "name": "United States of America",
+              "color": "#475569"
+            }
+          ],
+          "routes": [
+            {
+              "from": [
+                139.64,
+                35.44
+              ],
+              "to": [
+                -122.42,
+                37.77
+              ],
+              "color": "#FFDA4D",
+              "width": 4,
+              "style": "dashed",
+              "animated": true,
+              "label": "岩倉使節団と",
+              "labelAt": [
+                -168.0,
+                47.5
+              ],
+              "dy": -18,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": 139.64,
+              "lat": 35.44,
+              "label": "日本",
+              "sub": "1871年 出発",
+              "color": "#FB7185",
+              "dx": 20,
+              "dy": 60,
+              "beat": 0
+            },
+            {
+              "lon": -122.42,
+              "lat": 37.77,
+              "label": "アメリカ",
+              "sub": "満6歳で渡る",
+              "color": "#FFDA4D",
+              "dx": -20,
+              "dy": 60,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "日本初の女子留学生 5人",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "text": "最年少は満6歳の津田梅子",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1871年",
+              "icon": "ship",
+              "title": "満6歳で渡米",
+              "sub": "岩倉使節団と",
+              "sub2": "海を渡る",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "約11年間",
+              "icon": "book",
+              "title": "アメリカで学ぶ",
+              "sub": "少女時代の",
+              "sub2": "ほとんどを異国で",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "year": "帰国後",
+              "icon": "person",
+              "title": "女子高等教育",
+              "sub": "日本の女子教育の",
+              "sub2": "充実に力を尽くす",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ],
+          "footer": "少女時代のほとんどをアメリカで過ごした"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "津田梅子",
+            "sub": "その功績",
+            "icon": "star"
+          },
+          "nodes": [
+            {
+              "tag": "1900年に創設",
+              "title": "女子英学塾",
+              "sub": "津田塾大学の前身",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "tag": "2024年発行",
+              "title": "五千円札",
+              "sub": "肖像に選ばれる",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "his-voc-amsterdam": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "ship",
+        "color": "#FB923C",
+        "secondary": "#38BDF8",
+        "leftBadge": "1602年設立",
+        "rightBadge": "初の株式会社",
+        "stat": "VOC"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "ship",
+              "title": "複数の貿易会社",
+              "sub": "オランダの会社を統合",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "globe",
+              "title": "アジア貿易を独占",
+              "sub": "香辛料などの取引",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "building",
+              "title": "オランダ東インド会社",
+              "sub": "1602年誕生 通称VOC",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "VOC",
+            "sub": "株式会社",
+            "icon": "ship"
+          },
+          "nodes": [
+            {
+              "tag": "出資",
+              "title": "広く一般から",
+              "sub": "誰でも出資できる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "株式",
+              "title": "取引所で売買",
+              "sub": "株を売り買い",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "tag": "同時に誕生",
+              "title": "アムステルダム",
+              "sub": "証券取引所",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            130.3,
+            33.0
+          ],
+          "scale": 10000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [
+            129.8737,
+            32.7437
+          ],
+          "insetPos": "tr",
+          "highlightPrefectures": [
+            {
+              "name": "長崎県",
+              "color": "#B45309"
+            }
+          ],
+          "pins": [
+            {
+              "lon": 129.8737,
+              "lat": 32.7437,
+              "label": "長崎・出島",
+              "sub": "江戸時代の貿易を担う",
+              "color": "#FB923C",
+              "dx": 120,
+              "dy": 40,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "条約の締結や軍隊の保有まで",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "text": "国家並みの会社が出島と貿易",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "hist-diet-building-fossils": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "building",
+        "color": "#E2E8F0",
+        "secondary": "#FB923C",
+        "leftBadge": "国会議事堂",
+        "rightBadge": "石材の中に",
+        "stat": "エビや貝の化石"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "今の国会議事堂",
+          "bigScore": "約17年",
+          "scoreSub": "1936年の完成までにかかった歳月",
+          "color": "#E2E8F0",
+          "rows": [
+            {
+              "k": "完成",
+              "v": "1936年",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "k": "建設の方針",
+              "v": "資材にできるだけ国産品",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "building",
+              "title": "国産品を使う方針",
+              "sub": "できるだけ国内の資材で",
+              "color": "#E2E8F0",
+              "beat": 0
+            },
+            {
+              "icon": "mountain",
+              "title": "日本各地の石材",
+              "sub": "建物の内外に使われる",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "fish",
+              "title": "海の生き物の痕跡",
+              "sub": "太古の生き物が石の中に",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "×",
+          "left": {
+            "badge": "衆議院の参観案内",
+            "icon": "building",
+            "title": "政治の舞台",
+            "big": "議事堂",
+            "desc": "化石を見つけられると紹介",
+            "color": "#E2E8F0",
+            "beat": 0
+          },
+          "right": {
+            "badge": "はるか昔",
+            "icon": "fish",
+            "title": "海の生き物",
+            "big": "エビや貝",
+            "desc": "一部の石材に化石が残る",
+            "color": "#38BDF8",
+            "beat": 1
+          },
+          "footer": "政治の舞台ではるか昔の生き物に出会える"
+        }
+      }
+    ]
+  },
+  "hist-dragon-stamp-mon": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "coin",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "1871年発行",
+        "rightBadge": "最初の郵便切手",
+        "stat": "単位は「文」"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "svgFragment": "<rect x='-60' y='-74' width='120' height='148' rx='4' fill='#FDF6E3' stroke='#CBD5E1' stroke-width='7' stroke-dasharray='7 5'/><rect x='-46' y='-60' width='92' height='120' rx='4' fill='#1E3A8A' stroke='#FFDA4D' stroke-width='3'/><text x='0' y='12' text-anchor='middle' fill='#FFDA4D' font-size='56' font-weight='900'>竜</text><text x='0' y='48' text-anchor='middle' fill='#FDE68A' font-size='19' font-weight='900'>48文</text>",
+          "subjectLabel": "日本最初の郵便切手",
+          "callouts": [
+            {
+              "title": "中央に竜",
+              "sub": "竜の意匠を使う",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "title": "4種類",
+              "sub": "48・100・200・500文",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "手紙を届ける",
+              "sub": "郵便制度の始まり",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "同年",
+          "left": {
+            "badge": "1871年 新貨条例",
+            "icon": "coin",
+            "title": "お金の単位",
+            "big": "円",
+            "desc": "新しく定められた",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          "right": {
+            "badge": "最初の切手",
+            "icon": "scroll",
+            "title": "額面の単位",
+            "big": "文",
+            "desc": "江戸時代の銭貨にも使われた",
+            "color": "#38BDF8",
+            "beat": 1
+          },
+          "footer": "「円」が定められた年でも切手は「文」"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "最初の切手の額面",
+          "bigScore": "文",
+          "scoreSub": "48文・100文・200文・500文",
+          "color": "#38BDF8",
+          "rows": [
+            {
+              "k": "銭",
+              "v": "円の補助単位・使われず",
+              "color": "#94A3B8",
+              "beat": 0
+            },
+            {
+              "k": "両",
+              "v": "江戸時代の貨幣の単位・使われず",
+              "color": "#94A3B8",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "hist-kanmon-road-tunnel": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "person",
+        "color": "#34D399",
+        "secondary": "#38BDF8",
+        "leftBadge": "本州⇔九州",
+        "rightBadge": "歩行者用通路",
+        "stat": "車道の下"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "海",
+              "sub": "本州と九州の間",
+              "depth": "海の底",
+              "color": "#0369A1",
+              "ratio": 0.8,
+              "beat": 0
+            },
+            {
+              "label": "車道",
+              "sub": "国道2号の一部",
+              "depth": "上の段",
+              "color": "#475569",
+              "ratio": 1.0,
+              "beat": 0
+            },
+            {
+              "label": "歩行者用の通路",
+              "sub": "歩いて海の底を渡れる",
+              "depth": "下の段",
+              "color": "#15803D",
+              "ratio": 1.0,
+              "beat": 0
+            }
+          ],
+          "footer": "本州の下関と九州の門司を海底で結ぶ"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1937年",
+              "icon": "gear",
+              "title": "試掘が始まる",
+              "sub": "トンネル工事の",
+              "sub2": "第一歩",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "戦争",
+              "icon": "warning",
+              "title": "工事が中断",
+              "sub": "苦難の",
+              "sub2": "道のり",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "year": "1958年",
+              "icon": "trophy",
+              "title": "ついに開通",
+              "sub": "戦後に工事を",
+              "sub2": "再開して完成",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ],
+          "footer": "戦争による中断を経て1958年に開通"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            130.94,
+            33.95
+          ],
+          "scale": 30000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [
+            130.9218,
+            33.9496
+          ],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {
+              "name": "山口県",
+              "color": "#B45309"
+            },
+            {
+              "name": "福岡県",
+              "color": "#6D28D9"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 131.06,
+              "lat": 34.1,
+              "text": "山口県",
+              "color": "#FDE68A",
+              "size": 18,
+              "beat": 1
+            },
+            {
+              "lon": 130.78,
+              "lat": 33.8,
+              "text": "福岡県",
+              "color": "#EDE9FE",
+              "size": 18,
+              "beat": 1
+            }
+          ],
+          "zones": [
+            {
+              "lon": 130.961,
+              "lat": 33.957,
+              "radiusPx": 16,
+              "color": "#FFDA4D",
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": 130.9218,
+              "lat": 33.9496,
+              "label": "下関",
+              "sub": "本州",
+              "color": "#FB923C",
+              "dx": -90,
+              "dy": -40,
+              "beat": 0
+            },
+            {
+              "lon": 130.9617,
+              "lat": 33.9446,
+              "label": "門司",
+              "sub": "九州",
+              "color": "#A78BFA",
+              "dx": 90,
+              "dy": 50,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "歩行者用の通路 約780m",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "text": "途中に山口県と福岡県の県境",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "hist-shimazu-daguerreotype": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "eye",
+        "color": "#E2E8F0",
+        "secondary": "#FFDA4D",
+        "leftBadge": "薩摩藩主",
+        "rightBadge": "唯一の銀板写真",
+        "stat": "島津斉彬"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            130.62,
+            31.55
+          ],
+          "scale": 30000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [
+            130.5556,
+            31.5978
+          ],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {
+              "name": "鹿児島県",
+              "color": "#3F6212"
+            }
+          ],
+          "pins": [
+            {
+              "lon": 130.5556,
+              "lat": 31.5978,
+              "label": "鹿児島城",
+              "sub": "1857年 城内で撮影",
+              "color": "#FFDA4D",
+              "dx": -60,
+              "dy": 70,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "薩摩藩士が藩主・島津斉彬を撮影",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "text": "尚古集成館に伝わる 国の重要文化財",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "板",
+              "icon": "coin",
+              "title": "銀めっきした金属の板",
+              "sub": "初期の写真の方式",
+              "color": "#E2E8F0",
+              "beat": 0
+            },
+            {
+              "badge": "撮影",
+              "icon": "eye",
+              "title": "像を板に直接写す",
+              "sub": "ネガを使わない方式",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "ネガなし",
+              "icon": "film",
+              "title": "撮れるのは1枚きり",
+              "sub": "だから現存する一枚が貴重",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "幕末",
+              "icon": "gear",
+              "title": "集成館事業",
+              "sub": "西洋の技術を",
+              "sub2": "積極的に導入",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "そのひとつ",
+              "icon": "eye",
+              "title": "写真の技術",
+              "sub": "斉彬自らが",
+              "sub2": "写った一枚",
+              "color": "#E2E8F0",
+              "beat": 1
+            },
+            {
+              "year": "今も",
+              "icon": "scroll",
+              "title": "歴史を伝える",
+              "sub": "幕末の姿を",
+              "sub2": "今に残す",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ],
+          "footer": "西洋の技術に挑んだ藩主の姿が今も残る"
+        }
+      }
+    ]
+  },
+  "supp-032-yaesu-jan-joosten": {
+    "v2": true,
+    "skin": "chronicle",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "ship",
+        "color": "#FB923C",
+        "secondary": "#38BDF8",
+        "leftBadge": "東京駅・八重洲",
+        "rightBadge": "リーフデ号乗員",
+        "stat": "ヤン・ヨーステン"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "来日",
+              "icon": "ship",
+              "title": "リーフデ号",
+              "sub": "オランダ船の",
+              "sub2": "乗員として",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "やがて",
+              "icon": "person",
+              "title": "家康に重用",
+              "sub": "徳川家康に",
+              "sub2": "重く用いられる",
+              "color": "#A78BFA",
+              "beat": 1
+            },
+            {
+              "year": "江戸へ",
+              "icon": "building",
+              "title": "江戸に住む",
+              "sub": "江戸で",
+              "sub2": "暮らすことに",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ],
+          "footer": "オランダ船の乗員が家康に重用された"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 1,
+          "fromTag": "住まいの辺りの呼び名",
+          "fromText": "ヤヨス",
+          "fromSub": "名前から「八重洲河岸」",
+          "toTag": "地名",
+          "toText": "ヤエス",
+          "toSub": "「八重洲」の元に",
+          "explainTitle": "ヤン・ヨーステンの名前から",
+          "explainSub": "呼び名が変化して地名になったとされる"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "同じリーフデ号",
+            "icon": "person",
+            "title": "ウィリアム・アダムス",
+            "sub": "家康に仕えた外国人",
+            "note": "ヤン・ヨーステンの仲間",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "その日本名は",
+            "icon": "pin",
+            "title": "日本橋の按針町",
+            "sub": "東京の地名に残った",
+            "note": "✓ 2人の足跡が地名に",
+            "color": "#FFDA4D"
+          },
+          "footer": "2人の足跡が東京の地名に刻まれている"
+        }
+      }
+    ]
   }
 }

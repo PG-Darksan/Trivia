@@ -38,6 +38,7 @@ const explainerYoutube = fs.existsSync(explainerYoutubePath)
   : {};
 const explainerVideos = {};
 let youtubeVideoCount = 0;
+const explainerWithoutMp4 = [];
 if (fs.existsSync(explainerPath)) {
   const rawVideos = JSON.parse(fs.readFileSync(explainerPath, 'utf8'));
   for (const item of rawVideos) {
@@ -56,7 +57,8 @@ if (fs.existsSync(explainerPath)) {
     const mp4Rel = `./videos/${id}.mp4`;
     const mp4Abs = path.join('dist', 'videos', `${id}.mp4`);
     if (!youtubeId && !fs.existsSync(mp4Abs)) {
-      console.warn(`[explainer-videos] missing dist/videos/${id}.mp4 (run python3 tools/generate-videos.py --id ${id})`);
+      // Not on the site yet: the MP4 is kept as stock outside the repo until there is room (see README)
+      explainerWithoutMp4.push(id);
       continue;
     }
     if (youtubeId) youtubeVideoCount++;
@@ -74,6 +76,14 @@ if (fs.existsSync(explainerPath)) {
       lang: 'ja',
     };
   }
+}
+
+if (explainerWithoutMp4.length) {
+  console.warn(
+    `[explainer-videos] ${explainerWithoutMp4.length} video(s) have no dist/videos/<id>.mp4 and are not shown yet ` +
+      `(stock waiting for room, or run python3 tools/generate-videos.py --id <id>): ${explainerWithoutMp4.slice(0, 5).join(', ')}` +
+      (explainerWithoutMp4.length > 5 ? ', ...' : '')
+  );
 }
 
 fs.writeFileSync(

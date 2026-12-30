@@ -939,5 +939,1416 @@
         }
       }
     ]
+  },
+  "sey-award-tomiyama": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "trophy",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "声優アワード",
+        "rightBadge": "名を冠した賞",
+        "stat": "名優・富山敬"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "富山敬",
+            "sub": "昭和の名優",
+            "icon": "mic"
+          },
+          "nodes": [
+            {
+              "tag": "昭和の声優ブーム",
+              "title": "中心的存在",
+              "sub": "幅広い名演",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "宇宙戦艦ヤマト",
+              "title": "古代進",
+              "sub": "代表的な役",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "tag": "銀河英雄伝説",
+              "title": "ヤン・ウェンリー",
+              "sub": "代表的な役",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "初代",
+            "icon": "mic",
+            "title": "富山敬",
+            "sub": "さくら友蔵の声",
+            "note": "まる子のおじいちゃん",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "引き継ぎ",
+            "icon": "mic",
+            "title": "青野武",
+            "sub": "友蔵役を受け継ぐ",
+            "note": "今も親しまれる役",
+            "color": "#FFDA4D"
+          },
+          "footer": "『ちびまる子ちゃん』の友蔵も富山敬が初代！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "声優アワード「富山敬賞」",
+          "bigScore": "第2回 創設",
+          "scoreSub": "声優という職業を広めた人物に贈られる賞",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "創設",
+              "v": "第2回声優アワード",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "第18回から",
+              "v": "高橋和枝賞と統合",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "k": "現在の名称",
+              "v": "富山敬・高橋和枝賞",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sey-genda-tessho-schwarzenegger": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "mic",
+        "color": "#FB923C",
+        "secondary": "#38BDF8",
+        "leftBadge": "本人公認の声",
+        "rightBadge": "100年演じてほしい",
+        "stat": "玄田哲章"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "出会い",
+              "icon": "film",
+              "title": "『コナン・ザ・グレート』",
+              "sub": "シュワルツェネッガーの吹き替え",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "以降",
+              "icon": "clapper",
+              "title": "出演作のほとんどを担当",
+              "sub": "作品が変わっても同じ声",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "badge": "本人公認",
+              "icon": "medal",
+              "title": "フィックス＝専属声優",
+              "sub": "本人からも認められた声",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "シュワルツェネッガー本人の公認",
+          "bigScore": "100年",
+          "scoreSub": "「私の声を100年演じてほしい」",
+          "color": "#FB923C",
+          "rows": [
+            {
+              "k": "託した人",
+              "v": "シュワルツェネッガー本人",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "込められた思い",
+              "v": "長年同じ声を届けた信頼の証",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "玄田哲章",
+            "sub": "屈強な男の名手",
+            "icon": "mic"
+          },
+          "nodes": [
+            {
+              "tag": "トランスフォーマー",
+              "title": "コンボイ",
+              "sub": "アニメ第1作〜実写版",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "幽☆遊☆白書",
+              "title": "戸愚呂",
+              "sub": "屈強な大男の役",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "tag": "クレヨンしんちゃん",
+              "title": "アクション仮面",
+              "sub": "おなじみの声",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sey-history-aoni": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "building",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "社名「青二」",
+        "rightBadge": "2つの意味",
+        "stat": "南青山2丁目"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "青二プロダクション",
+          "bigScore": "1969年",
+          "scoreSub": "久保進が設立",
+          "color": "#38BDF8",
+          "rows": [
+            {
+              "k": "設立日",
+              "v": "1969年4月1日",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "k": "日本初",
+              "v": "声優専門の芸能事務所",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "k": "所属",
+              "v": "数多くの名声優",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "heart",
+              "word": "青二才",
+              "meaning": "未熟者のつもりで精進",
+              "lang": "心がまえ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "pin",
+              "word": "南青山2丁目",
+              "meaning": "創業当初の本社",
+              "lang": "東京都港区",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ],
+          "resultTag": "2つの意味を重ねた社名",
+          "result": "青二",
+          "resultSub": "謙虚さと始まりの場所"
+        }
+      },
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {
+            "month": "1960年",
+            "day": "俳協",
+            "sub": "俳優の生活協同組合",
+            "note": "それより前に誕生",
+            "color": "#94A3B8"
+          },
+          "right": {
+            "month": "1969年",
+            "day": "青二",
+            "sub": "声優専門を掲げた",
+            "note": "初めての事務所",
+            "color": "#FFDA4D"
+          },
+          "jumpLabel": "そして",
+          "footer": "青二は声優専門の事務所として歴史に名を刻んだ"
+        }
+      }
+    ]
+  },
+  "sey-history-mizuki-kohaku": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "mic",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "2009年 紅白",
+        "rightBadge": "声優初の出場",
+        "stat": "水樹奈々"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "2009年",
+              "icon": "star",
+              "title": "紅白に初出場",
+              "sub": "西武ドームで",
+              "sub2": "声優初のドーム公演",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "year": "2010年",
+              "icon": "vinyl",
+              "title": "オリコン1位",
+              "sub": "シングルで",
+              "sub2": "週間1位を獲得",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "year": "2011年",
+              "icon": "building",
+              "title": "東京ドーム",
+              "sub": "単独公演を",
+              "sub2": "見事に成功",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "3年連続で「声優初」の快挙！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "紅白とチャートで声優初",
+          "bigScore": "第60回 紅白",
+          "scoreSub": "声優として初めて出場し大きな話題に",
+          "color": "#FB7185",
+          "rows": [
+            {
+              "k": "出場",
+              "v": "2009年 第60回",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "k": "オリコン週間1位",
+              "v": "PHANTOM MINDS",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "k": "声優の歌が",
+              "v": "チャートの頂点に",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "水樹奈々",
+            "sub": "歌も演技も",
+            "icon": "mic"
+          },
+          "nodes": [
+            {
+              "tag": "NARUTO",
+              "title": "日向ヒナタ",
+              "sub": "人気キャラ",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "tag": "プリキュア",
+              "title": "キュアブロッサム",
+              "sub": "人気キャラ",
+              "color": "#F472B6",
+              "beat": 0
+            },
+            {
+              "tag": "声優アーティスト",
+              "title": "可能性を拡大",
+              "sub": "道を切り開いた",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sey-history-shiina-budokan": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "music",
+        "color": "#A78BFA",
+        "secondary": "#FFDA4D",
+        "leftBadge": "声優として初",
+        "rightBadge": "日本武道館公演",
+        "stat": "椎名へきる"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1990年代",
+              "icon": "star",
+              "title": "第3次声優ブーム",
+              "sub": "アイドル的な",
+              "sub2": "人気を集める",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "year": "1997年2月",
+              "icon": "building",
+              "title": "日本武道館",
+              "sub": "22日・23日の2日間",
+              "sub2": "声優初の単独公演",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "1997年、声優初の武道館単独公演！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "1997年2月",
+              "icon": "building",
+              "title": "日本武道館で単独公演",
+              "sub": "声優として史上初",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "badge": "同年8月",
+              "icon": "tv",
+              "title": "Mステに声優初出演",
+              "sub": "音楽番組ミュージックステーション",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "きっかけ",
+              "icon": "star",
+              "title": "アーティストとして注目",
+              "sub": "声優が広く知られるように",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "椎名へきる",
+            "sub": "ライブの先駆け",
+            "icon": "mic"
+          },
+          "nodes": [
+            {
+              "tag": "魔法騎士レイアース",
+              "title": "獅堂光",
+              "sub": "人気を博した役",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "tag": "今では当たり前",
+              "title": "大規模ライブ",
+              "sub": "声優のライブ文化",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "tag": "その先駆け",
+              "title": "扉を開いた",
+              "sub": "ひとりの挑戦",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sey-ishimaru-hiroya-jackie": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "medal",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "ギネス世界記録",
+        "rightBadge": "ジャッキーの声",
+        "stat": "石丸博也"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "gauge",
+          "value": "ほぼ全て",
+          "ratio": 0.96,
+          "minLabel": "0",
+          "maxLabel": "全出演作",
+          "label": "ジャッキー出演作の吹き替えを担当",
+          "sub": "「もう一人のジャッキー」と呼ばれる専属声優",
+          "color": "#FFDA4D"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "2019年 ギネス世界記録に認定",
+          "bigScore": "世界一",
+          "scoreSub": "同じ声優による同一俳優への吹き替え映画の最多数",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "認定",
+              "v": "2019年",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "記録を支えたもの",
+              "v": "声を担い続けた積み重ね",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＆",
+          "left": {
+            "badge": "1972年のアニメ",
+            "icon": "gear",
+            "title": "『マジンガーZ』",
+            "big": "兜甲児",
+            "desc": "ロボットアニメの主人公",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "洋画の吹き替え",
+            "icon": "film",
+            "title": "ジャッキー・チェン",
+            "big": "専属声優",
+            "desc": "アクション映画でおなじみ",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "どちらのファンにもおなじみの声！"
+        }
+      }
+    ]
+  },
+  "sey-ono-kensho-potter": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "mic",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "全作でハリー",
+        "rightBadge": "子役時代から",
+        "stat": "小野賢章"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {
+            "month": "2001年",
+            "day": "起用",
+            "sub": "賢者の石",
+            "note": "子役時代の小野さん",
+            "color": "#38BDF8"
+          },
+          "right": {
+            "month": "完結作",
+            "day": "完走",
+            "sub": "全作を一貫して",
+            "note": "ハリーの声を担当",
+            "color": "#FFDA4D"
+          },
+          "jumpLabel": "約10年",
+          "footer": "約10年間、ハリーの声を一貫して担当！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＝",
+          "left": {
+            "badge": "演じた俳優",
+            "icon": "film",
+            "title": "ダニエル・ラドクリフ",
+            "big": "ハリー役",
+            "desc": "作品と一緒に成長",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "日本語吹き替え",
+            "icon": "mic",
+            "title": "小野賢章",
+            "big": "ハリーの声",
+            "desc": "声の変化も物語と重なる",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          "footer": "少年から大人へ、役と一緒に成長した吹き替え"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "黒子のバスケ",
+              "icon": "ball",
+              "title": "黒子テツヤ",
+              "sub": "アニメでも",
+              "sub2": "主人公を担当",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "ジョジョ",
+              "icon": "star",
+              "title": "ジョルノ",
+              "sub": "黄金の風の",
+              "sub2": "主人公",
+              "color": "#F472B6",
+              "beat": 0
+            },
+            {
+              "year": "第16回",
+              "icon": "trophy",
+              "title": "主演男優賞",
+              "sub": "声優アワード",
+              "sub2": "で受賞",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "吹き替えとアニメの両方で輝く声"
+        }
+      }
+    ]
+  },
+  "sey-tanaka-mayumi-roles": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "mic",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "ルフィ・パズー",
+        "rightBadge": "クリリンも",
+        "stat": "田中真弓"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＆",
+          "left": {
+            "badge": "天空の城ラピュタ",
+            "icon": "compass",
+            "title": "パズー",
+            "big": "冒険の主人公",
+            "desc": "夢に向かう少年",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "ONE PIECE",
+            "icon": "ship",
+            "title": "ルフィ",
+            "big": "冒険の主人公",
+            "desc": "元気いっぱいの声",
+            "color": "#FB7185",
+            "beat": 0
+          },
+          "footer": "どちらも田中さんが声を吹き込んだ主人公"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "ドラゴンボール",
+            "icon": "person",
+            "title": "クリリン",
+            "sub": "田中さんの役",
+            "note": "おなじみの声",
+            "color": "#FB923C"
+          },
+          "after": {
+            "badge": "さらに兼任",
+            "icon": "person",
+            "title": "ヤジロベー",
+            "sub": "同じ作品で2役目",
+            "note": "2人を演じ分け",
+            "color": "#34D399"
+          },
+          "footer": "同じ作品で2人のキャラクターを担当！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "田中真弓",
+            "sub": "少年役の名手",
+            "icon": "mic"
+          },
+          "nodes": [
+            {
+              "tag": "忍たま乱太郎",
+              "title": "きり丸",
+              "sub": "小銭が大好き",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "tag": "得意な役",
+              "title": "熱血少年",
+              "sub": "元気な少年役",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "tag": "世代を超えて",
+              "title": "愛される声",
+              "sub": "幅広い世代に",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sey-term-afureko": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "mic",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "声優の仕事",
+        "rightBadge": "実は和製英語",
+        "stat": "アフレコ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "clock",
+              "word": "アフター",
+              "meaning": "映像の後に",
+              "lang": "after",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "mic",
+              "word": "レコーディング",
+              "meaning": "音を録る",
+              "lang": "recording",
+              "color": "#FB7185",
+              "beat": 0
+            }
+          ],
+          "resultTag": "略して",
+          "result": "アフレコ",
+          "resultSub": "キャラクターの口の動きに合わせて録る"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "英語圏での一般的な呼び方",
+          "bigScore": "ADR",
+          "scoreSub": "ポストレコーディングとも呼ぶ",
+          "color": "#A78BFA",
+          "rows": [
+            {
+              "k": "日本では",
+              "v": "アフレコ（和製英語）",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "ADRとは",
+              "v": "セリフを置き換えて録る",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "逆",
+          "left": {
+            "badge": "アフレコ",
+            "icon": "film",
+            "title": "絵が先",
+            "big": "映像→声",
+            "desc": "映像の後に声を録る",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "プレスコ",
+            "icon": "mic",
+            "title": "声が先",
+            "big": "声→絵",
+            "desc": "先に声を録って絵を描く",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          "footer": "録音のタイミングで呼び名が変わる！"
+        }
+      }
+    ]
+  },
+  "sey-term-fix-system": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "mic",
+        "color": "#A78BFA",
+        "secondary": "#FFDA4D",
+        "leftBadge": "あの俳優の声",
+        "rightBadge": "いつも同じ",
+        "stat": "フィックス制度"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "×",
+          "steps": [
+            {
+              "icon": "star",
+              "title": "海外スター",
+              "sub": "作品が変わっても",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "mic",
+              "title": "同じ声優",
+              "sub": "が担当し続ける",
+              "color": "#F472B6",
+              "beat": 0
+            },
+            {
+              "icon": "pin",
+              "title": "フィックス＝「固定する」",
+              "sub": "持ち役制とも呼ばれる",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1966年",
+              "icon": "tv",
+              "title": "土曜洋画劇場",
+              "sub": "この番組を",
+              "sub2": "きっかけに定着",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "視聴者",
+              "icon": "heart",
+              "title": "この俳優はこの声",
+              "sub": "より親しみを",
+              "sub2": "持てるように",
+              "color": "#F472B6",
+              "beat": 1
+            }
+          ],
+          "footer": "1966年から定着した吹き替えの仕組み"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "フィックス",
+            "sub": "名コンビ",
+            "icon": "mic"
+          },
+          "nodes": [
+            {
+              "tag": "アラン・ドロン",
+              "title": "野沢那智",
+              "sub": "数々の名コンビ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "シュワルツェネッガー",
+              "title": "玄田哲章",
+              "sub": "代表的な組み合わせ",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sey-term-kobanhyo": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flame",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "アフレコ現場",
+        "rightBadge": "香盤表の語源",
+        "stat": "お香を焚く道具"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "香盤表＝現場の進行表",
+          "bigScore": "一覧表",
+          "scoreSub": "収録や舞台で欠かせない表",
+          "color": "#38BDF8",
+          "rows": [
+            {
+              "k": "まとめる内容",
+              "v": "出演者の登場順",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "k": "さらに",
+              "v": "シーンごとの進行",
+              "color": "#F472B6",
+              "beat": 0
+            },
+            {
+              "k": "役割",
+              "v": "誰がいつ出番かひと目で",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "道具",
+              "icon": "flame",
+              "title": "香盤",
+              "sub": "四角い盤の中でお香を焚く",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "badge": "特徴",
+              "icon": "spark",
+              "title": "長時間絶やさず焚く",
+              "sub": "お香を燃やし続ける",
+              "color": "#F472B6",
+              "beat": 0
+            },
+            {
+              "badge": "別の使い方",
+              "icon": "clock",
+              "title": "香時計",
+              "sub": "燃え具合で時間を計る",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 0.001,
+          "fromTag": "時を計る道具",
+          "fromText": "香時計",
+          "fromSub": "お香の燃え具合で",
+          "toTag": "意味が変わって",
+          "toText": "進行表",
+          "toSub": "時間割・段取り",
+          "explainTitle": "時を計る道具→時間割・進行表",
+          "explainSub": "今は収録の段取りを支える表の名前に"
+        }
+      }
+    ]
+  },
+  "sey-term-onkyo-kantoku": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "soundwave",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "現場の司令塔",
+        "rightBadge": "日本独自の役職",
+        "stat": "音響監督"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "音響監督",
+            "sub": "音声面の演出",
+            "icon": "mic"
+          },
+          "nodes": [
+            {
+              "tag": "配役",
+              "title": "キャスティング",
+              "sub": "声優を選ぶ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "アフレコ",
+              "title": "演技指導",
+              "sub": "声優に指示",
+              "color": "#F472B6",
+              "beat": 0
+            },
+            {
+              "tag": "音の演出",
+              "title": "BGM・効果音",
+              "sub": "配置まで統括",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "鉄腕アトム",
+            "icon": "tv",
+            "title": "虫プロダクション",
+            "sub": "テレビアニメを制作",
+            "note": "始まりとされる現場",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "始まり",
+            "icon": "mic",
+            "title": "音響の専門スタッフ",
+            "sub": "音響演出を専門に担う",
+            "note": "過密なスケジュールの中",
+            "color": "#FB923C"
+          },
+          "footer": "これが音響監督の始まりとされる"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＆",
+          "left": {
+            "badge": "作画監督",
+            "icon": "brush",
+            "title": "絵の統一感",
+            "big": "絵",
+            "desc": "絵の世界を見る",
+            "color": "#F472B6",
+            "beat": 0
+          },
+          "right": {
+            "badge": "音響監督",
+            "icon": "soundwave",
+            "title": "音の世界",
+            "big": "音",
+            "desc": "音の世界を作り上げる",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "footer": "ゲームや洋画の吹き替えでも活躍！"
+        }
+      }
+    ]
+  },
+  "sey-term-presco": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "mic",
+        "color": "#F472B6",
+        "secondary": "#FFDA4D",
+        "leftBadge": "声が先",
+        "rightBadge": "絵はあとから",
+        "stat": "プレスコ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "アフレコ",
+              "icon": "film",
+              "title": "絵が先・声があと",
+              "sub": "プレスコはこの逆",
+              "color": "#94A3B8",
+              "beat": 0
+            },
+            {
+              "badge": "プレスコ",
+              "icon": "mic",
+              "title": "セリフや歌を先に録る",
+              "sub": "声が先",
+              "color": "#F472B6",
+              "beat": 0
+            },
+            {
+              "badge": "そのあと",
+              "icon": "brush",
+              "title": "音に合わせて絵を描く",
+              "sub": "絵を描いたり動かしたり",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "clock",
+              "word": "プレ",
+              "meaning": "前もって",
+              "lang": "pre",
+              "color": "#F472B6",
+              "beat": 0
+            },
+            {
+              "icon": "music",
+              "word": "スコアリング",
+              "meaning": "音の収録",
+              "lang": "scoring",
+              "color": "#38BDF8",
+              "beat": 0
+            }
+          ],
+          "resultTag": "略して",
+          "result": "プレスコ",
+          "resultSub": "プリレコ（プリレコーディング）とも"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "film",
+              "title": "ディズニーなど",
+              "sub": "アメリカのアニメ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "music",
+              "title": "ミュージカル映画",
+              "sub": "でも広く使われる",
+              "color": "#F472B6",
+              "beat": 0
+            },
+            {
+              "icon": "mic",
+              "title": "声の間や息づかいを生かす",
+              "sub": "演技を生かした表現ができる",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "sey-term-shiromisen": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "mic",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "真っ白な画面",
+        "rightBadge": "線と口パク",
+        "stat": "白味線録り"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "film",
+              "word": "白味",
+              "meaning": "映像のない真っ白な部分",
+              "lang": "映画業界の言葉",
+              "color": "#94A3B8",
+              "beat": 0
+            },
+            {
+              "icon": "brush",
+              "word": "線",
+              "meaning": "色付きの線や口パク",
+              "lang": "記号",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ],
+          "resultTag": "絵の代わりに線で",
+          "result": "白味線録り",
+          "resultSub": "線と口パクの記号だけでセリフを合わせる"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "普通は",
+              "icon": "film",
+              "title": "線撮",
+              "sub": "着色前の",
+              "sub2": "仮映像で録る",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "ところが",
+              "icon": "warning",
+              "title": "間に合わない",
+              "sub": "線撮すら",
+              "sub2": "用意できない時",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "最終手段",
+              "icon": "mic",
+              "title": "白味線録り",
+              "sub": "俗に",
+              "sub2": "「妖怪口パク」",
+              "color": "#F472B6",
+              "beat": 1
+            }
+          ],
+          "footer": "線撮すら間に合わない時の最終手段"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "eye",
+              "title": "背景も表情も",
+              "sub": "分からないまま演じる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "warning",
+              "title": "大きな負担",
+              "sub": "声優にとって",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "icon": "film",
+              "title": "一時はアフレコの9割",
+              "sub": "1990年代初頭までよく見られた",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
   }
 }

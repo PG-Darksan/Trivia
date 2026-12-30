@@ -1971,5 +1971,3626 @@
         }
       }
     ]
+  },
+  "geo-argentina-name-silver": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "coin",
+        "color": "#E2E8F0",
+        "secondary": "#38BDF8",
+        "leftBadge": "南米の国",
+        "rightBadge": "ラテン語で銀",
+        "stat": "アルゼンチン"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            -61.0,
+            -31.5
+          ],
+          "scale": 760,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [
+            -58.0,
+            -34.8
+          ],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {
+              "name": "Argentina",
+              "color": "#64748B"
+            }
+          ],
+          "labels": [
+            {
+              "lon": -66.0,
+              "lat": -37.5,
+              "text": "アルゼンチン",
+              "color": "#E0F2FE",
+              "size": 18
+            },
+            {
+              "lon": -55.5,
+              "lat": -23.0,
+              "text": "南米",
+              "color": "#CBD5E1",
+              "size": 18
+            }
+          ],
+          "zones": [
+            {
+              "lon": -57.6,
+              "lat": -35.0,
+              "radiusPx": 42,
+              "color": "#FFDA4D",
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": -57.6,
+              "lat": -35.0,
+              "label": "ラプラタ川",
+              "sub": "＝「銀の川」",
+              "color": "#FFDA4D",
+              "dx": 70,
+              "dy": -60,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "征服者が流域に銀を期待した大河",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "text": "ラプラタ川＝「銀の川」",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "←",
+          "parts": [
+            {
+              "icon": "globe",
+              "word": "銀の土地",
+              "meaning": "この地域の呼び名",
+              "lang": "銀への期待から",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "letter",
+              "word": "argentum",
+              "meaning": "「銀」を意味する",
+              "lang": "ラテン語（大もと）",
+              "color": "#E2E8F0",
+              "beat": 1
+            }
+          ],
+          "resultTag": "やがて国名に",
+          "result": "アルゼンチン",
+          "resultSub": "「銀の土地」の呼び名が国の名前へ"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "同根",
+          "left": {
+            "badge": "元素記号",
+            "icon": "atom",
+            "title": "銀",
+            "big": "Ag",
+            "desc": "ラテン語argentumから",
+            "color": "#CBD5E1",
+            "beat": 0
+          },
+          "right": {
+            "badge": "国名",
+            "icon": "globe",
+            "title": "アルゼンチン",
+            "big": "銀の国",
+            "desc": "同じargentumがルーツ",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "国名と元素記号が同じルーツを持つ珍しい組み合わせ"
+        }
+      }
+    ]
+  },
+  "geo-congo-deepest-river": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "wave",
+        "color": "#38BDF8",
+        "secondary": "#34D399",
+        "leftBadge": "赤道を2度横切る",
+        "rightBadge": "水深220m超",
+        "stat": "世界一深い川"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            20.5,
+            -2.0
+          ],
+          "scale": 1450,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [
+            20.0,
+            -1.0
+          ],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {
+              "name": "Dem. Rep. Congo",
+              "color": "#166534"
+            },
+            {
+              "name": "Congo",
+              "color": "#15803D"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 10.8,
+              "lat": -7.4,
+              "text": "大西洋",
+              "color": "#7DD3FC",
+              "size": 17
+            },
+            {
+              "lon": 30.2,
+              "lat": 0.6,
+              "text": "赤道",
+              "color": "#FDE68A",
+              "size": 16
+            },
+            {
+              "lon": 22.0,
+              "lat": -5.5,
+              "text": "中央アフリカ",
+              "color": "#D1FAE5",
+              "size": 17
+            }
+          ],
+          "routes": [
+            {
+              "from": [
+                8.0,
+                0.0
+              ],
+              "to": [
+                33.0,
+                0.0
+              ],
+              "color": "#FB7185",
+              "style": "dateline",
+              "width": 3,
+              "beat": 0
+            },
+            {
+              "points": [
+                [
+                  25.9,
+                  -8.6
+                ],
+                [
+                  27.0,
+                  -5.4
+                ],
+                [
+                  25.95,
+                  -2.95
+                ],
+                [
+                  25.48,
+                  -0.35
+                ],
+                [
+                  25.2,
+                  0.52
+                ],
+                [
+                  23.6,
+                  1.25
+                ],
+                [
+                  22.45,
+                  2.18
+                ],
+                [
+                  21.5,
+                  2.15
+                ]
+              ],
+              "color": "#38BDF8",
+              "width": 5,
+              "beat": 0
+            },
+            {
+              "points": [
+                [
+                  21.5,
+                  2.15
+                ],
+                [
+                  20.4,
+                  1.85
+                ],
+                [
+                  19.5,
+                  1.2
+                ],
+                [
+                  18.27,
+                  0.05
+                ],
+                [
+                  17.4,
+                  -1.0
+                ],
+                [
+                  16.25,
+                  -2.17
+                ],
+                [
+                  15.3,
+                  -4.32
+                ],
+                [
+                  14.0,
+                  -5.2
+                ],
+                [
+                  13.45,
+                  -5.82
+                ],
+                [
+                  13.05,
+                  -5.85
+                ],
+                [
+                  12.3,
+                  -6.05
+                ]
+              ],
+              "color": "#38BDF8",
+              "width": 5,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {
+              "lon": 25.4,
+              "lat": 0.0,
+              "label": "1度目の赤道越え",
+              "sub": "南半球→北半球",
+              "color": "#FFDA4D",
+              "dx": 30,
+              "dy": -66,
+              "beat": 0
+            },
+            {
+              "lon": 18.27,
+              "lat": 0.0,
+              "label": "2度目の赤道越え",
+              "sub": "北半球→南半球",
+              "color": "#FB7185",
+              "dx": -60,
+              "dy": 62,
+              "beat": 1
+            },
+            {
+              "lon": 12.3,
+              "lat": -6.05,
+              "label": "大西洋へ",
+              "color": "#38BDF8",
+              "dx": 60,
+              "dy": 44,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "大河で唯一、赤道を2度横切る",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "下流の狭い渓谷",
+              "sub": "膨大な水が一気に流れ下る",
+              "depth": "急流",
+              "color": "#0EA5E9",
+              "ratio": 1.0,
+              "beat": 0
+            },
+            {
+              "label": "激しい流れが川底を削る",
+              "sub": "勢いが川底を深くえぐる",
+              "depth": "侵食",
+              "color": "#0369A1",
+              "ratio": 1.0,
+              "beat": 1
+            },
+            {
+              "label": "水深220m超の深み",
+              "sub": "世界一深い川とされる理由",
+              "depth": "220m超",
+              "color": "#1E3A8A",
+              "ratio": 1.2,
+              "beat": 1
+            }
+          ],
+          "rays": [
+            {
+              "x": 380,
+              "y1": 30,
+              "y2": 300,
+              "color": "#FFDA4D",
+              "label": "急流",
+              "beat": 0
+            }
+          ],
+          "footer": "急流が削った川底は水深220m超！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "コンゴ川流域の熱帯雨林",
+          "bigScore": "世界第2位",
+          "scoreSub": "アマゾンに次ぐ規模の熱帯雨林",
+          "color": "#34D399",
+          "rows": [
+            {
+              "k": "広がる場所",
+              "v": "赤道の南北にまたがる流域",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "k": "特徴",
+              "v": "流域のどこかが雨季に",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "geo-giants-causeway": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [
+          -6.6,
+          55.0
+        ],
+        "scale": 6000,
+        "zoomFrom": 0.86,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [
+          -6.5116,
+          55.2408
+        ],
+        "insetPos": "tl",
+        "highlightCountries": [
+          {
+            "name": "United Kingdom",
+            "color": "#4D7C0F"
+          }
+        ],
+        "labels": [
+          {
+            "lon": -6.9,
+            "lat": 54.5,
+            "text": "北アイルランド",
+            "color": "#CFFAFE",
+            "size": 17
+          }
+        ],
+        "pins": [
+          {
+            "lon": -6.5116,
+            "lat": 55.2408,
+            "label": "北アイルランドの海岸",
+            "sub": "約4万本の石柱が並ぶ",
+            "color": "#FFDA4D",
+            "dx": 110,
+            "dy": -40
+          }
+        ],
+        "chips": [
+          {
+            "text": "巨人の石道＝ジャイアンツ・コーズウェー",
+            "color": "#FFDA4D"
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "約6,000万年前",
+              "icon": "flame",
+              "title": "玄武岩の溶岩が流れ出る",
+              "sub": "火山活動で流れた溶岩",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "badge": "ゆっくり冷却",
+              "icon": "thermometer",
+              "title": "冷えて縮む",
+              "sub": "縮むときに規則的な割れ目が入る",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "badge": "柱状節理",
+              "icon": "crystal",
+              "title": "六角形などの石柱に",
+              "sub": "約4万本の石柱がずらり",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "由来",
+          "left": {
+            "badge": "伝説",
+            "icon": "person",
+            "title": "巨人が築いた道",
+            "big": "海を渡る道",
+            "desc": "スコットランドへ渡るため",
+            "color": "#FB923C",
+            "beat": 0
+          },
+          "right": {
+            "badge": "名前の由来",
+            "icon": "letter",
+            "title": "伝説にちなむ名",
+            "big": "巨人の石道",
+            "desc": "ジャイアンツ・コーズウェー",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "石畳のように海へ続く景色が伝説を生んだ"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            -6.3,
+            55.85
+          ],
+          "scale": 7000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [
+            -6.4,
+            55.8
+          ],
+          "insetPos": "tr",
+          "highlightCountries": [
+            {
+              "name": "United Kingdom",
+              "color": "#4D7C0F"
+            }
+          ],
+          "labels": [
+            {
+              "lon": -4.4,
+              "lat": 56.15,
+              "text": "スコットランド",
+              "color": "#CFFAFE",
+              "size": 17
+            },
+            {
+              "lon": -6.7,
+              "lat": 54.6,
+              "text": "北アイルランド",
+              "color": "#CFFAFE",
+              "size": 16
+            }
+          ],
+          "routes": [
+            {
+              "from": [
+                -6.5116,
+                55.2408
+              ],
+              "to": [
+                -6.34,
+                56.433
+              ],
+              "color": "#FFDA4D",
+              "style": "dashed",
+              "width": 4,
+              "label": "伝説の巨人の道？",
+              "labelAt": [
+                -6.42,
+                55.84
+              ],
+              "dx": 96,
+              "dy": 0,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {
+              "lon": -6.5116,
+              "lat": 55.2408,
+              "label": "巨人の石道",
+              "sub": "北アイルランド",
+              "color": "#FFDA4D",
+              "dx": -110,
+              "dy": 30,
+              "beat": 0
+            },
+            {
+              "lon": -6.34,
+              "lat": 56.433,
+              "label": "フィンガルの洞窟",
+              "sub": "スタファ島",
+              "color": "#38BDF8",
+              "dx": -110,
+              "dy": -36,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "同じ時代の火山活動でできた石柱",
+              "color": "#38BDF8",
+              "beat": 0
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "geo-ishikari-river-shortcut": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "wave",
+        "color": "#38BDF8",
+        "secondary": "#34D399",
+        "leftBadge": "北海道最長の川",
+        "rightBadge": "約100km短縮",
+        "stat": "石狩川"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "かつての石狩川",
+              "val": "約365km",
+              "num": 365,
+              "sub": "低い平地を大きく蛇行",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "label": "信濃川（日本一長い川）",
+              "val": "367km",
+              "num": 367,
+              "sub": "日本一の長さ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "日本一の信濃川にあとわずかの長さだった！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "蛇行した川",
+            "icon": "warning",
+            "title": "流れが遅い",
+            "sub": "洪水の水が引かない",
+            "note": "大きく曲がりくねる",
+            "color": "#FB7185"
+          },
+          "after": {
+            "badge": "捷水路の工事",
+            "icon": "check",
+            "title": "近道でつなぐ",
+            "sub": "29か所の捷水路",
+            "note": "✓ 流れを速めた",
+            "color": "#34D399"
+          },
+          "footer": "カーブを近道の水路でショートカット！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            141.95,
+            43.45
+          ],
+          "scale": 11000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [
+            141.9,
+            43.5
+          ],
+          "insetPos": "tr",
+          "highlightPrefectures": [
+            {
+              "name": "北海道",
+              "color": "#0F766E"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 140.75,
+              "lat": 43.7,
+              "text": "日本海",
+              "color": "#7DD3FC",
+              "size": 18
+            }
+          ],
+          "routes": [
+            {
+              "points": [
+                [
+                  142.85,
+                  43.66
+                ],
+                [
+                  142.6,
+                  43.72
+                ],
+                [
+                  142.36,
+                  43.77
+                ],
+                [
+                  142.2,
+                  43.74
+                ],
+                [
+                  142.04,
+                  43.72
+                ],
+                [
+                  141.95,
+                  43.62
+                ],
+                [
+                  141.91,
+                  43.56
+                ],
+                [
+                  141.9,
+                  43.49
+                ],
+                [
+                  141.86,
+                  43.33
+                ],
+                [
+                  141.78,
+                  43.2
+                ],
+                [
+                  141.62,
+                  43.13
+                ],
+                [
+                  141.54,
+                  43.12
+                ],
+                [
+                  141.45,
+                  43.19
+                ],
+                [
+                  141.36,
+                  43.26
+                ]
+              ],
+              "color": "#38BDF8",
+              "width": 5,
+              "label": "石狩川 268km",
+              "labelAt": [
+                141.9,
+                43.49
+              ],
+              "dx": 92,
+              "dy": 0,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": 141.36,
+              "lat": 43.26,
+              "label": "日本海へ",
+              "sub": "札幌の北を通る",
+              "color": "#FFDA4D",
+              "dx": -80,
+              "dy": -54,
+              "beat": 1
+            },
+            {
+              "lon": 141.35,
+              "lat": 43.06,
+              "label": "札幌",
+              "color": "#FB7185",
+              "dx": -70,
+              "dy": 34,
+              "beat": 1
+            },
+            {
+              "lon": 142.85,
+              "lat": 43.66,
+              "label": "大雪山系",
+              "color": "#34D399",
+              "dx": 0,
+              "dy": -44,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "今の全長は268km（全国3位）",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "text": "それでも北海道で最長の川",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "geo-karst-kras-slovenia": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "mountain",
+        "color": "#E2E8F0",
+        "secondary": "#34D399",
+        "leftBadge": "カルスト地形",
+        "rightBadge": "名前のふるさと",
+        "stat": "スロベニア"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            14.2,
+            45.9
+          ],
+          "scale": 6000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [
+            13.85,
+            45.72
+          ],
+          "insetPos": "tr",
+          "highlightCountries": [
+            {
+              "name": "Slovenia",
+              "color": "#B45309"
+            },
+            {
+              "name": "Italy",
+              "color": "#475569"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 15.1,
+              "lat": 46.3,
+              "text": "スロベニア",
+              "color": "#FDE68A",
+              "size": 18
+            },
+            {
+              "lon": 12.3,
+              "lat": 45.95,
+              "text": "イタリア",
+              "color": "#E2E8F0",
+              "size": 17
+            }
+          ],
+          "zones": [
+            {
+              "lon": 13.85,
+              "lat": 45.72,
+              "radiusPx": 34,
+              "color": "#FFDA4D",
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": 13.85,
+              "lat": 45.72,
+              "label": "クラス",
+              "sub": "石灰岩の台地",
+              "color": "#FFDA4D",
+              "dx": -96,
+              "dy": 66,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "スロベニア南西部〜イタリア北東部",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "text": "ドイツ語名「カルスト」が地形の名前に",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "地表：くぼ地ができる",
+              "sub": "溶けた所が少しずつへこむ",
+              "depth": "地表",
+              "color": "#4D7C0F",
+              "ratio": 0.9,
+              "beat": 1
+            },
+            {
+              "label": "石灰岩の台地",
+              "sub": "雨水に溶けやすい岩",
+              "depth": "石灰岩",
+              "color": "#78716C",
+              "ratio": 1.1,
+              "beat": 0
+            },
+            {
+              "label": "地下：洞窟や地下の川",
+              "sub": "長い年月で溶かされた空間",
+              "depth": "地下",
+              "color": "#1E3A5F",
+              "ratio": 1.2,
+              "beat": 1
+            }
+          ],
+          "rays": [
+            {
+              "x": 330,
+              "y1": 24,
+              "y2": 168,
+              "color": "#38BDF8",
+              "label": "雨水",
+              "beat": 0
+            }
+          ],
+          "footer": "雨水が長い年月で石灰岩を溶かしてできる地形"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "代表",
+          "left": {
+            "badge": "本家",
+            "icon": "mountain",
+            "title": "クラス",
+            "big": "地形の基準",
+            "desc": "洞窟や地下の川が多い",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "日本の代表",
+            "icon": "pin",
+            "title": "秋吉台",
+            "big": "秋芳洞",
+            "desc": "地下に巨大な鍾乳洞",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "日本では山口県の秋吉台が代表的なカルスト"
+        }
+      }
+    ]
+  },
+  "geo-keage-incline-boats": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [
+          135.92,
+          35.12
+        ],
+        "scale": 15000,
+        "zoomFrom": 0.86,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [
+          135.791,
+          35.007
+        ],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {
+            "name": "京都府",
+            "color": "#B45309"
+          },
+          {
+            "name": "滋賀県",
+            "color": "#3F6212"
+          }
+        ],
+        "zones": [
+          {
+            "lon": 136.08,
+            "lat": 35.25,
+            "radiusPx": 48,
+            "color": "#38BDF8",
+            "label": "琵琶湖"
+          }
+        ],
+        "routes": [
+          {
+            "points": [
+              [
+                135.865,
+                35.005
+              ],
+              [
+                135.791,
+                35.007
+              ]
+            ],
+            "color": "#38BDF8",
+            "width": 5,
+            "beat": 0
+          }
+        ],
+        "pins": [
+          {
+            "lon": 135.791,
+            "lat": 35.007,
+            "label": "蹴上",
+            "sub": "舟は台車で線路を移動",
+            "color": "#FFDA4D",
+            "dx": -70,
+            "dy": 54
+          }
+        ],
+        "chips": [
+          {
+            "text": "琵琶湖疏水の段差を線路で越えた",
+            "color": "#FFDA4D"
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "琵琶湖疏水・蹴上の段差",
+          "bigScore": "約36m",
+          "scoreSub": "上と下の水路の高低差",
+          "color": "#38BDF8",
+          "rows": [
+            {
+              "k": "解決策",
+              "v": "傾斜鉄道インクライン",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "k": "線路の長さ",
+              "v": "約582m",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "載せる",
+              "icon": "ship",
+              "title": "舟を水路から台車へ",
+              "sub": "舟ごと台車に載せる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "進む",
+              "icon": "train",
+              "title": "斜面の線路を進む",
+              "sub": "上下の水路をつなぐ線路",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "badge": "原理",
+              "icon": "gear",
+              "title": "ケーブルカーと同じ仕組み",
+              "sub": "舟を載せたまま坂を上り下り",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "明治",
+              "icon": "ship",
+              "title": "舟を運ぶ線路",
+              "sub": "上下の水路を",
+              "sub2": "台車でつなぐ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "いま",
+              "icon": "train",
+              "title": "線路が残る",
+              "sub": "当時の線路が",
+              "sub2": "そのまま現地に",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "春",
+              "icon": "flower",
+              "title": "桜の名所",
+              "sub": "線路の上を",
+              "sub2": "歩けるスポット",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ],
+          "footer": "舟を運んだ線路が、今は京都の人気スポット"
+        }
+      }
+    ]
+  },
+  "geo-konsen-grid-windbreak": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [
+          144.2,
+          43.35
+        ],
+        "scale": 6500,
+        "zoomFrom": 0.86,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [
+          144.95,
+          43.45
+        ],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {
+            "name": "北海道",
+            "color": "#166534"
+          }
+        ],
+        "zones": [
+          {
+            "lon": 144.95,
+            "lat": 43.45,
+            "radiusPx": 46,
+            "color": "#FFDA4D",
+            "label": "根釧台地",
+            "labelDy": 66
+          }
+        ],
+        "pins": [
+          {
+            "lon": 144.95,
+            "lat": 43.45,
+            "label": "格子状防風林",
+            "sub": "宇宙からも見える模様",
+            "color": "#FFDA4D",
+            "dx": -150,
+            "dy": -40
+          }
+        ],
+        "chips": [
+          {
+            "text": "中標津町や別海町などに広がる",
+            "color": "#34D399"
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "格子状防風林のスケール",
+          "bigScore": "幅 約180m",
+          "scoreSub": "1本の林が並木ではなく森の帯",
+          "color": "#34D399",
+          "rows": [
+            {
+              "k": "並び方",
+              "v": "約3kmおきに縦横",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "k": "総延長",
+              "v": "約648km",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "wave",
+              "title": "強い海風",
+              "sub": "海から吹きつける",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "drop",
+              "title": "濃い霧",
+              "sub": "台地をのみこむ",
+              "color": "#94A3B8",
+              "beat": 0
+            },
+            {
+              "icon": "tree",
+              "title": "林が牧草地を守る壁に",
+              "sub": "明治以降の開拓で整備・酪農を支える",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "明治以降",
+              "icon": "tree",
+              "title": "開拓で整備",
+              "sub": "牧草地を守る",
+              "sub2": "格子状の林",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "year": "宇宙から",
+              "icon": "rocket",
+              "title": "格子模様を撮影",
+              "sub": "スペースシャトル",
+              "sub2": "からも撮影された",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "いま",
+              "icon": "medal",
+              "title": "北海道遺産",
+              "sub": "開拓の歴史を",
+              "sub2": "伝える景観",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "人が育てた森が宇宙から見える大地のアートに"
+        }
+      }
+    ]
+  },
+  "geo-lake-mashu-clarity": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [
+          144.2,
+          43.45
+        ],
+        "scale": 9000,
+        "zoomFrom": 0.86,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [
+          144.535,
+          43.575
+        ],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {
+            "name": "北海道",
+            "color": "#166534"
+          }
+        ],
+        "zones": [
+          {
+            "lon": 144.535,
+            "lat": 43.575,
+            "radiusPx": 20,
+            "color": "#38BDF8"
+          }
+        ],
+        "pins": [
+          {
+            "lon": 144.535,
+            "lat": 43.575,
+            "label": "摩周湖",
+            "sub": "1931年 透明度41.6m",
+            "color": "#FFDA4D",
+            "dx": 110,
+            "dy": 30
+          }
+        ],
+        "chips": [
+          {
+            "text": "当時の世界記録！北海道東部のカルデラ湖",
+            "color": "#38BDF8"
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "mountain",
+              "title": "急な崖に囲まれる",
+              "sub": "カルデラ湖",
+              "color": "#94A3B8",
+              "beat": 0
+            },
+            {
+              "icon": "wave",
+              "title": "出入りする川ゼロ",
+              "sub": "流れ込む川も出る川もない",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "drop",
+              "title": "水が濁りにくい",
+              "sub": "土砂や生活排水が入りにくい",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "澄んだ湖面",
+              "sub": "プランクトンが極めて少ない",
+              "depth": "湖面",
+              "color": "#0EA5E9",
+              "ratio": 1.0,
+              "beat": 0
+            },
+            {
+              "label": "光が深くまで届く",
+              "sub": "水を濁らせるものがない",
+              "depth": "深部へ",
+              "color": "#0369A1",
+              "ratio": 1.0,
+              "beat": 0
+            },
+            {
+              "label": "透明度41.6m",
+              "sub": "バイカル湖の記録を超えた",
+              "depth": "41.6m",
+              "color": "#1E3A8A",
+              "ratio": 1.1,
+              "beat": 1
+            }
+          ],
+          "rays": [
+            {
+              "x": 330,
+              "y1": 24,
+              "y2": 292,
+              "color": "#FFDA4D",
+              "label": "光",
+              "beat": 0
+            }
+          ],
+          "footer": "1931年の調査で当時の世界記録を観測"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "夏の摩周湖",
+            "icon": "drop",
+            "title": "濃い霧が出やすい",
+            "sub": "「霧の摩周湖」",
+            "note": "湖面が霧に包まれる",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "霧が晴れると",
+            "icon": "eye",
+            "title": "深い青の湖面",
+            "sub": "晴れた時だけ見える",
+            "note": "✓ 多くの人をひきつける",
+            "color": "#38BDF8"
+          },
+          "footer": "霧の向こうの深い青が人々を魅了してきた"
+        }
+      }
+    ]
+  },
+  "geo-mawsynram-rainfall": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "drop",
+        "color": "#38BDF8",
+        "secondary": "#34D399",
+        "leftBadge": "インド北東部",
+        "rightBadge": "年1万1,000mm超",
+        "stat": "世界一雨が多い村"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "マウシンラム",
+              "val": "約11,872mm",
+              "num": 11872,
+              "sub": "世界一雨が多い村",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "label": "東京",
+              "val": "約7分の1",
+              "num": 1696,
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "label": "レー（山の陰の町）",
+              "val": "約100mm",
+              "num": 100,
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ],
+          "footer": "同じインドでも山の陰はわずか約100mm"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            89.5,
+            21.0
+          ],
+          "scale": 1250,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [
+            91.58,
+            25.3
+          ],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {
+              "name": "India",
+              "color": "#B45309"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 88.0,
+              "lat": 16.0,
+              "text": "ベンガル湾",
+              "color": "#7DD3FC",
+              "size": 18
+            }
+          ],
+          "routes": [
+            {
+              "points": [
+                [
+                  88.6,
+                  16.8
+                ],
+                [
+                  89.4,
+                  19.5
+                ],
+                [
+                  90.4,
+                  22.3
+                ],
+                [
+                  91.4,
+                  24.9
+                ]
+              ],
+              "color": "#38BDF8",
+              "width": 5,
+              "style": "current",
+              "animated": true,
+              "label": "湿ったモンスーン",
+              "labelAt": [
+                89.4,
+                19.5
+              ],
+              "dx": 110,
+              "dy": 0,
+              "beat": 0
+            }
+          ],
+          "zones": [
+            {
+              "lon": 91.6,
+              "lat": 25.4,
+              "radiusPx": 30,
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {
+              "lon": 91.58,
+              "lat": 25.3,
+              "label": "マウシンラム",
+              "sub": "カシ丘陵の急斜面",
+              "color": "#FFDA4D",
+              "dx": 90,
+              "dy": -56,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "ベンガル湾から北へ吹き込む",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "text": "急斜面で一気に上昇して大量の雨",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "・",
+          "parts": [
+            {
+              "icon": "drop",
+              "word": "メガーラヤ",
+              "meaning": "＝「雲のすみか」",
+              "lang": "州の名前",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "pin",
+              "word": "チェラプンジ",
+              "meaning": "雨の多さで有名",
+              "lang": "隣町",
+              "color": "#A78BFA",
+              "beat": 0
+            }
+          ],
+          "resultTag": "雨と暮らす知恵",
+          "result": "背中まで覆う雨具",
+          "resultSub": "竹や草を編んで強い雨をしのぐ"
+        }
+      }
+    ]
+  },
+  "geo-miwakare-watershed": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "drop",
+        "color": "#38BDF8",
+        "secondary": "#34D399",
+        "leftBadge": "兵庫県丹波市",
+        "rightBadge": "本州一の低さ",
+        "stat": "日本海と瀬戸内海"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            135.05,
+            35.13
+          ],
+          "scale": 14000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [
+            135.063,
+            35.165
+          ],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {
+              "name": "兵庫県",
+              "color": "#B45309"
+            },
+            {
+              "name": "京都府",
+              "color": "#475569"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 135.45,
+              "lat": 35.8,
+              "text": "日本海",
+              "color": "#7DD3FC",
+              "size": 18
+            },
+            {
+              "lon": 134.5,
+              "lat": 34.64,
+              "text": "瀬戸内海",
+              "color": "#7DD3FC",
+              "size": 18
+            }
+          ],
+          "routes": [
+            {
+              "points": [
+                [
+                  135.063,
+                  35.165
+                ],
+                [
+                  135.13,
+                  35.3
+                ],
+                [
+                  135.17,
+                  35.4
+                ],
+                [
+                  135.27,
+                  35.52
+                ]
+              ],
+              "color": "#38BDF8",
+              "width": 5,
+              "label": "由良川",
+              "labelAt": [
+                135.13,
+                35.3
+              ],
+              "dx": 62,
+              "dy": 0,
+              "beat": 1
+            },
+            {
+              "points": [
+                [
+                  135.063,
+                  35.165
+                ],
+                [
+                  134.97,
+                  34.99
+                ],
+                [
+                  134.93,
+                  34.85
+                ],
+                [
+                  134.83,
+                  34.73
+                ]
+              ],
+              "color": "#34D399",
+              "width": 5,
+              "label": "加古川",
+              "labelAt": [
+                134.97,
+                34.99
+              ],
+              "dx": -64,
+              "dy": 0,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {
+              "lon": 135.063,
+              "lat": 35.165,
+              "label": "水分れ",
+              "sub": "丹波市・中央分水界",
+              "color": "#FFDA4D",
+              "dx": 110,
+              "dy": 6,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "雨がどちらの海へ流れるかの境目",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "text": "北は日本海・南は瀬戸内海へ",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "違い",
+          "left": {
+            "badge": "ふつうの分水界",
+            "icon": "mountain",
+            "title": "山の尾根",
+            "big": "高い所",
+            "desc": "分水界は尾根が普通",
+            "color": "#94A3B8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "水分れ",
+            "icon": "drop",
+            "title": "谷底の平地",
+            "big": "約95m",
+            "desc": "本州一低い中央分水界",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "山の上ではなく谷底の平地にある分水界"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "水分れ",
+            "sub": "わずかな傾き",
+            "icon": "drop"
+          },
+          "nodes": [
+            {
+              "tag": "北へ流れると",
+              "title": "日本海",
+              "sub": "由良川で約70km",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "南へ流れると",
+              "title": "瀬戸内海",
+              "sub": "加古川で約70km",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "geo-okavango-inland-delta": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "drop",
+        "color": "#38BDF8",
+        "secondary": "#34D399",
+        "leftBadge": "ボツワナ",
+        "rightBadge": "海に届かない川",
+        "stat": "オカバンゴ・デルタ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "ふつうのデルタ",
+            "icon": "wave",
+            "title": "川が海へ注ぐ河口",
+            "big": "海の河口",
+            "desc": "土砂が積もってできる",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "オカバンゴ",
+            "icon": "leaf",
+            "title": "海へ出ない内陸デルタ",
+            "big": "砂漠の中",
+            "desc": "カラハリ盆地に扇状の湿地",
+            "color": "#34D399",
+            "beat": 1
+          },
+          "footer": "デルタなのに河口ではなく砂漠に広がる"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            21.0,
+            -19.6
+          ],
+          "scale": 1150,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [
+            22.85,
+            -19.3
+          ],
+          "insetPos": "tr",
+          "highlightCountries": [
+            {
+              "name": "Botswana",
+              "color": "#B45309"
+            },
+            {
+              "name": "Angola",
+              "color": "#475569"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 23.6,
+              "lat": -22.4,
+              "text": "カラハリ砂漠",
+              "color": "#FDE68A",
+              "size": 18
+            }
+          ],
+          "routes": [
+            {
+              "points": [
+                [
+                  16.0,
+                  -12.7
+                ],
+                [
+                  17.0,
+                  -15.0
+                ],
+                [
+                  17.8,
+                  -17.4
+                ],
+                [
+                  19.5,
+                  -17.85
+                ],
+                [
+                  21.3,
+                  -17.95
+                ],
+                [
+                  21.8,
+                  -18.3
+                ],
+                [
+                  22.35,
+                  -18.95
+                ],
+                [
+                  22.85,
+                  -19.3
+                ]
+              ],
+              "color": "#38BDF8",
+              "width": 5,
+              "style": "current",
+              "animated": true,
+              "label": "オカバンゴ川",
+              "labelAt": [
+                19.5,
+                -17.85
+              ],
+              "dx": 0,
+              "dy": 22,
+              "beat": 0
+            }
+          ],
+          "zones": [
+            {
+              "lon": 22.85,
+              "lat": -19.3,
+              "radiusPx": 34,
+              "color": "#34D399",
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {
+              "lon": 16.0,
+              "lat": -12.7,
+              "label": "アンゴラ高地",
+              "sub": "降った雨が水の源",
+              "color": "#38BDF8",
+              "dx": 100,
+              "dy": -10,
+              "beat": 0
+            },
+            {
+              "lon": 22.85,
+              "lat": -19.3,
+              "label": "オカバンゴ・デルタ",
+              "sub": "砂漠の中で消える",
+              "color": "#34D399",
+              "dx": 120,
+              "dy": -10,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "北西の高地の雨を砂漠へ運ぶ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "text": "大半が蒸発・地面にしみ込む",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "乾季",
+              "icon": "sun",
+              "title": "増水のピーク",
+              "sub": "雨の少ない時期に",
+              "sub2": "水が一番多くなる",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "周りが乾くと",
+              "icon": "paw",
+              "title": "動物の楽園",
+              "sub": "野生動物が",
+              "sub2": "集まってくる",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "year": "2014年",
+              "icon": "trophy",
+              "title": "1,000件目",
+              "sub": "ユネスコの",
+              "sub2": "世界遺産に登録",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ],
+          "footer": "乾季に水が満ちる野生動物のオアシス"
+        }
+      }
+    ]
+  },
+  "geo-roaring-forties": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "wave",
+        "color": "#38BDF8",
+        "secondary": "#E2E8F0",
+        "leftBadge": "南緯40〜50度",
+        "rightBadge": "強風と高波",
+        "stat": "吠える40度"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            62.0,
+            -85.0
+          ],
+          "scale": 165,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "highlightCountries": [
+            {
+              "name": "Australia",
+              "color": "#B45309"
+            },
+            {
+              "name": "New Zealand",
+              "color": "#15803D"
+            }
+          ],
+          "routes": [
+            {
+              "points": [
+                [
+                  -180,
+                  -40.0
+                ],
+                [
+                  -170,
+                  -40.0
+                ],
+                [
+                  -160,
+                  -40.0
+                ],
+                [
+                  -150,
+                  -40.0
+                ],
+                [
+                  -140,
+                  -40.0
+                ],
+                [
+                  -130,
+                  -40.0
+                ],
+                [
+                  -120,
+                  -40.0
+                ],
+                [
+                  -110,
+                  -40.0
+                ],
+                [
+                  -100,
+                  -40.0
+                ],
+                [
+                  -90,
+                  -40.0
+                ],
+                [
+                  -80,
+                  -40.0
+                ],
+                [
+                  -70,
+                  -40.0
+                ],
+                [
+                  -60,
+                  -40.0
+                ],
+                [
+                  -50,
+                  -40.0
+                ],
+                [
+                  -40,
+                  -40.0
+                ],
+                [
+                  -30,
+                  -40.0
+                ],
+                [
+                  -20,
+                  -40.0
+                ],
+                [
+                  -10,
+                  -40.0
+                ],
+                [
+                  0,
+                  -40.0
+                ],
+                [
+                  10,
+                  -40.0
+                ],
+                [
+                  20,
+                  -40.0
+                ],
+                [
+                  30,
+                  -40.0
+                ],
+                [
+                  40,
+                  -40.0
+                ],
+                [
+                  50,
+                  -40.0
+                ],
+                [
+                  60,
+                  -40.0
+                ],
+                [
+                  70,
+                  -40.0
+                ],
+                [
+                  80,
+                  -40.0
+                ],
+                [
+                  90,
+                  -40.0
+                ],
+                [
+                  100,
+                  -40.0
+                ],
+                [
+                  110,
+                  -40.0
+                ],
+                [
+                  120,
+                  -40.0
+                ],
+                [
+                  130,
+                  -40.0
+                ],
+                [
+                  140,
+                  -40.0
+                ],
+                [
+                  150,
+                  -40.0
+                ],
+                [
+                  160,
+                  -40.0
+                ],
+                [
+                  170,
+                  -40.0
+                ],
+                [
+                  180,
+                  -40.0
+                ]
+              ],
+              "color": "#FFDA4D",
+              "width": 2.5,
+              "style": "dashed",
+              "label": "南緯40度",
+              "labelAt": [
+                -40.0,
+                -40.0
+              ],
+              "dx": 0,
+              "dy": 0,
+              "beat": 0
+            },
+            {
+              "points": [
+                [
+                  -180,
+                  -50.0
+                ],
+                [
+                  -170,
+                  -50.0
+                ],
+                [
+                  -160,
+                  -50.0
+                ],
+                [
+                  -150,
+                  -50.0
+                ],
+                [
+                  -140,
+                  -50.0
+                ],
+                [
+                  -130,
+                  -50.0
+                ],
+                [
+                  -120,
+                  -50.0
+                ],
+                [
+                  -110,
+                  -50.0
+                ],
+                [
+                  -100,
+                  -50.0
+                ],
+                [
+                  -90,
+                  -50.0
+                ],
+                [
+                  -80,
+                  -50.0
+                ],
+                [
+                  -70,
+                  -50.0
+                ],
+                [
+                  -60,
+                  -50.0
+                ],
+                [
+                  -50,
+                  -50.0
+                ],
+                [
+                  -40,
+                  -50.0
+                ],
+                [
+                  -30,
+                  -50.0
+                ],
+                [
+                  -20,
+                  -50.0
+                ],
+                [
+                  -10,
+                  -50.0
+                ],
+                [
+                  0,
+                  -50.0
+                ],
+                [
+                  10,
+                  -50.0
+                ],
+                [
+                  20,
+                  -50.0
+                ],
+                [
+                  30,
+                  -50.0
+                ],
+                [
+                  40,
+                  -50.0
+                ],
+                [
+                  50,
+                  -50.0
+                ],
+                [
+                  60,
+                  -50.0
+                ],
+                [
+                  70,
+                  -50.0
+                ],
+                [
+                  80,
+                  -50.0
+                ],
+                [
+                  90,
+                  -50.0
+                ],
+                [
+                  100,
+                  -50.0
+                ],
+                [
+                  110,
+                  -50.0
+                ],
+                [
+                  120,
+                  -50.0
+                ],
+                [
+                  130,
+                  -50.0
+                ],
+                [
+                  140,
+                  -50.0
+                ],
+                [
+                  150,
+                  -50.0
+                ],
+                [
+                  160,
+                  -50.0
+                ],
+                [
+                  170,
+                  -50.0
+                ],
+                [
+                  180,
+                  -50.0
+                ]
+              ],
+              "color": "#FFDA4D",
+              "width": 2.5,
+              "style": "dashed",
+              "label": "南緯50度",
+              "labelAt": [
+                -10.0,
+                -50.0
+              ],
+              "dx": 0,
+              "dy": 0,
+              "beat": 0
+            },
+            {
+              "points": [
+                [
+                  60.0,
+                  -45.0
+                ],
+                [
+                  80.0,
+                  -45.0
+                ],
+                [
+                  100.0,
+                  -45.0
+                ],
+                [
+                  120.0,
+                  -45.0
+                ]
+              ],
+              "color": "#38BDF8",
+              "width": 5,
+              "style": "current",
+              "animated": true,
+              "label": "偏西風",
+              "labelAt": [
+                90.0,
+                -45.0
+              ],
+              "dx": 0,
+              "dy": -16,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {
+              "lon": -67.3,
+              "lat": -55.98,
+              "label": "南米の南端",
+              "color": "#FB923C",
+              "dx": 70,
+              "dy": 30,
+              "beat": 0
+            },
+            {
+              "lon": 146.6,
+              "lat": -42.0,
+              "label": "タスマニア",
+              "color": "#FB923C",
+              "dx": -85,
+              "dy": 0,
+              "beat": 0
+            },
+            {
+              "lon": 172.5,
+              "lat": -43.5,
+              "label": "ニュージーランド",
+              "color": "#34D399",
+              "dx": 50,
+              "dy": 45,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "この帯はほとんどが海",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "text": "さえぎる陸地がなく強風と高波",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "吠える40度",
+              "sub": "Roaring Forties",
+              "depth": "南緯40度台",
+              "color": "#0369A1",
+              "ratio": 0.9,
+              "beat": 0
+            },
+            {
+              "label": "狂う50度",
+              "sub": "さらに荒れる海",
+              "depth": "南緯50度台",
+              "color": "#1E3A8A",
+              "ratio": 1.0,
+              "beat": 0
+            },
+            {
+              "label": "絶叫する60度",
+              "sub": "船乗りたちが恐れた海",
+              "depth": "南緯60度台",
+              "color": "#4C1D95",
+              "ratio": 1.1,
+              "beat": 0
+            }
+          ],
+          "rays": [
+            {
+              "x": 330,
+              "y1": 24,
+              "y2": 292,
+              "color": "#FB7185",
+              "label": "南ほど荒れる",
+              "beat": 1
+            }
+          ],
+          "footer": "南へ進むほど荒れ方が名前に表れる"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            62.0,
+            -85.0
+          ],
+          "scale": 165,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "highlightCountries": [
+            {
+              "name": "Australia",
+              "color": "#B45309"
+            }
+          ],
+          "routes": [
+            {
+              "points": [
+                [
+                  -180,
+                  -40.0
+                ],
+                [
+                  -170,
+                  -40.0
+                ],
+                [
+                  -160,
+                  -40.0
+                ],
+                [
+                  -150,
+                  -40.0
+                ],
+                [
+                  -140,
+                  -40.0
+                ],
+                [
+                  -130,
+                  -40.0
+                ],
+                [
+                  -120,
+                  -40.0
+                ],
+                [
+                  -110,
+                  -40.0
+                ],
+                [
+                  -100,
+                  -40.0
+                ],
+                [
+                  -90,
+                  -40.0
+                ],
+                [
+                  -80,
+                  -40.0
+                ],
+                [
+                  -70,
+                  -40.0
+                ],
+                [
+                  -60,
+                  -40.0
+                ],
+                [
+                  -50,
+                  -40.0
+                ],
+                [
+                  -40,
+                  -40.0
+                ],
+                [
+                  -30,
+                  -40.0
+                ],
+                [
+                  -20,
+                  -40.0
+                ],
+                [
+                  -10,
+                  -40.0
+                ],
+                [
+                  0,
+                  -40.0
+                ],
+                [
+                  10,
+                  -40.0
+                ],
+                [
+                  20,
+                  -40.0
+                ],
+                [
+                  30,
+                  -40.0
+                ],
+                [
+                  40,
+                  -40.0
+                ],
+                [
+                  50,
+                  -40.0
+                ],
+                [
+                  60,
+                  -40.0
+                ],
+                [
+                  70,
+                  -40.0
+                ],
+                [
+                  80,
+                  -40.0
+                ],
+                [
+                  90,
+                  -40.0
+                ],
+                [
+                  100,
+                  -40.0
+                ],
+                [
+                  110,
+                  -40.0
+                ],
+                [
+                  120,
+                  -40.0
+                ],
+                [
+                  130,
+                  -40.0
+                ],
+                [
+                  140,
+                  -40.0
+                ],
+                [
+                  150,
+                  -40.0
+                ],
+                [
+                  160,
+                  -40.0
+                ],
+                [
+                  170,
+                  -40.0
+                ],
+                [
+                  180,
+                  -40.0
+                ]
+              ],
+              "color": "#64748B",
+              "width": 2,
+              "style": "dashed",
+              "beat": 0
+            },
+            {
+              "points": [
+                [
+                  -20.0,
+                  -38.0
+                ],
+                [
+                  0.0,
+                  -40.0
+                ],
+                [
+                  20.0,
+                  -41.0
+                ],
+                [
+                  40.0,
+                  -42.0
+                ],
+                [
+                  60.0,
+                  -43.0
+                ],
+                [
+                  80.0,
+                  -43.0
+                ],
+                [
+                  100.0,
+                  -43.0
+                ],
+                [
+                  120.0,
+                  -42.0
+                ],
+                [
+                  140.0,
+                  -40.0
+                ],
+                [
+                  144.9,
+                  -38.3
+                ]
+              ],
+              "color": "#FFDA4D",
+              "width": 5,
+              "style": "dashed",
+              "animated": true,
+              "label": "西風を追い風に東へ",
+              "labelAt": [
+                62.0,
+                -43.0
+              ],
+              "dx": 0,
+              "dy": 24,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": -20.0,
+              "lat": -38.0,
+              "label": "ヨーロッパから",
+              "color": "#38BDF8",
+              "dx": -10,
+              "dy": -45,
+              "beat": 0
+            },
+            {
+              "lon": 144.9,
+              "lat": -38.3,
+              "label": "オーストラリアへ",
+              "sub": "高速ルート",
+              "color": "#FFDA4D",
+              "dx": 0,
+              "dy": -50,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "帆船の時代 東へ進む航路",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "text": "時間を縮める高速ルートに",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "geo-sakurajima-taisho-lava": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flame",
+        "color": "#FB923C",
+        "secondary": "#38BDF8",
+        "leftBadge": "1914年 大噴火",
+        "rightBadge": "島が陸続きに",
+        "stat": "桜島"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "1914年まで",
+            "icon": "island",
+            "title": "海に浮かぶ島",
+            "sub": "大隅半島との間に海峡",
+            "note": "幅300〜400mの海峡",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "大正噴火のあと",
+            "icon": "flame",
+            "title": "大隅半島と陸続き",
+            "sub": "流れ出た溶岩が海峡を埋めた",
+            "note": "✓ 島と半島がつながる",
+            "color": "#FB923C"
+          },
+          "footer": "大量の溶岩が瀬戸海峡を埋め尽くした"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "1914年 大正噴火の噴出物",
+          "bigScore": "約2立方km",
+          "scoreSub": "溶岩・軽石・火山灰など",
+          "color": "#FB923C",
+          "rows": [
+            {
+              "k": "埋まった海峡",
+              "v": "幅300〜400mほどの瀬戸海峡",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "その結果",
+              "v": "地図の形まで書き換えた",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            130.68,
+            31.56
+          ],
+          "scale": 30000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [
+            130.657,
+            31.585
+          ],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {
+              "name": "鹿児島県",
+              "color": "#3F6212"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 130.62,
+              "lat": 31.48,
+              "text": "錦江湾",
+              "color": "#7DD3FC",
+              "size": 18,
+              "beat": 1
+            },
+            {
+              "lon": 130.9,
+              "lat": 31.45,
+              "text": "大隅半島",
+              "color": "#D9F99D",
+              "size": 17,
+              "beat": 0
+            }
+          ],
+          "zones": [
+            {
+              "lon": 130.74,
+              "lat": 31.58,
+              "radiusPx": 26,
+              "color": "#FB923C",
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": 130.657,
+              "lat": 31.585,
+              "label": "桜島",
+              "sub": "陸続きでも名前は「島」",
+              "color": "#FB923C",
+              "dx": 40,
+              "dy": -70,
+              "beat": 0
+            },
+            {
+              "lon": 130.557,
+              "lat": 31.596,
+              "label": "鹿児島市街",
+              "sub": "錦江湾越しに桜島",
+              "color": "#38BDF8",
+              "dx": -110,
+              "dy": 40,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "瀬戸海峡は溶岩で陸地に",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "text": "市街から目の前に見える",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "geo-showa-shinzan-field-uplift": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "mountain",
+        "color": "#FB923C",
+        "secondary": "#34D399",
+        "leftBadge": "北海道",
+        "rightBadge": "畑から火山に",
+        "stat": "昭和新山"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "1943年末",
+            "icon": "leaf",
+            "title": "有珠山の麓の畑",
+            "sub": "地震と地面の盛り上がり",
+            "note": "大地がむくむく隆起",
+            "color": "#34D399"
+          },
+          "after": {
+            "badge": "1945年9月",
+            "icon": "mountain",
+            "title": "標高約400m",
+            "sub": "成長が止まり溶岩ドームに",
+            "note": "✓ 畑が火山に変わった",
+            "color": "#FB923C"
+          },
+          "footer": "たった2年ほどで畑が溶岩ドームになった"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "mountain",
+          "iconColor": "#B45309",
+          "iconAccent": "#FB923C",
+          "subjectLabel": "昭和新山の成長",
+          "callouts": [
+            {
+              "title": "三松正夫",
+              "sub": "地元の郵便局長",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "成長を図に記録",
+              "sub": "ミマツダイヤグラム",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "title": "貴重な資料",
+              "sub": "火山研究に役立つ",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            140.85,
+            42.45
+          ],
+          "scale": 16000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [
+            140.8644,
+            42.5428
+          ],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {
+              "name": "北海道",
+              "color": "#166534"
+            }
+          ],
+          "zones": [
+            {
+              "lon": 140.85,
+              "lat": 42.6,
+              "radiusPx": 17,
+              "color": "#38BDF8",
+              "label": "洞爺湖",
+              "labelDy": -24,
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {
+              "lon": 140.8644,
+              "lat": 42.5428,
+              "label": "昭和新山",
+              "sub": "三松さんが守った山",
+              "color": "#FB923C",
+              "dx": 120,
+              "dy": 12,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "私財で山の土地を買い取る",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "text": "今は国の特別天然記念物",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "geo-stromboli-lighthouse": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flame",
+        "color": "#FB923C",
+        "secondary": "#FB7185",
+        "leftBadge": "イタリア",
+        "rightBadge": "2,000年以上噴火",
+        "stat": "ストロンボリ島"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "ストロンボリ島の噴火",
+          "bigScore": "数十分おき",
+          "scoreSub": "赤く光るマグマや火山弾が吹き上がる",
+          "color": "#FB923C",
+          "rows": [
+            {
+              "k": "続いている期間",
+              "v": "2,000年以上",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "k": "続き方",
+              "v": "ほぼ途切れず",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            14.5,
+            39.3
+          ],
+          "scale": 4500,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [
+            15.213,
+            38.789
+          ],
+          "insetPos": "tr",
+          "highlightCountries": [
+            {
+              "name": "Italy",
+              "color": "#3F6212"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 12.3,
+              "lat": 39.6,
+              "text": "ティレニア海",
+              "color": "#7DD3FC",
+              "size": 18
+            }
+          ],
+          "zones": [
+            {
+              "lon": 15.213,
+              "lat": 38.789,
+              "radiusPx": 30,
+              "color": "#FB7185",
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": 15.213,
+              "lat": 38.789,
+              "label": "ストロンボリ島",
+              "sub": "エオリア諸島",
+              "color": "#FB923C",
+              "dx": 110,
+              "dy": -20,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "夜の海で噴火の赤い光が航海の目印に",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "text": "呼び名は「地中海の灯台」",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "island",
+              "word": "ストロンボリ",
+              "meaning": "イタリアの火山島",
+              "lang": "島の名前",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "flame",
+              "word": "式",
+              "meaning": "噴火の型",
+              "lang": "噴火の分類",
+              "color": "#FB7185",
+              "beat": 0
+            }
+          ],
+          "resultTag": "島の名前をとった噴火の型",
+          "result": "ストロンボリ式噴火",
+          "resultSub": "噴火を分類するときのお手本になる典型的な活動"
+        }
+      }
+    ]
+  },
+  "geo-tateyama-glacier-motion": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "ice",
+        "color": "#38BDF8",
+        "secondary": "#E2E8F0",
+        "leftBadge": "立山の万年雪",
+        "rightBadge": "氷河の決め手",
+        "stat": "氷が動いていた"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "雪渓",
+            "icon": "ice",
+            "title": "夏も解け残る雪",
+            "big": "流れない",
+            "desc": "見た目は氷河とよく似る",
+            "color": "#94A3B8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "氷河",
+            "icon": "ice",
+            "title": "氷のかたまり",
+            "big": "斜面を流れる",
+            "desc": "流れることが氷河の条件",
+            "color": "#38BDF8",
+            "beat": 1
+          },
+          "footer": "違いは氷が斜面を流れているかどうか"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "soundwave",
+              "title": "レーダー",
+              "sub": "雪の下の氷の厚さを調べる",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "icon": "satellite",
+              "title": "測量用のGPS",
+              "sub": "同じ地点を繰り返し測る",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "icon": "ice",
+              "title": "位置が少しずつ変わっていた",
+              "sub": "氷が斜面を流れている！",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            137.5,
+            36.62
+          ],
+          "scale": 26000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [
+            137.6197,
+            36.5756
+          ],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {
+              "name": "富山県",
+              "color": "#3F6212"
+            }
+          ],
+          "zones": [
+            {
+              "lon": 137.618,
+              "lat": 36.6,
+              "radiusPx": 30,
+              "color": "#38BDF8",
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": 137.6172,
+              "lat": 36.6233,
+              "label": "剱岳",
+              "color": "#E2E8F0",
+              "dx": 90,
+              "dy": -30,
+              "beat": 0
+            },
+            {
+              "lon": 137.6197,
+              "lat": 36.5756,
+              "label": "立山",
+              "color": "#E2E8F0",
+              "dx": 90,
+              "dy": 30,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "2012年 御前沢・三ノ窓・小窓",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "text": "国内初の現存する氷河",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "geo-yucatan-cenote": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "drop",
+        "color": "#38BDF8",
+        "secondary": "#34D399",
+        "leftBadge": "ユカタン半島",
+        "rightBadge": "天然の泉や縦穴",
+        "stat": "セノーテ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            -89.3,
+            19.6
+          ],
+          "scale": 2500,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [
+            -89.0,
+            20.0
+          ],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {
+              "name": "Mexico",
+              "color": "#B45309"
+            }
+          ],
+          "labels": [
+            {
+              "lon": -93.6,
+              "lat": 17.4,
+              "text": "メキシコ",
+              "color": "#FDE68A",
+              "size": 18
+            }
+          ],
+          "zones": [
+            {
+              "lon": -89.0,
+              "lat": 20.3,
+              "radiusPx": 46,
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ],
+          "pins": [
+            {
+              "lon": -89.0,
+              "lat": 20.3,
+              "label": "ユカタン半島",
+              "sub": "石灰岩の大地",
+              "color": "#FFDA4D",
+              "dx": 80,
+              "dy": 70,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "雨水はすぐ地下へしみ込む",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "text": "地表に大きな川がほとんどない",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "ぽっかり開いた穴",
+              "sub": "地下の洞窟の天井が崩れる",
+              "depth": "地表",
+              "color": "#A16207",
+              "ratio": 0.9,
+              "beat": 0
+            },
+            {
+              "label": "石灰岩の大地",
+              "sub": "雨水がしみ込む",
+              "depth": "地下",
+              "color": "#78716C",
+              "ratio": 1.0,
+              "beat": 0
+            },
+            {
+              "label": "地下水がのぞく井戸",
+              "sub": "セノーテ＝マヤ語の「深い井戸」",
+              "depth": "地下水",
+              "color": "#0369A1",
+              "ratio": 1.1,
+              "beat": 1
+            }
+          ],
+          "rays": [
+            {
+              "x": 362,
+              "y1": 24,
+              "y2": 292,
+              "color": "#38BDF8",
+              "label": "陥没",
+              "beat": 0
+            }
+          ],
+          "footer": "洞窟の天井が崩れて天然の井戸が出現"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＆",
+          "left": {
+            "badge": "暮らし",
+            "icon": "drop",
+            "title": "大切な水源",
+            "big": "生活用水",
+            "desc": "川のない土地で",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "祈り",
+            "icon": "temple",
+            "title": "儀式を行う場",
+            "big": "神聖な場所",
+            "desc": "人々の祈りの場にも",
+            "color": "#F59E0B",
+            "beat": 1
+          },
+          "footer": "マヤの人々にとって水と祈りの場だった"
+        }
+      }
+    ]
+  },
+  "supp-010-tax-office-map-symbol": {
+    "v2": true,
+    "skin": "atlas",
+    "bgmStyle": "expedition",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "pin",
+        "color": "#FFDA4D",
+        "secondary": "#34D399",
+        "leftBadge": "税務署の記号",
+        "rightBadge": "ひし形と横線",
+        "stat": "そろばん"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "svgFragment": "<line x1='-84' y1='0' x2='84' y2='0' stroke='#E2E8F0' stroke-width='9' stroke-linecap='round'/><polygon points='0,-58 58,0 0,58 -58,0' fill='rgba(255,218,77,0.16)' stroke='#FFDA4D' stroke-width='9' stroke-linejoin='round'/>",
+          "subjectLabel": "税務署の地図記号",
+          "callouts": [
+            {
+              "title": "ひし形",
+              "sub": "そろばんの珠",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "横線",
+              "sub": "珠を通す軸",
+              "color": "#E2E8F0",
+              "beat": 0
+            },
+            {
+              "title": "税務署の目印",
+              "sub": "税金の計算に欠かせない道具",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＆",
+          "left": {
+            "badge": "消防署",
+            "icon": "flame",
+            "title": "Y字形の記号",
+            "big": "さすまた",
+            "desc": "昔の消防用具",
+            "color": "#FB7185",
+            "beat": 0
+          },
+          "right": {
+            "badge": "茶畑",
+            "icon": "leaf",
+            "title": "三つの点の記号",
+            "big": "茶の実",
+            "desc": "半分に切った断面の形",
+            "color": "#34D399",
+            "beat": 1
+          },
+          "footer": "身近な道具や植物の形が地図記号に"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            137.5,
+            37.0
+          ],
+          "scale": 1500,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "labels": [
+            {
+              "lon": 141.8,
+              "lat": 33.6,
+              "text": "いつもの地図",
+              "color": "#FDE68A",
+              "size": 20
+            }
+          ],
+          "chips": [
+            {
+              "text": "三角点＝三角測量の三角形のつながり",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "text": "記号の由来を知れば地図は謎解きに",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
   }
 }

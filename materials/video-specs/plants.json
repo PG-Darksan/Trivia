@@ -2658,5 +2658,2057 @@
         }
       }
     ]
+  },
+  "plt-acacia-ant-mutualism": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "tree",
+        "color": "#34D399",
+        "secondary": "#FFDA4D",
+        "leftBadge": "中米の木",
+        "rightBadge": "住まい＋ごはん",
+        "stat": "用心棒はアリ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "tree",
+          "iconColor": "#34D399",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "ブルホーンアカシア",
+          "callouts": [
+            {
+              "title": "中空のトゲ",
+              "sub": "ウシの角形のアリの巣",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "title": "蜜",
+              "sub": "アリへのごはん",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "ベルト体",
+              "sub": "葉先にできる栄養食",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "外敵",
+              "icon": "paw",
+              "title": "葉を食べに来た動物",
+              "sub": "アカシアの葉を狙う",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "badge": "お返し",
+              "icon": "bug",
+              "title": "アリが一斉に襲いかかる",
+              "sub": "動物を追い払う",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "警備員",
+              "icon": "warning",
+              "title": "触れた外敵に集中攻撃",
+              "sub": "木に触れたとたん反撃",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "両方",
+          "left": {
+            "badge": "植物から",
+            "icon": "leaf",
+            "title": "絡みつくつる",
+            "big": "噛み切る",
+            "desc": "つる植物を取り除く",
+            "color": "#34D399",
+            "beat": 0
+          },
+          "right": {
+            "badge": "動物から",
+            "icon": "paw",
+            "title": "葉を食べる動物",
+            "big": "追い払う",
+            "desc": "一斉に襲いかかる",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "動物からも植物からも守る最強の用心棒"
+        }
+      }
+    ]
+  },
+  "plt-bee-orchid-mimicry": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [
+          15.0,
+          39.5
+        ],
+        "scale": 900,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [
+          15.0,
+          39.0
+        ],
+        "insetPos": "tl",
+        "labels": [
+          {
+            "lon": 17.5,
+            "lat": 35.0,
+            "text": "地中海沿岸など",
+            "color": "#BAE6FD",
+            "size": 20
+          }
+        ],
+        "zones": [
+          {
+            "lon": 17.5,
+            "lat": 37.5,
+            "radiusPx": 46,
+            "color": "#F472B6",
+            "beat": 0
+          }
+        ],
+        "chips": [
+          {
+            "text": "メスのハチになりすますラン",
+            "color": "#F472B6"
+          },
+          {
+            "text": "蜜を出さずにオスを呼ぶ",
+            "color": "#FFDA4D"
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "flower",
+              "title": "メスそっくりの唇弁",
+              "sub": "形・色・毛並みまで",
+              "color": "#F472B6",
+              "beat": 0
+            },
+            {
+              "icon": "flask",
+              "title": "性フェロモン似のにおい",
+              "sub": "メスのにおいに似た物質",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "icon": "bug",
+              "title": "姿もにおいもメスのハチ",
+              "sub": "オスのハチを呼び寄せる",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "勘違い",
+              "icon": "bug",
+              "title": "メスだと思う",
+              "sub": "オスのハチが",
+              "sub2": "花に引き寄せられる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "擬交尾",
+              "icon": "flower",
+              "title": "交尾しようとする",
+              "sub": "花をメスと",
+              "sub2": "思い込んで",
+              "color": "#F472B6",
+              "beat": 0
+            },
+            {
+              "year": "受粉",
+              "icon": "spark",
+              "title": "花粉の塊を運ぶ",
+              "sub": "体に付いたまま",
+              "sub2": "次の花へ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "だまされたオスが花粉の運び屋に"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "多くの花",
+            "icon": "drop",
+            "title": "蜜でごほうび",
+            "big": "蜜で呼ぶ",
+            "desc": "ごほうびで虫を呼ぶ",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "このラン",
+            "icon": "flower",
+            "title": "蜜を出さない",
+            "big": "姿とにおい",
+            "desc": "だけでオスを呼ぶ",
+            "color": "#F472B6",
+            "beat": 1
+          },
+          "footer": "この作戦は「性的擬態」と呼ばれる"
+        }
+      }
+    ]
+  },
+  "plt-buzz-pollination": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bug",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "トマトの花",
+        "rightBadge": "ブルブル振動",
+        "stat": "体を震わせる"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "flower",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#34D399",
+          "subjectLabel": "トマトなどの葯",
+          "callouts": [
+            {
+              "title": "筒状の葯",
+              "sub": "花粉は奥に閉じ込め",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "先端の小さな穴",
+              "sub": "出口はここだけ",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "風では出ない",
+              "sub": "揺れたくらいでは×",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "wave",
+          "mode": "pulse",
+          "coreLabel": "ブーン",
+          "coreColor": "#FFDA4D",
+          "pulseColor": "#FB923C",
+          "callouts": [
+            {
+              "val": "数百回/秒",
+              "label": "胸の筋肉を振動",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "val": "花粉シャワー",
+              "label": "穴から降り注ぐ",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "val": "振動受粉",
+              "label": "これが名前",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "振動受粉（バズポリネーション）",
+          "bigScore": "ブーン",
+          "scoreSub": "独特の羽音が合図",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "ミツバチ",
+              "v": "この技はできない",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "k": "ハウスのトマト栽培",
+              "v": "受粉の助っ人で活躍",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "plt-chili-capsaicin-placenta": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flame",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "種ではなく",
+        "rightBadge": "白いワタ",
+        "stat": "胎座（ワタ）"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "flame",
+          "iconColor": "#FB7185",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "胎座（白いワタ）",
+          "callouts": [
+            {
+              "title": "種を支えるワタ",
+              "sub": "名前は「胎座」",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "辛さの工場",
+              "sub": "カプサイシンを作る",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "title": "最も高濃度",
+              "sub": "だからいちばん辛い",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "なぜ辛い？",
+            "icon": "warning",
+            "title": "種も辛く感じる",
+            "sub": "胎座にくっついている",
+            "note": "辛さの出どころはワタ",
+            "color": "#FB923C"
+          },
+          "after": {
+            "badge": "料理のコツ",
+            "icon": "check",
+            "title": "ワタも取り除く",
+            "sub": "種だけでなくワタも",
+            "note": "✓ 辛さを抑えられる",
+            "color": "#34D399"
+          },
+          "footer": "辛さを抑えたいなら種だけでなくワタも取る"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "一方",
+          "left": {
+            "badge": "辛さの正体",
+            "icon": "thermometer",
+            "title": "熱さのセンサー",
+            "big": "痛みに近い",
+            "desc": "カプサイシンが刺激",
+            "color": "#FB7185",
+            "beat": 0
+          },
+          "right": {
+            "badge": "鳥の場合",
+            "icon": "bird",
+            "title": "辛さを感じにくい",
+            "big": "種を運ぶ",
+            "desc": "実を食べて遠くへ",
+            "color": "#34D399",
+            "beat": 1
+          },
+          "footer": "辛さは味ではなく痛みに近い感覚"
+        }
+      }
+    ]
+  },
+  "plt-corn-silk-pistil": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flower",
+        "color": "#FFDA4D",
+        "secondary": "#34D399",
+        "leftBadge": "トウモロコシ",
+        "rightBadge": "ひげの正体",
+        "stat": "めしべ（絹糸）"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "茎のてっぺん：雄花",
+              "sub": "花粉を作って風に乗せる",
+              "depth": "上",
+              "color": "#B45309",
+              "ratio": 1,
+              "beat": 0
+            },
+            {
+              "label": "茎の途中：雌花",
+              "sub": "ひげで花粉を受け止める",
+              "depth": "途中",
+              "color": "#15803D",
+              "ratio": 1.1,
+              "beat": 1
+            }
+          ],
+          "movers": [
+            {
+              "icon": "spark",
+              "x": 330,
+              "fromY": 70,
+              "toY": 250,
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "風に乗った花粉を雌花のひげがキャッチ"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 1,
+          "fromTag": "花粉を受け止める",
+          "fromText": "ひげ",
+          "fromSub": "1本ずつ雌花へ",
+          "toTag": "雌花が膨らむ",
+          "toText": "粒",
+          "toSub": "ひげ1本＝粒1つ",
+          "explainTitle": "ひげ1本が粒1つにつながっている",
+          "explainSub": "花粉が付いたひげの根元の雌花が粒に"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "トウモロコシのひげの別名",
+          "bigScore": "絹糸",
+          "scoreSub": "雌花のめしべが長く伸びたもの",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "名前の理由",
+              "v": "つややかな見た目から",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "k": "受粉できないと",
+              "v": "その粒は育たない",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "k": "実の見た目",
+              "v": "歯抜けのようになることも",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "plt-dodder-smells-host": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "leaf",
+        "color": "#FB923C",
+        "secondary": "#34D399",
+        "leftBadge": "寄生植物",
+        "rightBadge": "ネナシカズラ",
+        "stat": "匂いをかぎ分ける"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "gauge",
+          "value": "数日以内",
+          "ratio": 0.06,
+          "minLabel": "発芽",
+          "maxLabel": "枯れる",
+          "label": "宿主探しのタイムリミット！",
+          "sub": "根も葉緑素もほぼなく栄養を作れない",
+          "color": "#FB7185"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "トマトの匂い",
+            "icon": "flower",
+            "title": "好みの宿主",
+            "big": "近づく",
+            "desc": "そちらへ伸びていく",
+            "color": "#34D399",
+            "beat": 0
+          },
+          "right": {
+            "badge": "コムギの匂い",
+            "icon": "cross",
+            "title": "宿主に向かない",
+            "big": "避ける",
+            "desc": "匂いをかぎ分けて回避",
+            "color": "#94A3B8",
+            "beat": 1
+          },
+          "footer": "空気中の揮発性物質を感じ取って伸びる"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "到着",
+              "icon": "leaf",
+              "title": "茎に巻き付く",
+              "sub": "宿主に",
+              "sub2": "たどり着いたら",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "year": "寄生",
+              "icon": "drop",
+              "title": "吸器を差し込む",
+              "sub": "宿主から",
+              "sub2": "養分を奪う",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "やがて",
+              "icon": "warning",
+              "title": "根も失う",
+              "sub": "宿主に頼る",
+              "sub2": "根無しの暮らし",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "見つけた宿主から栄養をもらって生きる"
+        }
+      }
+    ]
+  },
+  "plt-hikarigoke-reflection": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "prism",
+        "color": "#BEF264",
+        "secondary": "#38BDF8",
+        "leftBadge": "洞窟のコケ",
+        "rightBadge": "発光ではない",
+        "stat": "周りの光の反射"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "ホタル",
+            "icon": "bug",
+            "title": "光を作る",
+            "big": "自分で光る",
+            "desc": "体の中で光を生む",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          "right": {
+            "badge": "ヒカリゴケ",
+            "icon": "prism",
+            "title": "光を跳ね返す",
+            "big": "反射",
+            "desc": "周りの光で輝く",
+            "color": "#BEF264",
+            "beat": 0
+          },
+          "footer": "完全な暗闇ではヒカリゴケは光って見えない"
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "暗い場所に差し込むわずかな光",
+              "sub": "光をレンズ状の細胞が集める",
+              "depth": "光",
+              "color": "#1E3A8A",
+              "ratio": 1,
+              "beat": 1
+            },
+            {
+              "label": "原糸体のレンズのような細胞",
+              "sub": "丸い細胞がずらりと並ぶ",
+              "depth": "原糸体",
+              "color": "#166534",
+              "ratio": 1.1,
+              "beat": 0
+            }
+          ],
+          "rays": [
+            {
+              "x": 395,
+              "y1": 30,
+              "y2": 240,
+              "color": "#FFDA4D",
+              "label": "集めて反射",
+              "bounce": true,
+              "beat": 1
+            }
+          ],
+          "footer": "わずかな光を集めて反射して輝く"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "prism",
+              "title": "反射した光",
+              "sub": "細胞で跳ね返る",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "leaf",
+              "title": "多い葉緑体",
+              "sub": "光が緑色を帯びる",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "icon": "spark",
+              "title": "暗がりで金緑色に輝く",
+              "sub": "自分では光っていない",
+              "color": "#BEF264",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "plt-hirase-ginkgo-sperm": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "leaf",
+        "color": "#FFDA4D",
+        "secondary": "#34D399",
+        "leftBadge": "明治の大発見",
+        "rightBadge": "泳ぐ精子",
+        "stat": "平瀬作五郎"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "多くの種子植物",
+            "icon": "flower",
+            "title": "花粉管で届ける",
+            "big": "精細胞",
+            "desc": "卵まで送り届けて受精",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "イチョウ",
+            "icon": "leaf",
+            "title": "鞭毛で泳ぐ精子",
+            "big": "泳ぐ！",
+            "desc": "精子を作ると判明",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "種子植物なのに精子が泳ぐ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "発見者・平瀬作五郎の仕事",
+          "bigScore": "画工",
+          "scoreSub": "大学で植物の絵を描いていた",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "働いた場所",
+              "v": "帝国大学の植物学教室",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "k": "見つけたもの",
+              "v": "イチョウの泳ぐ精子",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "k": "すごさ",
+              "v": "種子植物で初めて",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "明治時代",
+              "icon": "leaf",
+              "title": "イチョウ",
+              "sub": "平瀬作五郎が",
+              "sub2": "精子を発見",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "year": "同じ頃",
+              "icon": "tree",
+              "title": "ソテツ",
+              "sub": "池野成一郎が",
+              "sub2": "精子を発見",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "year": "1912年",
+              "icon": "medal",
+              "title": "学士院恩賜賞",
+              "sub": "2人そろって",
+              "sub2": "受賞",
+              "color": "#A78BFA",
+              "beat": 1
+            }
+          ],
+          "footer": "身近なイチョウが世界的な発見の舞台に"
+        }
+      }
+    ]
+  },
+  "plt-itadori-britain": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [
+          70.0,
+          52.0
+        ],
+        "scale": 260,
+        "zoomFrom": 0.9,
+        "zoomTo": 1.0,
+        "highlightCountries": [
+          {
+            "name": "United Kingdom",
+            "color": "#FB7185"
+          },
+          {
+            "name": "Japan",
+            "color": "#34D399"
+          }
+        ],
+        "routes": [
+          {
+            "points": [
+              [
+                139.7,
+                35.7
+              ],
+              [
+                -1.5,
+                52.5
+              ]
+            ],
+            "style": "dashed",
+            "color": "#FFDA4D",
+            "animated": true,
+            "label": "イタドリが渡る",
+            "beat": 0,
+            "labelAt": [
+              75,
+              64
+            ],
+            "dy": -16
+          }
+        ],
+        "pins": [
+          {
+            "lon": 139.7,
+            "lat": 35.7,
+            "label": "日本",
+            "sub": "道端に生える草",
+            "color": "#34D399",
+            "dx": -40,
+            "dy": 52,
+            "beat": 0
+          },
+          {
+            "lon": -1.5,
+            "lat": 52.5,
+            "label": "イギリス",
+            "sub": "大厄介者に",
+            "color": "#FB7185",
+            "dx": 40,
+            "dy": 52,
+            "beat": 0
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "19世紀",
+              "icon": "flower",
+              "title": "観賞用で渡英",
+              "sub": "観賞用の植物",
+              "sub2": "としてイギリスへ",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "year": "ところが",
+              "icon": "leaf",
+              "title": "地下茎で拡大",
+              "sub": "強い地下茎で",
+              "sub2": "どんどん広がる",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "year": "その結果",
+              "icon": "warning",
+              "title": "手に負えない",
+              "sub": "建物や舗装を",
+              "sub2": "傷める厄介者",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ],
+          "footer": "観賞用のはずが手に負えない存在に"
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "アスファルト・コンクリート",
+              "sub": "それすら突き破るほどの力",
+              "depth": "舗装",
+              "color": "#475569",
+              "ratio": 1,
+              "beat": 0
+            },
+            {
+              "label": "強い地下茎",
+              "sub": "地中でどんどん広がる",
+              "depth": "地下",
+              "color": "#92400E",
+              "ratio": 1.2,
+              "beat": 0
+            }
+          ],
+          "movers": [
+            {
+              "icon": "leaf",
+              "x": 390,
+              "fromY": 300,
+              "toY": 50,
+              "color": "#34D399",
+              "beat": 0
+            }
+          ],
+          "footer": "「世界の侵略的外来種ワースト100」に選出"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "日本",
+            "icon": "bug",
+            "title": "天敵の虫がいる",
+            "big": "増えすぎない",
+            "desc": "天敵の虫などがいるため",
+            "color": "#34D399",
+            "beat": 0
+          },
+          "right": {
+            "badge": "イギリス 2010年",
+            "icon": "bug",
+            "title": "天敵の昆虫を輸入",
+            "big": "駆除作戦へ",
+            "desc": "日本の天敵を呼んで対抗",
+            "color": "#FB7185",
+            "beat": 1
+          },
+          "footer": "2010年、イギリスは天敵の昆虫で駆除に乗り出した"
+        }
+      }
+    ]
+  },
+  "plt-kinmokusei-male-trees": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flower",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "秋に香る",
+        "rightBadge": "ほぼ雄株だけ",
+        "stat": "だから実がならない"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "雌雄異株",
+            "sub": "木が別々",
+            "icon": "tree"
+          },
+          "nodes": [
+            {
+              "tag": "キンモクセイ",
+              "title": "オスの木とメスの木",
+              "sub": "が分かれている",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "tag": "同じ仕組み",
+              "title": "イチョウ",
+              "sub": "ギンナンの木が決まる",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            122.0,
+            34.0
+          ],
+          "scale": 900,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "highlightCountries": [
+            {
+              "name": "China",
+              "color": "#B45309"
+            },
+            {
+              "name": "Japan",
+              "color": "#FB923C"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 108.0,
+              "lat": 33.0,
+              "text": "中国",
+              "color": "#FFFFFF",
+              "size": 22
+            },
+            {
+              "lon": 140.0,
+              "lat": 39.5,
+              "text": "日本",
+              "color": "#FFFFFF",
+              "size": 20
+            }
+          ],
+          "routes": [
+            {
+              "points": [
+                [
+                  113.0,
+                  30.0
+                ],
+                [
+                  136.0,
+                  35.0
+                ]
+              ],
+              "style": "dashed",
+              "color": "#FFDA4D",
+              "animated": true,
+              "label": "雄株だけ伝来",
+              "labelAt": [
+                124.5,
+                32.5
+              ],
+              "dy": -18,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "江戸時代頃、花付きの良い雄株だけが伝わった",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "text": "メスの木がなく受粉できない",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "雄株だけ",
+              "icon": "cross",
+              "title": "種ができない",
+              "sub": "実がならないので種で増えない",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "badge": "人の手",
+              "icon": "hand",
+              "title": "枝を切って土に挿す",
+              "sub": "挿し木で増やした",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "全国へ",
+              "icon": "flower",
+              "title": "秋の香りが全国に",
+              "sub": "人の手で広がった",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "plt-lithops-leaf-windows": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "leaf",
+        "color": "#34D399",
+        "secondary": "#FFDA4D",
+        "leftBadge": "小石そっくり",
+        "rightBadge": "葉の先に窓",
+        "stat": "窓から光を取り込む"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "leaf",
+          "iconColor": "#34D399",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "リトープス",
+          "callouts": [
+            {
+              "title": "葉の大半は地中",
+              "sub": "肉厚な葉を隠す",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "title": "てっぺんだけ地上",
+              "sub": "地上に出るのは先だけ",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "title": "小石のふり",
+              "sub": "強い日差しや動物を避ける",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "葉の上面の「窓」",
+              "sub": "葉緑素のない半透明の組織",
+              "depth": "地表",
+              "color": "#0369A1",
+              "ratio": 0.9,
+              "beat": 0
+            },
+            {
+              "label": "地下の緑の組織",
+              "sub": "届いた光で光合成をする",
+              "depth": "地下",
+              "color": "#15803D",
+              "ratio": 1.3,
+              "beat": 1
+            }
+          ],
+          "rays": [
+            {
+              "x": 360,
+              "y1": 24,
+              "y2": 300,
+              "color": "#FFDA4D",
+              "label": "光を取り込む",
+              "beat": 1
+            }
+          ],
+          "footer": "体を土に埋めたまま光合成できる"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "≒",
+          "left": {
+            "badge": "地下室",
+            "icon": "building",
+            "title": "天窓",
+            "big": "日光を採る",
+            "desc": "地下へ光を届ける",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "リトープス",
+            "icon": "leaf",
+            "title": "葉の窓",
+            "big": "隠れて光合成",
+            "desc": "小石に化けたまま",
+            "color": "#34D399",
+            "beat": 1
+          },
+          "footer": "身を隠しながら光合成もこなす"
+        }
+      }
+    ]
+  },
+  "plt-metasequoia-fossil": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "tree",
+        "color": "#34D399",
+        "secondary": "#FB923C",
+        "leftBadge": "化石が先",
+        "rightBadge": "生きた木が後",
+        "stat": "メタセコイア"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "日本の地層",
+              "icon": "mountain",
+              "title": "化石が見つかる",
+              "sub": "植物学者・三木茂が調べる",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "badge": "1941年",
+              "icon": "book",
+              "title": "メタセコイアと命名",
+              "sub": "化石をもとに名付けた",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "当時の考え",
+              "icon": "bone",
+              "title": "絶滅した植物",
+              "sub": "大昔の植物とされた",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            122.0,
+            34.0
+          ],
+          "scale": 900,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "highlightCountries": [
+            {
+              "name": "China",
+              "color": "#FB923C"
+            },
+            {
+              "name": "Japan",
+              "color": "#38BDF8"
+            }
+          ],
+          "zones": [
+            {
+              "lon": 110.5,
+              "lat": 31.0,
+              "radiusPx": 46,
+              "color": "#34D399",
+              "label": "中国中部",
+              "beat": 0
+            }
+          ],
+          "labels": [
+            {
+              "lon": 138.5,
+              "lat": 37.8,
+              "text": "化石は日本",
+              "color": "#FFFFFF",
+              "size": 19,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "1948年 生きた木が現生種として発表",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "text": "化石が先、生きた木が後＝生きている化石",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "tree",
+          "iconColor": "#34D399",
+          "iconAccent": "#FB923C",
+          "subjectLabel": "メタセコイア",
+          "callouts": [
+            {
+              "title": "円すい形の樹形",
+              "sub": "見た目の特徴",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "title": "秋に葉を落とす",
+              "sub": "針葉樹なのに",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "title": "公園や並木道",
+              "sub": "身近な生きている化石",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "plt-nori-drew-baker": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "person",
+        "color": "#38BDF8",
+        "secondary": "#34D399",
+        "leftBadge": "海苔の母",
+        "rightBadge": "イギリスの学者",
+        "stat": "ドリュー＝ベーカー"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "かつて",
+            "icon": "warning",
+            "title": "夏の海苔は謎",
+            "sub": "どこでどう過ごす？",
+            "note": "夏の行方が分からない",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "彼女の発見",
+            "icon": "microscope",
+            "title": "貝殻の中",
+            "sub": "糸状体として過ごす",
+            "note": "✓ 貝殻に潜り込む",
+            "color": "#34D399"
+          },
+          "footer": "夏の海苔の居場所を突き止めた"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "発見",
+              "icon": "microscope",
+              "title": "夏は貝殻の中の糸状体",
+              "sub": "ドリュー＝ベーカーの研究",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "日本",
+              "icon": "gear",
+              "title": "人工養殖の技術を確立",
+              "sub": "この発見を基に",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "badge": "今",
+              "icon": "bowl",
+              "title": "食卓に並ぶ海苔",
+              "sub": "彼女の研究の恩恵",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            130.9,
+            32.9
+          ],
+          "scale": 9000,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "pins": [
+            {
+              "lon": 130.66,
+              "lat": 32.69,
+              "label": "熊本県宇土市",
+              "sub": "毎年4月14日",
+              "color": "#FFDA4D",
+              "dx": 60,
+              "dy": -46,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "海苔の母をたたえる「ドゥルー祭」",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "text": "海の向こうの研究者に今も感謝",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "plt-raphides-taro-itch": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "crystal",
+        "color": "#A78BFA",
+        "secondary": "#FFDA4D",
+        "leftBadge": "サトイモ",
+        "rightBadge": "手がかゆい",
+        "stat": "正体は針の結晶"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "microscope",
+          "iconColor": "#A78BFA",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "サトイモの細胞",
+          "callouts": [
+            {
+              "title": "針のような結晶",
+              "sub": "シュウ酸カルシウム",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "title": "束で入っている",
+              "sub": "極細の針の束",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "皮膚に刺さる",
+              "sub": "チクチクとかゆい",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "同じサトイモ科",
+              "icon": "leaf",
+              "title": "クワズイモ",
+              "sub": "見た目は似ている",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "badge": "かじると",
+              "icon": "warning",
+              "title": "口に激痛が走る",
+              "sub": "針の結晶が粘膜に刺さる",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "badge": "その名も",
+              "icon": "cross",
+              "title": "食わず芋",
+              "sub": "決して食べてはいけない",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＋",
+          "left": {
+            "badge": "化学的",
+            "icon": "flask",
+            "title": "毒で守る",
+            "big": "毒",
+            "desc": "化学的な守り",
+            "color": "#A78BFA",
+            "beat": 1
+          },
+          "right": {
+            "badge": "物理的",
+            "icon": "crystal",
+            "title": "針で守る",
+            "big": "針の結晶",
+            "desc": "ここがユニーク",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          "footer": "草食動物から身を守る防御装置"
+        }
+      }
+    ]
+  },
+  "plt-skunk-cabbage-heat": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flame",
+        "color": "#FB923C",
+        "secondary": "#38BDF8",
+        "leftBadge": "ザゼンソウ",
+        "rightBadge": "雪を溶かす",
+        "stat": "花が自ら発熱"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "周りは",
+              "icon": "ice",
+              "title": "氷点下",
+              "sub": "まだ寒い早春",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "花の中心",
+              "icon": "flame",
+              "title": "約20度に保つ",
+              "sub": "自ら発熱する",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "badge": "その熱で",
+              "icon": "flower",
+              "title": "雪を溶かして開花",
+              "sub": "早春に花を咲かせる",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "flower",
+          "iconColor": "#A78BFA",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "ザゼンソウ",
+          "callouts": [
+            {
+              "title": "仏炎苞",
+              "sub": "花を包む覆い",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "title": "座禅の姿",
+              "sub": "お坊さんに見える",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "サトイモ科",
+              "sub": "ミズバショウの仲間",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "flame",
+              "title": "熱",
+              "sub": "寒い季節に暖かい",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "spark",
+              "title": "独特の臭い",
+              "sub": "発熱で広げる",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "icon": "bug",
+              "title": "ハエなどの虫を誘う",
+              "sub": "虫たちに魅力的な場所",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "plt-welwitschia-two-leaves": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "leaf",
+        "color": "#34D399",
+        "secondary": "#FB923C",
+        "leftBadge": "砂漠の植物",
+        "rightBadge": "本葉は2枚",
+        "stat": "一生でたった2枚"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "はじめ",
+            "icon": "leaf",
+            "title": "2枚の本葉",
+            "sub": "根元から伸びる",
+            "note": "これが一生の2枚",
+            "color": "#34D399"
+          },
+          "after": {
+            "badge": "何百年後",
+            "icon": "leaf",
+            "title": "同じ2枚のまま",
+            "sub": "交代することなく",
+            "note": "✓ 一生を共にする",
+            "color": "#FFDA4D"
+          },
+          "footer": "根元から何百年も伸び続ける"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "伸び続ける",
+              "icon": "leaf",
+              "title": "長く伸びた2枚の葉",
+              "sub": "何百年も伸びる",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "badge": "砂漠の風",
+              "icon": "wave",
+              "title": "縦に裂けていく",
+              "sub": "風で裂ける",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "badge": "見た目",
+              "icon": "eye",
+              "title": "何枚もあるように見える",
+              "sub": "元をたどればたった2枚",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "名前と分類",
+          "bigScore": "奇想天外",
+          "scoreSub": "和名はキソウテンガイ",
+          "color": "#34D399",
+          "rows": [
+            {
+              "k": "理由",
+              "v": "あまりに変わった姿",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "k": "名前の由来",
+              "v": "発見した植物学者の姓",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "k": "仲間",
+              "v": "マツと同じ裸子植物",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "plt-willow-aspirin": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "tree",
+        "color": "#34D399",
+        "secondary": "#38BDF8",
+        "leftBadge": "ヤナギの樹皮",
+        "rightBadge": "アスピリン",
+        "stat": "薬の原点はヤナギ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "tree",
+          "iconColor": "#34D399",
+          "iconAccent": "#38BDF8",
+          "subjectLabel": "ヤナギ",
+          "callouts": [
+            {
+              "title": "樹皮にサリシン",
+              "sub": "樹皮に含まれる成分",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "title": "体内で変化",
+              "sub": "サリチル酸になる",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "昔からの手当て",
+              "sub": "痛みや熱に使われた",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "サリチル酸",
+            "icon": "flask",
+            "title": "胃腸に負担",
+            "sub": "負担が大きい弱点",
+            "note": "効くけれど…",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "改良",
+            "icon": "spark",
+            "title": "アスピリン",
+            "sub": "副作用の少ない形",
+            "note": "✓ おなじみの薬",
+            "color": "#38BDF8"
+          },
+          "footer": "弱点を改良して生まれた薬"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "薬の宝庫",
+            "sub": "身近な木々",
+            "icon": "tree"
+          },
+          "nodes": [
+            {
+              "tag": "イチイの仲間",
+              "title": "抗がん剤",
+              "sub": "の原料",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "tag": "キナノキ",
+              "title": "マラリアの薬",
+              "sub": "が採れる",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "tag": "ヤナギ",
+              "title": "アスピリン",
+              "sub": "の原点",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "plt-yucca-moth-mutualism": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bug",
+        "color": "#A78BFA",
+        "secondary": "#FFDA4D",
+        "leftBadge": "ユッカガ",
+        "rightBadge": "花粉の団子",
+        "stat": "めしべに押し込む"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "集める",
+              "icon": "bug",
+              "title": "花粉を集める",
+              "sub": "特殊な",
+              "sub2": "口のつくり",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "year": "団子に",
+              "icon": "ball",
+              "title": "花粉団子",
+              "sub": "小さく丸めて",
+              "sub2": "運ぶ",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "year": "別の花で",
+              "icon": "flower",
+              "title": "柱頭に押し込む",
+              "sub": "卵を産んだ",
+              "sub2": "あとで",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ],
+          "footer": "わざわざ受粉させる"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "cycle",
+          "centerLabel": "共生",
+          "steps": [
+            {
+              "icon": "bug",
+              "title": "受粉させる",
+              "sub": "ガが花粉を運ぶ",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "icon": "leaf",
+              "title": "種ができる",
+              "sub": "受粉した花に",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "icon": "bug",
+              "title": "幼虫が食べる",
+              "sub": "種の一部だけ",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "icon": "flower",
+              "title": "残りで子孫",
+              "sub": "ユッカが増える",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "相利共生",
+            "sub": "究極の関係",
+            "icon": "heart"
+          },
+          "nodes": [
+            {
+              "tag": "ユッカ",
+              "title": "蜜はほぼなし",
+              "sub": "受粉してもらう",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "tag": "ユッカガ",
+              "title": "種のために",
+              "sub": "受粉を手伝う",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "tag": "どちらも",
+              "title": "互いなしでは",
+              "sub": "生きられない",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
   }
 }

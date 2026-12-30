@@ -1656,5 +1656,2011 @@
         }
       }
     ]
+  },
+  "ani-anomalocaris-shrimp-name": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "fish",
+        "color": "#FB7185",
+        "secondary": "#38BDF8",
+        "leftBadge": "約5億年前の海",
+        "rightBadge": "海の王者",
+        "stat": "名は「奇妙なエビ」"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "誤認",
+          "left": {
+            "badge": "1892年の化石",
+            "icon": "hand",
+            "title": "体の前に付く腕",
+            "big": "腕だけ",
+            "desc": "獲物をつかむ部分",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "発見者の考え",
+            "icon": "fish",
+            "title": "エビのような体",
+            "big": "奇妙なエビ",
+            "desc": "節のある形から誤解",
+            "color": "#FB7185",
+            "beat": 1
+          },
+          "footer": "腕の化石をエビの体だと考えて名付けた"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "hand",
+              "title": "前の腕",
+              "sub": "エビと誤認",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "icon": "drop",
+              "title": "近縁種の丸い口",
+              "sub": "クラゲと誤認",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "warning",
+              "title": "別々の生き物扱い",
+              "sub": "部品がバラバラに見つかった",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1892年",
+              "icon": "scroll",
+              "title": "腕を記載",
+              "sub": "エビの体と誤認",
+              "sub2": "「奇妙なエビ」",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "のちに",
+              "icon": "fish",
+              "title": "全身像が判明",
+              "sub": "部品がひとつに",
+              "sub2": "巨大な捕食者",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "year": "今も",
+              "icon": "book",
+              "title": "名前が残る",
+              "sub": "間違いから命名",
+              "sub2": "化石研究の歴史",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "腕はエビ、口はクラゲと思われていた"
+        }
+      }
+    ]
+  },
+  "ani-cleaner-wrasse-mirror": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "fish",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "2019年発表",
+        "rightBadge": "大阪市立大など",
+        "stat": "鏡の自分がわかる"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "実験①",
+              "icon": "pin",
+              "title": "喉に印を付ける",
+              "sub": "寄生虫のような印",
+              "sub2": "自分では見えない",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "実験②",
+              "icon": "eye",
+              "title": "鏡を見せる",
+              "sub": "鏡に映った自分",
+              "sub2": "喉の印に気づく？",
+              "color": "#A78BFA",
+              "beat": 1
+            },
+            {
+              "year": "結果",
+              "icon": "check",
+              "title": "底にこすり付け",
+              "sub": "印を落とそうと",
+              "sub2": "水槽の底でこする",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ],
+          "footer": "自分では見えない喉の印に鏡で気づいた"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "fish",
+              "title": "最初の実験",
+              "sub": "印をこすり落とそうとした",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "check",
+              "title": "追加の実験",
+              "sub": "大半の個体が同じ行動",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "icon": "brain",
+              "title": "鏡像自己認知の可能性",
+              "sub": "鏡の姿を自分だと理解",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "fish",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "ホンソメワケベラ",
+          "callouts": [
+            {
+              "title": "海の掃除屋",
+              "sub": "他の魚の寄生虫を食べる",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "title": "寄生虫探しが本業",
+              "sub": "魚の体に付いた虫を探す",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "喉の印にも敏感？",
+              "sub": "だから気づけたのかも",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "ani-crocodile-temp-sex": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "thermometer",
+        "color": "#FB923C",
+        "secondary": "#34D399",
+        "leftBadge": "ワニの卵",
+        "rightBadge": "染色体ではなく",
+        "stat": "卵の温度で決まる"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "性別",
+            "sub": "何で決まる？",
+            "icon": "dna"
+          },
+          "nodes": [
+            {
+              "tag": "人間",
+              "title": "染色体の組み合わせ",
+              "sub": "受精した時に決まる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "ワニ",
+              "title": "卵が育つ間の温度",
+              "sub": "温度依存性性決定",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "暖かい砂浜",
+            "icon": "sun",
+            "title": "ウミガメの卵",
+            "big": "メスが多い",
+            "desc": "温度が高めだと",
+            "color": "#FB923C",
+            "beat": 0
+          },
+          "right": {
+            "badge": "涼しい砂浜",
+            "icon": "wave",
+            "title": "ウミガメの卵",
+            "big": "オスが多い",
+            "desc": "温度が低めだと",
+            "color": "#38BDF8",
+            "beat": 1
+          },
+          "footer": "巣の環境が子どもの性別を左右する"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "原因",
+              "icon": "thermometer",
+              "title": "地球の気温が上がる",
+              "sub": "性別は温度で決まるため…",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "badge": "心配",
+              "icon": "warning",
+              "title": "オスとメスの比率が偏る",
+              "sub": "そんな心配がある",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "badge": "保護活動",
+              "icon": "check",
+              "title": "巣の温度を調べる",
+              "sub": "保護活動でも大切なテーマ",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "ani-dung-beetle-milky-way": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "star",
+        "color": "#A78BFA",
+        "secondary": "#FFDA4D",
+        "leftBadge": "フンコロガシ",
+        "rightBadge": "まっすぐ転がす",
+        "stat": "天の川が目印"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "フンの山",
+            "icon": "warning",
+            "title": "ライバル集結",
+            "sub": "団子を横取りされる",
+            "note": "山の近くは危険",
+            "color": "#FB7185"
+          },
+          "after": {
+            "badge": "一直線に離れる",
+            "icon": "check",
+            "title": "団子を守る",
+            "sub": "いちばんの近道",
+            "note": "✓ まっすぐ転がす理由",
+            "color": "#34D399"
+          },
+          "footer": "まっすぐ進むのは団子の横取りを避けるため"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            16.0,
+            61.0
+          ],
+          "scale": 1150,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [
+            13.19,
+            55.7
+          ],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {
+              "name": "Sweden",
+              "color": "#38BDF8"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 15.5,
+              "lat": 63.0,
+              "text": "スウェーデン",
+              "color": "#FFFFFF",
+              "size": 17
+            }
+          ],
+          "pins": [
+            {
+              "lon": 13.19,
+              "lat": 55.7,
+              "label": "ルンド大学",
+              "sub": "などの研究で判明",
+              "color": "#FFDA4D",
+              "dx": 110,
+              "dy": -50,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "月のない夜も天の川の光で進路を保つ",
+              "color": "#A78BFA",
+              "beat": 0
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "実験",
+              "icon": "star",
+              "title": "夜空を映す",
+              "sub": "プラネタリウムで",
+              "sub2": "フンを転がさせる",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "year": "比べる",
+              "icon": "eye",
+              "title": "見え方を変える",
+              "sub": "星の見え方を",
+              "sub2": "変えて確かめる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "結論",
+              "icon": "compass",
+              "title": "星の光がナビ",
+              "sub": "天の川が見えると",
+              "sub2": "まっすぐ進める",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "プラネタリウムの実験で確かめられた"
+        }
+      }
+    ]
+  },
+  "ani-elephant-trunk-bones": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bone",
+        "color": "#38BDF8",
+        "secondary": "#FB7185",
+        "leftBadge": "ゾウの鼻",
+        "rightBadge": "全部が筋肉",
+        "stat": "骨は1本もない"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "paw",
+          "iconColor": "#94A3B8",
+          "iconAccent": "#FB7185",
+          "subjectLabel": "ゾウの鼻のつくり",
+          "callouts": [
+            {
+              "title": "数万の筋肉の束",
+              "sub": "骨のかわりに詰まる",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "title": "関節がない",
+              "sub": "どこでも自由に曲がる",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "似た仕組み",
+              "sub": "人の舌・タコの腕",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "両立",
+          "left": {
+            "badge": "力持ち",
+            "icon": "tree",
+            "title": "重い丸太",
+            "big": "巻き付ける",
+            "desc": "持ち上げるほどの力",
+            "color": "#FB923C",
+            "beat": 0
+          },
+          "right": {
+            "badge": "器用",
+            "icon": "leaf",
+            "title": "小さな実",
+            "big": "つまみ取る",
+            "desc": "先端で繊細な動き",
+            "color": "#34D399",
+            "beat": 1
+          },
+          "footer": "筋肉だけの鼻で力も器用さもこなす"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "paw",
+              "word": "鼻",
+              "meaning": "もとの鼻",
+              "lang": "ひとつに合体①",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "hand",
+              "word": "上唇",
+              "meaning": "口の上のくちびる",
+              "lang": "ひとつに合体②",
+              "color": "#FB7185",
+              "beat": 0
+            }
+          ],
+          "resultTag": "ひとつになって長く伸びたとされる",
+          "result": "ゾウの鼻",
+          "resultSub": "水も鼻で吸い上げて口へ流し込む"
+        }
+      }
+    ]
+  },
+  "ani-frog-eyes-swallowing": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "eye",
+        "color": "#34D399",
+        "secondary": "#FFDA4D",
+        "leftBadge": "カエル",
+        "rightBadge": "飲み込む時",
+        "stat": "目玉で押し込む"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "飲み込む瞬間",
+              "icon": "eye",
+              "title": "目がへこむ",
+              "sub": "よく見ると",
+              "sub2": "目がへこんで見える",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "実は",
+              "icon": "hand",
+              "title": "目玉を引っ込める",
+              "sub": "頭の中へ",
+              "sub2": "ぐっと沈める",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "year": "ごっくん",
+              "icon": "check",
+              "title": "喉の奥へ",
+              "sub": "食べ物を",
+              "sub2": "押し込む",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ],
+          "footer": "目玉が食べ物を喉へ押し込む"
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "大きな目玉",
+              "sub": "目を沈めると…",
+              "depth": "目玉",
+              "color": "#15803D",
+              "ratio": 1,
+              "beat": 0
+            },
+            {
+              "label": "すぐ下はもう口の中",
+              "sub": "獲物を上から押せる",
+              "depth": "口の中",
+              "color": "#9F1239",
+              "ratio": 1.2,
+              "beat": 1
+            }
+          ],
+          "movers": [
+            {
+              "icon": "eye",
+              "x": 400,
+              "fromY": 70,
+              "toY": 200,
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "目を沈めるだけで口の中の獲物を押せる"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "ratio",
+          "items": [
+            {
+              "label": "目を引っ込められる",
+              "val": "ふつう",
+              "num": 10,
+              "sub": "ふだんの回数",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "label": "目を引っ込められない",
+              "val": "約7割増",
+              "num": 17,
+              "sub": "飲み込みに大苦戦",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ],
+          "footer": "コオロギ1匹を飲み込むのに必要な回数"
+        }
+      }
+    ]
+  },
+  "ani-genji-firefly-east-west": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "spark",
+        "color": "#BEF264",
+        "secondary": "#38BDF8",
+        "leftBadge": "西：約2秒",
+        "rightBadge": "東：約4秒",
+        "stat": "光り方が東西で違う"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "西日本型",
+              "val": "約2秒に1回",
+              "num": 2,
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "label": "東日本型",
+              "val": "約4秒に1回",
+              "num": 4,
+              "color": "#38BDF8",
+              "beat": 0
+            }
+          ],
+          "footer": "地域ごとの遺伝的な差＝光の方言"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            137.6,
+            36.3
+          ],
+          "scale": 4200,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "routes": [
+            {
+              "points": [
+                [
+                  137.86,
+                  37.04
+                ],
+                [
+                  138.38,
+                  34.98
+                ]
+              ],
+              "style": "dashed",
+              "color": "#FB7185",
+              "label": "フォッサマグナ付近",
+              "labelAt": [
+                137.86,
+                37.04
+              ],
+              "beat": 0,
+              "dy": -20
+            }
+          ],
+          "labels": [
+            {
+              "lon": 134.8,
+              "lat": 35.1,
+              "text": "西日本型 約2秒",
+              "color": "#FFDA4D",
+              "size": 20,
+              "beat": 0
+            },
+            {
+              "lon": 140.3,
+              "lat": 37.5,
+              "text": "東日本型 約4秒",
+              "color": "#7DD3FC",
+              "size": 20,
+              "beat": 0
+            }
+          ],
+          "zones": [
+            {
+              "lon": 138.1,
+              "lat": 36.1,
+              "radiusPx": 36,
+              "color": "#BEF264",
+              "label": "約3秒",
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "境界の地域には約3秒おきの中間型も",
+              "color": "#BEF264",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "bug",
+          "iconColor": "#BEF264",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "ゲンジボタルの光",
+          "callouts": [
+            {
+              "title": "淡い黄緑色",
+              "sub": "東西どこでも同じ色",
+              "color": "#BEF264",
+              "beat": 0
+            },
+            {
+              "title": "ルシフェリン",
+              "sub": "体内の物質が反応",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "冷たい光",
+              "sub": "熱をほとんど出さない",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "ani-hoatzin-wing-claws": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "regional",
+        "center": [
+          -60.0,
+          -12.0
+        ],
+        "scale": 520,
+        "zoomFrom": 0.88,
+        "zoomTo": 1.0,
+        "inset": "atlantic",
+        "insetFocus": [
+          -62.0,
+          -3.5
+        ],
+        "insetPos": "tr",
+        "zones": [
+          {
+            "lon": -62.0,
+            "lat": -4.0,
+            "radiusPx": 58,
+            "color": "#34D399",
+            "label": "アマゾン",
+            "beat": 0
+          }
+        ],
+        "chips": [
+          {
+            "text": "ツメバケイのヒナの翼に枝をよじ登る爪",
+            "color": "#FFDA4D"
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "bird",
+          "iconColor": "#FB923C",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "ツメバケイのヒナ",
+          "callouts": [
+            {
+              "title": "翼の爪",
+              "sub": "左右に2本ずつ",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "実際に使える",
+              "sub": "飾りではない爪",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "和名は爪羽鶏",
+              "sub": "ツメバケイと読む",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "天敵接近",
+              "icon": "warning",
+              "title": "水辺の巣",
+              "sub": "枝の上の巣に",
+              "sub2": "天敵が近づく",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "year": "ダイブ",
+              "icon": "wave",
+              "title": "川へ飛び込む",
+              "sub": "ヒナは泳いで",
+              "sub2": "逃げる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "帰還",
+              "icon": "bird",
+              "title": "枝をよじ登る",
+              "sub": "翼の爪と足で",
+              "sub2": "巣へ戻る",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "飛べないヒナは爪と泳ぎで身を守る"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "≒",
+          "left": {
+            "badge": "ツメバケイ",
+            "icon": "bird",
+            "title": "ヒナだけの爪",
+            "big": "成鳥で消える",
+            "desc": "成鳥になる頃になくなる",
+            "color": "#FB923C",
+            "beat": 0
+          },
+          "right": {
+            "badge": "太古の鳥",
+            "icon": "bone",
+            "title": "始祖鳥",
+            "big": "翼に爪",
+            "desc": "を思わせるとても珍しい姿",
+            "color": "#A78BFA",
+            "beat": 1
+          },
+          "footer": "翼に爪を持つ姿はとても珍しい特徴"
+        }
+      }
+    ]
+  },
+  "ani-morpho-butterfly-structural-color": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "crystal",
+        "color": "#38BDF8",
+        "secondary": "#A78BFA",
+        "leftBadge": "モルフォチョウ",
+        "rightBadge": "青い色素なし",
+        "stat": "鱗粉の微細な構造"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "羽の色素",
+            "icon": "drop",
+            "title": "茶色系メラニン",
+            "big": "青はなし",
+            "desc": "色素は茶色系だけ",
+            "color": "#B45309",
+            "beat": 0
+          },
+          "right": {
+            "badge": "青の正体",
+            "icon": "crystal",
+            "title": "形が生む色",
+            "big": "構造色",
+            "desc": "絵の具とは違う仕組み",
+            "color": "#38BDF8",
+            "beat": 1
+          },
+          "footer": "青い色は色素ではなく「形」が生み出す"
+        }
+      },
+      {
+        "visual": {
+          "kind": "wave",
+          "mode": "spectrum",
+          "bands": [
+            {
+              "label": "鱗粉表面のナノの棚",
+              "color": "#94A3B8",
+              "freq": 0.07,
+              "amp": 8,
+              "note": "びっしり並ぶ",
+              "reach": 0.9,
+              "beat": 0
+            },
+            {
+              "label": "光の波が干渉し合う",
+              "color": "#A78BFA",
+              "freq": 0.06,
+              "amp": 13,
+              "note": "強め合う",
+              "reach": 0.95,
+              "beat": 1
+            },
+            {
+              "label": "青い光だけ強く反射",
+              "color": "#38BDF8",
+              "freq": 0.095,
+              "amp": 17,
+              "note": "鮮やかな青",
+              "reach": 1.0,
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "光の干渉",
+            "sub": "形が色を作る",
+            "icon": "prism"
+          },
+          "nodes": [
+            {
+              "tag": "同じ仕組み",
+              "title": "シャボン玉",
+              "sub": "虹色に見える",
+              "color": "#F472B6",
+              "beat": 0
+            },
+            {
+              "tag": "同じ仕組み",
+              "title": "CDの裏",
+              "sub": "虹色に見える",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "tag": "形が作る色",
+              "title": "モルフォの青",
+              "sub": "だから色あせない",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "ani-pangolin-keratin-scales": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "paw",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "センザンコウ",
+        "rightBadge": "硬いウロコ",
+        "stat": "爪や髪と同じ成分"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "hand",
+              "title": "材料はケラチン",
+              "sub": "爪や髪と同じタンパク質",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "building",
+              "title": "瓦のように重なる",
+              "sub": "板が全身を覆う",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "icon": "paw",
+              "title": "全身を守るウロコ",
+              "sub": "骨ではなくケラチンの板",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "危険を感じると",
+            "icon": "warning",
+            "title": "体をボール状に",
+            "sub": "柔らかいお腹を隠す",
+            "note": "くるんと丸まる",
+            "color": "#FB923C"
+          },
+          "after": {
+            "badge": "外から見ると",
+            "icon": "check",
+            "title": "硬いウロコだけ",
+            "sub": "外を向くのはウロコ",
+            "note": "✓ まさに動く鎧",
+            "color": "#34D399"
+          },
+          "footer": "丸まると硬いウロコだけが外を向く"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "一方",
+          "left": {
+            "badge": "食べ方",
+            "icon": "bug",
+            "title": "口に歯がない",
+            "big": "長い舌",
+            "desc": "アリやシロアリをなめ取る",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          "right": {
+            "badge": "深刻な問題",
+            "icon": "warning",
+            "title": "ウロコ目当ての密猟",
+            "big": "取引禁止",
+            "desc": "今は国際的に禁止",
+            "color": "#FB7185",
+            "beat": 1
+          },
+          "footer": "爪と同じ材料の鎧が密猟の的にも"
+        }
+      }
+    ]
+  },
+  "ani-sea-cucumber-evisceration": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "warning",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "ナマコ",
+        "rightBadge": "内臓を吐く",
+        "stat": "敵の隙に逃げる"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "体の壁",
+              "icon": "hand",
+              "title": "筋肉をぎゅっと縮める",
+              "sub": "体の壁の筋肉が縮む",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "放出",
+              "icon": "drop",
+              "title": "消化管などを外へ",
+              "sub": "勢いよく吐き出す",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "badge": "脱出",
+              "icon": "runner",
+              "title": "その隙に逃げ延びる",
+              "sub": "敵は内臓に気を取られる",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "≒",
+          "left": {
+            "badge": "トカゲ",
+            "icon": "paw",
+            "title": "しっぽ切り",
+            "big": "体の外側",
+            "desc": "体の一部を差し出す",
+            "color": "#34D399",
+            "beat": 0
+          },
+          "right": {
+            "badge": "ナマコ",
+            "icon": "drop",
+            "title": "内臓を出す",
+            "big": "体の内側",
+            "desc": "内側の器官を差し出す",
+            "color": "#FB7185",
+            "beat": 1
+          },
+          "footer": "体の一部を差し出して命を守る"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "吐き出した後",
+            "icon": "drop",
+            "title": "内臓を失う",
+            "sub": "消化管などがない",
+            "note": "おとりに使った",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "数週間〜数か月",
+            "icon": "spark",
+            "title": "元通りに再生",
+            "sub": "ウニやヒトデと同じ棘皮動物",
+            "note": "✓ 再生力の高い仲間",
+            "color": "#34D399"
+          },
+          "footer": "失った内臓は元通りに作り直す"
+        }
+      }
+    ]
+  },
+  "ani-sea-urchin-aristotle-lantern": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "temple",
+        "color": "#A78BFA",
+        "secondary": "#FFDA4D",
+        "leftBadge": "ウニの口",
+        "rightBadge": "古代ギリシャ",
+        "stat": "アリストテレス"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "tooth",
+          "iconColor": "#F8FAFC",
+          "iconAccent": "#A78BFA",
+          "subjectLabel": "ウニの口の器官",
+          "callouts": [
+            {
+              "title": "口は体の裏側",
+              "sub": "奥に歯が並ぶ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "鋭い歯が5本",
+              "sub": "口の奥にある",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "精巧な咀嚼器官",
+              "sub": "歯と骨格と筋肉が合体",
+              "color": "#A78BFA",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "提灯",
+            "sub": "名前の由来",
+            "icon": "lightbulb"
+          },
+          "nodes": [
+            {
+              "tag": "古代ギリシャ",
+              "title": "アリストテレス",
+              "sub": "哲学者・博物学者",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "tag": "著書",
+              "title": "『動物誌』",
+              "sub": "この器官を記した",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "例えたもの",
+              "title": "角製の提灯",
+              "sub": "当時の提灯",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "口の器官",
+              "icon": "tooth",
+              "title": "歯は5本",
+              "sub": "鋭い歯が",
+              "sub2": "並ぶ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "体のつくり",
+              "icon": "star",
+              "title": "5方向に対称",
+              "sub": "歯の数と",
+              "sub2": "同じ5",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "year": "仲間",
+              "icon": "star",
+              "title": "ヒトデと同じ",
+              "sub": "棘皮動物の",
+              "sub2": "仲間",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ],
+          "footer": "「5」が体の設計の基本"
+        }
+      }
+    ]
+  },
+  "ani-star-nosed-mole-nose": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "star",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "星形の鼻先",
+        "rightBadge": "超高感度",
+        "stat": "獲物を探す触覚"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "star",
+          "iconColor": "#FB7185",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "ホシバナモグラの鼻先",
+          "callouts": [
+            {
+              "title": "突起は22本",
+              "sub": "鼻先に並ぶ",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "title": "アイマー器官",
+              "sub": "触覚の受容器が数万個",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "指先のように探る",
+              "sub": "見えない地中や泥水で",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "wave",
+          "mode": "pulse",
+          "coreLabel": "タッチ",
+          "coreColor": "#FB7185",
+          "pulseColor": "#FFDA4D",
+          "callouts": [
+            {
+              "val": "10か所以上",
+              "label": "1秒間に触れる",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "val": "次々と",
+              "label": "獲物か見分ける",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "val": "0.2秒ほど",
+              "label": "見つけて食べるまで",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "cycle",
+          "centerLabel": "水中で",
+          "steps": [
+            {
+              "icon": "drop",
+              "title": "泡を出す",
+              "sub": "鼻から水中へ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "wave",
+              "title": "吸い戻す",
+              "sub": "その泡を鼻へ",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "icon": "spark",
+              "title": "においを嗅ぐ",
+              "sub": "水中のにおい",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "ani-termite-cockroach-order": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bug",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "シロアリ",
+        "rightBadge": "ゴキブリ目",
+        "stat": "アリの仲間ではない"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "アリ",
+            "icon": "bug",
+            "title": "ハチの仲間",
+            "big": "腰がくびれる",
+            "desc": "きゅっと細い腰",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "シロアリ",
+            "icon": "bug",
+            "title": "ゴキブリ目",
+            "big": "寸胴な体",
+            "desc": "くびれがない",
+            "color": "#FB923C",
+            "beat": 1
+          },
+          "footer": "名前はアリでも系統は別"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "食べる",
+              "icon": "tree",
+              "title": "硬い木をかじる",
+              "sub": "木の繊維はセルロース",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "badge": "腸の中",
+              "icon": "microscope",
+              "title": "微生物が分解する",
+              "sub": "お腹の協力者",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "badge": "結果",
+              "icon": "star",
+              "title": "硬い木もごちそうに",
+              "sub": "協力者のおかげ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "巣",
+            "sub": "シロアリの社会",
+            "icon": "building"
+          },
+          "nodes": [
+            {
+              "tag": "働き手",
+              "title": "オスもメスも",
+              "sub": "アリはすべてメス",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "巣の中心",
+              "title": "女王",
+              "sub": "夫婦で巣を支える",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "tag": "巣の中心",
+              "title": "王様",
+              "sub": "女王だけでなく王も",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "ani-tiger-striped-skin": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "paw",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "毛を剃ると",
+        "rightBadge": "地肌も縞",
+        "stat": "毛と同じ縞模様"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "毛の縞模様",
+              "sub": "毛の色が作る縞",
+              "depth": "毛",
+              "color": "#C2410C",
+              "ratio": 1,
+              "beat": 0
+            },
+            {
+              "label": "皮膚のメラニン色素",
+              "sub": "皮膚にも縞が表れる",
+              "depth": "皮膚",
+              "color": "#57534E",
+              "ratio": 1.1,
+              "beat": 0
+            }
+          ],
+          "rays": [
+            {
+              "x": 360,
+              "y1": 24,
+              "y2": 300,
+              "color": "#FFDA4D",
+              "label": "模様が重なる",
+              "beat": 1
+            }
+          ],
+          "footer": "剃っても縞の形がそのまま残る"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "paw",
+          "iconColor": "#FB923C",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "トラの縞",
+          "callouts": [
+            {
+              "title": "縞の数・太さ・形",
+              "sub": "一頭ごとに違う",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "title": "指紋のような個性",
+              "sub": "同じ模様は二つとない",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "写真で見分ける",
+              "sub": "野生の調査で一頭ずつ",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "見た目",
+              "icon": "eye",
+              "title": "派手な縞",
+              "sub": "目立ちそう",
+              "sub2": "に見えるが",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "森や草むら",
+              "icon": "tree",
+              "title": "影に溶け込む",
+              "sub": "草や木の影に",
+              "sub2": "姿を隠す",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "year": "狩り",
+              "icon": "paw",
+              "title": "最高の迷彩",
+              "sub": "待ち伏せ型の",
+              "sub2": "ハンター",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "獲物にそっと近づける模様"
+        }
+      }
+    ]
+  },
+  "ani-vampire-bat-blood-sharing": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "drop",
+        "color": "#FB7185",
+        "secondary": "#A78BFA",
+        "leftBadge": "チスイコウモリ",
+        "rightBadge": "口移しで",
+        "stat": "仲間に血を分ける"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "gauge",
+          "value": "数日で餓死",
+          "ratio": 0.06,
+          "minLabel": "燃料切れ",
+          "maxLabel": "満タン",
+          "label": "血を飲めない日が続くと…",
+          "sub": "夜の狩りは毎回うまくいくとは限らない",
+          "color": "#FB7185"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "→",
+          "steps": [
+            {
+              "icon": "drop",
+              "title": "満腹の個体",
+              "sub": "十分に血を飲めた",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "icon": "warning",
+              "title": "飢えた仲間",
+              "sub": "同じねぐらの空腹の仲間",
+              "color": "#94A3B8",
+              "beat": 0
+            },
+            {
+              "icon": "heart",
+              "title": "口移しで血を分ける",
+              "sub": "吐き戻して与える助け合いの代表例",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "お返し",
+            "sub": "互恵的利他行動",
+            "icon": "heart"
+          },
+          "nodes": [
+            {
+              "tag": "過去に",
+              "title": "助けてくれた",
+              "sub": "相手を覚えている",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "その相手を",
+              "title": "優先して助ける",
+              "sub": "しっかり助け返す",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "tag": "注目される理由",
+              "title": "血縁を超える",
+              "sub": "助け合い",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "ani-wood-frog-freezing": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "ice",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "北米のカエル",
+        "rightBadge": "冬は凍る",
+        "stat": "体を凍らせて冬越し"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "このカエル",
+            "icon": "ice",
+            "title": "体ごと凍る",
+            "big": "カチコチ",
+            "desc": "呼吸も心臓の拍動も止まる",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "日本では",
+            "icon": "pin",
+            "title": "多くのカエル",
+            "big": "潜って冬越し",
+            "desc": "凍らない場所に潜る",
+            "color": "#34D399",
+            "beat": 1
+          },
+          "footer": "このカエルは体ごと凍って耐える"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "凍り始めると",
+              "icon": "ice",
+              "title": "肝臓でブドウ糖を作る",
+              "sub": "体の水分が凍っていく",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "全身へ",
+              "icon": "drop",
+              "title": "細胞へ送られる",
+              "sub": "全身の細胞にブドウ糖",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "badge": "不凍液",
+              "icon": "spark",
+              "title": "細胞が壊れにくくなる",
+              "sub": "不凍液のように働く",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "春",
+              "icon": "sun",
+              "title": "体が解ける",
+              "sub": "暖かくなって",
+              "sub2": "氷が解ける",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "まず",
+              "icon": "heart",
+              "title": "心臓が動く",
+              "sub": "再び",
+              "sub2": "動き始める",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "year": "やがて",
+              "icon": "runner",
+              "title": "呼吸も戻る",
+              "sub": "元気に",
+              "sub2": "活動を再開",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ],
+          "footer": "何事もなかったように復活"
+        }
+      }
+    ]
+  },
+  "ani-woodpecker-tongue-skull": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bird",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "キツツキ",
+        "rightBadge": "長い舌",
+        "stat": "頭骨をぐるり"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "bird",
+          "iconColor": "#FB7185",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "キツツキの頭",
+          "callouts": [
+            {
+              "title": "舌骨と筋肉",
+              "sub": "舌を支えるしくみ",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "title": "頭骨の後ろを回る",
+              "sub": "ぐるりと回り込む",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "頭の中に収納",
+              "sub": "ひものような長い舌",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "木に開けた穴",
+              "sub": "穴の入口",
+              "depth": "入口",
+              "color": "#92400E",
+              "ratio": 0.8,
+              "beat": 0
+            },
+            {
+              "label": "穴の奥",
+              "sub": "隠れた虫にも届く",
+              "depth": "奥",
+              "color": "#57534E",
+              "ratio": 1.2,
+              "beat": 1
+            }
+          ],
+          "rays": [
+            {
+              "x": 300,
+              "y1": 24,
+              "y2": 290,
+              "color": "#FB7185",
+              "label": "長く伸びる舌",
+              "beat": 0
+            }
+          ],
+          "movers": [
+            {
+              "icon": "bug",
+              "x": 400,
+              "fromY": 290,
+              "toY": 70,
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "長い舌で虫を引き出して食べる"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "brain",
+              "title": "クッション",
+              "sub": "衝撃から脳を守る",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "icon": "bird",
+              "title": "収納",
+              "sub": "長い舌をしまう",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "icon": "spark",
+              "title": "一石二鳥の進化",
+              "sub": "収納とクッションを兼ねた構造",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
   }
 }

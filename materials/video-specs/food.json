@@ -2996,5 +2996,1941 @@
         "visual": "dewar_vacuum_flask"
       }
     ]
+  },
+  "fod-anpan-sakadane": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flask",
+        "color": "#FFDA4D",
+        "secondary": "#F472B6",
+        "leftBadge": "明治生まれ",
+        "rightBadge": "米と麹の種",
+        "stat": "酒種でふくらむ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "酒種",
+              "icon": "bowl",
+              "title": "米と麹から起こす",
+              "sub": "酒まんじゅうにも使われた発酵の種",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "木村屋",
+              "icon": "flask",
+              "title": "酒種でパン生地を発酵",
+              "sub": "酒まんじゅうの知恵をパンに",
+              "color": "#F472B6",
+              "beat": 1
+            },
+            {
+              "badge": "完成",
+              "icon": "check",
+              "title": "しっとりした生地に",
+              "sub": "和菓子のような食感と風味",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "bowl",
+              "word": "パン",
+              "meaning": "なじみの薄い食べ物",
+              "lang": "洋",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "heart",
+              "word": "あんこ",
+              "meaning": "中に包んだ甘さ",
+              "lang": "和",
+              "color": "#FB7185",
+              "beat": 0
+            }
+          ],
+          "resultTag": "和洋折衷のパン",
+          "result": "あんパン",
+          "resultSub": "酒種の香り＋あんこの甘さで人気に"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1874年",
+              "icon": "lightbulb",
+              "title": "あんパン考案",
+              "sub": "木村屋が考案",
+              "sub2": "とされる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "翌1875年",
+              "icon": "medal",
+              "title": "明治天皇へ献上",
+              "sub": "献上されたと",
+              "sub2": "伝わる",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "year": "その時",
+              "icon": "flower",
+              "title": "桜の塩漬け",
+              "sub": "春らしくのせた",
+              "sub2": "桜あんぱんの始まり",
+              "color": "#F472B6",
+              "beat": 1
+            }
+          ],
+          "footer": "献上の一工夫が今も続く桜あんぱんに"
+        }
+      }
+    ]
+  },
+  "fod-carpaccio-painter": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "brush",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "おしゃれな前菜",
+        "rightBadge": "名前の元は画家",
+        "stat": "答え：画家"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            12.5,
+            42.5
+          ],
+          "scale": 1900,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [
+            12.34,
+            45.44
+          ],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {
+              "name": "Italy",
+              "color": "#FB923C"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 14.2,
+              "lat": 42.0,
+              "text": "イタリア",
+              "color": "#FFFFFF",
+              "size": 20
+            }
+          ],
+          "pins": [
+            {
+              "lon": 12.34,
+              "lat": 45.44,
+              "label": "ヴェネツィア",
+              "sub": "老舗ハリーズ・バー",
+              "color": "#FFDA4D",
+              "dx": 80,
+              "dy": -30,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "店主チプリアーニが考えた料理",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "text": "常連客に薄切りの生牛肉",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＝",
+          "left": {
+            "badge": "料理の色",
+            "icon": "bowl",
+            "title": "生牛肉の一皿",
+            "big": "赤と白",
+            "desc": "肉の赤・ソースの白",
+            "color": "#FB7185",
+            "beat": 0
+          },
+          "right": {
+            "badge": "画家の色",
+            "icon": "brush",
+            "title": "カルパッチョ",
+            "big": "赤の使い方",
+            "desc": "ヴェネツィア派の画家",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "色合いが似ていて画家の名が料理名に"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "同じ店",
+            "sub": "ハリーズ・バー",
+            "icon": "building"
+          },
+          "nodes": [
+            {
+              "tag": "前菜",
+              "title": "カルパッチョ",
+              "sub": "画家の名前",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "tag": "桃のカクテル",
+              "title": "ベリーニ",
+              "sub": "これも画家の名前",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "tag": "今の日本では",
+              "title": "魚のカルパッチョ",
+              "sub": "名前が世界へ",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "fod-clock-clockwise": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "clock",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "時計の右回り",
+        "rightBadge": "お手本は日時計",
+        "stat": "北半球の影の動き"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "太陽",
+              "icon": "sun",
+              "title": "東 → 南の空 → 西",
+              "sub": "北半球での太陽の動き",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "badge": "日時計の影",
+              "icon": "clock",
+              "title": "左 → 上 → 右",
+              "sub": "影が右へ回るように動く",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "badge": "つまり",
+              "icon": "check",
+              "title": "影の動き＝右回り",
+              "sub": "時計回りのお手本",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "globe",
+          "center": [
+            10.0,
+            30.0
+          ],
+          "scale": 172,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "zones": [
+            {
+              "lon": 12.0,
+              "lat": 50.0,
+              "radiusPx": 44,
+              "color": "#FFDA4D",
+              "label": "ヨーロッパ",
+              "beat": 0
+            }
+          ],
+          "labels": [
+            {
+              "lon": -38.0,
+              "lat": 32.0,
+              "text": "北半球",
+              "color": "#FDE68A",
+              "size": 22,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "機械式時計はヨーロッパなど北半球で発展",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "text": "見慣れた日時計と同じ向きに針を回した",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "逆",
+          "left": {
+            "badge": "北半球の台風",
+            "icon": "wave",
+            "title": "台風の渦",
+            "big": "反時計回り",
+            "desc": "時計の向きとは逆",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "地球の自転",
+            "icon": "globe",
+            "title": "北極側から見ると",
+            "big": "左回り",
+            "desc": "こちらも時計と逆",
+            "color": "#FB7185",
+            "beat": 1
+          },
+          "footer": "時計回りの由来は日時計の影の動きだけ"
+        }
+      }
+    ]
+  },
+  "fod-doyo-no-ushi": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "fish",
+        "color": "#FB923C",
+        "secondary": "#38BDF8",
+        "leftBadge": "土用の丑の日",
+        "rightBadge": "江戸の博学者",
+        "stat": "平賀源内の逸話"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "相談",
+              "icon": "fish",
+              "title": "売れないウナギ",
+              "sub": "夏にウナギが",
+              "sub2": "売れず困った店",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "源内の策",
+              "icon": "scroll",
+              "title": "店先に貼り紙",
+              "sub": "「本日",
+              "sub2": "土用丑の日」",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "year": "結果",
+              "icon": "trophy",
+              "title": "店は大繁盛",
+              "sub": "貼り紙ひとつで",
+              "sub2": "といわれる",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "博学者・平賀源内の貼り紙の逸話"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "calendar",
+              "word": "土用",
+              "meaning": "約18日間×年4回",
+              "lang": "立春・立夏・立秋・立冬の前",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "star",
+              "word": "丑の日",
+              "meaning": "十二支が丑に当たる日",
+              "lang": "土用の間にめぐる",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ],
+          "resultTag": "2つが重なる日",
+          "result": "土用の丑の日",
+          "resultSub": "「う」の付く物を食べる風習があった"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "→",
+          "left": {
+            "badge": "『万葉集』",
+            "icon": "book",
+            "title": "大伴家持の歌",
+            "big": "夏やせに",
+            "desc": "ウナギをすすめる",
+            "color": "#A78BFA",
+            "beat": 0
+          },
+          "right": {
+            "badge": "江戸の逸話",
+            "icon": "scroll",
+            "title": "源内の貼り紙",
+            "big": "逸話のひとつ",
+            "desc": "大繁盛したという話",
+            "color": "#FB923C",
+            "beat": 1
+          },
+          "footer": "ウナギは昔から夏の元気の源だった"
+        }
+      }
+    ]
+  },
+  "fod-emmental-propionic": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "eye",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "穴あきチーズ",
+        "rightBadge": "熟成中のガス",
+        "stat": "二酸化炭素の泡"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "① 乳酸菌",
+              "icon": "microscope",
+              "title": "まず乳酸を作る",
+              "sub": "熟成中に働く1番手",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "② プロピオン酸菌",
+              "icon": "flask",
+              "title": "続いて乳酸を分解",
+              "sub": "リレーの2番手",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "badge": "発生",
+              "icon": "drop",
+              "title": "二酸化炭素のガス",
+              "sub": "これが穴のもと",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "熟成中",
+            "icon": "drop",
+            "title": "ガスがたまる",
+            "sub": "外へ逃げきれない",
+            "note": "中でふくらんでいく",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "穴の名前",
+            "icon": "eye",
+            "title": "チーズアイ",
+            "sub": "丸い穴を目に見立てた",
+            "note": "✓ ガスがつくった穴",
+            "color": "#FFDA4D"
+          },
+          "footer": "逃げ場のないガスが丸い「目」になる"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            8.2,
+            46.8
+          ],
+          "scale": 6000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [
+            7.8,
+            46.9
+          ],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {
+              "name": "Switzerland",
+              "color": "#FB7185"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 8.7,
+              "lat": 46.55,
+              "text": "スイス",
+              "color": "#FFFFFF",
+              "size": 20
+            }
+          ],
+          "pins": [
+            {
+              "lon": 7.79,
+              "lat": 46.94,
+              "label": "エメ川の谷",
+              "sub": "チーズ名の由来",
+              "color": "#FFDA4D",
+              "dx": 10,
+              "dy": -52,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "プロピオン酸菌がナッツのような風味も生む",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "text": "穴は味づくりの副産物",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "fod-february-short": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "calendar",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "2月だけ短い",
+        "rightBadge": "古代ローマ暦",
+        "stat": "昔は1年の最後"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {
+            "month": "古代ローマ暦",
+            "day": "3月",
+            "sub": "1年の始まり",
+            "note": "ここから1年が始まる",
+            "color": "#38BDF8"
+          },
+          "right": {
+            "month": "最後の月",
+            "day": "2月",
+            "sub": "年末の月",
+            "note": "日数の帳尻合わせ",
+            "color": "#FB7185"
+          },
+          "jumpLabel": "年末",
+          "footer": "年末の2月で1年の日数を調整した"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "うるう日が2月に入る理由",
+          "bigScore": "2月29日",
+          "scoreSub": "4年に1度ほどのうるう日",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "置かれる理由",
+              "v": "年末の月が調整役",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "今の暦",
+              "v": "その習慣が残る",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 1,
+          "fromTag": "英語の月名",
+          "fromText": "September",
+          "fromSub": "語源はラテン語の「7」",
+          "toTag": "でも今は",
+          "toText": "9月",
+          "toSub": "2か月のずれ",
+          "explainTitle": "3月始まりの暦なら7番目の月！",
+          "explainSub": "月の名前にも2か月のずれが残っている"
+        }
+      }
+    ]
+  },
+  "fod-ganmodoki-wild-goose": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bird",
+        "color": "#FB923C",
+        "secondary": "#38BDF8",
+        "leftBadge": "おでんの具",
+        "rightBadge": "雁に似せた",
+        "stat": "がん＝渡り鳥の雁"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "bird",
+              "word": "雁",
+              "meaning": "渡り鳥の雁",
+              "lang": "がん",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "spark",
+              "word": "擬き",
+              "meaning": "似せたもの",
+              "lang": "もどき",
+              "color": "#FB923C",
+              "beat": 0
+            }
+          ],
+          "resultTag": "がんもどき＝",
+          "result": "雁擬き",
+          "resultSub": "雁の肉の味をまねた料理"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "精進料理",
+              "icon": "temple",
+              "title": "肉や魚を使わない",
+              "sub": "仏教の考えから",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "badge": "工夫",
+              "icon": "bowl",
+              "title": "つぶした豆腐＋野菜",
+              "sub": "まぜて揚げる",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "badge": "結果",
+              "icon": "bird",
+              "title": "肉のような味わいに",
+              "sub": "雁の肉の味に近づけた",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "同じ料理",
+            "sub": "呼び名いろいろ",
+            "icon": "bowl"
+          },
+          "nodes": [
+            {
+              "tag": "おでんでおなじみ",
+              "title": "がんもどき",
+              "sub": "雁擬き",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "tag": "関西では",
+              "title": "ひろうす",
+              "sub": "「飛竜頭」とも書く",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "ひろうすの由来",
+              "title": "ポルトガル",
+              "sub": "揚げ菓子の名から？",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "fod-mocha-yemen-port": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "ship",
+        "color": "#FB923C",
+        "secondary": "#38BDF8",
+        "leftBadge": "コーヒー豆",
+        "rightBadge": "港町の名前",
+        "stat": "モカ＝イエメン"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            43.0,
+            16.0
+          ],
+          "scale": 1300,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [
+            43.25,
+            13.32
+          ],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {
+              "name": "Yemen",
+              "color": "#FB923C"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 39.0,
+              "lat": 19.0,
+              "text": "紅海",
+              "color": "#BAE6FD",
+              "size": 20
+            },
+            {
+              "lon": 46.0,
+              "lat": 22.0,
+              "text": "アラビア半島",
+              "color": "#FDE68A",
+              "size": 18
+            },
+            {
+              "lon": 47.5,
+              "lat": 15.6,
+              "text": "イエメン",
+              "color": "#FFFFFF",
+              "size": 17
+            }
+          ],
+          "pins": [
+            {
+              "lon": 43.25,
+              "lat": 13.32,
+              "label": "港町モカ",
+              "sub": "紅海の入り口",
+              "color": "#FFDA4D",
+              "dx": -70,
+              "dy": 40,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "コーヒー豆の多くがこの港から積み出された",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＆",
+          "left": {
+            "badge": "エチオピア産",
+            "icon": "ship",
+            "title": "対岸から",
+            "big": "モカシダモ",
+            "desc": "モカ港から出たので",
+            "color": "#34D399",
+            "beat": 0
+          },
+          "right": {
+            "badge": "イエメン産",
+            "icon": "bowl",
+            "title": "港のある国",
+            "big": "モカ・マタリ",
+            "desc": "イエメン産で有名",
+            "color": "#FB923C",
+            "beat": 1
+          },
+          "footer": "産地は違っても同じ港の名前「モカ」"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＝",
+          "steps": [
+            {
+              "icon": "bowl",
+              "title": "コーヒーのモカ",
+              "sub": "モカ港から出た豆",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "ship",
+              "title": "伊万里焼",
+              "sub": "有田などの磁器を伊万里港から",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "ship",
+              "title": "港の名が産地の看板に",
+              "sub": "品物を送り出した港の名前",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "fod-noshi-abalone": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "spark",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "お祝いの品",
+        "rightBadge": "もとは本物",
+        "stat": "干したアワビ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 1,
+          "fromTag": "もとの名前",
+          "fromText": "熨斗鮑",
+          "fromSub": "のしあわび",
+          "toTag": "略して",
+          "toText": "のし",
+          "toSub": "贈り物に添える",
+          "explainTitle": "アワビを薄く伸ばして干したもの",
+          "explainSub": "贈り物に添えてお祝いの気持ちを表した"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "縁起物",
+            "sub": "海の幸の常連",
+            "icon": "wave"
+          },
+          "nodes": [
+            {
+              "tag": "長寿・生命力",
+              "title": "アワビ",
+              "sub": "のし＝熨斗鮑",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "tag": "結納で寿留女",
+              "title": "スルメ",
+              "sub": "寿留女と書く",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "tag": "「よろこぶ」",
+              "title": "昆布",
+              "sub": "語呂で縁起よし",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "むかし",
+            "icon": "fish",
+            "title": "本物の熨斗鮑",
+            "sub": "干したアワビを添えた",
+            "note": "薄く伸ばして干す",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "いま",
+            "icon": "spark",
+            "title": "印刷や折り紙",
+            "sub": "中の細い黄色の帯",
+            "note": "✓ これがアワビの名残",
+            "color": "#FFDA4D"
+          },
+          "footer": "魚や肉を贈る時はのしを付けないのがマナー"
+        }
+      }
+    ]
+  },
+  "fod-oyatsu-yatsudoki": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "clock",
+        "color": "#FFDA4D",
+        "secondary": "#FB923C",
+        "leftBadge": "3時のおやつ",
+        "rightBadge": "江戸の時刻",
+        "stat": "語源は「八つ時」"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "clocks",
+          "clocks": [
+            {
+              "label": "九つ",
+              "hour": 12,
+              "min": 0,
+              "timeText": "正午ごろ",
+              "sub": "ここから数が減る",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "label": "八つ",
+              "hour": 3,
+              "min": 0,
+              "timeText": "午後3時ごろ",
+              "sub": "午後2〜4時ごろ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "diffBadge": "数が減る",
+          "footer": "江戸の時刻は九つ→八つ→七つと減っていく"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "→",
+          "left": {
+            "badge": "江戸の暮らし",
+            "icon": "bowl",
+            "title": "1日2食",
+            "big": "間が長い",
+            "desc": "朝と夕の食事の間",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "そこで",
+            "icon": "clock",
+            "title": "八つ時の軽い食事",
+            "big": "おやつ",
+            "desc": "と呼ばれるように",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "時刻の名前が間食そのものの呼び名に"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 1,
+          "fromTag": "江戸の時刻",
+          "fromText": "八つ",
+          "fromSub": "今の午後3時ごろ",
+          "toTag": "今の言い方",
+          "toText": "3時",
+          "toSub": "3時のおやつ",
+          "explainTitle": "食事が1日3回になっても名前は残った",
+          "explainSub": "「3時のおやつ」は江戸の八つ時と重なる"
+        }
+      }
+    ]
+  },
+  "fod-paper-a4-ratio": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "scroll",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "A4の紙",
+        "rightBadge": "白銀比",
+        "stat": "短辺1：長辺√2"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "A3",
+              "icon": "scroll",
+              "title": "長辺を半分に",
+              "sub": "切ると…",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "A4",
+              "icon": "scroll",
+              "title": "比は1対√2",
+              "sub": "形が変わらない",
+              "sub2": "A3の半分",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "year": "A5",
+              "icon": "scroll",
+              "title": "A4の半分",
+              "sub": "大きな紙から",
+              "sub2": "無駄なく切れる",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ],
+          "footer": "半分にしても同じ形が続く"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "√2と紙のサイズ",
+          "bigScore": "√2≒1.414",
+          "scoreSub": "正方形の1辺と対角線の比",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "正方形の1辺",
+              "v": "1",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "対角線",
+              "v": "√2",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "k": "A0の面積",
+              "v": "1平方メートル",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "k": "そこから",
+              "v": "半分ずつ小さく",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "A4→A3 拡大",
+              "val": "141%",
+              "num": 141,
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "label": "A3→A4 縮小",
+              "val": "71%",
+              "num": 71,
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ],
+          "footer": "141%は√2倍、71%なら面積は半分"
+        }
+      }
+    ]
+  },
+  "fod-pencil-hb": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "brush",
+        "color": "#FB923C",
+        "secondary": "#38BDF8",
+        "leftBadge": "H＝Hard",
+        "rightBadge": "B＝Black",
+        "stat": "硬い＋黒い"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "H＝Hard",
+            "icon": "crystal",
+            "title": "2H・4H…",
+            "big": "硬く薄い",
+            "desc": "数字が増えるほど",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "B＝Black",
+            "icon": "brush",
+            "title": "2B・4B…",
+            "big": "柔らかく濃い",
+            "desc": "数字が増えるほど",
+            "color": "#FB923C",
+            "beat": 1
+          },
+          "footer": "Hは硬さの印、Bは黒さの印"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "crystal",
+              "title": "黒鉛",
+              "sub": "多いほど濃い",
+              "color": "#94A3B8",
+              "beat": 0
+            },
+            {
+              "icon": "mountain",
+              "title": "粘土",
+              "sub": "多いほど硬い",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "flame",
+              "title": "混ぜて焼き固める",
+              "sub": "配合で硬さを作り分ける",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "もうひとつの記号",
+          "bigScore": "F",
+          "scoreSub": "Firm（しっかりした）など",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "硬さの位置",
+              "v": "HBとHの間",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "JIS規格",
+              "v": "9Hから6Bまで",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "k": "全部で",
+              "v": "17種類",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "fod-ponzu-dutch": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "drop",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "ポン酢のポン",
+        "rightBadge": "オランダ語",
+        "stat": "pons（ポンス）"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "drop",
+              "word": "ポン",
+              "meaning": "柑橘果汁の飲み物など",
+              "lang": "オランダ語pons",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "bottle",
+              "word": "酢",
+              "meaning": "「ス」に当てた字",
+              "lang": "当て字",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ],
+          "resultTag": "こうして",
+          "result": "ポン酢",
+          "resultSub": "「ポンス」の「ス」が酢に"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "出島",
+            "sub": "江戸時代の長崎",
+            "icon": "ship"
+          },
+          "nodes": [
+            {
+              "tag": "オランダ語から",
+              "title": "ポン酢",
+              "sub": "出島の貿易で伝来",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "tag": "ポルトガル語から",
+              "title": "パン",
+              "sub": "食の言葉の名残",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "tag": "ポルトガル語から",
+              "title": "カステラ",
+              "sub": "食の言葉の名残",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "≠",
+          "left": {
+            "badge": "本来のポン酢",
+            "icon": "drop",
+            "title": "柑橘果汁＋酢",
+            "big": "しょうゆなし",
+            "desc": "果汁に酢を合わせる",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          "right": {
+            "badge": "普段よく使う",
+            "icon": "bottle",
+            "title": "＋しょうゆ",
+            "big": "ポン酢しょうゆ",
+            "desc": "しょうゆを加えたもの",
+            "color": "#FB923C",
+            "beat": 1
+          },
+          "footer": "普段使うのはポン酢しょうゆが多い"
+        }
+      }
+    ]
+  },
+  "fod-postal-mark-teishin": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "building",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "郵便マーク",
+        "rightBadge": "逓信省",
+        "stat": "頭文字「テ」から"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 1,
+          "fromTag": "逓信省の頭文字",
+          "fromText": "テ",
+          "fromSub": "カタカナのテ",
+          "toTag": "1887年に決定",
+          "toText": "〒",
+          "toSub": "郵便マーク",
+          "explainTitle": "郵便や電信を担当した役所",
+          "explainSub": "明治から戦前にかけての逓信省"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "最初の告示",
+            "icon": "scroll",
+            "title": "Tの字形",
+            "sub": "と発表された",
+            "note": "これが最初の発表",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "間もなく訂正",
+            "icon": "spark",
+            "title": "〒の誤り",
+            "sub": "だったと訂正",
+            "note": "理由には諸説あり",
+            "color": "#FB7185"
+          },
+          "footer": "マークは最初「T」と告示された"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1871年",
+              "icon": "person",
+              "title": "近代郵便",
+              "sub": "前島密が",
+              "sub2": "中心となる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "1887年",
+              "icon": "building",
+              "title": "〒が決まる",
+              "sub": "逓信省の",
+              "sub2": "「テ」から",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "year": "今",
+              "icon": "pin",
+              "title": "郵便番号の目印",
+              "sub": "手紙や",
+              "sub2": "地図記号にも",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "〒は今も郵便の目印"
+        }
+      }
+    ]
+  },
+  "fod-scoville-scale": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "drop",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "スコヴィル値",
+        "rightBadge": "唐辛子の辛さ",
+        "stat": "砂糖水で薄める"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1912年",
+              "icon": "person",
+              "title": "スコヴィル",
+              "sub": "アメリカの",
+              "sub2": "薬剤師が考案",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "薄める",
+              "icon": "drop",
+              "title": "砂糖水で",
+              "sub": "抽出液を",
+              "sub2": "薄めていく",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "year": "数値に",
+              "icon": "flame",
+              "title": "消える倍率",
+              "sub": "辛みを感じない",
+              "sub2": "倍率が数値に",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ],
+          "footer": "薄めた倍率がそのまま数値に"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "たとえば",
+              "icon": "drop",
+              "title": "1000倍に薄めて辛さが消えた",
+              "sub": "抽出液を砂糖水で",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "数値",
+              "icon": "flame",
+              "title": "1000スコヴィル",
+              "sub": "大きいほど辛い",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "badge": "辛さの成分そのもの",
+              "icon": "warning",
+              "title": "カプサイシンは約1600万",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "むかし",
+            "icon": "person",
+            "title": "人の舌で判定",
+            "sub": "砂糖水で薄める",
+            "note": "辛みが消える倍率",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "いま",
+            "icon": "microscope",
+            "title": "機械で分析",
+            "sub": "成分を測って換算",
+            "note": "✓ 今はこちらが主流",
+            "color": "#38BDF8"
+          },
+          "footer": "辛いときは水より牛乳を"
+        }
+      }
+    ]
+  },
+  "fod-tiramisu-meaning": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bowl",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "イタリア語",
+        "rightBadge": "ティラミス",
+        "stat": "私を引っ張り上げて"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "hand",
+              "word": "tira",
+              "meaning": "引っ張って",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "person",
+              "word": "mi",
+              "meaning": "私を",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "icon": "rocket",
+              "word": "su",
+              "meaning": "上へ",
+              "color": "#34D399",
+              "beat": 0
+            }
+          ],
+          "resultTag": "直訳すると",
+          "result": "私を引っ張り上げて",
+          "resultSub": "3語がつながった言葉"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "転じて",
+          "bigScore": "元気づけて",
+          "scoreSub": "気分を引き上げてくれるお菓子",
+          "color": "#FB923C",
+          "rows": [
+            {
+              "k": "エスプレッソ",
+              "v": "カフェイン",
+              "color": "#FDBA74",
+              "beat": 1
+            },
+            {
+              "k": "マスカルポーネ",
+              "v": "濃厚な滋養",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "ココア",
+              "sub": "最後にふって完成",
+              "depth": "上",
+              "color": "#78350F",
+              "ratio": 0.7,
+              "beat": 1
+            },
+            {
+              "label": "マスカルポーネのクリーム",
+              "sub": "生地の上に重ねる",
+              "depth": "中",
+              "color": "#A16207",
+              "ratio": 1,
+              "beat": 0
+            },
+            {
+              "label": "エスプレッソをしみ込ませた生地",
+              "sub": "エスプレッソがしみ込む",
+              "depth": "下",
+              "color": "#57534E",
+              "ratio": 1,
+              "beat": 0
+            }
+          ],
+          "footer": "焼かずに作る冷たいケーキ"
+        }
+      }
+    ]
+  },
+  "fod-traffic-signal-red": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "lightbulb",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "横型信号機",
+        "rightBadge": "いちばん右",
+        "stat": "赤色"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "左",
+              "icon": "lightbulb",
+              "title": "青",
+              "sub": "左から",
+              "sub2": "1番目",
+              "color": "#2DD4BF",
+              "beat": 0
+            },
+            {
+              "year": "まん中",
+              "icon": "lightbulb",
+              "title": "黄",
+              "sub": "左から",
+              "sub2": "2番目",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "year": "右",
+              "icon": "lightbulb",
+              "title": "赤",
+              "sub": "いちばん",
+              "sub2": "右",
+              "color": "#FB7185",
+              "beat": 0
+            }
+          ],
+          "footer": "どこでも同じ並び＝位置でも読める"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "左側通行の日本",
+              "icon": "compass",
+              "title": "右側が道路の中央寄り",
+              "sub": "信号機の右側",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "中央寄り",
+              "icon": "tree",
+              "title": "街路樹に隠れにくい",
+              "sub": "見やすい位置",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "badge": "だから",
+              "icon": "warning",
+              "title": "止まれの赤を右に",
+              "sub": "最も大事な信号",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "雪の多い地域",
+            "icon": "ice",
+            "title": "縦型",
+            "big": "赤は上",
+            "desc": "雪が積もりにくい形",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "横型",
+            "icon": "lightbulb",
+            "title": "中央寄りの右",
+            "big": "赤は右",
+            "desc": "道路の中央寄り",
+            "color": "#FB7185",
+            "beat": 1
+          },
+          "footer": "どちらも赤を見つけやすい位置に"
+        }
+      }
+    ]
+  },
+  "food-chicken-ramen-tempura": {
+    "v2": true,
+    "skin": "naturalist",
+    "bgmStyle": "nature",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bowl",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "安藤百福",
+        "rightBadge": "天ぷらがヒント",
+        "stat": "チキンラーメン"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "→",
+          "left": {
+            "badge": "ヒント",
+            "icon": "flame",
+            "title": "天ぷらの衣",
+            "big": "ジュワッと泡",
+            "desc": "水分が抜けるしるし",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          "right": {
+            "badge": "麺に応用",
+            "icon": "bowl",
+            "title": "味をつけた麺",
+            "big": "油で揚げる",
+            "desc": "揚げて乾かす方法",
+            "color": "#FB923C",
+            "beat": 1
+          },
+          "footer": "泡は水分が抜けていく証拠"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "flame",
+              "title": "揚げた麺",
+              "sub": "小さな穴がたくさん",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "drop",
+              "title": "お湯をかける",
+              "sub": "穴から中へしみ込む",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "icon": "bowl",
+              "title": "すぐにやわらかく戻る",
+              "sub": "水分が抜けた跡の穴がポイント",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "bowl",
+          "iconColor": "#FB923C",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "チキンラーメン",
+          "callouts": [
+            {
+              "title": "水分が少ない",
+              "sub": "揚げて乾かした麺",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "長く保存できる",
+              "sub": "傷みにくい",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "title": "1958年発売",
+              "sub": "世界初のインスタント",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
   }
 }

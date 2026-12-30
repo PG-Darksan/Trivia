@@ -2179,5 +2179,1687 @@
         }
       }
     ]
+  },
+  "anm-chihayafuru-karuta": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "scroll",
+        "color": "#F472B6",
+        "secondary": "#FFDA4D",
+        "leftBadge": "かるた部を結成",
+        "rightBadge": "百人一首の札",
+        "stat": "競技かるた"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "使う札",
+              "icon": "scroll",
+              "title": "小倉百人一首の札",
+              "sub": "1対1で向き合って戦う競技",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "勝負",
+              "icon": "hand",
+              "title": "読まれた札を一瞬で取る",
+              "sub": "激しく札を取り合う",
+              "color": "#F472B6",
+              "beat": 1
+            },
+            {
+              "badge": "異名",
+              "icon": "bolt",
+              "title": "畳の上の格闘技",
+              "sub": "その激しさからこう呼ばれる",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "小学生",
+              "icon": "person",
+              "title": "綿谷新と出会う",
+              "sub": "転校生との出会い",
+              "sub2": "かるたに魅了される",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "高校生",
+              "icon": "building",
+              "title": "かるた部結成",
+              "sub": "瑞沢高校で",
+              "sub2": "仲間と共に",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "year": "目標",
+              "icon": "trophy",
+              "title": "クイーンの座",
+              "sub": "全国大会、そして",
+              "sub2": "頂点のクイーンへ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "出会いから始まった千早の挑戦"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "scroll",
+              "word": "ちはやぶる",
+              "meaning": "在原業平の歌",
+              "lang": "百人一首",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "person",
+              "word": "千早",
+              "meaning": "主人公の名前",
+              "lang": "綾瀬千早",
+              "color": "#F472B6",
+              "beat": 1
+            }
+          ],
+          "resultTag": "作品タイトル",
+          "result": "ちはやふる",
+          "resultSub": "かるたの物語にぴったりの題名"
+        }
+      }
+    ]
+  },
+  "anm-dr-stone-3700": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flask",
+        "color": "#34D399",
+        "secondary": "#FFDA4D",
+        "leftBadge": "全人類が石化",
+        "rightBadge": "秒を数え続けた",
+        "stat": "約3700年後"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "異変",
+              "icon": "spark",
+              "title": "謎の光で全人類が石に",
+              "sub": "一斉に石化してしまう",
+              "color": "#94A3B8",
+              "beat": 0
+            },
+            {
+              "badge": "千空",
+              "icon": "brain",
+              "title": "意識を保ち続ける",
+              "sub": "石になっても考え続けた",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "執念",
+              "icon": "clock",
+              "title": "ひたすら秒数を数える",
+              "sub": "経過した年月を把握していた",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 0.001,
+          "fromTag": "千空が数えた秒数",
+          "fromText": "1160億秒",
+          "fromSub": "以上！",
+          "toTag": "年に直すと",
+          "toText": "約3700年",
+          "toSub": "気の遠くなる年月",
+          "explainTitle": "1160億秒以上＝約3700年",
+          "explainSub": "石化中も秒を数え続けた驚きの執念"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "目覚めた世界",
+            "icon": "mountain",
+            "title": "ストーンワールド",
+            "sub": "文明がすっかり滅びた",
+            "note": "✕ 文明はゼロに",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "千空の挑戦",
+            "icon": "flask",
+            "title": "科学で文明再建",
+            "sub": "ゼロから立て直す",
+            "note": "✓ 武器は科学の力",
+            "color": "#34D399"
+          },
+          "footer": "3700年後の世界で始まる科学の冒険！"
+        }
+      }
+    ]
+  },
+  "anm-ekonte-storyboard": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "film",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "映像の設計図",
+        "rightBadge": "構図も秒数も",
+        "stat": "絵コンテ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "→",
+          "parts": [
+            {
+              "icon": "scroll",
+              "word": "脚本",
+              "meaning": "文章で書かれた物語",
+              "lang": "もとになる台本",
+              "color": "#94A3B8",
+              "beat": 0
+            },
+            {
+              "icon": "brush",
+              "word": "構図・カメラ",
+              "meaning": "各カットを絵で描く",
+              "lang": "カメラの動きも",
+              "color": "#38BDF8",
+              "beat": 0
+            }
+          ],
+          "resultTag": "英語ではストーリーボード",
+          "result": "絵コンテ",
+          "resultSub": "漫画でいう「ネーム」にあたるもの"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "film",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "絵コンテの中身",
+          "callouts": [
+            {
+              "title": "コマ割りの絵",
+              "sub": "構図や動きを描く",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "セリフ・秒数",
+              "sub": "カットの長さまで記入",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "描く人",
+              "sub": "主に監督や演出家",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "基準",
+              "icon": "film",
+              "title": "絵コンテ＝共通の基準",
+              "sub": "作画・美術・撮影・音響",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "全スタッフ",
+              "icon": "person",
+              "title": "大勢が同じ設計図を見る",
+              "sub": "すべてのセクションが共有",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "badge": "完成へ",
+              "icon": "star",
+              "title": "同じ映像を目指せる",
+              "sub": "1本のアニメは絵コンテから",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "anm-gundam-white-base": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "ship",
+        "color": "#F8FAFC",
+        "secondary": "#38BDF8",
+        "leftBadge": "地球連邦軍の艦",
+        "rightBadge": "敵からは木馬",
+        "stat": "ホワイトベース"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "star",
+              "word": "White",
+              "meaning": "白い",
+              "lang": "英語",
+              "color": "#E2E8F0",
+              "beat": 0
+            },
+            {
+              "icon": "building",
+              "word": "Base",
+              "meaning": "基地",
+              "lang": "英語",
+              "color": "#38BDF8",
+              "beat": 0
+            }
+          ],
+          "resultTag": "地球連邦軍の艦",
+          "result": "ホワイトベース",
+          "resultSub": "サイド7を脱出し一年戦争を戦い抜く"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "地球連邦軍",
+            "icon": "ship",
+            "title": "正式な艦名",
+            "big": "ホワイトベース",
+            "desc": "英語で「白い基地」",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "ジオン公国軍",
+            "icon": "warning",
+            "title": "コードネーム",
+            "big": "木馬",
+            "desc": "独特な形からこう呼んだ",
+            "color": "#FB7185",
+            "beat": 0
+          },
+          "footer": "ジオン兵は何度も「木馬」と呼んで追いかけた！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "乗組員",
+            "sub": "ホワイトベース",
+            "icon": "ship"
+          },
+          "nodes": [
+            {
+              "tag": "艦を率いる",
+              "title": "ブライト・ノア",
+              "sub": "若い士官",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "tag": "主人公",
+              "title": "アムロ・レイ",
+              "sub": "戦いの中で成長",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "tag": "乗り込んだ仲間",
+              "title": "少年少女たち",
+              "sub": "戦いの中で成長",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "anm-hxh-mizumishiki": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "drop",
+        "color": "#38BDF8",
+        "secondary": "#34D399",
+        "leftBadge": "念能力の系統",
+        "rightBadge": "グラスと水と葉",
+        "stat": "水見式"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "準備",
+              "icon": "drop",
+              "title": "水を張ったグラス",
+              "sub": "葉を1枚浮かべる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "練",
+              "icon": "hand",
+              "title": "両手をかざして「練」",
+              "sub": "グラスに向けて念を込める",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "badge": "判定",
+              "icon": "eye",
+              "title": "水や葉の変化を見る",
+              "sub": "その人の念の系統が分かる",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "念能力",
+            "sub": "全部で6系統",
+            "icon": "spark"
+          },
+          "nodes": [
+            {
+              "tag": "系統 ①②",
+              "title": "強化系・変化系",
+              "sub": "",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "tag": "系統 ③④",
+              "title": "放出系・操作系",
+              "sub": "",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "系統 ⑤⑥",
+              "title": "具現化系・特質系",
+              "sub": "",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "tag": "水見式なら",
+              "title": "ひと目で判明",
+              "sub": "自分がどの系統か",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "水見式の結果①",
+            "icon": "drop",
+            "title": "強化系",
+            "big": "水が増える",
+            "desc": "グラスの水の量が増す",
+            "color": "#FB7185",
+            "beat": 0
+          },
+          "right": {
+            "badge": "水見式の結果②",
+            "icon": "drop",
+            "title": "変化系",
+            "big": "味が変わる",
+            "desc": "見た目は同じでも味が変化",
+            "color": "#38BDF8",
+            "beat": 1
+          },
+          "footer": "強化系は水が増え、変化系は味が変わる！"
+        }
+      }
+    ]
+  },
+  "anm-ippo-dempsey-roll": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bolt",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "幕之内一歩",
+        "rightBadge": "実在の王者の名",
+        "stat": "デンプシー・ロール"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "→",
+          "left": {
+            "badge": "1920年代の世界王者",
+            "icon": "trophy",
+            "title": "ジャック・デンプシー",
+            "big": "ヘビー級",
+            "desc": "インファイトの技術を考案",
+            "color": "#FFDA4D",
+            "beat": 0
+          },
+          "right": {
+            "badge": "はじめの一歩",
+            "icon": "bolt",
+            "title": "幕之内一歩",
+            "big": "必殺技に",
+            "desc": "その技術を必殺技として使う",
+            "color": "#FB7185",
+            "beat": 1
+          },
+          "footer": "技の名前は実在の世界王者から！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "person",
+              "title": "ウィービング",
+              "sub": "上体を8の字に揺らす",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "spark",
+              "title": "遠心力",
+              "sub": "揺れの勢いを拳に乗せる",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "icon": "bolt",
+              "title": "左右のフックを連打！",
+              "sub": "遠心力を乗せて畳み掛ける",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "ライバル",
+            "sub": "個性派の必殺技",
+            "icon": "trophy"
+          },
+          "nodes": [
+            {
+              "tag": "千堂武士",
+              "title": "スマッシュ",
+              "sub": "作中の名物ブロー",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "tag": "間柴了",
+              "title": "フリッカージャブ",
+              "sub": "作中の名物ブロー",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "共通点",
+              "title": "実在の技術",
+              "sub": "リアルな試合の迫力",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "anm-kyoani-uji": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "building",
+        "color": "#34D399",
+        "secondary": "#FFDA4D",
+        "leftBadge": "「京アニ」本社",
+        "rightBadge": "お茶と平等院",
+        "stat": "京都府宇治市"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            135.78,
+            34.95
+          ],
+          "scale": 30000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [
+            135.8,
+            34.88
+          ],
+          "insetPos": "tr",
+          "highlightPrefectures": [
+            {
+              "name": "京都府",
+              "color": "#0EA5E9"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 135.6,
+              "lat": 35.17,
+              "text": "京都府",
+              "color": "#BAE6FD",
+              "size": 20
+            },
+            {
+              "lon": 135.5,
+              "lat": 34.74,
+              "text": "大阪府",
+              "color": "#CBD5E1",
+              "size": 16
+            }
+          ],
+          "zones": [
+            {
+              "lon": 135.8,
+              "lat": 34.884,
+              "radiusPx": 30,
+              "color": "#FFDA4D",
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": 135.768,
+              "lat": 35.012,
+              "label": "京都市",
+              "sub": "本社はここではない",
+              "color": "#94A3B8",
+              "dx": -120,
+              "dy": -30,
+              "beat": 0
+            },
+            {
+              "lon": 135.8,
+              "lat": 34.884,
+              "label": "宇治市",
+              "sub": "京アニの本社",
+              "color": "#FFDA4D",
+              "dx": 120,
+              "dy": 24,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "宇治茶の産地",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "text": "世界遺産・平等院",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "music",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#38BDF8",
+          "subjectLabel": "響け！ユーフォニアム",
+          "callouts": [
+            {
+              "title": "舞台は宇治市",
+              "sub": "本社と同じ街",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "平等院の周辺",
+              "sub": "風景を緻密に描写",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "title": "宇治川沿い",
+              "sub": "街の景色が作品に",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "京アニ",
+            "sub": "宇治から世界へ",
+            "icon": "film"
+          },
+          "nodes": [
+            {
+              "tag": "人気作",
+              "title": "Free!",
+              "sub": "多彩な作品群",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "小林さんちの",
+              "title": "メイドラゴン",
+              "sub": "多彩な作品群",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "tag": "愛称は「京アニ」",
+              "title": "世界中のファン",
+              "sub": "宇治から届く作品",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "anm-macross-valkyrie": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "rocket",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "VF-1の愛称",
+        "rightBadge": "3形態に変形",
+        "stat": "バルキリー"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "飛行",
+              "icon": "rocket",
+              "title": "ファイター",
+              "sub": "空を飛ぶ",
+              "sub2": "戦闘機の形態",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "中間形態",
+              "icon": "runner",
+              "title": "ガウォーク",
+              "sub": "脚を出した",
+              "sub2": "バルキリーならでは",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "人型",
+              "icon": "person",
+              "title": "バトロイド",
+              "sub": "人型の",
+              "sub2": "ロボット形態",
+              "color": "#F472B6",
+              "beat": 0
+            }
+          ],
+          "footer": "中間形態ガウォークがあるのが特徴！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "scroll",
+              "word": "ワルキューレ",
+              "meaning": "神話の戦乙女",
+              "lang": "北欧神話",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "icon": "globe",
+              "word": "英語読み",
+              "meaning": "英語での読み方",
+              "lang": "英語",
+              "color": "#38BDF8",
+              "beat": 0
+            }
+          ],
+          "resultTag": "VF-1の愛称",
+          "result": "バルキリー",
+          "resultSub": "戦場の空を駆ける機体に神話の名"
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "以降のマクロスシリーズ",
+              "sub": "3つの要素を受け継ぐ",
+              "depth": "シリーズ",
+              "color": "#4338CA",
+              "ratio": 1.2,
+              "beat": 1
+            },
+            {
+              "label": "歌",
+              "depth": "柱①",
+              "color": "#BE185D",
+              "beat": 0
+            },
+            {
+              "label": "三角関係",
+              "depth": "柱②",
+              "color": "#0369A1",
+              "beat": 0
+            },
+            {
+              "label": "可変戦闘機",
+              "depth": "柱③",
+              "color": "#B45309",
+              "beat": 0
+            }
+          ],
+          "footer": "3つの要素がマクロスシリーズの礎に！"
+        }
+      }
+    ]
+  },
+  "anm-maruko-shimizu": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "map",
+        "scope": "japan",
+        "center": [
+          138.35,
+          35.05
+        ],
+        "scale": 9000,
+        "zoomFrom": 0.86,
+        "zoomTo": 1.0,
+        "inset": "japan",
+        "insetFocus": [
+          138.49,
+          35.02
+        ],
+        "insetPos": "tl",
+        "highlightPrefectures": [
+          {
+            "name": "静岡県",
+            "color": "#FB923C"
+          }
+        ],
+        "labels": [
+          {
+            "lon": 138.1,
+            "lat": 34.88,
+            "text": "静岡県",
+            "color": "#FED7AA",
+            "size": 20
+          }
+        ],
+        "zones": [
+          {
+            "lon": 138.49,
+            "lat": 35.02,
+            "radiusPx": 30,
+            "color": "#FFDA4D",
+            "beat": 0
+          }
+        ],
+        "pins": [
+          {
+            "lon": 138.49,
+            "lat": 35.02,
+            "label": "清水市",
+            "sub": "現・静岡市清水区",
+            "color": "#FFDA4D",
+            "dx": 80,
+            "dy": -44,
+            "beat": 0
+          }
+        ],
+        "chips": [
+          {
+            "text": "『ちびまる子ちゃん』の舞台",
+            "color": "#FFDA4D"
+          }
+        ]
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1970年代",
+              "icon": "person",
+              "title": "作者の少女時代",
+              "sub": "さくらももこの",
+              "sub2": "清水市が舞台",
+              "color": "#F472B6",
+              "beat": 0
+            },
+            {
+              "year": "1990年",
+              "icon": "tv",
+              "title": "テレビアニメ化",
+              "sub": "日曜夕方の",
+              "sub2": "国民的アニメに",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ],
+          "footer": "少女時代の清水市が国民的アニメに！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "→",
+          "left": {
+            "badge": "かつて",
+            "icon": "building",
+            "title": "物語の舞台",
+            "big": "清水市",
+            "desc": "かつての市",
+            "color": "#FB923C",
+            "beat": 0
+          },
+          "right": {
+            "badge": "現在",
+            "icon": "building",
+            "title": "静岡市と合併",
+            "big": "清水区",
+            "desc": "今は静岡市清水区",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "footer": "舞台の市名は今の地図には載っていない"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "ship",
+              "title": "港町",
+              "sub": "港町として栄えた",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "ball",
+              "title": "サッカーの街",
+              "sub": "としても有名",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "icon": "heart",
+              "title": "清水の街",
+              "sub": "まる子たちの日常の背景に",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "anm-mazinger-z-pilder": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "rocket",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "兜甲児が操縦",
+        "rightBadge": "頭部へ合体",
+        "stat": "ホバーパイルダー"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "gear",
+          "iconColor": "#94A3B8",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "『マジンガーZ』",
+          "callouts": [
+            {
+              "title": "乗り込んで操縦",
+              "sub": "このジャンルの草分け",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "title": "1972年",
+              "sub": "放送開始",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "大きな影響",
+              "sub": "のちのロボットアニメへ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "搭乗",
+              "icon": "rocket",
+              "title": "ホバーパイルダー",
+              "sub": "小型飛行メカで空を飛ぶ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "掛け声",
+              "icon": "soundwave",
+              "title": "「パイルダー・オン！」",
+              "sub": "の掛け声で頭部へ合体",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "badge": "操縦",
+              "icon": "gear",
+              "title": "マジンガーZを操る",
+              "sub": "兜甲児が操縦する",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "前半",
+            "icon": "rocket",
+            "title": "ホバーパイルダー",
+            "sub": "頭部に合体する",
+            "note": "物語の前半",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "後半",
+            "icon": "bolt",
+            "title": "ジェットパイルダー",
+            "sub": "ジェット型に強化",
+            "note": "物語の後半に登場",
+            "color": "#FB923C"
+          },
+          "footer": "背中の翼ジェットスクランダーで空へ！"
+        }
+      }
+    ]
+  },
+  "anm-steins-gate-microwave": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "lightbulb",
+        "color": "#34D399",
+        "secondary": "#FFDA4D",
+        "leftBadge": "電話レンジの元",
+        "rightBadge": "研究所の発明",
+        "stat": "電子レンジ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            139.74,
+            35.69
+          ],
+          "scale": 32000,
+          "zoomFrom": 0.86,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [
+            139.773,
+            35.698
+          ],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {
+              "name": "東京都",
+              "color": "#0EA5E9"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 139.45,
+              "lat": 35.7,
+              "text": "東京都",
+              "color": "#BAE6FD",
+              "size": 20
+            }
+          ],
+          "zones": [
+            {
+              "lon": 139.773,
+              "lat": 35.698,
+              "radiusPx": 26,
+              "color": "#FFDA4D",
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": 139.773,
+              "lat": 35.698,
+              "label": "秋葉原",
+              "sub": "未来ガジェット研究所",
+              "color": "#FFDA4D",
+              "dx": 70,
+              "dy": 60,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "携帯電話＋電子レンジ＝電話レンジ（仮）",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "異変",
+            "icon": "spark",
+            "title": "バナナがゲル状に",
+            "sub": "温めたら緑色に変化",
+            "note": "不思議な現象",
+            "color": "#34D399"
+          },
+          "after": {
+            "badge": "発見",
+            "icon": "clock",
+            "title": "過去へメール",
+            "sub": "タイムマシン機能",
+            "note": "携帯メールが過去へ",
+            "color": "#FFDA4D"
+          },
+          "footer": "偶然見つかった、過去へ届くメール"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "送信",
+              "icon": "bolt",
+              "title": "Dメール",
+              "sub": "過去へ送る携帯メール",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "変化",
+              "icon": "clock",
+              "title": "過去が変わる",
+              "sub": "送った内容しだいで",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "badge": "物語",
+              "icon": "globe",
+              "title": "世界線を巡る物語へ",
+              "sub": "身近な家電の発明から",
+              "color": "#A78BFA",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "anm-tokikake-tsutsui": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "clock",
+        "color": "#A78BFA",
+        "secondary": "#FFDA4D",
+        "leftBadge": "原作の主人公",
+        "rightBadge": "魔女おばさん",
+        "stat": "芳山和子"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "原作小説",
+              "icon": "book",
+              "title": "筒井康隆",
+              "sub": "SF小説",
+              "sub2": "和子が時を越える",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "year": "2006年",
+              "icon": "film",
+              "title": "細田守監督",
+              "sub": "アニメ映画で",
+              "sub2": "新たな物語に",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ],
+          "footer": "原作から約20年後を舞台にした物語"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "芳山和子",
+            "sub": "魔女おばさん",
+            "icon": "person"
+          },
+          "nodes": [
+            {
+              "tag": "映画の主人公",
+              "title": "紺野真琴",
+              "sub": "和子の姪",
+              "color": "#F472B6",
+              "beat": 0
+            },
+            {
+              "tag": "仕事",
+              "title": "絵画修復",
+              "sub": "美術館で働く",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "tag": "役割",
+              "title": "相談相手",
+              "sub": "真琴を支える",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "相談",
+              "icon": "clock",
+              "title": "タイムリープの話",
+              "sub": "真琴の不思議な体験",
+              "color": "#F472B6",
+              "beat": 0
+            },
+            {
+              "badge": "和子",
+              "icon": "heart",
+              "title": "驚かずに受け止める",
+              "sub": "そして助言する",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "badge": "つながり",
+              "icon": "star",
+              "title": "原作の主人公が先輩に",
+              "sub": "ファン心をくすぐる設定",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "anm-yamato-iskandar": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "planet",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "ヤマトの目的地",
+        "rightBadge": "遠い惑星",
+        "stat": "イスカンダル"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "攻撃",
+              "icon": "warning",
+              "title": "遊星爆弾",
+              "sub": "ガミラス帝国の攻撃",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "badge": "危機",
+              "icon": "globe",
+              "title": "地球が放射能で汚染",
+              "sub": "汚染されてしまった地球",
+              "color": "#94A3B8",
+              "beat": 0
+            },
+            {
+              "badge": "旅立ち",
+              "icon": "ship",
+              "title": "コスモクリーナーD",
+              "sub": "除去装置を受け取りに",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "イスカンダルへの旅",
+          "bigScore": "14万8000光年",
+          "scoreSub": "大マゼラン星雲にある遥かな惑星",
+          "color": "#38BDF8",
+          "rows": [
+            {
+              "k": "場所",
+              "v": "大マゼラン星雲",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "k": "タイムリミット",
+              "v": "1年以内に持ち帰る",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＝",
+          "left": {
+            "badge": "大遠征の王",
+            "icon": "person",
+            "title": "アレクサンドロス大王",
+            "big": "イスカンダル",
+            "desc": "イスラム圏での呼び名",
+            "color": "#FB923C",
+            "beat": 0
+          },
+          "right": {
+            "badge": "ヤマトの目的地",
+            "icon": "planet",
+            "title": "遥かな星",
+            "big": "イスカンダル",
+            "desc": "大航海の目的地",
+            "color": "#38BDF8",
+            "beat": 1
+          },
+          "footer": "大遠征の王と、遥かな星への大航海が重なる"
+        }
+      }
+    ]
+  },
+  "anm-your-name-tiamat": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "star",
+        "color": "#F472B6",
+        "secondary": "#38BDF8",
+        "leftBadge": "1200年ぶり",
+        "rightBadge": "物語の鍵",
+        "stat": "ティアマト彗星"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "orbit",
+          "mode": "orbit",
+          "centerBody": {
+            "label": "太陽",
+            "r": 32,
+            "color": "#FFDA4D"
+          },
+          "rings": [
+            {
+              "rx": 104,
+              "ry": 54,
+              "r": 12,
+              "speed": 1.0,
+              "color": "#38BDF8",
+              "label": "地球",
+              "startDeg": 40,
+              "beat": 0
+            },
+            {
+              "rx": 196,
+              "ry": 94,
+              "r": 14,
+              "speed": 0.3,
+              "color": "#F472B6",
+              "label": "彗星",
+              "startDeg": 210,
+              "beat": 0
+            }
+          ],
+          "badges": [
+            {
+              "k": "ティアマト彗星",
+              "v": "1200年周期",
+              "color": "#F472B6",
+              "beat": 0
+            },
+            {
+              "k": "2016年・新海誠監督",
+              "v": "物語の大きな軸",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            138.5,
+            35.9
+          ],
+          "scale": 8000,
+          "zoomFrom": 0.86,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [
+            138.5,
+            35.9
+          ],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {
+              "name": "岐阜県",
+              "color": "#F472B6"
+            },
+            {
+              "name": "東京都",
+              "color": "#38BDF8"
+            }
+          ],
+          "zones": [
+            {
+              "lon": 137.25,
+              "lat": 36.14,
+              "radiusPx": 34,
+              "color": "#FFDA4D",
+              "beat": 0
+            }
+          ],
+          "routes": [
+            {
+              "from": [
+                139.69,
+                35.69
+              ],
+              "to": [
+                137.25,
+                36.14
+              ],
+              "style": "dashed",
+              "color": "#FFDA4D",
+              "label": "入れ替わり",
+              "beat": 1,
+              "labelAt": [
+                138.47,
+                35.92
+              ]
+            }
+          ],
+          "pins": [
+            {
+              "lon": 137.25,
+              "lat": 36.14,
+              "label": "飛騨地方",
+              "sub": "糸守町（架空）",
+              "color": "#F472B6",
+              "dx": 86,
+              "dy": -40,
+              "beat": 0
+            },
+            {
+              "lon": 139.69,
+              "lat": 35.69,
+              "label": "東京",
+              "sub": "少年・瀧",
+              "color": "#38BDF8",
+              "dx": 40,
+              "dy": 64,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "彗星の破片が糸守町へ",
+              "color": "#F472B6",
+              "beat": 0
+            },
+            {
+              "text": "瀧と三葉の入れ替わり",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "ハレー彗星（実在）",
+              "val": "約76年",
+              "num": 76,
+              "color": "#94A3B8",
+              "beat": 1
+            },
+            {
+              "label": "ティアマト彗星",
+              "val": "1200年",
+              "num": 1200,
+              "color": "#F472B6",
+              "beat": 1
+            }
+          ],
+          "footer": "ティアマト＝神話の海の女神の名前"
+        }
+      }
+    ]
   }
 }

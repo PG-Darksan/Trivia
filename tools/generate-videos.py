@@ -24,6 +24,7 @@ import base64
 import hashlib
 import json
 import math
+import os
 import re
 import shutil
 import subprocess
@@ -558,6 +559,21 @@ def format_vtt_time(sec: float) -> str:
     return f"{h:02d}:{m:02d}:{s:06.3f}"
 
 
+def _run_tts(coro):
+    """edge-tts resolves names with aiodns, which needs a SelectorEventLoop on Windows
+    (the default Proactor loop fails with "aiodns needs a SelectorEventLoop on Windows")."""
+    if sys.platform == "win32":
+        return asyncio.run(coro, loop_factory=asyncio.SelectorEventLoop)
+    return asyncio.run(coro)
+
+
+def _launch_browser(p):
+    """Headless browser for rendering. TRIVIA_BROWSER_CHANNEL=msedge uses the installed Microsoft Edge
+    (for machines where Playwright's bundled Chromium is missing or a different version)."""
+    channel = os.environ.get("TRIVIA_BROWSER_CHANNEL")
+    return p.chromium.launch(channel=channel) if channel else p.chromium.launch()
+
+
 # ==================== SPEC OVERLAY LOADER ====================
 def load_merged_entries() -> list:
     entries = json.loads(SCRIPTS_PATH.read_text(encoding="utf-8"))
@@ -666,9 +682,9 @@ def build_video(
             if loop_running:
                 from concurrent.futures import ThreadPoolExecutor
                 with ThreadPoolExecutor(max_workers=1) as tex:
-                    tex.submit(asyncio.run, generate_all_tts_lines(line_jobs, voice, rate)).result()
+                    tex.submit(_run_tts, generate_all_tts_lines(line_jobs, voice, rate)).result()
             else:
-                asyncio.run(generate_all_tts_lines(line_jobs, voice, rate))
+                _run_tts(generate_all_tts_lines(line_jobs, voice, rate))
             for job in line_jobs:
                 if not job["cached"]:
                     tmp_wav = tmp / f"line_{job['idx']:02d}.wav"
@@ -943,7 +959,7 @@ def build_video(
             _render_with_page(page, cdp)
         else:
             with sync_playwright() as p:
-                browser = p.chromium.launch()
+                browser = _launch_browser(p)
                 try:
                     pg = browser.new_page(viewport={"width": WIDTH, "height": HEIGHT}, device_scale_factor=scale)
                     pg.goto(TEMPLATE_PATH.as_uri(), wait_until="load")
@@ -966,7 +982,7 @@ def _worker_build_batch(args_tuple):
     pdir = Path(preview_dir_str) if preview_dir_str else None
     results = []
     with sync_playwright() as p:
-        browser = p.chromium.launch()
+        browser = _launch_browser(p)
         try:
             page = browser.new_page(viewport={"width": WIDTH, "height": HEIGHT}, device_scale_factor=scale)
             page.goto(TEMPLATE_PATH.as_uri(), wait_until="load")

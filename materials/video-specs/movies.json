@@ -1192,5 +1192,1594 @@
         }
       }
     ]
+  },
+  "mov-beauty-and-the-beast-oscar": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "trophy",
+        "color": "#FFDA4D",
+        "secondary": "#F59E0B",
+        "leftBadge": "第64回アカデミー賞",
+        "rightBadge": "アニメ初の候補",
+        "stat": "作品賞ノミネート"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "第64回アカデミー賞『美女と野獣』",
+          "bigScore": "作品賞 候補",
+          "scoreSub": "1991年公開・アニメ初の作品賞ノミネート",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "作品賞",
+              "v": "受賞は逃す",
+              "color": "#94A3B8",
+              "beat": 1
+            },
+            {
+              "k": "作曲賞",
+              "v": "受賞！",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "k": "歌曲賞",
+              "v": "受賞！",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "第64回の時点",
+            "icon": "cross",
+            "title": "アニメ専門の賞なし",
+            "sub": "長編アニメ映画賞は10年後",
+            "note": "まだ存在しない賞",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "だからこそ",
+            "icon": "trophy",
+            "title": "実写と同じ土俵",
+            "sub": "最高部門・作品賞で勝負",
+            "note": "✓ アニメ初の作品賞候補",
+            "color": "#FFDA4D"
+          },
+          "footer": "長編アニメ映画賞の創設は、この10年後！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "第64回",
+              "icon": "star",
+              "title": "美女と野獣",
+              "sub": "アニメ初の",
+              "sub2": "作品賞候補",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "year": "空白の期間",
+              "icon": "clock",
+              "title": "18年間",
+              "sub": "並ぶアニメ作品が",
+              "sub2": "現れず",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "year": "第82回",
+              "icon": "film",
+              "title": "2作目の候補",
+              "sub": "カールじいさんの",
+              "sub2": "空飛ぶ家",
+              "color": "#38BDF8",
+              "beat": 0
+            }
+          ],
+          "footer": "18年間ただ1作、アニメ唯一の作品賞候補！"
+        }
+      }
+    ]
+  },
+  "mov-bollywood-origin": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "film",
+        "color": "#FFDA4D",
+        "secondary": "#FB923C",
+        "leftBadge": "インド映画",
+        "rightBadge": "ムンバイの旧称",
+        "stat": "ボ＝ボンベイ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "building",
+              "word": "Bombay",
+              "meaning": "ボンベイ",
+              "lang": "頭文字の B だけ",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "film",
+              "word": "Hollywood",
+              "meaning": "ハリウッド",
+              "lang": "映画の都",
+              "color": "#38BDF8",
+              "beat": 0
+            }
+          ],
+          "resultTag": "BとHollywoodを合わせた造語",
+          "result": "Bollywood",
+          "resultSub": "ボンベイ＝インド最大の商業都市ムンバイの旧称"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "≠",
+          "left": {
+            "badge": "ボリウッド",
+            "icon": "film",
+            "title": "ヒンディー語映画",
+            "big": "ムンバイ拠点",
+            "desc": "映画産業を指す俗称",
+            "color": "#FB923C",
+            "beat": 0
+          },
+          "right": {
+            "badge": "インド映画すべて",
+            "icon": "globe",
+            "title": "言語ごとに別産業",
+            "big": "全部ではない",
+            "desc": "言語ごとに映画産業がある",
+            "color": "#38BDF8",
+            "beat": 1
+          },
+          "footer": "ボリウッド＝インド映画全体、ではない！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            79.0,
+            16.0
+          ],
+          "scale": 1000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "pacific",
+          "insetFocus": [
+            78.5,
+            17.0
+          ],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {
+              "name": "India",
+              "color": "#B45309"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 77.0,
+              "lat": 23.5,
+              "text": "インド",
+              "color": "#FDE68A",
+              "size": 20
+            }
+          ],
+          "pins": [
+            {
+              "lon": 72.88,
+              "lat": 19.08,
+              "label": "ボリウッド",
+              "sub": "ムンバイ・ヒンディー語",
+              "color": "#FB923C",
+              "dx": -20,
+              "dy": 56,
+              "beat": 0
+            },
+            {
+              "lon": 79.0,
+              "lat": 17.4,
+              "label": "トリウッド",
+              "sub": "テルグ語圏の映画産業",
+              "color": "#38BDF8",
+              "dx": 112,
+              "dy": -44,
+              "beat": 0
+            },
+            {
+              "lon": 80.27,
+              "lat": 13.08,
+              "label": "コリウッド",
+              "sub": "タミル語圏・チェンナイ",
+              "color": "#FFDA4D",
+              "dx": 104,
+              "dy": 36,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "コリウッドはスタジオ街コダンバッカムにちなむ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "mov-cameo-appearance": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "crystal",
+        "color": "#FFDA4D",
+        "secondary": "#F472B6",
+        "leftBadge": "チョイ役で登場",
+        "rightBadge": "語源は宝飾品",
+        "stat": "浮き彫りの装飾品"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 1,
+          "fromTag": "浮き彫りの宝飾品",
+          "fromText": "カメオ",
+          "fromSub": "貝殻やメノウに横顔",
+          "toTag": "映画用語",
+          "toText": "カメオ出演！",
+          "toSub": "短くても目を引く役",
+          "explainTitle": "遠目からでもすぐ見分けられる！",
+          "explainSub": "その特徴が、短い特別出演の名前に"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "代表例",
+              "icon": "clapper",
+              "title": "アルフレッド・ヒッチコック",
+              "sub": "自作のほとんどに顔を出した監督",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "登場の仕方",
+              "icon": "person",
+              "title": "通行人などとして出演",
+              "sub": "ごく短時間だけ画面に登場",
+              "color": "#F472B6",
+              "beat": 0
+            },
+            {
+              "badge": "観客の楽しみ",
+              "icon": "eye",
+              "title": "監督はどこに出てくる？",
+              "sub": "監督を探す楽しみも生まれた",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "カメオ",
+            "sub": "出演の代表例",
+            "icon": "star"
+          },
+          "nodes": [
+            {
+              "tag": "映画監督",
+              "title": "ヒッチコック",
+              "sub": "自作のほとんどに",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "マーベル原作者",
+              "title": "スタン・リー",
+              "sub": "毎回のように登場",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "tag": "共通点",
+              "title": "抜群の存在感",
+              "sub": "まさにカメオ！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "mov-ghostbusters-marshmallow": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "warning",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "ニューヨーク",
+        "rightBadge": "ステイ・パフト",
+        "stat": "マシュマロマン"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "要求",
+              "icon": "warning",
+              "title": "破壊者の姿を思い浮かべろ",
+              "sub": "破壊神ゴーザが隊員たちに迫る",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "badge": "仕組み",
+              "icon": "brain",
+              "title": "思い浮かべた姿のまま出現",
+              "sub": "想像した姿で破壊者が現れる",
+              "color": "#A78BFA",
+              "beat": 1
+            },
+            {
+              "badge": "結果",
+              "icon": "building",
+              "title": "その破壊者が街を襲う！",
+              "sub": "恐ろしいゴーザの仕組み",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "レイの想像",
+            "icon": "heart",
+            "title": "一番無害なもの",
+            "sub": "お菓子のマスコット",
+            "note": "安全なはずが…",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "現れたのは",
+            "icon": "warning",
+            "title": "高層ビル級の巨人",
+            "sub": "巨大マシュマロマン",
+            "note": "ニューヨークに出現！",
+            "color": "#FFDA4D"
+          },
+          "footer": "一番安全なはずの想像が、最大のピンチに！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "person",
+          "iconColor": "#F8FAFC",
+          "iconAccent": "#38BDF8",
+          "subjectLabel": "ステイ・パフト",
+          "callouts": [
+            {
+              "title": "セーラー帽",
+              "sub": "かわいいマスコット",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "ビルの間を闊歩",
+              "sub": "強烈なインパクト",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "title": "80年代の代表作",
+              "sub": "コメディ×特撮",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "mov-godzilla-1954-weapon": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "flask",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "オキシジェン",
+        "rightBadge": "デストロイヤー",
+        "stat": "酸素を破壊するもの"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "drop",
+              "word": "オキシジェン",
+              "meaning": "酸素",
+              "lang": "英語",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "bolt",
+              "word": "デストロイヤー",
+              "meaning": "破壊するもの",
+              "lang": "英語",
+              "color": "#FB7185",
+              "beat": 0
+            }
+          ],
+          "resultTag": "芹沢博士の恐ろしい発明",
+          "result": "酸素を破壊するもの",
+          "resultSub": "水中の酸素を一瞬で破壊し生物を窒息・溶解"
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            139.8,
+            35.45
+          ],
+          "scale": 20000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [
+            139.82,
+            35.45
+          ],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {
+              "name": "東京都",
+              "color": "#1E3A5F"
+            },
+            {
+              "name": "神奈川県",
+              "color": "#1E3A5F"
+            },
+            {
+              "name": "千葉県",
+              "color": "#1E3A5F"
+            }
+          ],
+          "zones": [
+            {
+              "lon": 139.82,
+              "lat": 35.45,
+              "radiusPx": 60,
+              "color": "#38BDF8",
+              "label": "東京湾",
+              "labelDy": -26,
+              "beat": 0
+            }
+          ],
+          "pins": [
+            {
+              "lon": 139.8,
+              "lat": 35.42,
+              "label": "東京湾の海底",
+              "sub": "ここでゴジラに使用",
+              "color": "#FFDA4D",
+              "dx": 120,
+              "dy": 70,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "兵器としての悪用を恐れた芹沢博士",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "text": "発明の秘密とともに海底へ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "ゴジラ",
+            "sub": "1954年",
+            "icon": "film"
+          },
+          "nodes": [
+            {
+              "tag": "監督",
+              "title": "本多猪四郎",
+              "sub": "初代『ゴジラ』",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "特技監督",
+              "title": "円谷英二",
+              "sub": "日本特撮の原点",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "tag": "描いたもの",
+              "title": "科学の怖さ",
+              "sub": "70年以上語り継ぐ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "mov-jazz-singer-talkie": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "vinyl",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "1927年公開",
+        "rightBadge": "トーキー時代へ",
+        "stat": "ジャズ・シンガー"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "film",
+              "title": "映像",
+              "sub": "スクリーンに映す映画",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "vinyl",
+              "title": "レコード盤",
+              "sub": "ヴァイタフォン方式で同期",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "mic",
+              "title": "歌声と一部のセリフに音声",
+              "sub": "主演アル・ジョルソンの歌声",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "実は…",
+            "icon": "film",
+            "title": "全編ではない",
+            "sub": "パート・トーキー",
+            "note": "音声付きは一部だけ",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "それでも",
+            "icon": "trophy",
+            "title": "空前の大ヒット",
+            "sub": "興行的に大成功",
+            "note": "世界中に衝撃！",
+            "color": "#FFDA4D"
+          },
+          "footer": "全編に音がなくても、空前の興行的成功！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1927年",
+              "icon": "trophy",
+              "title": "空前の成功",
+              "sub": "『ジャズ・シンガー』",
+              "sub2": "が大ヒット",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "これを機に",
+              "icon": "soundwave",
+              "title": "音響設備が普及",
+              "sub": "世界中の",
+              "sub2": "映画館へ",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "名ゼリフ",
+              "icon": "mic",
+              "title": "日本語訳は",
+              "sub": "「お楽しみは",
+              "sub2": "これからだ」",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "映画が声を出し、トーキーの時代が幕を開けた！"
+        }
+      }
+    ]
+  },
+  "mov-jurassic-park-amber": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bug",
+        "color": "#F59E0B",
+        "secondary": "#34D399",
+        "leftBadge": "恐竜のDNA",
+        "rightBadge": "樹液の化石",
+        "stat": "琥珀の中の蚊"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "樹液が化石に＝琥珀",
+              "sub": "蚊を閉じ込めた太古の樹液",
+              "depth": "琥珀",
+              "color": "#B45309",
+              "ratio": 1.0,
+              "beat": 1
+            },
+            {
+              "label": "樹液に捕らわれた蚊",
+              "sub": "恐竜の血を吸った太古の蚊",
+              "depth": "蚊",
+              "color": "#92400E",
+              "ratio": 1.0,
+              "beat": 0
+            },
+            {
+              "label": "蚊の体内に残る恐竜の血",
+              "sub": "ここから恐竜のDNAを取り出す！",
+              "depth": "DNA",
+              "color": "#7C2D12",
+              "ratio": 1.15,
+              "beat": 1
+            }
+          ],
+          "movers": [
+            {
+              "icon": "dna",
+              "x": 350,
+              "fromY": 300,
+              "toY": 262,
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "琥珀の中の蚊の血から恐竜のDNAを抽出！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "dna",
+              "title": "恐竜のDNA",
+              "sub": "琥珀の蚊から取り出す",
+              "color": "#F59E0B",
+              "beat": 0
+            },
+            {
+              "icon": "flask",
+              "title": "カエルの遺伝子",
+              "sub": "足りない部分を補う",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "icon": "bone",
+              "title": "恐竜が復活！",
+              "sub": "原作はマイケル・クライトンの小説",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "現実",
+            "icon": "bone",
+            "title": "化石の骨や歯",
+            "big": "DNAは分解",
+            "desc": "基本的に残っていない",
+            "color": "#94A3B8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "作中の設定",
+            "icon": "bug",
+            "title": "琥珀の中の蚊",
+            "big": "巧みな発想",
+            "desc": "観客をわくわくさせた",
+            "color": "#F59E0B",
+            "beat": 1
+          },
+          "footer": "だからこそ光った「琥珀の蚊」のアイデア！"
+        }
+      }
+    ]
+  },
+  "mov-kamata-koushinkyoku-stairs": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "clapper",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "大部屋俳優ヤス",
+        "rightBadge": "池田屋の大階段",
+        "stat": "階段落ち"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "『蒲田行進曲』の人間模様",
+          "bigScore": "銀ちゃん＆ヤス",
+          "scoreSub": "落ち目のスターと彼を慕う大部屋俳優",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "スター・銀ちゃん",
+              "v": "風間杜夫",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "k": "大部屋俳優・ヤス",
+              "v": "平田満",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "k": "女優・小夏",
+              "v": "松坂慶子",
+              "color": "#F472B6",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "撮影シーン",
+              "icon": "clapper",
+              "title": "時代劇「新選組」の池田屋襲撃",
+              "sub": "クライマックスの撮影",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "舞台",
+              "icon": "building",
+              "title": "高さ十数メートルの大階段",
+              "sub": "池田屋襲撃の舞台",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "badge": "大技",
+              "icon": "warning",
+              "title": "斬られて転がり落ちる",
+              "sub": "危険な「階段落ち」に挑む",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "japan",
+          "center": [
+            139.7,
+            35.565
+          ],
+          "scale": 42000,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "japan",
+          "insetFocus": [
+            139.716,
+            35.562
+          ],
+          "insetPos": "tl",
+          "highlightPrefectures": [
+            {
+              "name": "東京都",
+              "color": "#1E3A5F"
+            }
+          ],
+          "pins": [
+            {
+              "lon": 139.716,
+              "lat": 35.562,
+              "label": "蒲田駅",
+              "sub": "曲が発車メロディーに",
+              "color": "#FFDA4D",
+              "dx": -120,
+              "dy": -70,
+              "beat": 1
+            }
+          ],
+          "chips": [
+            {
+              "text": "題名はかつての松竹蒲田撮影所の所歌から",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "text": "今は蒲田駅の発車メロディーにも",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "mov-macguffin-hitchcock": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "film",
+        "color": "#FFDA4D",
+        "secondary": "#A78BFA",
+        "leftBadge": "ヒッチコック",
+        "rightBadge": "映画用語",
+        "stat": "マクガフィン"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "／",
+          "steps": [
+            {
+              "icon": "crystal",
+              "title": "泥棒が狙う宝石",
+              "sub": "登場人物には極めて重要",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "letter",
+              "title": "スパイが追う秘密書類",
+              "sub": "これも物語を動かす目標",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "eye",
+              "title": "観客には中身は何でもいい",
+              "sub": "物語は同じように進む",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "小話",
+              "icon": "train",
+              "title": "列車の荷物",
+              "sub": "ヒッチコックが",
+              "sub2": "紹介した小話",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "中身は？",
+              "icon": "paw",
+              "title": "ライオンを捕る",
+              "sub": "高地で使う道具",
+              "sub2": "という荷物",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "year": "オチ",
+              "icon": "mountain",
+              "title": "でも高地には",
+              "sub": "ライオンは",
+              "sub2": "いない！",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "とぼけた小話でこの言葉を紹介した"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "≠",
+          "left": {
+            "badge": "マクガフィン",
+            "icon": "film",
+            "title": "光るアタッシュケース",
+            "big": "物語を動かす",
+            "desc": "『パルプ・フィクション』",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "チェーホフの銃",
+            "icon": "warning",
+            "title": "序盤の小道具",
+            "big": "必ず使う",
+            "desc": "別の考え方",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "似た用語と混同しないように！"
+        }
+      }
+    ]
+  },
+  "mov-pulp-fiction-origin": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "book",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "20世紀前半",
+        "rightBadge": "大衆娯楽雑誌",
+        "stat": "パルプ・マガジン"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "パルプ・マガジン",
+            "icon": "book",
+            "title": "木材パルプ紙",
+            "big": "粗悪で安い",
+            "desc": "20世紀前半のアメリカ",
+            "color": "#FB923C",
+            "beat": 0
+          },
+          "right": {
+            "badge": "高級雑誌",
+            "icon": "star",
+            "title": "光沢紙の雑誌",
+            "big": "高級",
+            "desc": "パルプ・マガジンと対照的",
+            "color": "#38BDF8",
+            "beat": 1
+          },
+          "footer": "安い紙の雑誌、それが「パルプ」！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "book",
+              "title": "パルプ・マガジン",
+              "sub": "安い紙の大衆雑誌",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "bolt",
+              "title": "犯罪小説やSF",
+              "sub": "通俗的な読み物",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "icon": "film",
+              "title": "パルプ・フィクション",
+              "sub": "果肉ではなく出版のジャンル用語",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "構成",
+              "icon": "film",
+              "title": "時系列シャッフル",
+              "sub": "複数の犯罪",
+              "sub2": "エピソードを描く",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "1994年",
+              "icon": "trophy",
+              "title": "カンヌ最高賞",
+              "sub": "この映画が",
+              "sub2": "受賞",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "year": "90年代",
+              "icon": "star",
+              "title": "時代の象徴",
+              "sub": "90年代",
+              "sub2": "インディーズ映画",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "安い雑誌の名を冠した映画が名作に！"
+        }
+      }
+    ]
+  },
+  "mov-razzie-awards": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "trophy",
+        "color": "#F472B6",
+        "secondary": "#FFDA4D",
+        "leftBadge": "最低映画を選ぶ",
+        "rightBadge": "パロディ賞",
+        "stat": "ラジー賞"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "ゴールデンラズベリー賞（ラジー賞）",
+          "bigScore": "1981年〜",
+          "scoreSub": "アカデミー賞のパロディとして誕生",
+          "color": "#F472B6",
+          "rows": [
+            {
+              "k": "主な部門",
+              "v": "最低作品賞・最低主演男優賞",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "k": "発表",
+              "v": "アカデミー賞の前夜",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "ball",
+              "title": "ラズベリー",
+              "sub": "ゴルフボール大",
+              "color": "#F472B6",
+              "beat": 0
+            },
+            {
+              "icon": "film",
+              "title": "フィルム缶",
+              "sub": "その上に載せる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "trophy",
+              "title": "金色に塗っただけ",
+              "sub": "あえての安価な造り",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＆",
+          "left": {
+            "badge": "呼び名",
+            "icon": "soundwave",
+            "title": "Razzies",
+            "big": "ブーイング",
+            "desc": "を表す俗語とも掛ける",
+            "color": "#F472B6",
+            "beat": 0
+          },
+          "right": {
+            "badge": "話題",
+            "icon": "person",
+            "title": "大物俳優",
+            "big": "自ら受け取りに",
+            "desc": "例：ハル・ベリー",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "最低の称号さえ笑いに変えるユーモア"
+        }
+      }
+    ]
+  },
+  "mov-roman-holiday-mouth-of-truth": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "hand",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "ローマの名所",
+        "rightBadge": "名場面の舞台",
+        "stat": "真実の口"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "regional",
+          "center": [
+            12.6,
+            42.2
+          ],
+          "scale": 2600,
+          "zoomFrom": 0.88,
+          "zoomTo": 1.0,
+          "inset": "atlantic",
+          "insetFocus": [
+            12.48,
+            41.89
+          ],
+          "insetPos": "tl",
+          "highlightCountries": [
+            {
+              "name": "Italy",
+              "color": "#15803D"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 11.2,
+              "lat": 44.4,
+              "text": "イタリア",
+              "color": "#FFFFFF",
+              "size": 20
+            }
+          ],
+          "pins": [
+            {
+              "lon": 12.4816,
+              "lat": 41.8881,
+              "label": "真実の口（ローマ）",
+              "sub": "教会の壁にある石像",
+              "color": "#FFDA4D",
+              "dx": -40,
+              "dy": 70,
+              "beat": 0
+            }
+          ],
+          "chips": [
+            {
+              "text": "海神の顔を彫った円盤状の石像",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "text": "嘘つきが手を入れると噛み切られる",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "記者ジョー",
+              "icon": "hand",
+              "title": "口に手を入れる",
+              "sub": "真実の口に",
+              "sub2": "手を差し入れ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "次の瞬間",
+              "icon": "warning",
+              "title": "手を失ったふり",
+              "sub": "王女アンを",
+              "sub2": "驚かせる",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "演出",
+              "icon": "clapper",
+              "title": "即興の名場面",
+              "sub": "映画史に",
+              "sub2": "語り継がれる",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "即興的な演出が、映画史に残る名場面に"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "名作『ローマの休日』",
+          "bigScore": "1日だけの恋",
+          "scoreSub": "王女アンと新聞記者ジョーの物語",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "ヘプバーン",
+              "v": "アカデミー主演女優賞",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "k": "この作品は",
+              "v": "ヘプバーンの初主演作",
+              "color": "#F472B6",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "mov-snow-white-1937": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "star",
+        "color": "#FFDA4D",
+        "secondary": "#F472B6",
+        "leftBadge": "1937年",
+        "rightBadge": "世界初",
+        "stat": "『白雪姫』"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "当時",
+            "icon": "film",
+            "title": "アニメは短編のみ",
+            "sub": "とされていた時代",
+            "note": "当時の常識",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "ディズニーの挑戦",
+            "icon": "star",
+            "title": "テクニカラーの長編",
+            "sub": "約4年と巨額の予算",
+            "note": "✓ ウォルト初の長編",
+            "color": "#FFDA4D"
+          },
+          "footer": "短編だけの時代に、長編で勝負！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "公開前",
+              "icon": "warning",
+              "title": "「ディズニーの道楽」",
+              "sub": "周囲から危ぶまれる",
+              "color": "#94A3B8",
+              "beat": 0
+            },
+            {
+              "badge": "1937年12月",
+              "icon": "film",
+              "title": "『白雪姫』公開",
+              "sub": "世界初のカラー長編アニメ",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "badge": "結果",
+              "icon": "trophy",
+              "title": "歴史的な大ヒット",
+              "sub": "無謀と言われた挑戦が成功",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "trophy",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#F472B6",
+          "subjectLabel": "特別名誉賞の像",
+          "callouts": [
+            {
+              "title": "通常の像1体",
+              "sub": "第11回アカデミー賞",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "小さな像7体",
+              "sub": "通常の1体とセット",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "7人のこびと",
+              "sub": "にちなんだ粋な形",
+              "color": "#F472B6",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "mov-star-wars-episode-4": {
+    "v2": true,
+    "skin": "marquee",
+    "bgmStyle": "pop",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "rocket",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "1977年公開",
+        "rightBadge": "第1作",
+        "stat": "エピソード4"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "1977年 当初の題名",
+            "icon": "film",
+            "title": "『スター・ウォーズ』",
+            "sub": "題名はただこれだけ",
+            "note": "第1作",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "のちに",
+            "icon": "star",
+            "title": "エピソード4",
+            "sub": "サーガの中盤に位置づけ",
+            "note": "✓ 『新たなる希望』",
+            "color": "#FFDA4D"
+          },
+          "footer": "第1作なのに、物語の途中から始まった！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1977年〜",
+              "icon": "star",
+              "title": "エピソード4〜6",
+              "sub": "旧3部作",
+              "sub2": "第1作はここ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "1999年〜",
+              "icon": "film",
+              "title": "エピソード1〜3",
+              "sub": "前日譚",
+              "sub2": "物語の前の話",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "2015年〜",
+              "icon": "rocket",
+              "title": "エピソード7〜9",
+              "sub": "続編",
+              "sub2": "物語のその後",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "公開順と物語の順番が異なる！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "公開順",
+            "icon": "film",
+            "title": "4→5→6→1→2→3",
+            "big": "過去が明かされる",
+            "desc": "後から驚きを味わえる",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "時系列順",
+            "icon": "clock",
+            "title": "1→2→3→4→5→6",
+            "big": "アナキンから",
+            "desc": "若き日から順に追える",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "観る順番も楽しみのひとつ"
+        }
+      }
+    ]
   }
 }

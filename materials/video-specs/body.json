@@ -1559,5 +1559,1878 @@
         }
       }
     ]
+  },
+  "bdy-apoptosis-fingers-separation": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "hand",
+        "color": "#FB7185",
+        "secondary": "#38BDF8",
+        "leftBadge": "最初はミトン型",
+        "rightBadge": "自ら消える細胞",
+        "stat": "アポトーシス"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "はじめの手",
+            "icon": "hand",
+            "title": "ミトンの形",
+            "sub": "指の間がつながる",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "成長の途中",
+            "icon": "hand",
+            "title": "1本ずつの指",
+            "sub": "水かきの細胞が消える",
+            "note": "✓ 指が1本ずつ現れる",
+            "color": "#FFDA4D"
+          },
+          "footer": "水かき部分の細胞が消えて指が分かれる"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "アポトーシス",
+            "icon": "dna",
+            "title": "設計図どおり",
+            "big": "自ら死ぬ",
+            "desc": "不要な細胞が静かに消える",
+            "color": "#34D399",
+            "beat": 0
+          },
+          "right": {
+            "badge": "壊死",
+            "icon": "warning",
+            "title": "けがで壊れる",
+            "big": "炎症あり",
+            "desc": "細胞が壊れてしまう",
+            "color": "#FB7185",
+            "beat": 1
+          },
+          "footer": "周りに炎症を起こさないのが特徴"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 0.01,
+          "fromTag": "ギリシャ語の意味",
+          "fromText": "木の葉が落ちる",
+          "fromSub": "枯れて自然に散る様子",
+          "toTag": "体の仕組みの名前",
+          "toText": "アポトーシス",
+          "toSub": "プログラム細胞死",
+          "explainTitle": "指づくりや免疫細胞の選別にも活躍！",
+          "explainSub": "体づくりに欠かせない仕組み"
+        }
+      }
+    ]
+  },
+  "bdy-calf-second-heart": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "heart",
+        "color": "#FB7185",
+        "secondary": "#38BDF8",
+        "leftBadge": "第二の心臓",
+        "rightBadge": "血液を押し戻す",
+        "stat": "ふくらはぎ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "person",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FB7185",
+          "subjectLabel": "立っている時の足元",
+          "callouts": [
+            {
+              "title": "重力で下にたまる",
+              "sub": "足の静脈の血液が下へ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "静脈は血圧が低い",
+              "sub": "心臓の力だけでは弱い",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "title": "押し上げにくい",
+              "sub": "上へ戻すのがひと苦労",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "runner",
+              "title": "筋肉が縮む・ゆるむ",
+              "sub": "歩くたび静脈をしぼる",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "icon": "check",
+              "title": "静脈の逆流防止弁",
+              "sub": "血液を上向きにだけ通す",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "icon": "heart",
+              "title": "筋ポンプ作用",
+              "sub": "血液を上へ上へと心臓へ送り返す",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "座りっぱなし",
+            "icon": "person",
+            "title": "筋肉が動かない",
+            "sub": "ポンプが働きにくい",
+            "note": "血液が足元に残る",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "その結果",
+            "icon": "drop",
+            "title": "足がむくむ",
+            "sub": "血流を支えていた証拠",
+            "note": "✓ 筋肉が動いてこそ働く",
+            "color": "#FFDA4D"
+          },
+          "footer": "ふくらはぎが足の血流を支えている！"
+        }
+      }
+    ]
+  },
+  "bdy-coccyx-cuckoo-etymology": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bird",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "尾骨＝coccyx",
+        "rightBadge": "語源は鳥の名前",
+        "stat": "カッコウ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 0.01,
+          "fromTag": "古代ギリシャ語",
+          "fromText": "kokkyx",
+          "fromSub": "カッコウの意味",
+          "toTag": "英語の尾骨",
+          "toText": "coccyx",
+          "toSub": "背骨の一番下の骨",
+          "explainTitle": "骨の形を身近な鳥に重ねた名前！",
+          "explainSub": "名付けたのは古代の解剖学者たち"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "≒",
+          "left": {
+            "badge": "横から見た尾骨",
+            "icon": "bone",
+            "title": "先端が曲がる",
+            "big": "緩やかな曲線",
+            "desc": "背骨の一番下の骨",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "カッコウ",
+            "icon": "bird",
+            "title": "くちばしの形",
+            "big": "そっくり！",
+            "desc": "「カッコー」と鳴く鳥",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "形が似ていて鳥の名前が骨の名前に"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "bone",
+          "iconColor": "#E2E8F0",
+          "iconAccent": "#38BDF8",
+          "subjectLabel": "尾骨（coccyx）",
+          "callouts": [
+            {
+              "title": "しっぽの名残",
+              "sub": "とされる背骨の末端",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "数個の骨が合体",
+              "sub": "小さな骨がくっつく",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "ヒトは小さく短く",
+              "sub": "動物では尻尾の部分",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "bdy-earwax-type-gene": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "ear",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "カサカサ型",
+        "rightBadge": "しっとり型",
+        "stat": "1つの遺伝子"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "耳あか",
+            "sub": "2種類の型",
+            "icon": "ear"
+          },
+          "nodes": [
+            {
+              "tag": "乾いた型",
+              "title": "カサカサ",
+              "sub": "乾いた耳あか",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "tag": "湿った型",
+              "title": "しっとり",
+              "sub": "湿った耳あか",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "決め手は？",
+              "title": "生まれつき",
+              "sub": "土地や食事ではない",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "dna",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "ABCC11遺伝子",
+          "callouts": [
+            {
+              "title": "2006年に解明",
+              "sub": "長崎大学などの研究",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "わずか1か所",
+              "sub": "遺伝子の違いで決まる",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "title": "耳あかの型",
+              "sub": "カサカサかしっとりか",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "map",
+          "scope": "world",
+          "center": [
+            60,
+            20
+          ],
+          "scale": 118,
+          "zoomFrom": 0.9,
+          "zoomTo": 1.0,
+          "highlightCountries": [
+            {
+              "name": "Japan",
+              "color": "#FFDA4D"
+            },
+            {
+              "name": "China",
+              "color": "#FFDA4D"
+            },
+            {
+              "name": "Korea",
+              "color": "#FFDA4D"
+            },
+            {
+              "name": "Mongolia",
+              "color": "#FFDA4D"
+            },
+            {
+              "name": "Taiwan",
+              "color": "#FFDA4D"
+            }
+          ],
+          "labels": [
+            {
+              "lon": 108,
+              "lat": 50,
+              "text": "東アジア",
+              "color": "#FEF08A",
+              "size": 20
+            }
+          ],
+          "chips": [
+            {
+              "text": "乾いた型：日本人を含む東アジアに多い",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "text": "湿った型：世界の多くの地域で多数派",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "bdy-enteric-nervous-system-second-brain": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "brain",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "第二の脳",
+        "rightBadge": "神経細胞 数億個",
+        "stat": "腸（消化管）"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "brain",
+          "iconColor": "#FB7185",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "腸管神経系",
+          "callouts": [
+            {
+              "title": "消化管の壁に",
+              "sub": "広がる神経の網",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "神経細胞 数億個",
+              "sub": "巨大なネットワーク",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "自分で調節",
+              "sub": "脳とは別に腸を動かす",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "wave",
+              "title": "蠕動運動",
+              "sub": "食べ物を先へ送る",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "drop",
+              "title": "消化液を出す",
+              "sub": "分泌も腸が自ら調節",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "icon": "brain",
+              "title": "第二の脳と呼ばれる理由",
+              "sub": "脳に聞かなくても消化が進む",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "⇄",
+          "left": {
+            "badge": "脳",
+            "icon": "brain",
+            "title": "緊張する",
+            "big": "双方向",
+            "desc": "迷走神経などでつながる",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "腸",
+            "icon": "warning",
+            "title": "お腹が痛くなる",
+            "big": "脳腸相関",
+            "desc": "緊張が腸に表れる",
+            "color": "#FB7185",
+            "beat": 1
+          },
+          "footer": "脳と腸は双方向にやり取りしている"
+        }
+      }
+    ]
+  },
+  "bdy-esophagus-peristalsis-upside-down": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "wave",
+        "color": "#FB7185",
+        "secondary": "#38BDF8",
+        "leftBadge": "逆立ちでも",
+        "rightBadge": "食道の筋肉の波",
+        "stat": "蠕動運動"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "①",
+              "icon": "tooth",
+              "title": "食べ物を飲み込む",
+              "sub": "食道へ送り込まれる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "②",
+              "icon": "gear",
+              "title": "筋肉が上から下へ縮む",
+              "sub": "食道の壁が順番に収縮",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "badge": "③",
+              "icon": "wave",
+              "title": "波打つ蠕動運動",
+              "sub": "ミミズが進む動きにたとえられる",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "よくある想像",
+            "icon": "warning",
+            "title": "重力で落ちる？",
+            "sub": "落ちるのを待つだけ",
+            "note": "✕ 実は違う",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "実際の食道",
+            "icon": "check",
+            "title": "筋肉で押し送る",
+            "sub": "向きは関係なし",
+            "note": "✓ 逆さまでも胃へ届く",
+            "color": "#FFDA4D"
+          },
+          "footer": "重力に頼らず筋肉で押し送る仕組み"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "蠕動運動",
+            "sub": "筋肉の波",
+            "icon": "wave"
+          },
+          "nodes": [
+            {
+              "tag": "無重力の宇宙",
+              "title": "宇宙でも",
+              "sub": "飲み込んだ物は胃へ",
+              "color": "#818CF8",
+              "beat": 0
+            },
+            {
+              "tag": "胃",
+              "title": "胃でも",
+              "sub": "同じ波が起こる",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "tag": "腸",
+              "title": "腸でも",
+              "sub": "先へと送り出す",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "bdy-hyoid-floating-bone": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "bone",
+        "color": "#E2E8F0",
+        "secondary": "#FB7185",
+        "leftBadge": "関節なし",
+        "rightBadge": "筋肉で支える",
+        "stat": "舌骨"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "bone",
+          "iconColor": "#E2E8F0",
+          "iconAccent": "#38BDF8",
+          "subjectLabel": "舌骨",
+          "callouts": [
+            {
+              "title": "あごの下",
+              "sub": "のどとの間にある",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "U字形の骨",
+              "sub": "小さな骨",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "宙に浮いたよう",
+              "sub": "ほかの骨と関節なし",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "舌骨",
+            "sub": "U字形の骨",
+            "icon": "bone"
+          },
+          "nodes": [
+            {
+              "tag": "隣の骨",
+              "title": "関節なし",
+              "sub": "骨とつながらない ✕",
+              "color": "#94A3B8",
+              "beat": 0
+            },
+            {
+              "tag": "支える",
+              "title": "首の筋肉",
+              "sub": "舌骨を支える",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "tag": "支えられる",
+              "title": "舌の付け根",
+              "sub": "下から支える土台",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "≒",
+          "parts": [
+            {
+              "icon": "letter",
+              "word": "Υ",
+              "meaning": "ウプシロン",
+              "lang": "ギリシャ文字",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "bone",
+              "word": "hyoid",
+              "meaning": "舌骨の英語名",
+              "lang": "形が似ている",
+              "color": "#FB7185",
+              "beat": 0
+            }
+          ],
+          "resultTag": "日本語では",
+          "result": "舌の骨＝舌骨",
+          "resultSub": "名前の通り舌と深く関わる骨"
+        }
+      }
+    ]
+  },
+  "bdy-lysozyme-tears-saliva": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "drop",
+        "color": "#38BDF8",
+        "secondary": "#34D399",
+        "leftBadge": "涙や唾液",
+        "rightBadge": "細菌を溶かす",
+        "stat": "リゾチーム"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1922年",
+              "icon": "drop",
+              "title": "自分の鼻汁",
+              "sub": "風邪をひいた時",
+              "sub2": "細菌を溶かした",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "大発見",
+              "icon": "microscope",
+              "title": "リゾチーム",
+              "sub": "細菌を溶かす",
+              "sub2": "酵素を発見",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "year": "6年後",
+              "icon": "flask",
+              "title": "ペニシリン",
+              "sub": "さらに6年後に",
+              "sub2": "フレミングが発見",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "ペニシリンより先のフレミングの大発見"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "drop",
+              "word": "lysis",
+              "meaning": "溶かす",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "flask",
+              "word": "enzyme",
+              "meaning": "酵素",
+              "color": "#34D399",
+              "beat": 0
+            }
+          ],
+          "resultTag": "組み合わせた名前",
+          "result": "リゾチーム",
+          "resultSub": "細菌の細胞壁を分解して溶かす"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "抗菌酵素",
+            "sub": "天然の抗菌剤",
+            "icon": "drop"
+          },
+          "nodes": [
+            {
+              "tag": "涙",
+              "title": "目を守る",
+              "sub": "目の粘膜を守る",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "唾液",
+              "title": "口を守る",
+              "sub": "口の粘膜を守る",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "tag": "体の入り口",
+              "title": "門番の役目",
+              "sub": "菌が入りやすい場所",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "bdy-mitochondrial-dna-mother": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "dna",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "エネルギー工場",
+        "rightBadge": "独自のDNA",
+        "stat": "母親からだけ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "bolt",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#FB7185",
+          "subjectLabel": "ミトコンドリア",
+          "callouts": [
+            {
+              "title": "エネルギー工場",
+              "sub": "細胞の中の小さな工場",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "独自のDNA",
+              "sub": "細胞核とは別に持つ",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "title": "珍しい特徴",
+              "sub": "もう一つのDNA",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "精子",
+            "icon": "cross",
+            "title": "持ち込んだ分",
+            "big": "分解される",
+            "desc": "受精卵の中で速やかに",
+            "color": "#94A3B8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "卵子",
+            "icon": "check",
+            "title": "子のDNAは",
+            "big": "卵子由来",
+            "desc": "ほぼ全てが卵子から",
+            "color": "#FB7185",
+            "beat": 1
+          },
+          "footer": "だから母親からだけ受け継がれる"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "母から子へ",
+              "icon": "person",
+              "title": "母方の祖先をたどる",
+              "sub": "母から子へ受け継ぐ",
+              "sub2": "性質を使う",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "year": "人類共通",
+              "icon": "globe",
+              "title": "ミトコンドリア・イブ",
+              "sub": "人類共通の母系の祖先",
+              "sub2": "を探る研究で話題に",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "母から母へ受け継がれてきたDNA"
+        }
+      }
+    ]
+  },
+  "bdy-penfield-homunculus": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "hand",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "脳の担当面積",
+        "rightBadge": "ホムンクルス",
+        "stat": "手と唇・舌"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "手術中",
+              "icon": "brain",
+              "title": "脳を電気で刺激",
+              "sub": "脳神経外科医",
+              "sub2": "ペンフィールド",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "記録",
+              "icon": "scroll",
+              "title": "反応を記録",
+              "sub": "刺激した場所と",
+              "sub2": "体の反応する所",
+              "color": "#A78BFA",
+              "beat": 1
+            },
+            {
+              "year": "成果",
+              "icon": "brain",
+              "title": "脳の担当地図",
+              "sub": "どこがどこを",
+              "sub2": "担当するか判明",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "手術中の脳を刺激して作った地図"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "手・唇",
+            "icon": "hand",
+            "title": "脳の割り当て大",
+            "big": "巨大に描く",
+            "desc": "ひときわ大きい",
+            "color": "#FB7185",
+            "meter": 0.95,
+            "beat": 0
+          },
+          "right": {
+            "badge": "背中",
+            "icon": "person",
+            "title": "皮膚は広いのに",
+            "big": "小さく描く",
+            "desc": "とても小さい",
+            "color": "#94A3B8",
+            "meter": 0.15,
+            "beat": 1
+          },
+          "footer": "ホムンクルス＝ラテン語で「小人」"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "hand",
+              "title": "道具を操る指先",
+              "sub": "とても繊細に働く",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "mic",
+              "title": "話す・味わう唇と舌",
+              "sub": "とても繊細に働く",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "icon": "brain",
+              "title": "脳の広い領域が割かれる",
+              "sub": "だからホムンクルスで大きく描かれる",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "bdy-pupil-little-doll": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "eye",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "瞳孔＝pupil",
+        "rightBadge": "ラテン語が語源",
+        "stat": "小さな人形"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "person",
+              "word": "pupa",
+              "meaning": "少女・人形",
+              "lang": "ラテン語",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "spark",
+              "word": "「小さな」",
+              "meaning": "を意味する語尾",
+              "lang": "語尾を付ける",
+              "color": "#FB7185",
+              "beat": 0
+            }
+          ],
+          "resultTag": "ラテン語 pupilla",
+          "result": "小さな人形",
+          "resultSub": "「小さな女の子」も指す言葉"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "eye",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "人の瞳",
+          "callouts": [
+            {
+              "title": "自分の姿が映る",
+              "sub": "瞳をのぞき込むと",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "小さな人影",
+              "sub": "人形に見立てた",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "title": "瞳孔＝pupil",
+              "sub": "と呼ぶようになった",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "pupil",
+            "sub": "同じ語源",
+            "icon": "letter"
+          },
+          "nodes": [
+            {
+              "tag": "目の中の像",
+              "title": "瞳孔",
+              "sub": "瞳に映る小さな姿",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "tag": "もとの意味",
+              "title": "小さな子ども",
+              "sub": "を表す言葉",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "tag": "学ぶ子ども",
+              "title": "生徒",
+              "sub": "英語でもpupil",
+              "color": "#34D399",
+              "beat": 0
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "bdy-rh-blood-rhesus-monkey": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "drop",
+        "color": "#FB7185",
+        "secondary": "#FFDA4D",
+        "leftBadge": "Rh＋とRh−",
+        "rightBadge": "サルの英語名",
+        "stat": "アカゲザル"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "ABO式血液型",
+              "icon": "medal",
+              "title": "ラントシュタイナー",
+              "sub": "ABO式の発見で",
+              "sub2": "ノーベル賞を受賞",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "1940年",
+              "icon": "microscope",
+              "title": "Rh因子を発見",
+              "sub": "ウィーナーと共に",
+              "sub2": "新たな血液の因子",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ],
+          "footer": "ABO式の発見者が次に見つけた因子"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "注射",
+              "icon": "paw",
+              "title": "サルの赤血球をウサギへ",
+              "sub": "アカゲザルの赤血球を注射",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "badge": "抗体",
+              "icon": "flask",
+              "title": "ウサギが抗体を作る",
+              "sub": "その抗体で実験",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "badge": "発見",
+              "icon": "drop",
+              "title": "ヒトの赤血球にも反応",
+              "sub": "サルと共通の因子があった",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "Rhプラス",
+            "icon": "check",
+            "title": "因子がある",
+            "big": "因子あり",
+            "desc": "赤血球にRh因子",
+            "color": "#FB7185",
+            "beat": 0
+          },
+          "right": {
+            "badge": "Rhマイナス",
+            "icon": "cross",
+            "title": "因子がない",
+            "big": "因子なし",
+            "desc": "赤血球にRh因子なし",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "footer": "輸血ではABO式と並んで確かめる血液型"
+        }
+      }
+    ]
+  },
+  "bdy-semmelweis-handwashing": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "hand",
+        "color": "#38BDF8",
+        "secondary": "#34D399",
+        "leftBadge": "1847年",
+        "rightBadge": "手洗いを義務化",
+        "stat": "ゼンメルワイス"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "医師の病棟",
+            "icon": "warning",
+            "title": "産褥熱による",
+            "big": "死亡率が高い",
+            "desc": "医師が担当する病棟",
+            "color": "#FB7185",
+            "meter": 0.9,
+            "beat": 0
+          },
+          "right": {
+            "badge": "助産師の病棟",
+            "icon": "person",
+            "title": "比べると",
+            "big": "差は歴然",
+            "desc": "原因を探った",
+            "color": "#38BDF8",
+            "meter": 0.25,
+            "beat": 1
+          },
+          "footer": "同じウィーン総合病院なのに大きな差"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "解剖の直後",
+            "icon": "hand",
+            "title": "手を洗わずに",
+            "sub": "そのままお産を扱った",
+            "note": "病の原因に",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "1847年 義務化",
+            "icon": "drop",
+            "title": "塩素水で手洗い",
+            "sub": "医師たちに義務付けた",
+            "note": "✓ 死亡率が激減",
+            "color": "#34D399"
+          },
+          "footer": "手洗いで死亡率が劇的に下がった"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1847年",
+              "icon": "drop",
+              "title": "手洗いを導入",
+              "sub": "塩素水で",
+              "sub2": "死亡率を下げた",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "当時",
+              "icon": "warning",
+              "title": "理解されず",
+              "sub": "細菌が病気を",
+              "sub2": "起こすと知られず",
+              "color": "#94A3B8",
+              "beat": 0
+            },
+            {
+              "year": "今",
+              "icon": "heart",
+              "title": "母親たちの救世主",
+              "sub": "手指衛生の",
+              "sub2": "先駆者と称される",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "早すぎた発見は、のちに正しさを証明"
+        }
+      }
+    ]
+  },
+  "bdy-squid-eye-no-blind-spot": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "eye",
+        "color": "#38BDF8",
+        "secondary": "#FB7185",
+        "leftBadge": "ヒトには盲点",
+        "rightBadge": "配線が逆",
+        "stat": "イカ"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "eye",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "ヒトの目",
+          "callouts": [
+            {
+              "title": "視神経",
+              "sub": "網膜の内側を通る",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "1か所の出口",
+              "sub": "まとまって眼球の外へ",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "title": "盲点",
+              "sub": "光を感じる細胞がない",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "ヒト",
+            "icon": "person",
+            "title": "神経が網膜の内側",
+            "big": "盲点あり",
+            "desc": "網膜に出口の穴",
+            "color": "#94A3B8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "イカ・タコ",
+            "icon": "eye",
+            "title": "視細胞の後ろから",
+            "big": "盲点なし",
+            "desc": "網膜に穴が開かない",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "見た目は似ていても配線はまるで逆"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "person",
+              "title": "ヒトの目",
+              "sub": "脊椎動物の道筋で進化",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "eye",
+              "title": "イカの目",
+              "sub": "貝と同じ軟体動物の仲間",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "icon": "spark",
+              "title": "収れん進化",
+              "sub": "別々に進化して似たカメラ眼に",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "bdy-stethoscope-laennec": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "heart",
+        "color": "#FB7185",
+        "secondary": "#38BDF8",
+        "leftBadge": "1816年",
+        "rightBadge": "ラエンネック",
+        "stat": "聴診器"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "避けたいこと",
+            "icon": "ear",
+            "title": "胸に直接耳",
+            "sub": "患者の胸に耳を当てる",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "ラエンネックの工夫",
+            "icon": "scroll",
+            "title": "紙を丸めた筒",
+            "sub": "胸に当てて聴いた",
+            "note": "✓ 音がはっきり",
+            "color": "#FFDA4D"
+          },
+          "footer": "丸めた紙で心臓の音がはっきり聴こえた"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1816年",
+              "icon": "scroll",
+              "title": "紙の筒",
+              "sub": "丸めた紙で",
+              "sub2": "胸の音を聴く",
+              "color": "#94A3B8",
+              "beat": 0
+            },
+            {
+              "year": "その後",
+              "icon": "tree",
+              "title": "木製の筒",
+              "sub": "ラエンネックが",
+              "sub2": "聴診器を作る",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "year": "今",
+              "icon": "ear",
+              "title": "両耳で聴く形",
+              "sub": "改良が重ねられ",
+              "sub2": "定番の形に",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "紙の筒から木の聴診器へ"
+        }
+      },
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "＋",
+          "parts": [
+            {
+              "icon": "heart",
+              "word": "胸",
+              "meaning": "を表す言葉",
+              "lang": "ギリシャ語",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "icon": "eye",
+              "word": "調べる",
+              "meaning": "を表す言葉",
+              "lang": "ギリシャ語",
+              "color": "#38BDF8",
+              "beat": 0
+            }
+          ],
+          "resultTag": "英語の名前",
+          "result": "stethoscope",
+          "resultSub": "200年以上続く診察の相棒"
+        }
+      }
+    ]
+  },
+  "bdy-stomach-mucus-protection": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "drop",
+        "color": "#34D399",
+        "secondary": "#FB7185",
+        "leftBadge": "強い酸の胃液",
+        "rightBadge": "溶けない理由",
+        "stat": "粘液の層"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "＋",
+          "left": {
+            "badge": "塩酸",
+            "icon": "flask",
+            "title": "空腹時でも",
+            "big": "pH1〜2",
+            "desc": "強い酸性に保たれる",
+            "color": "#FB7185",
+            "beat": 0
+          },
+          "right": {
+            "badge": "ペプシン",
+            "icon": "gear",
+            "title": "タンパク質を",
+            "big": "分解する",
+            "desc": "胃の壁もタンパク質",
+            "color": "#A78BFA",
+            "beat": 1
+          },
+          "footer": "胃液は塩酸とペプシンを含む強い消化液"
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "近づく胃液の酸",
+              "sub": "重炭酸イオンが中和する",
+              "depth": "胃の中",
+              "color": "#BE123C",
+              "ratio": 0.9,
+              "beat": 1
+            },
+            {
+              "label": "粘液の層",
+              "sub": "胃の壁を厚く覆うバリア",
+              "depth": "バリア",
+              "color": "#0F766E",
+              "ratio": 1.0,
+              "beat": 0
+            },
+            {
+              "label": "胃の壁",
+              "sub": "表面の細胞が粘液を絶えず出す",
+              "depth": "胃壁",
+              "color": "#7C2D12",
+              "ratio": 1.0,
+              "beat": 0
+            }
+          ],
+          "movers": [
+            {
+              "icon": "drop",
+              "x": 390,
+              "fromY": 40,
+              "toY": 118,
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "アルカリ性の重炭酸イオンが酸を中和"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "converge",
+          "op": "＋",
+          "steps": [
+            {
+              "icon": "spark",
+              "title": "細胞の入れ替え",
+              "sub": "上皮細胞が数日ごとに新しく",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "drop",
+              "title": "粘液のバリア",
+              "sub": "重炭酸イオンで酸を中和",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "icon": "check",
+              "title": "二重の守り",
+              "sub": "胃は自分を溶かさない",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "bdy-urine-yellow-urobilin": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "drop",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "尿の黄色",
+        "rightBadge": "色素ウロビリン",
+        "stat": "古い赤血球"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "drop",
+          "iconColor": "#FB7185",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "寿命を終えた赤血球",
+          "callouts": [
+            {
+              "title": "寿命は約120日",
+              "sub": "終えると体の中で壊される",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "title": "ヘモグロビン",
+              "sub": "中の成分が分解される",
+              "color": "#FB923C",
+              "beat": 1
+            },
+            {
+              "title": "ビリルビン",
+              "sub": "という物質が生まれる",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "腸へ",
+              "icon": "microscope",
+              "title": "腸内細菌の働き",
+              "sub": "ビリルビンが腸へ運ばれる",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "badge": "変化",
+              "icon": "flask",
+              "title": "ウロビリノーゲンに",
+              "sub": "腸内細菌の働きで変わる",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "badge": "尿へ",
+              "icon": "drop",
+              "title": "黄色いウロビリンに",
+              "sub": "一部が血液に戻り腎臓から尿へ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "もとは",
+            "icon": "drop",
+            "title": "血液の赤い成分",
+            "sub": "赤血球のヘモグロビン",
+            "color": "#FB7185"
+          },
+          "after": {
+            "badge": "姿を変えて",
+            "icon": "drop",
+            "title": "尿の黄色",
+            "sub": "色素ウロビリン",
+            "note": "✓ 体のお片付け",
+            "color": "#FFDA4D"
+          },
+          "footer": "古くなった細胞を分解して外へ出す仕組み"
+        }
+      }
+    ]
+  },
+  "bdy-vagus-nerve-wandering": {
+    "v2": true,
+    "skin": "blueprint",
+    "bgmStyle": "lab",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "brain",
+        "color": "#A78BFA",
+        "secondary": "#FFDA4D",
+        "leftBadge": "第10脳神経",
+        "rightBadge": "「さまよう」",
+        "stat": "迷走神経"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "split",
+          "op": "≒",
+          "parts": [
+            {
+              "icon": "letter",
+              "word": "vagus",
+              "meaning": "さまよう・放浪する",
+              "lang": "英語名・ラテン語",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "runner",
+              "word": "迷走",
+              "meaning": "迷いながら走る",
+              "lang": "日本語の名",
+              "color": "#FB7185",
+              "beat": 1
+            }
+          ],
+          "resultTag": "名付けられた",
+          "result": "迷走神経",
+          "resultSub": "脳から心臓や胃腸まで広く伸びる神経"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "10番目",
+              "icon": "brain",
+              "title": "脳から直接出る",
+              "sub": "12対の脳神経の10番目",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "badge": "首から胸へ",
+              "icon": "heart",
+              "title": "枝分かれしながら伸びる",
+              "sub": "心臓や肺にも届く",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "badge": "お腹まで",
+              "icon": "bowl",
+              "title": "脳神経で最も長い",
+              "sub": "胃腸まで届く長旅",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "heart",
+          "iconColor": "#FB7185",
+          "iconAccent": "#34D399",
+          "subjectLabel": "副交感神経の主役",
+          "callouts": [
+            {
+              "title": "リラックス",
+              "sub": "体を休ませる",
+              "color": "#34D399",
+              "beat": 0
+            },
+            {
+              "title": "心拍",
+              "sub": "落ち着かせる",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "title": "胃腸の動き",
+              "sub": "調節する",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
   }
 }

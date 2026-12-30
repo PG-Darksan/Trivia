@@ -2231,5 +2231,1907 @@
         }
       }
     ]
+  },
+  "ast-coma-berenices-queen": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "star",
+        "color": "#FFDA4D",
+        "secondary": "#818CF8",
+        "leftBadge": "88星座で唯一",
+        "rightBadge": "実在の王妃の名",
+        "stat": "かみのけ座"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "etymology",
+          "mode": "morph",
+          "rotateDeg": 0.01,
+          "fromTag": "紀元前3世紀の王妃",
+          "fromText": "ベレニケ2世",
+          "fromSub": "古代エジプトの王妃",
+          "toTag": "ラテン語の学名",
+          "toText": "ベレニケの髪",
+          "toSub": "Coma Berenices",
+          "explainTitle": "神話ではなく実在の人物が由来！",
+          "explainSub": "かみのけ座の学名は「ベレニケの髪」"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "戦へ出発",
+              "icon": "person",
+              "title": "夫が戦へ",
+              "sub": "王妃は夫の",
+              "sub2": "無事を祈る",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "願かけ",
+              "icon": "temple",
+              "title": "髪を捧げる",
+              "sub": "自慢の美しい髪を",
+              "sub2": "神殿に奉納",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "year": "逸話",
+              "icon": "star",
+              "title": "天に昇り星に",
+              "sub": "捧げた髪が",
+              "sub2": "夜空の星座へ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "夫を想う祈りが星になったと伝わる逸話"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "春の夜空に見える かみのけ座",
+          "bigScore": "しし座の尾",
+          "scoreSub": "春の夜空、しし座の尾の近くに見える",
+          "color": "#818CF8",
+          "rows": [
+            {
+              "k": "多くの星座",
+              "v": "神話の人物が由来",
+              "color": "#94A3B8",
+              "beat": 1
+            },
+            {
+              "k": "かみのけ座",
+              "v": "歴史上の王妃が由来",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "ast-dart-dimorphos-period": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "rocket",
+        "color": "#FFDA4D",
+        "secondary": "#FB7185",
+        "leftBadge": "探査機DART",
+        "rightBadge": "体当たり実験",
+        "stat": "周期 約33分短縮"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "orbit",
+          "mode": "orbit",
+          "centerBody": {
+            "label": "小惑星",
+            "r": 44,
+            "color": "#A8A29E"
+          },
+          "rings": [
+            {
+              "rx": 175,
+              "ry": 62,
+              "r": 15,
+              "speed": 1.0,
+              "color": "#FFDA4D",
+              "label": "標的の衛星",
+              "startDeg": 20,
+              "beat": 1
+            }
+          ],
+          "badges": [
+            {
+              "k": "地球を守る実験",
+              "v": "惑星防衛 DART",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "k": "主星の小惑星",
+              "v": "ディディモス",
+              "color": "#A8A29E",
+              "beat": 1
+            },
+            {
+              "k": "体当たりの標的",
+              "v": "ディモルフォス",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "事前の予想（勢いだけ）",
+              "val": "約7分短縮",
+              "num": 7,
+              "color": "#94A3B8",
+              "beat": 0
+            },
+            {
+              "label": "実際の結果",
+              "val": "約33分短縮",
+              "num": 33,
+              "color": "#FFDA4D",
+              "highlight": true,
+              "beat": 1
+            }
+          ],
+          "footer": "予想の数倍！ 公転周期が約33分も短縮"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "衝突",
+              "icon": "rocket",
+              "title": "探査機が体当たり",
+              "sub": "ぶつかった勢いが伝わる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "反動",
+              "icon": "spark",
+              "title": "岩石が大量に飛び散る",
+              "sub": "その反動が加わって後押し",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "badge": "成果",
+              "icon": "globe",
+              "title": "惑星防衛の大きな一歩",
+              "sub": "小惑星から地球を守る技術",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "決め手は飛び散った岩石の反動！"
+        }
+      }
+    ]
+  },
+  "ast-eclipse-400x-ratio": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "sun",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "直径 約400倍",
+        "rightBadge": "距離も約400倍",
+        "stat": "奇跡の一致"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "太陽と月 大きさと距離の比",
+          "bigScore": "約400倍",
+          "scoreSub": "大きさの差を距離が打ち消す",
+          "color": "#FB923C",
+          "rows": [
+            {
+              "k": "太陽の直径",
+              "v": "約139万km",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "k": "月の直径",
+              "v": "約3474km",
+              "color": "#CBD5E1",
+              "beat": 0
+            },
+            {
+              "k": "地球からの距離",
+              "v": "太陽が約400倍遠い",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "ratio",
+          "items": [
+            {
+              "label": "空の太陽",
+              "val": "約0.5度",
+              "num": 1,
+              "sub": "大きいが約400倍遠い",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "label": "空の月",
+              "val": "約0.5度",
+              "num": 1,
+              "sub": "小さいが近い",
+              "color": "#CBD5E1",
+              "beat": 0
+            }
+          ],
+          "footer": "だから月が太陽をぴったり覆う！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "月が近い時",
+            "icon": "moon",
+            "title": "皆既日食",
+            "big": "ぴったり",
+            "desc": "周りのコロナが見える",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "月が遠い時",
+            "icon": "sun",
+            "title": "金環日食",
+            "big": "光の輪",
+            "desc": "月が小さく太陽がはみ出す",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "月の軌道は楕円なので見かけの大きさが変わる"
+        }
+      }
+    ]
+  },
+  "ast-geminids-phaethon": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "spark",
+        "color": "#FFDA4D",
+        "secondary": "#818CF8",
+        "leftBadge": "三大流星群",
+        "rightBadge": "母天体は小惑星",
+        "stat": "ふたご座流星群"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "母天体",
+              "icon": "planet",
+              "title": "ちりの帯を残す",
+              "sub": "通った道筋にちりが漂う",
+              "color": "#818CF8",
+              "beat": 0
+            },
+            {
+              "badge": "地球",
+              "icon": "globe",
+              "title": "毎年同じ時期に横切る",
+              "sub": "ちりの帯の中を通過する",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "流れ星",
+              "icon": "spark",
+              "title": "ちりが大気に飛び込み光る",
+              "sub": "これが流れ星の正体",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "多くの流星群",
+            "icon": "ice",
+            "title": "母天体は彗星",
+            "big": "氷とちり",
+            "desc": "流星群の親のほとんど",
+            "color": "#38BDF8",
+            "beat": 0
+          },
+          "right": {
+            "badge": "ふたご座流星群",
+            "icon": "planet",
+            "title": "母天体は小惑星",
+            "big": "フェートン",
+            "desc": "珍しい親を持つ流星群",
+            "color": "#FFDA4D",
+            "beat": 1
+          },
+          "footer": "12月中旬に極大を迎える三大流星群の一つ"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "satellite",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "デスティニープラス",
+          "callouts": [
+            {
+              "title": "JAXAの探査機",
+              "sub": "DESTINY+",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "フライバイ探査",
+              "sub": "フェートンのそばを通る",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "流れ星の正体へ",
+              "sub": "冬の夜空の謎に迫る",
+              "color": "#818CF8",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "ast-golden-record-shakuhachi": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "vinyl",
+        "color": "#FFDA4D",
+        "secondary": "#818CF8",
+        "leftBadge": "ボイジャー",
+        "rightBadge": "金色のレコード",
+        "stat": "尺八の演奏"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "vinyl",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#818CF8",
+          "subjectLabel": "ボイジャーの金色盤",
+          "callouts": [
+            {
+              "title": "1977年打ち上げ",
+              "sub": "ボイジャーに搭載",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "title": "地球の音や音楽",
+              "sub": "あいさつも収録",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "title": "宇宙への手紙",
+              "sub": "のようなレコード",
+              "color": "#818CF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "金色のレコードに入った日本代表",
+          "bigScore": "『鶴の巣籠』",
+          "scoreSub": "尺八の古典曲",
+          "color": "#FFDA4D",
+          "rows": [
+            {
+              "k": "演奏",
+              "v": "山口五郎さん",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "楽器",
+              "v": "尺八（竹の笛）",
+              "color": "#34D399",
+              "beat": 1
+            },
+            {
+              "k": "響くもの",
+              "v": "息づかいまで響く音色",
+              "color": "#818CF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1977年",
+              "icon": "rocket",
+              "title": "打ち上げ",
+              "sub": "金色盤を積んだ",
+              "sub2": "ボイジャー",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "2012年",
+              "icon": "sun",
+              "title": "太陽圏を出る",
+              "sub": "ボイジャー1号が",
+              "sub2": "星間空間へ",
+              "color": "#818CF8",
+              "beat": 0
+            },
+            {
+              "year": "いま",
+              "icon": "music",
+              "title": "宇宙を旅する",
+              "sub": "尺八の音色が",
+              "sub2": "届く日を待つ",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "尺八の音色は今も星間空間を旅している"
+        }
+      }
+    ]
+  },
+  "ast-herschel-georgium-sidus": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "planet",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "英国王の名",
+        "rightBadge": "ジョージの星",
+        "stat": "ジョージ3世"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "ハーシェルの大発見",
+          "bigScore": "1781年",
+          "scoreSub": "自作の望遠鏡で新しい惑星を発見",
+          "color": "#38BDF8",
+          "rows": [
+            {
+              "k": "古代から知られた惑星",
+              "v": "5つ",
+              "color": "#94A3B8",
+              "beat": 1
+            },
+            {
+              "k": "1781年の発見",
+              "v": "人類初の新惑星",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "ハーシェルの案",
+            "icon": "star",
+            "title": "ジョージの星",
+            "sub": "英国王にちなむ名",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "ラテン語名",
+            "icon": "scroll",
+            "title": "定着せず…",
+            "sub": "ゲオルギウム・シドゥス",
+            "note": "✕ この名は広まらず",
+            "color": "#FFDA4D"
+          },
+          "footer": "国王に捧げた名は定着しなかった"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "ウラヌス",
+            "sub": "天空の神",
+            "icon": "planet"
+          },
+          "nodes": [
+            {
+              "tag": "提案者",
+              "title": "ボーデ",
+              "sub": "神話の神の名に",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "tag": "ほかの惑星",
+              "title": "神話の神の名",
+              "sub": "と同じ名付け方",
+              "color": "#A78BFA",
+              "beat": 0
+            },
+            {
+              "tag": "神話では",
+              "title": "土星の神の父",
+              "sub": "にあたる天空の神",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "ast-iapetus-two-tone": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "moon",
+        "color": "#E2E8F0",
+        "secondary": "#64748B",
+        "leftBadge": "土星の衛星",
+        "rightBadge": "白黒ツートン",
+        "stat": "イアペトゥス"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "進行方向側",
+            "icon": "moon",
+            "title": "炭のように黒い",
+            "big": "真っ黒",
+            "desc": "前に進む側の半球",
+            "color": "#64748B",
+            "meter": 0.08,
+            "beat": 0
+          },
+          "right": {
+            "badge": "反対側",
+            "icon": "ice",
+            "title": "氷で白く輝く",
+            "big": "10倍以上",
+            "desc": "反射率の差",
+            "color": "#E2E8F0",
+            "meter": 0.95,
+            "beat": 1
+          },
+          "footer": "1つの衛星で明暗がくっきり分かれる"
+        }
+      },
+      {
+        "visual": {
+          "kind": "orbit",
+          "mode": "orbit",
+          "cy": 222,
+          "centerBody": {
+            "label": "土星",
+            "r": 24,
+            "color": "#FBBF24"
+          },
+          "rings": [
+            {
+              "rx": 132,
+              "ry": 68,
+              "r": 14,
+              "speed": 0.9,
+              "color": "#E2E8F0",
+              "label": "イアペトゥス",
+              "startDeg": 40,
+              "beat": 0
+            },
+            {
+              "rx": 232,
+              "ry": 92,
+              "r": 12,
+              "speed": 0.35,
+              "reverse": true,
+              "color": "#64748B",
+              "label": "フェーベ",
+              "startDeg": 200,
+              "beat": 0
+            }
+          ],
+          "badges": [
+            {
+              "k": "黒い物質の出どころ",
+              "v": "外側の衛星フェーベ",
+              "color": "#94A3B8",
+              "beat": 0
+            },
+            {
+              "k": "前に進む面に",
+              "v": "ちりが降り積もる",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "雨の中を走ると前がぬれるのと同じ！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "cycle",
+          "centerLabel": "白黒の顔",
+          "steps": [
+            {
+              "icon": "sun",
+              "title": "日光を吸う",
+              "sub": "黒い面は温まる",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "icon": "ice",
+              "title": "氷が昇華",
+              "sub": "表面の氷が消える",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "icon": "moon",
+              "title": "黒が広がる",
+              "sub": "さらに黒い面に",
+              "color": "#94A3B8",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "ast-iss-sixteen-sunrises": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "satellite",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "約90分で1周",
+        "rightBadge": "1日の日の出",
+        "stat": "約16回"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "clocks",
+          "clocks": [
+            {
+              "label": "ISSの地球1周",
+              "hour": 1,
+              "min": 30,
+              "timeText": "約90分",
+              "sub": "時速約2万8000km",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "label": "地上の1日",
+              "hour": 12,
+              "min": 0,
+              "timeText": "1440分",
+              "sub": "24時間",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "diffBadge": "約16周",
+          "footer": "1440分÷90分＝約16周、日の出も約16回"
+        }
+      },
+      {
+        "visual": {
+          "kind": "orbit",
+          "mode": "orbit",
+          "centerBody": {
+            "label": "地球",
+            "r": 44,
+            "color": "#38BDF8"
+          },
+          "rings": [
+            {
+              "rx": 168,
+              "ry": 70,
+              "r": 12,
+              "speed": 2.4,
+              "color": "#FFDA4D",
+              "label": "ISS",
+              "startDeg": 30,
+              "beat": 0
+            }
+          ],
+          "badges": [
+            {
+              "k": "1周するたびに",
+              "v": "昼と夜が1回ずつ",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "窓の外では1日に何度も",
+              "v": "日の出と日の入り",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "朝と夜がめまぐるしく訪れる"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "日の出が基準だと",
+            "icon": "sun",
+            "title": "体が混乱",
+            "sub": "1日に約16回の朝",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "船内の時計",
+            "icon": "clock",
+            "title": "協定世界時",
+            "sub": "決まった時刻に寝起き",
+            "note": "✓ 生活リズムを保つ",
+            "color": "#FFDA4D"
+          },
+          "footer": "宇宙でも時計で体内時計を守る"
+        }
+      }
+    ]
+  },
+  "ast-lunar-eclipse-red-color": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "moon",
+        "color": "#FB7185",
+        "secondary": "#FB923C",
+        "leftBadge": "皆既月食",
+        "rightBadge": "赤黒く見える月",
+        "stat": "大気で曲がった光"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "地球の影の中",
+            "icon": "moon",
+            "title": "真っ暗になる？",
+            "sub": "影にすっぽり入る",
+            "note": "✕ 実は真っ暗にならない",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "その理由",
+            "icon": "sun",
+            "title": "光が回り込む",
+            "sub": "地球の大気で光が曲がる",
+            "note": "✓ 影の中まで光が届く",
+            "color": "#FB923C"
+          },
+          "footer": "大気で曲がった光が影の中の月に届く"
+        }
+      },
+      {
+        "visual": {
+          "kind": "wave",
+          "mode": "spectrum",
+          "bands": [
+            {
+              "label": "青い光",
+              "color": "#38BDF8",
+              "freq": 0.095,
+              "amp": 14,
+              "note": "散らばって弱まる",
+              "reach": 0.42,
+              "beat": 0
+            },
+            {
+              "label": "赤い光",
+              "color": "#FB7185",
+              "freq": 0.042,
+              "amp": 16,
+              "note": "月まで届く",
+              "reach": 1.0,
+              "beat": 1
+            }
+          ],
+          "footer": "夕焼けと同じ仕組みで月が赤くなる"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "globe",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#FB7185",
+          "subjectLabel": "月から見た地球",
+          "callouts": [
+            {
+              "title": "日食の状態",
+              "sub": "地球が太陽を隠す",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "縁が赤い輪に",
+              "sub": "世界中の朝焼け・夕焼け",
+              "color": "#FB7185",
+              "beat": 1
+            },
+            {
+              "title": "赤い月の正体",
+              "sub": "地球の夕焼けの光",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "ast-mercury-spin-orbit-resonance": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "planet",
+        "color": "#FB923C",
+        "secondary": "#38BDF8",
+        "leftBadge": "公転2周の間に",
+        "rightBadge": "3:2の共鳴",
+        "stat": "自転3回"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "orbit",
+          "mode": "orbit",
+          "centerBody": {
+            "label": "太陽",
+            "r": 38,
+            "color": "#FB923C"
+          },
+          "rings": [
+            {
+              "rx": 160,
+              "ry": 72,
+              "r": 14,
+              "speed": 1.2,
+              "color": "#CBD5E1",
+              "label": "水星",
+              "startDeg": 300,
+              "beat": 0
+            }
+          ],
+          "badges": [
+            {
+              "k": "自転（1回転）",
+              "v": "約59日",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "公転（1周）",
+              "v": "約88日",
+              "color": "#CBD5E1",
+              "beat": 0
+            },
+            {
+              "k": "ちょうど3対2",
+              "v": "3:2の共鳴",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "k": "生み出したのは",
+              "v": "太陽の強い重力",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "bars",
+          "items": [
+            {
+              "label": "水星の1日（日の出→日の出）",
+              "val": "約176日",
+              "num": 176,
+              "color": "#FFDA4D",
+              "highlight": true,
+              "beat": 0
+            },
+            {
+              "label": "水星の1年（公転1周）",
+              "val": "約88日",
+              "num": 88,
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ],
+          "footer": "1日のうちに1年が2回も過ぎる！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "昔の考え",
+            "icon": "moon",
+            "title": "いつも同じ面",
+            "sub": "太陽に同じ面を向ける",
+            "note": "月と同じと思われた",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "1965年",
+            "icon": "soundwave",
+            "title": "レーダー観測",
+            "sub": "本当の自転の速さが判明",
+            "note": "✓ 通説が覆った",
+            "color": "#FFDA4D"
+          },
+          "footer": "1965年のレーダー観測で通説が覆った"
+        }
+      }
+    ]
+  },
+  "ast-parker-solar-probe-living": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "sun",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "NASAで初",
+        "rightBadge": "パーカー博士",
+        "stat": "存命中の人物"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "理論で予言",
+              "icon": "person",
+              "title": "パーカー博士",
+              "sub": "太陽から粒子の風が",
+              "sub2": "吹き出すと予言",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "のちに確認",
+              "icon": "satellite",
+              "title": "太陽風",
+              "sub": "探査機の観測で",
+              "sub2": "存在を確かめた",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "太陽風を予言したユージン・パーカー博士"
+        }
+      },
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "それまでの慣例",
+            "icon": "scroll",
+            "title": "故人の名だけ",
+            "sub": "亡くなった偉人に限る",
+            "color": "#94A3B8"
+          },
+          "after": {
+            "badge": "2018年 打ち上げ",
+            "icon": "rocket",
+            "title": "存命中に命名",
+            "sub": "博士が現地で見届けた",
+            "note": "✓ NASA史上初",
+            "color": "#FB923C"
+          },
+          "footer": "慣例を破った命名！"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "satellite",
+          "iconColor": "#FFDA4D",
+          "iconAccent": "#FB923C",
+          "subjectLabel": "パーカー探査機",
+          "callouts": [
+            {
+              "title": "コロナに突入",
+              "sub": "人類史上最速に到達",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "title": "時速 約69万km",
+              "sub": "最接近時の速さ",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "title": "熱の盾",
+              "sub": "高温から機器を守る",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "ast-planets-without-moons": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "planet",
+        "color": "#FFDA4D",
+        "secondary": "#818CF8",
+        "leftBadge": "太陽系の8惑星",
+        "rightBadge": "衛星ゼロ",
+        "stat": "水星と金星"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "地球",
+              "icon": "moon",
+              "title": "月が1つ",
+              "sub": "おなじみの",
+              "sub2": "地球の衛星",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "火星",
+              "icon": "moon",
+              "title": "衛星が2つ",
+              "sub": "フォボスと",
+              "sub2": "ダイモス",
+              "color": "#FB7185",
+              "beat": 0
+            },
+            {
+              "year": "木星〜海王星",
+              "icon": "planet",
+              "title": "多数の衛星",
+              "sub": "巨大惑星が",
+              "sub2": "それぞれ従える",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "内側の惑星ほど衛星が少ない"
+        }
+      },
+      {
+        "visual": {
+          "kind": "versus",
+          "center": "VS",
+          "left": {
+            "badge": "太陽に近い",
+            "icon": "sun",
+            "title": "水星・金星",
+            "big": "衛星0個",
+            "desc": "衛星をつなぎとめにくい",
+            "color": "#FB923C",
+            "beat": 0
+          },
+          "right": {
+            "badge": "巨大惑星",
+            "icon": "planet",
+            "title": "木星〜海王星",
+            "big": "衛星多数",
+            "desc": "周りの天体をとらえやすい",
+            "color": "#818CF8",
+            "beat": 1
+          },
+          "footer": "カギは太陽の重力と惑星自身の重力"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "ratio",
+          "items": [
+            {
+              "label": "地球",
+              "val": "地球",
+              "num": 16,
+              "sub": "直径を1とすると",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "label": "月",
+              "val": "月",
+              "num": 1,
+              "sub": "直径は約4分の1",
+              "color": "#E2E8F0",
+              "beat": 0
+            }
+          ],
+          "footer": "火星の2衛星は小さくいびつ・名は恐怖と敗走"
+        }
+      }
+    ]
+  },
+  "ast-pluto-charon-barycenter": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "planet",
+        "color": "#CBD5E1",
+        "secondary": "#818CF8",
+        "leftBadge": "冥王星とカロン",
+        "rightBadge": "回転の中心",
+        "stat": "外の宇宙空間"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "globe",
+          "iconColor": "#38BDF8",
+          "iconAccent": "#34D399",
+          "subjectLabel": "地球と月の場合",
+          "callouts": [
+            {
+              "title": "共通の重心",
+              "sub": "お互いに回り合う中心",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "title": "重心は地球の内部",
+              "sub": "重い方に寄る",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "約1700km下",
+              "sub": "地表からの深さ",
+              "color": "#34D399",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "ratio",
+          "items": [
+            {
+              "label": "準惑星",
+              "val": "冥王星",
+              "num": 4,
+              "sub": "直径を1とすると",
+              "color": "#CBD5E1",
+              "beat": 0
+            },
+            {
+              "label": "直径は約半分",
+              "val": "カロン",
+              "num": 1,
+              "sub": "質量は約8分の1",
+              "color": "#818CF8",
+              "beat": 0
+            }
+          ],
+          "footer": "重心は表面から約960km外側の宇宙空間"
+        }
+      },
+      {
+        "visual": {
+          "kind": "orbit",
+          "mode": "orbit",
+          "cy": 215,
+          "centerBody": {
+            "label": "",
+            "r": 6,
+            "color": "#FFDA4D"
+          },
+          "rings": [
+            {
+              "rx": 72,
+              "ry": 32,
+              "r": 20,
+              "speed": 0.8,
+              "color": "#CBD5E1",
+              "label": "冥王星",
+              "startDeg": 200,
+              "orbitColor": "rgba(203,213,225,0.35)",
+              "beat": 0
+            },
+            {
+              "rx": 180,
+              "ry": 80,
+              "r": 11,
+              "speed": 0.8,
+              "color": "#818CF8",
+              "label": "カロン",
+              "startDeg": 20,
+              "beat": 0
+            }
+          ],
+          "badges": [
+            {
+              "k": "回転の中心は",
+              "v": "空間の一点",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "k": "お互いに",
+              "v": "同じ面を向け合う",
+              "color": "#818CF8",
+              "beat": 1
+            }
+          ],
+          "footer": "まるで二重惑星のダンス"
+        }
+      }
+    ]
+  },
+  "ast-saturn-north-hexagon": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "planet",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "土星の北極",
+        "rightBadge": "ジェット気流",
+        "stat": "六角形"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "scale_chart",
+          "mode": "ratio",
+          "items": [
+            {
+              "label": "六角形の幅",
+              "val": "約3万km",
+              "num": 5.5,
+              "sub": "地球の直径の2倍以上",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "label": "地球の直径",
+              "val": "地球",
+              "num": 1,
+              "color": "#38BDF8",
+              "beat": 0
+            }
+          ],
+          "footer": "正体は北極を高速で回るジェット気流"
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "1980年代",
+              "icon": "satellite",
+              "title": "ボイジャー",
+              "sub": "撮影した画像から",
+              "sub2": "六角形を発見",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "その後",
+              "icon": "satellite",
+              "title": "カッシーニ",
+              "sub": "長年にわたり観測",
+              "sub2": "形を保ち続ける姿",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "探査機が追い続けた巨大な六角形"
+        }
+      },
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "流れ",
+              "icon": "wave",
+              "title": "ジェット気流が波打つ",
+              "sub": "北極の周りをうねって流れる",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "badge": "形",
+              "icon": "spark",
+              "title": "角のある形になる",
+              "sub": "と考えられている",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "badge": "実験",
+              "icon": "flask",
+              "title": "多角形の渦を再現",
+              "sub": "実験室で液体を回す実験でも",
+              "color": "#A78BFA",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "ast-shoemaker-levy-9-jupiter": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "planet",
+        "color": "#FB923C",
+        "secondary": "#FFDA4D",
+        "leftBadge": "1994年",
+        "rightBadge": "人類初の観測",
+        "stat": "木星に衝突"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "mechanism",
+          "layout": "flow",
+          "steps": [
+            {
+              "badge": "捕獲",
+              "icon": "planet",
+              "title": "木星の重力にとらえられる",
+              "sub": "彗星が木星に捕まる",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "badge": "1992年",
+              "icon": "spark",
+              "title": "21個以上に分裂",
+              "sub": "木星への接近でバラバラに",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "badge": "潮汐力",
+              "icon": "magnet",
+              "title": "引っぱりの差で裂ける",
+              "sub": "木星に近い側と遠い側の差",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "calendar",
+          "left": {
+            "month": "1994年7月",
+            "day": "16",
+            "sub": "衝突が始まる",
+            "note": "破片が次々と落下",
+            "color": "#FB923C"
+          },
+          "right": {
+            "month": "1994年7月",
+            "day": "22",
+            "sub": "1週間の天体ショー",
+            "note": "人類初の観測",
+            "color": "#FFDA4D"
+          },
+          "jumpLabel": "1週間",
+          "footer": "真珠の首飾りのように並んだ破片"
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "planet",
+          "iconColor": "#FB923C",
+          "iconAccent": "#FFDA4D",
+          "subjectLabel": "木星",
+          "callouts": [
+            {
+              "title": "黒い跡",
+              "sub": "衝突した場所の雲に",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "title": "今も起こりうる",
+              "sub": "天体の衝突",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "title": "地球を守る研究",
+              "sub": "惑星防衛につながった",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "ast-sidereal-day-length": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "globe",
+        "color": "#38BDF8",
+        "secondary": "#FFDA4D",
+        "leftBadge": "星が基準",
+        "rightBadge": "約4分短い",
+        "stat": "23時間56分"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "clock_diff",
+          "mode": "clocks",
+          "clocks": [
+            {
+              "label": "太陽が基準（時計）",
+              "hour": 12,
+              "min": 0,
+              "timeText": "24時間",
+              "sub": "南中から南中の平均",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "label": "星が基準の1回転",
+              "hour": 11,
+              "min": 56,
+              "timeText": "23時間56分",
+              "sub": "1恒星日",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ],
+          "diffBadge": "約4分短い",
+          "footer": "私たちの時計は太陽が基準の24時間"
+        }
+      },
+      {
+        "visual": {
+          "kind": "orbit",
+          "mode": "orbit",
+          "cy": 219,
+          "centerBody": {
+            "label": "太陽",
+            "r": 30,
+            "color": "#FB923C"
+          },
+          "rings": [
+            {
+              "rx": 180,
+              "ry": 90,
+              "r": 16,
+              "speed": 0.9,
+              "color": "#38BDF8",
+              "label": "地球",
+              "startDeg": 40,
+              "beat": 0
+            }
+          ],
+          "badges": [
+            {
+              "k": "自転しながら",
+              "v": "公転も進む",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "そのため",
+              "v": "太陽の方向がずれる",
+              "color": "#FB923C",
+              "beat": 0
+            },
+            {
+              "k": "太陽が再び南中まで",
+              "v": "さらに約4分",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "毎日",
+              "icon": "star",
+              "title": "約4分早く昇る",
+              "sub": "星の出が",
+              "sub2": "毎日少しずつ早く",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "1か月",
+              "icon": "calendar",
+              "title": "約2時間早まる",
+              "sub": "積み重なって",
+              "sub2": "大きな差に",
+              "color": "#818CF8",
+              "beat": 0
+            },
+            {
+              "year": "季節ごと",
+              "icon": "telescope",
+              "title": "星座が変わる",
+              "sub": "見える星座が",
+              "sub2": "入れ替わっていく",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "たった4分の差が季節の星空を作る"
+        }
+      }
+    ]
+  },
+  "ast-star-magnitude-scale": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "star",
+        "color": "#FFDA4D",
+        "secondary": "#818CF8",
+        "leftBadge": "1等星と6等星",
+        "rightBadge": "等級が5違う",
+        "stat": "ちょうど100倍"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "storyboard",
+          "panels": [
+            {
+              "year": "古代ギリシャ",
+              "icon": "eye",
+              "title": "6段階に分類",
+              "sub": "星の明るさを",
+              "sub2": "目で見て分けた",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "year": "19世紀",
+              "icon": "telescope",
+              "title": "ポグソン",
+              "sub": "明るさの比を",
+              "sub2": "数学的に定めた",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "目で見た6段階が等級の始まり"
+        }
+      },
+      {
+        "visual": {
+          "kind": "scoreboard",
+          "header": "1等級ごとの明るさの差",
+          "bigScore": "約2.512倍",
+          "scoreSub": "5回かけるとちょうど100倍",
+          "color": "#818CF8",
+          "rows": [
+            {
+              "k": "5等級の差",
+              "v": "ちょうど100倍",
+              "color": "#38BDF8",
+              "beat": 0
+            },
+            {
+              "k": "1000倍なら",
+              "v": "約7.5等級の差",
+              "color": "#FFDA4D",
+              "beat": 1
+            },
+            {
+              "k": "数字が小さいほど",
+              "v": "明るい星",
+              "color": "#FB923C",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "anatomy",
+          "icon": "star",
+          "iconColor": "#E0F2FE",
+          "iconAccent": "#38BDF8",
+          "subjectLabel": "シリウス",
+          "callouts": [
+            {
+              "title": "1等星より明るい",
+              "sub": "0等、さらにマイナスへ",
+              "color": "#818CF8",
+              "beat": 0
+            },
+            {
+              "title": "全天一明るい恒星",
+              "sub": "それがシリウス",
+              "color": "#38BDF8",
+              "beat": 1
+            },
+            {
+              "title": "約−1.5等",
+              "sub": "マイナスの等級",
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "astro-ryugu-crater-name": {
+    "v2": true,
+    "skin": "cosmos",
+    "bgmStyle": "cosmos",
+    "intro": {
+      "visual": {
+        "kind": "hero",
+        "icon": "satellite",
+        "color": "#FFDA4D",
+        "secondary": "#38BDF8",
+        "leftBadge": "はやぶさ2",
+        "rightBadge": "人工クレーター",
+        "stat": "おむすびころりん"
+      }
+    },
+    "insights": [
+      {
+        "visual": {
+          "kind": "before_after",
+          "before": {
+            "badge": "2019年",
+            "icon": "satellite",
+            "title": "衝突実験",
+            "sub": "金属の塊を撃ち込む",
+            "note": "前代未聞の実験",
+            "color": "#38BDF8"
+          },
+          "after": {
+            "badge": "その結果",
+            "icon": "spark",
+            "title": "人工クレーター",
+            "sub": "直径約14.5m",
+            "note": "✓ 小惑星に誕生",
+            "color": "#FFDA4D"
+          },
+          "footer": "はやぶさ2がリュウグウに作った穴"
+        }
+      },
+      {
+        "visual": {
+          "kind": "network",
+          "hub": {
+            "title": "昔話",
+            "sub": "にちなむ名",
+            "icon": "book"
+          },
+          "nodes": [
+            {
+              "tag": "穴に転がる",
+              "title": "おむすびころりん",
+              "sub": "クレーターの愛称",
+              "color": "#FFDA4D",
+              "beat": 0
+            },
+            {
+              "tag": "浦島太郎の竜宮城",
+              "title": "リュウグウ",
+              "sub": "小惑星の名前",
+              "color": "#38BDF8",
+              "beat": 1
+            }
+          ]
+        }
+      },
+      {
+        "visual": {
+          "kind": "layers",
+          "layers": [
+            {
+              "label": "リュウグウの表面",
+              "sub": "宇宙線や太陽の光で変化",
+              "depth": "表面",
+              "color": "#57534E",
+              "ratio": 0.9,
+              "beat": 0
+            },
+            {
+              "label": "地下の新鮮な物質",
+              "sub": "穴を開けて手に入れたかった",
+              "depth": "地下",
+              "color": "#92400E",
+              "ratio": 1.2,
+              "beat": 0
+            }
+          ],
+          "movers": [
+            {
+              "icon": "rocket",
+              "x": 420,
+              "fromY": 250,
+              "toY": 40,
+              "color": "#FFDA4D",
+              "beat": 1
+            }
+          ],
+          "footer": "試料は2020年に地球へ帰還"
+        }
+      }
+    ]
   }
 }
